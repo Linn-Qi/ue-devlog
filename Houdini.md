@@ -1,5 +1,184 @@
 # Houdini Development Log
 
+
+<a id="city-forest-20261129"></a>
+
+## 2026-11-29：Chapter 2 窗外城市生成器与远景植被卡片（AI 交接）
+
+**状态：建筑生成、随机双排排列、材质分类及 FBX → UE 静态网格已获用户截图确认；树木卡片生成、连续多排排列与最终透明修复已获用户确认。** 植被尚无 UE 导入、风动、最终渲染及性能验收证据。本节是独立的窗外资产工作，不替换 11 月 26 日的教室／桌椅组合基线。
+
+### 1. 目标和工作分工
+
+- 目标是从教室内部看出去的可信城市环境，而非完整可探索城市。需要真实建筑窗洞纵深、前后楼群、连续的绿色树冠和视差；不要为不可见区域过度制作。
+- Photoshop：抠图、拼接透明 RGBA 树木／树带。Houdini：程序化楼体、UV、材质分类、实例／竖卡排列。Substance Sampler / Painter：需要时制作或精修材质。UE：最终 PBR、光照、透明裁切和可选 WPO。
+- 先用少量原型验证，再生成变体。保留已正确的 UV 与资产，不为排列、颜色或透明度而重新建模／重新展开。
+- 运行环境：Houdini FX 21.0.440，Python 3.11，Y 向上；UE 中 Z 向上。脚本应为可直接复制的 Python Shell 完整块，VEX 在指定 Wrangle 内执行；不要混淆两种执行位置。
+
+### 2. 工程与版本防返工
+
+| 路径／对象 | 用途 |
+| --- | --- |
+| `E:/building_gen.hip` | 截图确认曾编辑城市、材质分类；不能仅凭标题确认最后一次保存 |
+| `E:/1126/building_gen.hip` | 另一个同名版本；不能默认与前者一致 |
+| `E:/1126/building_tree.hip` | 本次植被成功时的活动 HIP（截图标题）；当前继续植被应先核对此路径与节点 |
+| `E:/1126/building1.fbx` | 已导入 UE 的楼群静态网格源文件 |
+| `/obj/geo1` | 已有建筑网络，禁止在植被任务中修改 |
+| `/obj/geo2` | 当前植被生成网络 |
+| `/img/comp1` | 已导入的树木图片 File COP 节点，引用磁盘图片，不是 3D 网格 |
+| `/mat/M_Forest_Tree_00` 至 `04` | 五个已有树木材质 |
+
+曾因 C 盘、E 盘根目录与 E:/1126 的同名 HIP 混淆，误以为材质节点丢失。用 `print(hou.hipFile.path())` 确认实际路径；核对节点与最终画面后 Save As 到明确路径。不要覆盖未知版本，不要把未保存或未重新加载的视口当作磁盘证据。原始 PNG 仍是外部依赖，保存 HIP 不等于嵌入贴图；迁移时保留资源路径。最后一次保存状态尚未独立核实。
+
+### 3. 楼体生成：几何与 UV 一起设计
+
+四个原型来自同一类 Python SOP 生成方法：`building_random_A`、`building_random_B`、`building_random_C`、`building_test`。原始 `building` / `building1` 保留作参考。用户要求改变建筑体块及窗户关系时，保持已经可用的 UV 生成规则、材质分类和贴图尺度。
+
+- 主要体块用矩形体量组合（宽度、深度、楼层数、层高、顶部退台、屋檐、雨棚）；小体块形成窗框、阳台和外墙细节。
+- 窗户必须相对外墙真正内凹，阳台适度突出，形成有光照遮挡及视差的真实几何，而不是全部贴平墙面。原型中可见 Glass Wall Inset；部分变体的凹陷控制参数尚未证明全部生效，不能声称任意滑块都已验证。
+- 保留原 Python 的 UV 生成规则（含 UV Meters Per Tile）和材质语义，如 GLASS、METAL_FRAME、STONE_WALL、METAL_PANEL。改变尺寸时应让既有规则计算新几何的 UV，而非将旧拓扑的 UV 按索引强塞给新拓扑。
+- 复制、旋转、平移已正确的建筑或打包原型无需重新展开；如果需要唯一烘焙或逐栋独立绘画，再另行处理。
+- 避免以 Normalize UV / 全局 UV Flatten 等操作无依据覆盖已正确的 UV。若外表面在 UE 消失、内面可见，应先查 polygon winding；Normal SOP 只是法线处理，不能代替 Reverse SOP 改变面朝向。此次用户指出建筑反面，翻面后展示 UE 可用外观；不要对混合朝向模型盲目全局 Reverse。
+
+### 4. 城市排列：与建筑原型生成解耦
+
+已验证的核心结构（具体节点编号以实际 HIP 为准）：
+
+```text
+building_random_A → pack1 → primitivewrangle1 ┐
+building_random_B → pack2 → primitivewrangle2 ├→ merge1 → attribwrangle2
+building_random_C → pack3 → primitivewrangle3 ┤       ├→ Copy to Points input 0
+building_test     → pack4 → primitivewrangle4 ┘       └→ 点排列 Wrangle 的参考输入
+grid1 → attribwrangle1 (Detail only once) → Copy to Points input 1
+Copy to Points → CITY_COLOR_ID → CITY_UNPACK → CITY_MATERIAL_ASSIGN
+               → OUT_CITY_MATERIAL → 法线／必要的朝向修正 → null → ROP FBX
+```
+
+- 每个建筑先 Pack 为一个 piece，源端每个 piece 使用整数 `city_piece`（0、1、2、3）；目标点使用同名同类型的 point 属性。每个独立 packed primitive 对应单一代表点时可在源点用 `i@city_piece = @ptnum;`，或在 primitive 上用 `i@city_piece = @primnum;`，不要在 Point Wrangle 中盲用不明确的 primitive 编号。先检查 Geometry Spreadsheet 确认四个不同 ID。
+- **Copy to Points 必须勾选 Piece Attribute，填入 `city_piece`。** 此次反复出现四栋叠在同一个点、每个位置都是相同复合楼群的主要原因就是此开关没有开启。开启后截图确认不同楼型正确分散。无需为每个原型手动 Transform 远离原点。
+- 点生成使用 Detail (only once)，而不是每点重复创建整条排列。按随机 seed 选择 ID，实际宽度（从源几何读取或验证过的宽度）乘实例缩放，累计半宽＋间隔得到中心位置。原手工 W0–W3 被误设为 0–1 的小值时，不足以代表建筑实际宽度；不要把概率权重当作米制尺寸。
+- 控制 Seed、Max Buildings、Gap Min/Max、Empty Probability、Empty Min/Max、Z Jitter、Scale Min/Max；两排分别随机，沿 X 排列、Z 前后错开，Y 保持地面高度。确保范围排序、非负间距或显式允许的重叠、正数 scale。双排结果已通过用户视口观察。
+- 只有当目标是组合建筑时才允许体块相互穿插；默认的城市排布不应让所有原型在每一个点无意叠加。
+
+### 5. 城市材质与 UE 输出
+
+目标：共用白石灰／灰泥质感，但不同楼栋略有色差；材质在复制之后按楼栋 ID 稳定分配，而不是逐面随机涂色。可使用统一墙体母材质及少量实例颜色。玻璃和金属独立分类。
+
+`CITY_COLOR_ID` 在 packed 阶段建立楼栋颜色身份；`CITY_UNPACK` 后要确认身份传递到实际多边形，再由 `CITY_MATERIAL_ASSIGN` 按墙体／玻璃／金属语义分配。保留 `shop_materialpath`、原 vertex UV，按真实输出验证属性传递与材质槽，不靠 viewport Cd 就宣称 UE 材质成立。
+
+UE 已确认导入 `building1`，六个槽：
+`City_Wall_Cool`、`City_Glass`、`City_Metal`、`City_Wall_Green`、`City_Wall_Aged`、`City_Wall_Beige`。
+截图时部分槽仍使用 WorldGridMaterial；槽正确不等于最终材质完成。FBX 只是静态输出，HDA 参数化导入／Bake 尚无本次验收证据。
+
+UE tooltip 当时显示 Disk Size 1.187 MiB、98,578 triangles、213,656 vertices、6 materials、1 UV channel、Nanite enabled；另有 Nanite triangles 264,948、估计总压缩 7.489 MiB、Physics Size 5.026 MiB。各统计口径不同，不能将 1.187 MiB 当运行时显存。重复使用同一个 Static Mesh 资产围绕教室布景，截图已确认窗外真实几何可见。显存报警曾出现，但未测出根因；若继续优化先看实际 VRAM、纹理、阴影、Nanite 和碰撞开销，不盲目减面。不可到达远景可评估关闭不必要碰撞。
+
+### 6. 植被：透明贴图不是几何
+
+Photoshop 已制作长条树群贴图，也准备多张不同单树 RGBA PNG。拖入 Houdini 后成为 `/img/comp1` 的 File COP，不能直接接入 SOP 的 Copy to Points。正确方法是读取 COP 文件节点的磁盘图片参数（展开 $HIP 等变量并检查存在性），在 /mat 创建材质，生成实际竖卡并分配材质。不要把 COP 图像当作 SOP 输入。
+
+已执行成功的 V1 Python Shell：
+- 读取 File COP 的现有 PNG 路径，去重；读取 PNG IHDR 宽高（或 QImageReader），保留贴图实际宽高比。
+- 创建五个 `M_Forest_Tree_*` Principled 材质，颜色贴图引用对应原 PNG。
+- 使用已有 `/obj/geo2/grid1`（ZX 地面，截图约 100×20、5 rows、13 columns）作为种植范围，避免新建受损 Geometry 容器。
+- Python SOP `FOREST_GENERATOR` 读取输入点位置后清空自身输出，创建 XY 竖卡，底部 Y=地面高度，沿 Y 细分 5 段，vertex UV 为 0–1，primitive `shop_materialpath`、`tree_id`，point `wind_weight=v*v`。单卡宽 = 高度 × 原图宽高比 × Width Factor；五段是为后续风动留出的顶点，不表示风动已实现。
+- 输出链 `grid1 → FOREST_GENERATOR → FOREST_NORMAL → OUT_FOREST`，之后透明修复复用了 `FOREST_ALPHA_FIX`。旧 grid1→uvtexture1→uvquickshade1 是预览支线，不能误接作最终种植输出。
+- V1 按地面点随机选择贴图、位置、尺寸，并可交叉双卡；近景可考虑这种方式，但远景侧面暴露、树太稀、面片重叠问题明显。
+
+### 7. 植被 V2：按实际宽度连续种树，不做十字
+
+保留 V1 已验证的 MATERIALS、RATIOS、make_card() 和 UV 规则，只替换最后的排列循环，不重新创建材质。以 grid1 的 X/Z bounds 与地面 Y 为基准；每排 seed 独立。
+
+```python
+# 核心排列伪代码；依赖已有 make_card / MATERIALS / RATIOS
+# 在 Python SOP 内运行，不是独立 Shell 脚本
+cursor = xmin
+previous_width = 0.0
+while cursor < xmax and counter < 500:
+    idx = rng.choice(available_ids)
+    h = max(0.1, height * rng.uniform(1-variation, 1+variation))
+    w = max(0.1, h * RATIOS[idx] * width_factor)
+    left = cursor if counter == 0 else cursor - min(previous_width, w) * overlap
+    x = left + w * 0.5
+    # z 由排号、row_gap 与小幅 jitter 决定
+    make_card(x, ground_y + offset, z, w, h, angle, idx)
+    cursor = left + w
+    previous_width = w
+    counter += 1
+```
+
+上段为算法摘录，counter 初值、随机数生成器、排号、z/angle 等需由原 SOP 提供；不能直接粘贴为完整程序。使用 `line_rows`、`line_gap`、`line_overlap`、`strip_only`，以及原有 `tree_seed`、`tree_height`、`tree_width`、`tree_random`、`tree_jitter`、`tree_rotation`、`tree_offset`。V2 不再使用旧 Density / Cross Cards 控制。宽图筛选曾用 RATIOS>=2；如果不存在宽图，回退全部图片，所以必须检查真实长条贴图是否导入，不能以勾选状态认定一定使用整排图。
+
+用户最终意图：连续树冠、左右互相穿插、前后 1–3 排错开，远景不需要十字。最近一次测试设定：3 排、间隔 4、重叠 0.45、高度 12、尺寸变化 0.25、位置 jitter 0.8、旋转 0、混用五张图。这些是起点，不是固定美术标准。排列成功后如透明异常，只改材质。
+
+### 8. 关键 Debug：透明背景必须真正不遮挡（最终用户确认成功）
+
+现象：单棵树有矩形半透明背景，前后卡片互相遮挡；错误修复后出现深蓝实心矩形；另一次把几乎全部树叶裁没。目标不是让整张图半透明，而是树干／叶片保留，空白背景完全剔除，前后多排自然交织。
+
+**实际证据：** QImage 96×96 采样五张 PNG 的 Alpha 范围分别为 0–255、0–254、0–253、0–253、0–253。确认存在透明及高不透明度像素，不需重新抠图；采样范围不代表逐像素验收。
+
+| 失败尝试 | 教训 |
+| --- | --- |
+| 调用 `GeometryViewportSettings.setTransparencyCutoff(0.4)` | 在用户 Houdini 21.0.440 抛 AttributeError；不能使用不存在的 HOM API，不能将中断脚本称成功 |
+| 关闭 `ogl_alpha_shader`、强制 gl_alphablend 与 cutoff | 出现实心深蓝背景；不再使用该组合 |
+| 仅恢复 High transparency / blend | 树显示，但矩形仍可见；只打开透明混合并不等于背景裁切正确 |
+| 将原 PNG 同时指定给额外 Opacity Map，关闭 `basecolor_useTextureAlpha` | 树冠几乎被裁没；RGB 灰度可能被当作遮罩，不能以颜色亮度替代真正的 Alpha |
+| 随意创建名字类似的 OpenGL spare parameters | 打印成功不代表渲染器识别参数；优先使用现有真实参数及已确认的组合 |
+
+**最后成功组合（用户明确反馈“成功了的哈”）：**
+
+在已有五个树木材质上，仅设置实际存在的参数；恢复原始 RGBA 的 Alpha，关闭额外 opacity 纹理，恢复不透明系数。最近一次成功补丁的设置如下，保留以供重现（不是所有参数都证明存在或各自是必要条件）：
+
+```python
+values = {
+    "basecolor_useTexture": 1,
+    "basecolor_useTextureAlpha": 1,
+    "opaccolor_useTexture": 0,
+    "ogl_use_opacitymap": 0,
+    "ogl_alpha": 1.0,
+    "ogl_alpha_para": 1.0,
+    "ogl_transparency": 0.0,
+    "ogl_alpha_shader": 1,
+    "ogl_use_alpha_transparency": 1,
+    "ogl_use_diffuse_map_alpha": 1,
+    "opac": 1.0,
+    "ogl_alpha_cutoff": 0.15,
+}
+for m in hou.node("/mat").children():
+    if not m.name().startswith("M_Forest_Tree_"):
+        continue
+    for name, value in values.items():
+        p = m.parm(name)
+        if p is not None:
+            p.set(value)
+    p = m.parmTuple("opaccolor")
+    if p is not None and len(p) == 3:
+        p.set((1.0, 1.0, 1.0))
+    # 原成功脚本还尝试对实际存在的 alpha mode 设 mask；
+    # 不支持时捕获 hou.Error，不创建新参数。
+```
+
+已有 `FOREST_ALPHA_FIX` 使用 Detail Wrangle，内容只保留 `f@gl_alphacutoff = 0.15;`，不再写 `gl_alphablend`。接线 `FOREST_NORMAL → FOREST_ALPHA_FIX → OUT_FOREST`，取消 bypass；视口调用 `useTransparency(True)` 和 `setTransparencyQuality(hou.viewportTransparency.Cutout)`。最后显示 OUT_FOREST 并 cook。**不要调用 setTransparencyCutoff，也不要再次打开额外 opaccolor_useTexture。** 用户确认这组实际结果成功；未独立对每项参数做 A/B 测试，不能把某一个 spare 参数单独当作根因或普适修复。
+
+下一次接手先检查现有成功材质，不要自动重复执行旧补丁。UE 最终材质独立设置：Masked、Two Sided、RGB→Base Color、Alpha→Opacity Mask，按需要调 Clip Value、Roughness、Two Sided Foliage；保持原 PNG 的有效 Alpha。FBX 不保证传递 Houdini 视口材质；必要时在 UE 手动绑定五种纹理材质，或另行验证 HDA 的 unreal_material 路径。WPO 可按 UV 高度或显式风动权重实现根部固定、树冠轻摇；现有 wind_weight 不保证 FBX 自动传入 UE，需验证。远景尽量少卡，避免大量 Masked overdraw；不把“几何很少”直接等同于渲染零开销。
+
+### 9. Houdini 节点定义污染：不要再破坏全局 Geometry
+
+本日发现新建 Object/geo 自动含 classroom_generator 与 output0，报 Cannot delete a node inside a locked asset。即使 `createNode("geo", ..., run_init_scripts=False, exact_type_name=True)` 也出现教室子节点，证明不是普通初始化脚本问题。诊断显示当前 geo 定义来自用户配置目录的 `otls/OPcustom.hda`，EDITABLE False。
+
+曾备份 OPcustom.hda 再删除 Object/geo 的定义；随后仍出现 Embedded 的 Object geo 定义、EDITABLE False、Unable to find dialog script for geo，另一个 HIP 中 geo1 显示 Blend。**全局定义未彻底修复，此次不是成功方案。** 不得继续盲目 destroy / uninstall 内嵌定义或整个资产库，也不能为生成树而删教室。备份要保留。后续如必须修复，应先独立备份受影响 HIP 与 HDA 库，检查所有同名定义、现有实例及依赖，在独立测试会话验证原生 geo 后才迁移；正确自定义类型使用独立 namespace/name（如 classroom_generator::1.0），不要覆盖 Object/geo。
+
+本日实际绕过方案：在已有可编辑的 `/obj/geo2` 直接建 SOP，不再创建新的 Geometry Object，保留 /obj/geo1 及教室网络。用户成功生成树卡，证明当前局部流程可用，不代表全局 HDA 环境恢复。
+
+### 10. 后续 AI 工作协议与验收顺序
+
+1. 先读取此节、确认当前 HIP 完整路径和节点是否存在；先问清或读出当前状态，不凭旧文件名猜。已有成功部分保持原样。
+2. 按故障层次排查：形状／面朝向 → UV → 材质分类／Alpha → 排列 → FBX／HDA → UE 实际画面。只修发生错误的层，避免为了透明重写几何。
+3. 脚本独立、可复制、限定路径、提前检查参数类型与版本；尽量复用现有节点，备份旧代码和连接，不能依赖前一段 Shell 的内存变量。报告真实设置的参数及缺失项，而非只打印 DONE。
+4. 资产验收应查看目标镜头内的材质、前后遮挡、移动视角与轮廓。当前建筑已进入 UE，树卡已在 Houdini 获用户确认；UE 植被最终材质／风动、HDA 封装、整套性能仍待单独验收。没有当前 HIP、源 PNG 或 UE 工程的独立实机读取，本文依据用户截图、Shell 输出与用户确认。
+5. 两套远景工具应可复用，但这次先满足 Chapter 2 的可见场景，不把临时背景需求扩大为完整城市／森林模拟。技术服务美术。
+
+---
+
+
 ## Project Overview
 
 ### 教室：真实世界 → 异化世界
