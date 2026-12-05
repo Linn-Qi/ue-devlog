@@ -88,9 +88,9 @@ Dream-state material blending
 
 ### Houdini
 
-A dedicated development log for Houdini studies and procedural workflow experiments.
+Procedural classroom assets, UV and material workflows, and city/forest generation.
 
-Project examples, node breakdowns, and results will be added as they are documented.
+[2026-12-05：墙纸间距、书柜四边面与独立 UV／材质技术总结（含 Painter 验收）](records/houdini/2026-12-05-paper-bookcase/README.md)
 
 [View Houdini Development Log](Houdini.md)
 
