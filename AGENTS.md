@@ -12,6 +12,8 @@
 
 - After that success the user changed the upstream lamp Z to 0.35 and reported another break plus changed UE material-slot indices. These new issues are unresolved. Cache ROOM group enumeration differs from the original reference; this alone does not establish the UE slot order. Preserve old slot names and indices against the actual UE/known-good export baseline; do not alphabetize, prefix or guess slots. Preserve per-face assignments and current group order when adding scoped lamp controls.
 
+- The user has now dictated the original 18 UE material slots; use [the exact index/name manifest](records/houdini/2026-12-06-classroom-lights-uv/material_slots.json). Preserve these indices and existing bound material assets; the current UE asset type and new import mapping still need confirmation. A prepared post-UV lamp Z control has offline checks only, not native acceptance.
+
 ## Current scoped handoff — 2026-12-05
 
 - Before continuing wall-paper or bookcase work, read [the Dec 5 technical summary](records/houdini/2026-12-05-paper-bookcase/README.md). Wall-paper spacing, the rebuilt bookcase UV/material layout, and the new final output are approved scoped work; protect them from unrelated repacking or rollback.

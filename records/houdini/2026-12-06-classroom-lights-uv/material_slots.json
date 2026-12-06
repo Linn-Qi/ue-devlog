@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-06",
+  "source": "User dictated the existing UE classroom slots in order",
+  "slots": [
+    {
+      "index": 0,
+      "name": "ROOM_AC"
+    },
+    {
+      "index": 1,
+      "name": "ROOM_Blackboard"
+    },
+    {
+      "index": 2,
+      "name": "ROOM_Books"
+    },
+    {
+      "index": 3,
+      "name": "ROOM_Ceiling"
+    },
+    {
+      "index": 4,
+      "name": "ROOM_Curtain"
+    },
+    {
+      "index": 5,
+      "name": "ROOM_Floor"
+    },
+    {
+      "index": 6,
+      "name": "ROOM_Glass"
+    },
+    {
+      "index": 7,
+      "name": "ROOM_LampShade"
+    },
+    {
+      "index": 8,
+      "name": "ROOM_LampTube"
+    },
+    {
+      "index": 9,
+      "name": "ROOM_Metal"
+    },
+    {
+      "index": 10,
+      "name": "ROOM_Paper"
+    },
+    {
+      "index": 11,
+      "name": "ROOM_Speaker"
+    },
+    {
+      "index": 12,
+      "name": "ROOM_Tape"
+    },
+    {
+      "index": 13,
+      "name": "ROOM_Walls"
+    },
+    {
+      "index": 14,
+      "name": "ROOM_Windows"
+    },
+    {
+      "index": 15,
+      "name": "ROOM_Wood"
+    },
+    {
+      "index": 16,
+      "name": "WALL_BOARD_01"
+    },
+    {
+      "index": 17,
+      "name": "WALL_BOARD_02"
+    }
+  ],
+  "notes": [
+    "Windows interpreted as slot 14 from the sequential list; Wood is 15 and wall boards are 16/17",
+    "These are the required UE slot indices, not a guess from Houdini group enumeration",
+    "Existing bound material asset paths and current UE asset type have not been supplied"
+  ],
+  "ue_import_mapping_verified": false
+}
