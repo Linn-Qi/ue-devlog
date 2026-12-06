@@ -90,6 +90,8 @@ Dream-state material blending
 
 Procedural classroom assets, UV and material workflows, and city/forest generation.
 
+[2026-12-06：走廊墙／地／顶棋盘 UV Debug（节点位置、修复原理与回退）](records/houdini/2026-12-06-corridor-uv/README.md)
+
 [2026-12-05：墙纸间距、书柜四边面与独立 UV／材质技术总结（含 Painter 验收）](records/houdini/2026-12-05-paper-bookcase/README.md)
 
 [View Houdini Development Log](Houdini.md)

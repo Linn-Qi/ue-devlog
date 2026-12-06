@@ -1,5 +1,20 @@
 # Houdini Development Log
 
+<a id="corridor-uv-20261206"></a>
+
+## 2026-12-06：走廊墙／地／顶无棋盘格的 UV Debug
+
+**用户初步反馈修订后“看起来是成功了的样子”；完整运行日志、保存与 Painter／UE 导出尚未独立复核。** 当前任务先修 UV，暂停变形工作。
+
+[走廊 UV Debug 记录：实际改动、原理、失败与回退](records/houdini/2026-12-06-corridor-uv/README.md)。
+
+- 当前实际入口是 M_Wall（墙）、merge6（地面）、UP1（顶部分支），不是旧 M_Floor 地面线；前次入口识别失败发生在修改前。
+- 在 merge4 前新增 CR_UV_Walls、CR_UV_Floor、CR_UV_Ceiling，补缺失／塌缩的 vertex UV；CORRIDOR_UV_CTRL 控制平铺尺度，CORRIDOR_UV_CHECKER 独立预览棋盘。原纸张分支保留，模型位置与面数不作为 UV 修复对象。
+- UV Quick Shade 在没有 UV 时可做默认投影，但不能依赖它修复已有却退化的 UV。本次建筑 UV 可平铺、允许超出 0–1，并非不重叠 atlas。此前已认可的墙纸与书柜结果继续保护。
+
+---
+
+
 <a id="paper-bookcase-20261205"></a>
 
 ## 2026-12-05：墙纸间距、书柜方块拓扑与独立 UV／材质
