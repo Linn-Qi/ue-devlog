@@ -1,5 +1,17 @@
 # Project handoff rules
 
+## Current classroom lights/UV handoff — 2026-12-06
+
+- For classroom lights moved upstream and `ROOM_UV_ANIM_INPUT` reporting topology mismatch, first read [the Dec 6 successful repair](records/houdini/2026-12-06-classroom-lights-uv/README.md). The user confirmed native frame 1 success for the updated UV reference; this is the latest scoped UV handoff.
+- Keep input 0 as the current live model. The successful V2 operation replaced only input 1 with a verified, topology-matching reference and compared UVs by primitive/local corner. Do not compare cross-detail bulk vertex arrays as though their storage order were guaranteed.
+- Preserve the original UV reference, Python guards, paper-gap logic, approved bookcase/material layout, original animation, subdivision and export settings. Do not remove topology guards, use nearest-point guessing, re-unwrap the whole room, or reinstall the archived connector on an already fixed scene.
+- Restoring the upstream lamp offset then adding a final Transform did not pass the user's native run and was rolled back; do not describe it as this repair's successful method. Future final-stage-only translations require a currently valid UV pipeline first.
+- The archived connector is scoped to one audited cache and its identity checks must remain. A newly edited model requires a new verified correspondence/cache, not forced reuse of these identities. Confirm the actual active HIP and protected output connections, including any later bookcase branch.
+- Source/reference counts are not final subdivided/export mesh counts. Native V2 success does not certify the subsequent audit script, all animation frames, new Alembic/UE import or an export-speed cause.
+
+
+- After that success the user changed the upstream lamp Z to 0.35 and reported another break plus changed UE material-slot indices. These new issues are unresolved. Cache ROOM group enumeration differs from the original reference; this alone does not establish the UE slot order. Preserve old slot names and indices against the actual UE/known-good export baseline; do not alphabetize, prefix or guess slots. Preserve per-face assignments and current group order when adding scoped lamp controls.
+
 ## Current scoped handoff — 2026-12-05
 
 - Before continuing wall-paper or bookcase work, read [the Dec 5 technical summary](records/houdini/2026-12-05-paper-bookcase/README.md). Wall-paper spacing, the rebuilt bookcase UV/material layout, and the new final output are approved scoped work; protect them from unrelated repacking or rollback.

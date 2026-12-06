@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-06",
+  "scope": "classroom lamp movement and UV-reference topology mismatch",
+  "user_authorized": "Record the successful repair and how it was applied, for future reuse.",
+  "native_evidence": {
+    "source": "user-provided Houdini screenshots; images not committed",
+    "successful_reference_node": "ROOM_UV_LIGHTS_REFERENCE_V2",
+    "frame": 1,
+    "input_and_reference_counts": {
+      "points": 14813,
+      "faces": 20444,
+      "corners": 72679
+    },
+    "input_cook_passed": true,
+    "output_cook_passed": true,
+    "uv_outside_corners": 0,
+    "paper_gap_affected_points": 23847,
+    "model_input_P_unchanged_reported": true,
+    "original_python_and_paper_logic_unchanged_reported": true,
+    "user_visual_feedback": "看着是没啥问题"
+  },
+  "independent_uploaded_cache_audit": {
+    "protected_nonlamp_faces": 19707,
+    "protected_corner_UVs_checked": 70089,
+    "protected_corner_UV_mismatches": 0,
+    "paper_faces": 3656,
+    "verified_ceiling_split_faces": 4,
+    "lamp_faces": 737,
+    "lamp_UV_previously_rebuilt": true,
+    "cache_P_UV_N_finite": true,
+    "cache_UV_outside_corners": 0,
+    "room_group_missing_faces": 0,
+    "room_group_overlapping_faces": 0
+  },
+  "historical_failures": [
+    "bulk vertex byte comparison rejected reference readback",
+    "cross-detail bulk vertex array comparison rejected copying",
+    "upstream offset restoration plus a final Transform failed native cook and rolled back"
+  ],
+  "not_modified_by_successful_connector": [
+    "current model position and first input",
+    "original UV Python and old reference",
+    "paper-gap logic",
+    "subdivision, Bend and reduction parameters",
+    "export path, frame range and compression settings"
+  ],
+  "export_speed": {
+    "latest_user_report": "approximately 30 frames in under five minutes",
+    "previous_logged_success": "40 frames, over 4 GB, a little over ten minutes",
+    "actual_current_file_size": null,
+    "cause_verified": false
+  },
+  "still_unverified": [
+    "audit_export_shell.py native report",
+    "all animation frames",
+    "new export file integrity and frame range",
+    "updated UE import and material binding",
+    "causal explanation of faster export"
+  ],
+  "archive_notes": [
+    "repair script retains cache identity guards; only the fixed-machine path fallback was removed",
+    "scripts are readable reference copies, not a byte-exact extraction from the final user HIP",
+    "binary geometry and screenshots are not included"
+  ],
+  "new_user_report_after_success": {
+    "lamp_source_Z": 0.35,
+    "topology_or_UV_failure_recurred": true,
+    "material_slot_index_regression_reported": true,
+    "cache_ROOM_group_order_difference_verified": true,
+    "UE_original_slot_array_received": false,
+    "new_issues_fixed": false
+  }
+}
