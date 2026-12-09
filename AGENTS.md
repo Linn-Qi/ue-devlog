@@ -1,5 +1,13 @@
 # Project handoff rules
 
+## Rigid child-follow handoff — 2026-12-09
+
+- For rigid child objects that should stay attached to an animated parent, read [the user-confirmed Stash/rest-pose method](records/houdini/2026-12-09-rigid-follow-stash/README.md).
+- Bind by stable parent identity and preserve the initial relative pose with two rest snapshots. Read the actual final live parent transform; duplicated random-animation code does not guarantee matching motion after point deletion or renumbering.
+- Preserve UV coordinates and material assignments/group ordering. Normals and tangent directions must be checked against the expected rigid rotation rather than required to stay numerically unchanged.
+- Native acceptance covered driver points at every integer frame 1–240 and actual geometry samples at frames 1, 25, 48, 240. Do not claim all geometry corners, new exports, or engine imports were independently verified.
+- Re-audit identities and transform assumptions when reusing the method; do not blindly reuse an old mapping or stack another installer on a successful bind.
+
 ## Current classroom lights/UV handoff — 2026-12-06
 
 - For classroom lights moved upstream and `ROOM_UV_ANIM_INPUT` reporting topology mismatch, first read [the Dec 6 successful repair](records/houdini/2026-12-06-classroom-lights-uv/README.md). The user confirmed native frame 1 success for the updated UV reference; this is the latest scoped UV handoff.
