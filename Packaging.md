@@ -241,3 +241,9 @@ This process provided practical experience with the complete Unreal Engine deliv
 ## 2026-12-12 中文补充：SceneCue 插件分享包
 
 [查看插件定位、候选包和分享说明](records/project/2026-12-12-classroom-dream-retrospective/05-sharing-and-attribution.md)。此次插件分享与上文的游戏 Windows 打包不是同一项验收：候选包保留源码与已有编辑器 DLL，去除构建缓存／调试符号，做归档与文件完整性检查，未重新编译或跨机安装；作者选择自行上传 Google Drive，当前没有已确认公开下载链接。
+
+## 2026-12-12 技术补记：凉亭 HDA 是另一种交付
+
+[凉亭 HDA 封装](records/houdini/2026-12-11-pavilion-hda/README.md)目前完成源脚本和离线检查，尚未取得原生资产导出、新实例或 UE Cook/Bake 的成功记录。Bake 使用 Houdini Engine 自带功能，不能把打包源码 ZIP 当作已生成的 HDA。
+
+上文历史 Windows 游戏发布、同日 SceneCue 候选分享包及其社区展示，都与此 HDA 分开验收。当前 GitHub 补记只发布文字，不上传脚本源码、插件二进制或模型文件。

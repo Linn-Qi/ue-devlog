@@ -277,3 +277,11 @@ The final result combines artistic direction with technical implementation to cr
 ## 2026-12-12 中文补充：正常教室与梦境空间
 
 [查看场景制作、技术排错和分享完整复盘](records/project/2026-12-12-classroom-dream-retrospective/README.md)。新增中文稿记录正常／梦境完成画面的设计关系、作者与 Codex 的实际分工、Houdini 后续试错、灯光工具比较及社区展示，并预留逐张配图位置。旧日志保留，新问题按独立版本和证据记录。
+
+---
+
+## 2026-12-12：近期教室镜头视觉评审
+
+对常态教室与梦境解构／悬浮教室视频进行了帧图评审，讨论主视觉、轮廓分离、窗口亮度、次要亮点和镜头节奏，并按请求制作了图片方向参考。用户反馈改图差别不明显；之后目标细化为天花板彩云的强光混色。
+
+本轮没有修改 UE 关卡、灯光、曝光、材质、UV 或动画。所谓“类 3A”是对所见画面的目标和评价，不认证整款游戏的制作规格或性能，详见[视频评审与参考图反馈](records/unreal/2026-12-11-classroom-visual/README.md)。

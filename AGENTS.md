@@ -1,5 +1,16 @@
 # Project handoff rules
 
+## Supplemental evidence — 2026-12-12
+
+- Read [the technical status supplement](RECENT_WORK.md) together with the full retrospective below. Keep its later SceneCue package/display evidence and both stopped UV scopes; do not replace them with older uncertainty or resume installers.
+- Desktop randomization has native frame-1 checks for eight stacks, seed 83308 / spread 0.24 / yaw range 22 degrees. It preserves the original child animation; it is distinct from permanently binding cubby books to desks and does not certify full-animation collision avoidance.
+- The Boolean UV correspondence statistics are offline evidence only. The three imported assets' post-reduction unwrap and API patches have no accepted native/SP result; the later empty-output record remains unfinished.
+- `hou.Attrib.typeInfo()` / `setTypeInfo()` are unsupported in the audited workflow. The old classroom `audit_export_shell.py` still uses this API and has no native acceptance; do not paste it unchanged or remove safety checks to mask the error.
+- The pavilion packager is source-only and offline-checked, with no received HDA binary, native new-instance test or UE Cook/Bake success. The original formal generator has six SOPs; its checker/reverse preview branch is separate.
+- Hard Light blending is a proposal, not an implemented UE change. The two image references and subjective class-3A discussion do not certify project changes or full-game production quality.
+- This documentation publication excludes new source scripts and binaries. Filenames in evidence indexes identify prior session deliveries, not files included in this commit.
+
+
 ## Latest documented scope — 2026-12-12
 
 - Read [the Chinese classroom/dream retrospective](records/project/2026-12-12-classroom-dream-retrospective/README.md) for the later work. Earlier successful scoped records remain valid for their documented versions and acceptance ranges.
@@ -52,4 +63,5 @@
 - A disk write does not refresh an open Houdini scene. Distinguish archive validation, native loading, user visual confirmation, and full animation/export testing; report only the checks actually completed.
 - User delivery preference: standalone, copyable Houdini Python Shell code, with one clear result path and a clearly identified rollback. Avoid dependence on previous Shell variables and avoid unnecessary full-frame cook/export or application restarts.
 - Preserve both successful and failed evidence accurately. Nov 26 confirmed the combined shape at frame 20; Dec 5 additionally confirmed scoped native bookcase checks at frame 1 and Painter use. Neither is a new full-animation or updated UE/Alembic export certification.
+
 

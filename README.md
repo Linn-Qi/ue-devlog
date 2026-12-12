@@ -8,6 +8,12 @@ Narrative Environment & Technical Art Project (UE5)
 
 包含场景视觉与 AI 协作、成功基线、后来失败并停止的桌椅修复、尚未完成的三组外部书本文具材质／UV、插件源码功能比较、分享包与来源说明。已预留逐张配图位置；各项状态与验证范围分别记录。
 
+## 本会话技术补记与状态核对（2026-12-12）
+
+[近期技术状态总表](RECENT_WORK.md)补齐桌面叠书随机摆放、Boolean 旧 UV 的实测对应、三道具补展方案与 API 失败、灯 UV 后续审计、强光混色以及凉亭 HDA 封装。它与上面的完整中文复盘互相补充，保留其中更新的停止决策与 SceneCue 分享事实。
+
+桌斗刚体跟随及桌面叠书第一帧有本机成功证据；桌椅与新道具 UV 未完成且不自动重启。凉亭目前只有封装源码与离线检查，真实 HDA／UE Bake 尚未验收。天花板强光只是方案，未在本轮修改 UE 工程。
+
 ## Project Overview
 
 Ein Leben Mehr is a narrative environment project developed in Unreal Engine 5, focusing on interactive storytelling, environmental atmosphere, and technical problem-solving.
@@ -143,4 +149,5 @@ Bachelor's degree in Lighting & Environmental Design.Communication university of
 Recipient of multiple awards at the 21st Asian Design Academy Awards, including Gold Award, Silver Award, and Excellence Awards in lighting, spatial, cultural, and ecological design.
 
 This background strongly influences the project's focus on atmosphere, storytelling, player guidance, and environmental composition.
+
 

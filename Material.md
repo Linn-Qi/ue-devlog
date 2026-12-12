@@ -285,3 +285,10 @@ Throughout production, several important lessons emerged:
 * Glass materials require additional artistic adjustments to remain readable.
 * A clear software pipeline dramatically improves efficiency and stability.
 
+---
+
+## 2026-12-12：新增道具 UV 与天花板强光混色补记
+
+近期有两类不同目标：保留既有 SP 贴图所需的旧 UV，以及为三个新增道具建立独立可绘制 UV／Texture Set。桌椅 Boolean 旧 UV 恢复未通过本轮原生安装并已暂停；新增道具方案允许补展，但最新版本仍待本机和 SP 复验，详见[新增道具 UV 记录](records/houdini/2026-12-10-new-props-uv/README.md)。不能将旧材质集重排当作已经完成的修复。
+
+天花板彩云目标是接近 PS 的 Hard Light 效果，已讨论 `Blend_HardLight → Lerp → Base Color`、遮罩、强度、稳定 UV 及色彩处理差异。**这只是方案说明，没有本轮实际 UE／Painter 材质实施或渲染验收**，见[强光混色完整记录](records/unreal/2026-12-11-ceiling-hardlight/README.md)。

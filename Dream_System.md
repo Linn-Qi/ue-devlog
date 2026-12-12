@@ -221,3 +221,9 @@ It became a centralized framework for controlling environment transitions, narra
 ## 2026-12-12 中文补充：SceneCue 与现有梦境蓝图的区别
 
 [查看完整制作与插件复盘](records/project/2026-12-12-classroom-dream-retrospective/README.md)。上文是仓库已有的 Blueprint Manager／材质／Sequencer 工作，不应直接当作 SceneCue C++ 插件实现或 BP_Lighting_Dream 父类的证据。新复盘分别记录 Cue 通道时序、受限 Preview／Restore、自带 SkyRig，以及 WorldLook 对照。两份上传插件包没有个人 uasset／umap，当前满意效果的具体蓝图、Cue 和绑定仍需单独归档。
+
+## 2026-12-12 技术补记：原蓝图、SceneCue 与凉亭 HDA 分开
+
+同日完整复盘已记录 SceneCue／WorldLook 的实际上传包比较和分享准备，见[插件定位与来源说明](records/project/2026-12-12-classroom-dream-retrospective/05-sharing-and-attribution.md)。本会话早期口述“Dream 天气蓝图”不能替代这些具体资产身份，也不把它们与本页原 `BP_DreamTransformManager` 自动合并。
+
+另有[凉亭 HDA 封装](records/houdini/2026-12-11-pavilion-hda/README.md)任务：仅源脚本与离线检查已准备，尚无真实 HDA 和 UE Bake 验收。SceneCue 的类加载、分享 ZIP 或社区展示不能作为该 HDA 的完成证据。
