@@ -1,8 +1,20 @@
+<!-- language-switch:start -->
+<p align="right">
+  <a href="README.md"><kbd>中文 ✓</kbd></a> ·
+  <a href="../../../../i18n/en/records/project/2026-12-12-classroom-dream-retrospective/images/README.md"><kbd>English</kbd></a> ·
+  <a href="../../../../i18n/de/records/project/2026-12-12-classroom-dream-retrospective/images/README.md"><kbd>Deutsch</kbd></a>
+</p>
+<!-- language-switch:end -->
+
+<a id="配图清单作者后续逐张补充"></a>
+
 # 配图清单（作者后续逐张补充）
 
 [返回复盘总览](../README.md)
 
 本目录暂不放占位图片。正文已写“配图待补”和 HTML 注释，不会出现损坏的图片链接。实际上传后，把对应位置替换为 Markdown 图片即可；不要求一口气补齐全部图片。
+
+<a id="建议顺序"></a>
 
 ## 建议顺序
 
@@ -25,6 +37,8 @@
 | 15 | `15-community-post.jpg` | 已发布德语社区帖 | 05 | 参考致谢、Codex 说明与展示入口 |
 | 16 | `16-plugin-download.png` | 最终下载页／分享权限 | 05 | 仅完成真实分享后添加；可标包名和版本 |
 
+<a id="插入示例"></a>
+
 ## 插入示例
 
 在总览或 01–06 文档内：
@@ -40,3 +54,4 @@
 每张图尽量注明：对象／工程版本、前后状态、当前帧或时间、它能证明的具体结果。错误截图保留具体错误文字；公开图片可裁掉账号、无关聊天和私人路径。旋转的手机照片先转正，能直接导出原图时优先用原图。
 
 正文的失败状态只有在拿到新的成功证据后才更新；不能只换一张好看的最终画面，就把旧修复尝试改写为成功。
+

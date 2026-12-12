@@ -1,0 +1,364 @@
+<!-- language-switch:start -->
+<p align="right">
+  <a href="../../Environment.md"><kbd>中文</kbd></a> ·
+  <a href="../en/Environment.md"><kbd>English</kbd></a> ·
+  <a href="Environment.md"><kbd>Deutsch ✓</kbd></a>
+</p>
+<!-- language-switch:end -->
+
+<a id="environment-art-pipeline"></a>
+
+# Produktionsablauf für Environment Art
+
+<a id="overview"></a>
+
+## Überblick
+
+Diese Umgebung entstand in einem iterativen Produktionsablauf, der Umgebungsnarration, Lichtgestaltung, technische Prüfung und Echtzeitoptimierung verbindet.
+
+Das Ziel war nicht nur eine ansprechende Szene, sondern auch die Unterstützung von Erzählung, Spielerführung und späteren Gameplay-Interaktionen.
+
+<img width="1785" height="1057" alt="屏幕截图 2026-05-22 113804" src="https://github.com/user-attachments/assets/e979823a-bf38-489a-a8a3-2e777af62d99" />
+<img width="3208" height="1593" alt="屏幕截图 2026-05-31 163056" src="https://github.com/user-attachments/assets/730fa32b-0bd0-4bd8-a630-4da66ad75dfa" />
+
+
+---
+
+<a id="phase-1--whiteboxing--spatial-exploration"></a>
+
+## Phase 1 – Whiteboxing und räumliche Erkundung
+
+<a id="goal"></a>
+
+### Ziel
+
+Die übergeordnete Raumstruktur festlegen, bevor Zeit in Assets und Materialien investiert wird.
+
+<a id="workflow"></a>
+
+### Ablauf
+
+Die Umgebung wurde zunächst aus einfacher Whitebox-Geometrie aufgebaut.
+
+Schwerpunkte:
+
+* Raumproportionen
+* Bewegungsführung
+* Kamerakomposition
+* Interaktionsorte
+* Räumliche Anordnung für die Erzählung
+
+In dieser Phase wurde die endgültige visuelle Qualität bewusst zurückgestellt.
+
+Raum und Spielerbewegung sollten möglichst früh überprüft werden.
+
+<a id="result"></a>
+
+### Ergebnis
+
+Eine spielbare Umgebungsstruktur stand bereits vor Beginn der Asset-Produktion fest.
+
+<img width="1570" height="1678" alt="屏幕截图 2026-06-01 132706" src="https://github.com/user-attachments/assets/b44578e5-13c7-4a50-b31e-eedab33f29d8" />
+
+
+---
+
+<a id="phase-2--lighting-exploration"></a>
+
+## Phase 2 – Erkundung der Beleuchtung
+
+<a id="challenge"></a>
+
+### Herausforderung
+
+Die Szene stützte sich stark auf Atmosphäre und Umgebungsnarration.
+
+Die Beleuchtung sollte die Aufmerksamkeit der Spieler lenken und zugleich die emotionale Stimmung der Erzählung tragen.
+
+<a id="workflow-1"></a>
+
+### Ablauf
+
+Die Entwicklung der Beleuchtung begann direkt nach dem Whiteboxing statt erst am Ende der Produktion.
+
+Zentrale Ziele:
+
+* Visuelle Schwerpunkte setzen
+* Wege für die Spielerführung definieren
+* Emotionale Kontraste aufbauen
+* Die Umgebungsstimmung testen
+
+<a id="result-1"></a>
+
+### Ergebnis
+
+Eine klare visuelle Sprache entstand bereits vor der Asset-Integration.
+
+Dadurch wurde die Beleuchtung Teil des Entwurfsprozesses und nicht nur ein abschließender Feinschliff.
+
+<img width="2893" height="1499" alt="屏幕截图 2026-05-01 164334" src="https://github.com/user-attachments/assets/29368e38-3562-46a7-b587-290bf0bfa5da" />
+<img width="1697" height="1486" alt="屏幕截图 2026-05-01 164218" src="https://github.com/user-attachments/assets/614b42e9-7305-428f-adec-4198f6796cec" />
+<img width="2744" height="1508" alt="屏幕截图 2026-05-01 164425" src="https://github.com/user-attachments/assets/67b92759-9b4a-4111-a507-597f8eb0b8bf" />
+
+---
+
+<a id="phase-3--large-scale-asset-integration"></a>
+
+## Phase 3 – Asset-Integration in größerem Umfang
+
+<a id="workflow-2"></a>
+
+### Ablauf
+
+Nachdem Raumaufteilung und Beleuchtungsrichtung bestätigt waren:
+
+* Heruntergeladene Assets wurden gebündelt importiert
+* Die Szenenkomposition hatte Vorrang vor der Qualität einzelner Assets
+* Materialien blieben beim frühen Aufbau zunächst unverfeinert
+
+Bewertet werden sollten:
+
+* Szenendichte
+* Komposition
+* Visuelles Gleichgewicht
+* Narratives Potenzial
+
+bevor die Verfeinerungsphase begann.
+
+<a id="result-2"></a>
+
+### Ergebnis
+
+Ein vollständiger Umgebungsprototyp entstand zügig und ermöglichte schnellere Iteration und Bewertung.
+
+<img width="3037" height="1808" alt="屏幕截图 2026-05-03 211844" src="https://github.com/user-attachments/assets/e27de46d-4e73-4065-bbae-b1370aa3ec19" />
+
+
+---
+
+<a id="lighting-investigation"></a>
+
+## Untersuchung der Beleuchtung
+
+<a id="challenge-1"></a>
+
+### Herausforderung
+
+Während der Produktion wurden mehrere Beleuchtungsabläufe in Unreal Engine getestet.
+
+Untersuchte Ansätze:
+
+* Gebackene Beleuchtung
+* Dynamische Beleuchtung
+* Lumen
+
+<a id="observation"></a>
+
+### Beobachtung
+
+Gebackene Beleuchtung lieferte in diesem Projekt uneinheitliche Ergebnisse und verlangsamte die Iteration.
+
+<a id="final-decision"></a>
+
+### Abschließende Entscheidung
+
+Das Projekt entschied sich für einen vollständig dynamischen Beleuchtungsablauf.
+
+<a id="reasons"></a>
+
+### Gründe
+
+* Schnellere Iteration
+* Bessere gestalterische Kontrolle
+* Einfachere Fehlersuche
+* Kompatibel mit Echtzeitübergängen der Umgebung
+* Unterstützt das Traumtransformationssystem
+
+<a id="result-3"></a>
+
+### Ergebnis
+
+Mehr Flexibilität im Ablauf und schnellere Szenenentwicklung.
+
+<img width="3278" height="1818" alt="屏幕截图 2026-05-06 135431" src="https://github.com/user-attachments/assets/d97ec700-2a55-4bfa-bcbb-fda60f4300af" />
+<img width="1202" height="691" alt="屏幕截图 2026-05-05 152921" src="https://github.com/user-attachments/assets/71ce9f90-7d4a-451e-ac1d-474d37ec771e" />
+<img width="2582" height="1780" alt="屏幕截图 2026-05-05 115030" src="https://github.com/user-attachments/assets/21eb32e5-92a5-4bdd-bc7e-aa516ebb9e10" />
+
+
+---
+
+<a id="environmental-animation"></a>
+
+## Animation der Umgebung
+
+<a id="challenge-2"></a>
+
+### Herausforderung
+
+Statische Umgebungen wirkten visuell leblos.
+
+<a id="solution-a--alembic-animation"></a>
+
+### Lösung A – Alembic-Animation
+
+Stoffbewegungen der Umgebung wurden in Blender simuliert und als Alembic Cache exportiert.
+
+Ablauf:
+
+Stoffsimulation in Blender
+
+↓
+
+Alembic-Export (.abc)
+
+↓
+
+Unreal Engine
+
+<a id="advantages"></a>
+
+### Vorteile
+
+* Natürliche Bewegung
+* Realistisches Stoffverhalten
+* Schnelle Einrichtung
+
+<a id="limitations"></a>
+
+### Einschränkungen
+
+* Begrenzte Kontrolle zur Laufzeit
+* Nach dem Export schwer zu ändern
+
+<img width="3773" height="1504" alt="屏幕截图 2026-06-01 133533" src="https://github.com/user-attachments/assets/da156dbf-6073-4b45-812a-9286c81d659a" />
+
+---
+
+<a id="solution-b--world-position-offset"></a>
+
+### Lösung B – World Position Offset
+
+Zusätzliche Bewegung entstand direkt in Unreal Engine mit World Position Offset.
+
+Anwendungen:
+
+* Sekundärbewegung
+* Dezente Umgebungsbewegung
+* Parametersteuerung in Echtzeit
+
+<a id="final-workflow"></a>
+
+### Abschließender Ablauf
+
+Große Bewegungen:
+
+* Alembic-Animation
+
+Kleine Bewegungen:
+
+* World Position Offset
+
+Dieser kombinierte Ablauf verband Realismus mit Flexibilität zur Laufzeit.
+
+<img width="2293" height="1611" alt="屏幕截图 2026-06-01 103205" src="https://github.com/user-attachments/assets/80e0bad9-cc66-4ee0-88ff-26ca76cbb5cc" />
+
+
+---
+
+<a id="environment-validation"></a>
+
+## Prüfung der Umgebung
+
+<a id="challenge-3"></a>
+
+### Herausforderung
+
+Mit zunehmender Szenenkomplexität wurden Qualitätsprobleme der Assets deutlicher.
+
+Häufige Probleme waren:
+
+* Falsche Drehpunkte
+* Kollisionsfehler
+* Uneinheitliche Maßstäbe
+* Fehlerhafte importierte Assets
+
+<a id="solution"></a>
+
+### Lösung
+
+Während der gesamten Produktion wurden gezielte Prüfungen durchgeführt.
+
+Prüfbereiche:
+
+* Maßstab
+* Position der Drehpunkte
+* Kollisionseinstellungen
+* Asset-Organisation
+
+<a id="result-4"></a>
+
+### Ergebnis
+
+Die Szene wurde stabiler und die spätere Fehlersuche nahm weniger Zeit in Anspruch.
+
+<img width="698" height="640" alt="屏幕截图 2026-05-26 093216" src="https://github.com/user-attachments/assets/e70f7420-5355-42a8-8550-79a4976df625" />
+
+
+---
+
+<a id="visual-storytelling"></a>
+
+## Visuelles Erzählen
+
+Beleuchtung und Komposition dienten in der gesamten Umgebung als erzählerische Mittel.
+
+Gestalterische Überlegungen:
+
+* Warm-Kalt-Kontrast
+* Spielerführung
+* Visuelle Schwerpunkte
+* Emotionale Atmosphäre
+* Erzählerische Bildgestaltung
+
+Die Erzählung sollte durch das Umgebungsdesign getragen werden, statt ausschließlich durch Dialoge oder UI.
+
+
+<img width="1472" height="792" alt="屏幕截图 2026-06-01 091652" src="https://github.com/user-attachments/assets/bd195f75-588b-4cf9-823c-a008d400a971" />
+<img width="1186" height="920" alt="屏幕截图 2026-05-12 212707" src="https://github.com/user-attachments/assets/582da198-44b1-48f6-a5ef-805daf117821" />
+
+
+---
+
+<a id="key-takeaway"></a>
+
+## Zentrale Erkenntnis
+
+Die Umgebungsproduktion entwickelte sich vom einfachen Szenenaufbau zu einem strukturierten Ablauf mit:
+
+* Raumgestaltung
+* Entwicklung der Beleuchtung
+* Asset-Integration
+* Animation der Umgebung
+* Technischer Prüfung
+* Echtzeitoptimierung
+
+Das Ergebnis verbindet gestalterische Ausrichtung und technische Umsetzung zu einer interaktiven narrativen Umgebung.
+
+
+
+<a id="2026-12-12-中文补充正常教室与梦境空间"></a>
+
+## Nachtrag vom 2026-12-12: Normaler Klassenraum und Traumraum
+
+[Vollständiger Rückblick auf Szenenproduktion, technische Fehlersuche und Weitergabe](records/project/2026-12-12-classroom-dream-retrospective/README.md). Der neue Entwurf dokumentiert die gestalterische Beziehung zwischen den fertigen Normal- und Traumbildern, die tatsächliche Arbeitsteilung zwischen dem Autor und Codex, spätere Houdini-Versuche, den Vergleich von Beleuchtungswerkzeugen und die Präsentation in der Community. Positionen für einzelne Abbildungen sind vorgesehen. Frühere Protokolle bleiben erhalten; neue Probleme werden nach Version und Nachweisen getrennt erfasst.
+
+---
+
+<a id="2026-12-12近期教室镜头视觉评审"></a>
+
+## 2026-12-12: Visuelle Bewertung der aktuellen Klassenraumaufnahmen
+
+Einzelbilder aus den Videos des normalen Klassenraums und des zerlegten beziehungsweise schwebenden Traumklassenraums wurden bewertet. Besprochen wurden Hauptmotiv, Silhouettentrennung, Fensterhelligkeit, Nebenlichter und Kamerarhythmus; auf Wunsch entstanden außerdem Referenzbilder für die gestalterische Richtung. Der Nutzer empfand die Änderungen als kaum erkennbar. Anschließend wurde das Ziel auf eine Hard-Light-Mischung für die farbigen Wolken an der Decke eingegrenzt.
+
+In dieser Runde wurden weder UE-Level noch Beleuchtung, Belichtung, Materialien, UVs oder Animation geändert. „AAA-ähnlich“ bezeichnet das Ziel und die Bewertung der gezeigten Bilder, nicht eine bestätigte Produktionsgröße oder Leistung des gesamten Spiels. Siehe [Videobewertung und Rückmeldung zu den Referenzbildern](records/unreal/2026-12-11-classroom-visual/README.md).
+

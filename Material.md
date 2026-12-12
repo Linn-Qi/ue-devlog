@@ -1,123 +1,161 @@
+<!-- language-switch:start -->
+<p align="right">
+  <a href="Material.md"><kbd>中文 ✓</kbd></a> ·
+  <a href="i18n/en/Material.md"><kbd>English</kbd></a> ·
+  <a href="i18n/de/Material.md"><kbd>Deutsch</kbd></a>
+</p>
+<!-- language-switch:end -->
 
 
-## **Overview**
 
-This section covers the complete asset production workflow used throughout the project, including modeling, UV preparation, texturing, material development, optimization, and asset integration.
+<a id="overview"></a>
 
-The workflow was built around a simple principle:
+## **概述**
 
-**Use the right software for the right task.**
+本节介绍项目采用的完整资产制作工作流，涵盖建模、UV 准备、贴图绘制、材质开发、优化和资产集成。
 
-* **Blender** → Modeling, UVs, asset cleanup
-* **Substance Painter** → Texturing and material creation
-* **Unreal Engine 5** → Material integration, lighting, and final scene assembly
+该工作流遵循一条简单原则：
+
+**用合适的软件完成合适的任务。**
+
+* **Blender** → 建模、UV、资产清理
+* **Substance Painter** → 贴图绘制与材质制作
+* **Unreal Engine 5** → 材质集成、灯光与最终场景组装
 
 ---
 
-## **Asset Validation & Reconstruction**
+<a id="asset-validation--reconstruction"></a>
 
-### **Challenge**
+## **资产检查与重建**
 
-Many downloaded assets appeared visually usable but contained significant production issues.
+<a id="challenge"></a>
 
-Common problems included:
+### **挑战**
 
-* Broken geometry
-* Missing textures
-* Invalid pivots
-* Poor UV layouts
-* Excessive polygon counts
-* Unstable imported materials
+许多下载的资产看起来可以使用，却存在明显的制作问题。
 
-### **Solution**
+常见问题包括：
 
-Instead of relying entirely on downloaded content, critical assets were rebuilt or repaired manually inside Blender.
+* 几何损坏
+* 纹理缺失
+* 枢轴无效
+* UV 布局不佳
+* 面数过高
+* 导入材质不稳定
 
-This process included:
+<a id="solution"></a>
 
-* Asset cleanup
-* Geometry correction
-* UV reconstruction
-* Material reassignment
-* Optimization
+### **解决方案**
 
-### **Result**
+没有完全依赖下载内容，而是在 Blender 中手动重建或修复关键资产。
 
-Project assets became easier to maintain, modify, and optimize.
+这一过程包括：
+
+* 资产清理
+* 几何修正
+* UV 重建
+* 重新分配材质
+* 优化
+
+<a id="result"></a>
+
+### **结果**
+
+项目资产变得更容易维护、修改和优化。
 
 
 <img width="3806" height="1869" alt="屏幕截图 2026-05-22 172227" src="https://github.com/user-attachments/assets/faba5acc-3b49-4279-bf26-27cb3c909ffc" />
 
 ---
 
-## **Blender Modeling Workflow**
+<a id="blender-modeling-workflow"></a>
 
-### **Challenge**
+## **Blender 建模工作流**
 
-Several key environment assets could not be used directly and required reconstruction.
+<a id="challenge-1"></a>
 
-Examples included:
+### **挑战**
 
-* Windows
-* Washing Machine
-* Small Props
-* Interior Decorations
+若干关键环境资产无法直接使用，需要重建。
 
-### **Workflow**
+例如：
 
-Blender was used primarily for:
+* 窗户
+* 洗衣机
+* 小型道具
+* 室内装饰
 
-* Modeling
-* Topology Cleanup
-* UV Preparation
-* Polygon Reduction
-* Basic Animation Setup
+<a id="workflow"></a>
 
-### **Key Lesson**
+### **工作流**
 
-**Proper geometry preparation is critical.**
+Blender 主要用于：
 
-Even small modeling mistakes can create major problems later during texturing and material development.
+* 建模
+* 拓扑清理
+* UV 准备
+* 减面
+* 基础动画设置
 
-### **Result**
+<a id="key-lesson"></a>
 
-Clean geometry significantly improved downstream workflows.
+### **重要经验**
+
+**妥善准备几何至关重要。**
+
+即使是很小的建模错误，也可能在后续贴图绘制和材质开发时造成严重问题。
+
+<a id="result-1"></a>
+
+### **结果**
+
+干净的几何显著改善了下游工作流。
 
 <img width="3791" height="1441" alt="屏幕截图 2026-06-01 142555" src="https://github.com/user-attachments/assets/ad647c60-a1e9-44b1-9e9b-876c126f617b" />
 
 ---
 
-## **UV Preparation**
+<a id="uv-preparation"></a>
 
-### **Challenge**
+## **UV 准备**
 
-Many texturing problems were ultimately caused by poor UV layouts.
+<a id="challenge-2"></a>
 
-Common issues included:
+### **挑战**
 
-* Stretched textures
-* Inconsistent texel density
-* Oversized UV islands
-* Misaligned projections
+许多贴图问题最终都源于不良的 UV 布局。
 
-### **Solution**
+常见问题包括：
 
-UVs were manually adjusted before entering Substance Painter.
+* 纹理拉伸
+* 纹素密度不一致
+* UV 岛过大
+* 投射错位
 
-Important considerations:
+<a id="solution-1"></a>
 
-* Consistent scale
-* Proper island placement
-* Efficient texture usage
-* Avoiding unnecessary stretching
+### **解决方案**
 
-### **Result**
+在进入 Substance Painter 之前手动调整 UV。
 
-Materials became easier to control and projection workflows became significantly more reliable.
+重要考量：
 
-### **Key Takeaway**
+* 比例一致
+* 合理放置 UV 岛
+* 高效利用纹理空间
+* 避免不必要的拉伸
 
-**A good texture starts with a good UV layout.**
+<a id="result-2"></a>
+
+### **结果**
+
+材质变得更容易控制，投射工作流也明显更加可靠。
+
+<a id="key-takeaway"></a>
+
+### **核心经验**
+
+**好的贴图始于好的 UV 布局。**
 
 <img width="925" height="668" alt="屏幕截图 2026-05-15 165902" src="https://github.com/user-attachments/assets/bc03238a-6f92-4205-91d9-b25b34d8adb8" />
 
@@ -125,170 +163,217 @@ Materials became easier to control and projection workflows became significantly
 
 ---
 
-## **Rapid Asset Production Workflow**
+<a id="rapid-asset-production-workflow"></a>
 
-### **Goal**
+## **快速资产制作工作流**
 
-Create small environmental assets quickly without sacrificing visual quality.
+<a id="goal"></a>
 
-### **Workflow**
+### **目标**
 
-1. Generate reference textures using AI tools.
-2. Reconstruct simplified geometry inside Blender.
-3. Prepare UVs.
-4. Import into Substance Painter.
-5. Use Projection workflow to transfer details.
-6. Export and integrate into Unreal Engine.
+在不牺牲视觉质量的前提下，快速制作小型环境资产。
 
-### **Advantages**
+<a id="workflow-1"></a>
 
-* Fast production speed
-* Good visual quality
-* Low asset complexity
-* Efficient for small props
+### **工作流**
 
-### **Example Assets**
+1. 使用 AI 工具生成参考纹理。
+2. 在 Blender 中重建简化几何。
+3. 准备 UV。
+4. 导入 Substance Painter。
+5. 使用投射工作流转移细节。
+6. 导出并集成到 Unreal Engine。
 
-* Washing Machine
-* Cables
-* Small Environment Props
+<a id="advantages"></a>
 
-### **Result**
+### **优势**
 
-A reusable workflow for rapidly producing supporting environment assets.
+* 制作速度快
+* 视觉质量良好
+* 资产复杂度低
+* 适合高效制作小型道具
+
+<a id="example-assets"></a>
+
+### **示例资产**
+
+* 洗衣机
+* 线缆
+* 小型环境道具
+
+<a id="result-3"></a>
+
+### **结果**
+
+形成了可复用的工作流，用于快速制作辅助环境资产。
 
 
 <img width="1614" height="930" alt="屏幕截图 2026-05-21 105336" src="https://github.com/user-attachments/assets/b92a87f9-fd31-42ed-9615-59e18103ce39" />
 
 ---
 
-## **Substance Painter Workflow**
+<a id="substance-painter-workflow"></a>
 
-### **Challenge**
+## **Substance Painter 工作流**
 
-Materials created directly inside Blender often produced inconsistent results after importing into Unreal Engine.
+<a id="challenge-3"></a>
 
-### **Solution**
+### **挑战**
 
-Substance Painter became the primary texturing tool.
+直接在 Blender 中制作的材质，导入 Unreal Engine 后经常出现不一致的结果。
 
-Responsibilities:
+<a id="solution-2"></a>
 
-* Texture Creation
-* Material Detailing
-* Projection Workflow
-* Surface Variation
-* Export Preparation
+### **解决方案**
 
-### **Benefits**
+将 Substance Painter 作为主要贴图绘制工具。
 
-Compared with Blender materials:
+职责包括：
 
-* Better texture control
-* More predictable UE integration
-* Cleaner export workflow
-* Improved visual consistency
+* 纹理制作
+* 材质细化
+* 投射工作流
+* 表面变化
+* 导出准备
 
-### **Result**
+<a id="benefits"></a>
 
-Substance Painter became the central material production tool within the pipeline.
+### **优势**
+
+与 Blender 材质相比：
+
+* 更好的纹理控制
+* 更可预测的 UE 集成结果
+* 更清晰的导出工作流
+* 更一致的视觉表现
+
+<a id="result-4"></a>
+
+### **结果**
+
+Substance Painter 成为管线中的核心材质制作工具。
 
 <img width="1890" height="992" alt="屏幕截图 2026-05-21 140327" src="https://github.com/user-attachments/assets/71eee27f-323f-44ca-b782-924f0103c3e4" />
 ---
 
-## **Glass Material Development**
+<a id="glass-material-development"></a>
 
-### **Challenge**
+## **玻璃材质开发**
 
-Glass was one of the most difficult materials in the project.
+<a id="challenge-4"></a>
 
-Problems included:
+### **挑战**
 
-* Weak reflections
-* Missing rain detail
-* Poor visibility indoors
-* Unreal Engine glass rendering limitations
+玻璃是项目中最难处理的材质之一。
 
-### **Solution**
+问题包括：
 
-Custom glass materials were rebuilt and adjusted using:
+* 反射偏弱
+* 缺少雨水细节
+* 室内可见性不佳
+* Unreal Engine 的玻璃渲染限制
 
-* Roughness variation
-* Normal blending
-* Rain masks
-* Dirt masks
+<a id="solution-3"></a>
 
-Additional interior lighting was introduced to improve readability.
+### **解决方案**
 
-### **Result**
+利用以下内容重建并调整自定义玻璃材质：
 
-The final material balanced realism and visual clarity.
+* 粗糙度变化
+* 法线混合
+* 雨水遮罩
+* 污垢遮罩
 
-### **Technical Highlights**
+还增加了室内灯光，以改善画面的可读性。
 
-* Rain Streak Shader
-* Roughness-Driven Detail
-* Reflection Tuning
-* Interior Readability Optimization
+<a id="result-5"></a>
+
+### **结果**
+
+最终材质兼顾了真实感与视觉清晰度。
+
+<a id="technical-highlights"></a>
+
+### **技术亮点**
+
+* 雨痕着色器
+* 由粗糙度驱动的细节
+* 反射调整
+* 室内可读性优化
 
 <img width="1407" height="866" alt="屏幕截图 2026-05-18 132950" src="https://github.com/user-attachments/assets/f21df2e0-ae03-4afa-ad63-f6642ff3a20c" />
 <img width="1909" height="1013" alt="屏幕截图 2026-05-17 153348" src="https://github.com/user-attachments/assets/d30734fe-99f8-4023-8671-79073e462ff6" />
 
 ---
 
-## **Software Responsibility Separation**
+<a id="software-responsibility-separation"></a>
+
+## **软件职责划分**
+
+<a id="blender"></a>
 
 ### **Blender**
 
-Used for:
+用于：
 
-* Modeling
-* UVs
-* Topology Cleanup
-* Basic Animation
+* 建模
+* UV
+* 拓扑清理
+* 基础动画
+
+<a id="substance-painter"></a>
 
 ### **Substance Painter**
 
-Used for:
+用于：
 
-* Texturing
-* Material Creation
-* Projection Workflow
+* 贴图绘制
+* 材质制作
+* 投射工作流
+
+<a id="unreal-engine-5"></a>
 
 ### **Unreal Engine 5**
 
-Used for:
+用于：
 
-* Material Integration
-* Lighting
-* Blueprint Systems
+* 材质集成
+* 灯光
+* 蓝图系统
 * Sequencer
-* Final Environment Assembly
+* 最终环境组装
 
-### **Key Takeaway**
+<a id="key-takeaway-1"></a>
 
-**Trying to perform every task inside one software often creates unnecessary complexity.**
+### **核心经验**
 
-A dedicated pipeline produces better results and faster iteration.
+**试图在同一款软件中完成所有任务，往往会带来不必要的复杂性。**
 
+职责明确的管线能带来更好的结果和更快的迭代。
+
+
+---
+
+<a id="technical-takeaways"></a>
+
+## **技术经验总结**
+
+制作过程中逐渐形成了几条重要经验：
+
+* 下载的资产很少能直接投入正式制作。
+* UV 质量直接影响材质质量。
+* 对 UE 项目而言，Substance Painter 的材质工作流比 Blender 更可靠。
+* 结构清晰的工作流对小型资产制作帮助很大。
+* 玻璃材质需要额外的美术调整，才能保持可读性。
+* 清晰的软件管线可以大幅提高效率和稳定性。
 
 ---
 
-## **Technical Takeaways**
-
-Throughout production, several important lessons emerged:
-
-* Downloaded assets are rarely production-ready.
-* UV quality directly affects material quality.
-* Substance Painter provides more reliable material workflows than Blender for UE projects.
-* Small asset production benefits greatly from structured workflows.
-* Glass materials require additional artistic adjustments to remain readable.
-* A clear software pipeline dramatically improves efficiency and stability.
-
----
+<a id="2026-12-12新增道具-uv-与天花板强光混色补记"></a>
 
 ## 2026-12-12：新增道具 UV 与天花板强光混色补记
 
 近期有两类不同目标：保留既有 SP 贴图所需的旧 UV，以及为三个新增道具建立独立可绘制 UV／Texture Set。桌椅 Boolean 旧 UV 恢复未通过本轮原生安装并已暂停；新增道具方案允许补展，但最新版本仍待本机和 SP 复验，详见[新增道具 UV 记录](records/houdini/2026-12-10-new-props-uv/README.md)。不能将旧材质集重排当作已经完成的修复。
 
 天花板彩云目标是接近 PS 的 Hard Light 效果，已讨论 `Blend_HardLight → Lerp → Base Color`、遮罩、强度、稳定 UV 及色彩处理差异。**这只是方案说明，没有本轮实际 UE／Painter 材质实施或渲染验收**，见[强光混色完整记录](records/unreal/2026-12-11-ceiling-hardlight/README.md)。
+

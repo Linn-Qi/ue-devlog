@@ -1,6 +1,18 @@
+<!-- language-switch:start -->
+<p align="right">
+  <a href="04-worldlook-scenecue.md"><kbd>中文 ✓</kbd></a> ·
+  <a href="../../../i18n/en/records/project/2026-12-12-classroom-dream-retrospective/04-worldlook-scenecue.md"><kbd>English</kbd></a> ·
+  <a href="../../../i18n/de/records/project/2026-12-12-classroom-dream-retrospective/04-worldlook-scenecue.md"><kbd>Deutsch</kbd></a>
+</p>
+<!-- language-switch:end -->
+
+<a id="04worldlook-与-scenecue两份上传包的实际差异"></a>
+
 # 04｜WorldLook 与 SceneCue：两份上传包的实际差异
 
 [返回总览](README.md)
+
+<a id="1-这次到底比较了什么"></a>
 
 ## 1. 这次到底比较了什么
 
@@ -15,11 +27,15 @@ WorldLook 的安装说明自称 standalone source preview，并写有 `No Lighti
 
 两次收到的 SceneCue 归档字节相同。两包都没有 `.uasset` 或 `.umap`，Content 只有说明。因此不能由它们还原作者当前满意的整套灯光预设、Blueprint 继承关系或关卡绑定。
 
+<a id="2-先用一句话说明侧重点"></a>
+
 ## 2. 先用一句话说明侧重点
 
 **WorldLook 更偏向两套完整环境预设的混合，参数覆盖较广；SceneCue 更偏向按通道安排转场节奏，并提供有限范围的可恢复预览与可选灯光 Rig。**
 
 两者都做灯光／后期与 Geometry Cache 的进度协调。SceneCue 有实质性结构调整，也有舍弃的功能，不能称为 WorldLook 的全面增强版或完整天气模拟系统。
+
+<a id="3-三个-scenecue-类与资产的职责"></a>
 
 ## 3. 三个 SceneCue 类与资产的职责
 
@@ -35,6 +51,8 @@ WorldLook 的安装说明自称 standalone source preview，并写有 `No Lighti
 
 <!-- 图 11：C++ 三类；图 12：Director；图 13：Cue；图 14：SkyRig -->
 > 配图待补：分别拍清四项，避免只拍 SkyRig 后认为那就是全部功能。
+
+<a id="4-完整功能对照表"></a>
 
 ## 4. 完整功能对照表
 
@@ -61,6 +79,8 @@ WorldLook 的安装说明自称 standalone source preview，并写有 `No Lighti
 | Python 资产生成 | 创建两预设与 BP_WorldLookDirector | 创建 Cue、BP_SceneCueDirector、BP_SceneCueSkyRig | 两者都有工厂脚本 |
 | 模块依赖 | Core、CoreUObject、Engine、GeometryCache | 同一基础模块组合 | 未发现互相运行依赖 |
 
+<a id="5-每通道曲线实际意味着什么"></a>
+
 ## 5. 每通道曲线实际意味着什么
 
 SceneCue 不是每条通道有一条互不相关的独立时钟。所有通道读取同一个 Playhead；每条用自己的曲线把全局进度重新映射到 0–1，再在 Start 和 Finish 之间插值。
@@ -68,6 +88,8 @@ SceneCue 不是每条通道有一条互不相关的独立时钟。所有通道�
 例如可以把太阳变化放在前半段、让雾晚一点出现、让曝光随后跟上，缓存另有运动曲线。这只是功能可支持的示例，尚无证据证明作者当前 Cue 就用了这套具体时序。
 
 方向通道使用旋转四元数插值。曲线结果被限制在 0–1，不能把该实现描述成任意超调或无限时序编辑器。
+
+<a id="6-11-个通道具体控制什么"></a>
 
 ## 6. 11 个通道具体控制什么
 
@@ -87,6 +109,8 @@ SceneCue 不是每条通道有一条互不相关的独立时钟。所有通道�
 
 这份包不包含雨雪、云资产、HDRI 库、完整昼夜天文、室外演示场景或多人天气同步。给插件起“天气系统”的口头名称，不会使这些功能自动存在。
 
+<a id="7-previewrestore-的准确范围"></a>
+
 ## 7. Preview／Restore 的准确范围
 
 Preview 会检查重复启用通道、缓存是否有资产、是否正在自行播放；没有可用通道与缓存时给出状态。成功进入后保存可读的通道原值、本轮绑定与时长、自带后期设置和启用状态、太阳是否使用色温、缓存时间与组件 Tick 状态。
@@ -95,11 +119,15 @@ Restore 会写回这些支持的值并清理本轮状态；EndPlay 也调用恢�
 
 CaptureStart／Finish 对实际绑定组件读取支持属性，后期读取的是 Director 自带 CameraLook；WorldLook 保存后期时同样读取自身后期组件。这两种捕获都不能笼统说成“一键复制最终屏幕观感”。
 
+<a id="8-自带-rig-与已有天空系统的关系"></a>
+
 ## 8. 自带 Rig 与已有天空系统的关系
 
 SkyRig 创建 Movable 的 DirectionalLight、SkyLight、SkyAtmosphere 和 ExponentialHeightFog，便于没有环境组件的测试关卡。也可以只用 Director 绑定已有 Actor。
 
 用户截图有多个 Directional Light 竞争的警告，同时画面较亮。加入自带太阳后若旧太阳也还在，可能出现多套控制／照明冲突；单张截图不足以确定过曝全部来自这一个因素，还需检查曝光、雾和绑定。安装插件不应直接删除旧系统；应先在项目副本中确定谁控制哪些对象。
+
+<a id="9-相似部分与来源边界"></a>
 
 ## 9. 相似部分与来源边界
 
@@ -113,6 +141,8 @@ WorldLook 源码旁两份备份的差异包括移除 `Engine/SkyAtmosphere.h`，
 
 因此适合公开说：**学习／参考过既有方案，再围绕自己的教室与梦境转场需求，用 Codex 辅助开发与调整工具，并具体列出相对上传版本的变化。** 不能由本次比较承诺“从未复用任何代码”“所有功能首创”或“全面超过对方”。
 
+<a id="10-编译产物与时间线"></a>
+
 ## 10. 编译产物与时间线
 
 两包都包含有效 Windows x64 编辑器 DLL，模块清单 BuildId 均为 `43139311`。导入项包含 UE 的 Core、CoreUObject、Engine、GeometryCache 等；未发现 SceneCue 导入 WorldLook DLL，也未发现反向依赖。
@@ -123,6 +153,8 @@ WorldLook 源码旁两份备份的差异包括移除 `Engine/SkyAtmosphere.h`，
 | SceneCue | 2026-11-18 11:24:01 | 19:24:01 |
 
 用户回忆 11 月 18 日先下载／研究原方案，之后约 19 点完成 SceneCue。构建记录与这种先后大致相符，但时间戳不是下载时间或完整创作证据。原安装说明中的“尚未编译”已落后于包内现有 DLL；本次保留原文件并在分享说明解释，没有偷偷改写源码或 DLL。
+
+<a id="11-可回到上传包核对的位置"></a>
 
 ## 11. 可回到上传包核对的位置
 
@@ -137,3 +169,4 @@ WorldLook 源码旁两份备份的差异包括移除 `Engine/SkyAtmosphere.h`，
 - 两包 `Tools/` 的 Python：生成编辑器资产，保留已有同名资产，不直接布置关卡 Actor。
 
 本次静态比较已完成。跨电脑安装、PIE、MRQ、完整恢复演示与游戏打包仍属于另外的验证工作。
+

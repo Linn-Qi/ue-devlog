@@ -1,96 +1,128 @@
+<!-- language-switch:start -->
+<p align="right">
+  <a href="README.md"><kbd>中文 ✓</kbd></a> ·
+  <a href="i18n/en/README.md"><kbd>English</kbd></a> ·
+  <a href="i18n/de/README.md"><kbd>Deutsch</kbd></a>
+</p>
+<!-- language-switch:end -->
+
+<a id="ein-leben-mehr"></a>
+
 # Ein Leben Mehr
 
-Narrative Environment & Technical Art Project (UE5)
+叙事环境与技术美术项目（UE5）
 
-## 最新中文完整复盘（2026-12-12）
+<a id="最新中文完整复盘2026-12-12"></a>
+
+## 最新完整复盘（2026-12-12）
 
 [教室与梦境场景：制作、UV 排错、SceneCue／WorldLook 对比与分享记录](records/project/2026-12-12-classroom-dream-retrospective/README.md)
 
 包含场景视觉与 AI 协作、成功基线、后来失败并停止的桌椅修复、尚未完成的三组外部书本文具材质／UV、插件源码功能比较、分享包与来源说明。已预留逐张配图位置；各项状态与验证范围分别记录。
 
+<a id="本会话技术补记与状态核对2026-12-12"></a>
+
 ## 本会话技术补记与状态核对（2026-12-12）
 
-[近期技术状态总表](RECENT_WORK.md)补齐桌面叠书随机摆放、Boolean 旧 UV 的实测对应、三道具补展方案与 API 失败、灯 UV 后续审计、强光混色以及凉亭 HDA 封装。它与上面的完整中文复盘互相补充，保留其中更新的停止决策与 SceneCue 分享事实。
+[近期技术状态总表](RECENT_WORK.md)补齐桌面叠书随机摆放、Boolean 旧 UV 的实测对应、三道具补展方案与 API 失败、灯 UV 后续审计、强光混色以及凉亭 HDA 封装。它与上面的完整复盘互相补充，保留其中更新的停止决策与 SceneCue 分享事实。
 
 桌斗刚体跟随及桌面叠书第一帧有本机成功证据；桌椅与新道具 UV 未完成且不自动重启。凉亭目前只有封装源码与离线检查，真实 HDA／UE Bake 尚未验收。天花板强光只是方案，未在本轮修改 UE 工程。
 
-## Project Overview
+<a id="project-overview"></a>
 
-Ein Leben Mehr is a narrative environment project developed in Unreal Engine 5, focusing on interactive storytelling, environmental atmosphere, and technical problem-solving.
+## 项目概览
 
-Originally created from a lighting and environmental design background, the project evolved into a complete real-time production workflow covering interaction systems, material development, environment art, debugging, optimization, and packaging.
+Ein Leben Mehr 是使用 Unreal Engine 5 开发的叙事环境项目，聚焦交互叙事、环境氛围和技术问题的解决。
 
-The project combines artistic direction with technical implementation to create an emotionally driven interactive experience.
+项目最初源于灯光与环境设计背景，逐步发展为覆盖交互系统、材质开发、环境美术、调试、优化和打包的完整实时制作流程。
 
-## My Responsibilities
+项目将美术方向与技术实现结合，营造以情感体验为核心的交互环境。
 
-- Environment Art
-- Lighting Design
-- Blueprint Development
-- Material Creation
-- Interaction Design
-- Technical Debugging
-- Packaging & Deployment
+<a id="my-responsibilities"></a>
 
-## Technical Breakdown
+## 我的职责
 
-### UI Interaction System
-PlayerController-based interaction architecture
+- 环境美术
+- 灯光设计
+- 蓝图开发
+- 材质制作
+- 交互设计
+- 技术调试
+- 打包与部署
 
-State-driven UI management (CurrentUI / IsUIOpen)
+<a id="technical-breakdown"></a>
 
-Interaction object registration system
+## 技术拆解
 
-Blueprint Interface communication
+<a id="ui-interaction-system"></a>
 
-Stage-based progression control
+### UI 交互系统
 
-UI lifecycle management
+基于 PlayerController 的交互架构
 
-[View Full UI Development Log](UI_System.md)
+由状态驱动的 UI 管理（CurrentUI／IsUIOpen）
 
-### Dream Transformation System
+交互对象注册系统
 
-Global Dream Transformation Manager
+通过 Blueprint Interface 通信
 
-Material Parameter Collection control
+分阶段进度控制
 
-Real-time environment state switching
+UI 生命周期管理
 
-Sequencer integration
+[查看完整 UI 开发日志](UI_System.md)
 
-Centralized transition management
+<a id="dream-transformation-system"></a>
 
-Editor Preview workflow
+### 梦境转换系统
 
-[View Full Dream System Breakdown](Dream_System.md)
-### Environment Production Pipeline
+全局梦境转换管理器
 
-Blockout → Lighting → Asset Placement → Material Refinement
+Material Parameter Collection 控制
 
-Blender + Substance Painter + UE5 workflow
+实时环境状态切换
 
-Custom asset reconstruction pipeline
+Sequencer 集成
 
-Collision validation and environment debugging
+集中式转场管理
 
-Scene optimization process
+编辑器预览流程
 
-[View Environment Development Log](Environment.md)
+[查看梦境系统完整拆解](Dream_System.md)
 
-### Material Workflow
+<a id="environment-production-pipeline"></a>
 
-PBR material development
+### 环境制作流程
 
-Glass material troubleshooting
+空间草模 → 灯光 → 资产摆放 → 材质细化
 
-Dynamic material instances
+Blender＋Substance Painter＋UE5 工作流
 
-World Position Offset animation
+自定义资产重建流程
 
-Dream-state material blending
+碰撞检查与环境调试
 
-[View Material Workflow Breakdown](Material.md)
+场景优化流程
+
+[查看环境开发日志](Environment.md)
+
+<a id="material-workflow"></a>
+
+### 材质流程
+
+PBR 材质开发
+
+玻璃材质排错
+
+动态材质实例
+
+World Position Offset 动画
+
+梦境状态材质混合
+
+[查看材质流程拆解](Material.md)
+
+<a id="substance-painter-ai-codec"></a>
 
 ### Substance Painter AI Codec
 
@@ -98,9 +130,11 @@ Dream-state material blending
 
 [查看 Substance Painter AI Codec 流程](Substance_Painter_AI_Codec.md)
 
+<a id="houdini"></a>
+
 ### Houdini
 
-Procedural classroom assets, UV and material workflows, and city/forest generation.
+程序化教室资产、UV 与材质流程，以及城市／森林生成。
 
 [2026-12-06：AI 辅助资产工作流的五层研发与凉亭原生验证](records/houdini/2026-12-06-ai-workflow/README.md)
 
@@ -108,46 +142,48 @@ Procedural classroom assets, UV and material workflows, and city/forest generati
 
 [2026-12-05：墙纸间距、书柜四边面与独立 UV／材质技术总结（含 Painter 验收）](records/houdini/2026-12-05-paper-bookcase/README.md)
 
-[View Houdini Development Log](Houdini.md)
+[查看 Houdini 开发日志](Houdini.md)
 
-### Packaging & Deployment
+<a id="packaging--deployment"></a>
 
-Asset validation
+### 打包与部署
 
-Collision cleanup
+资产验证
 
-Project optimization
+碰撞清理
 
-Map configuration
+项目优化
 
-Visual Studio toolchain troubleshooting
+地图配置
 
-Final Windows packaging workflow
+Visual Studio 工具链排错
 
-[View Packaging Development Log](Packaging.md)
+最终 Windows 打包流程
 
-## Key Technical Achievements
+[查看打包开发日志](Packaging.md)
 
-Built a scalable interaction framework
+<a id="key-technical-achievements"></a>
 
-Designed a reusable Blueprint architecture
+## 主要技术成果
 
-Implemented a global environment transformation system
+搭建可扩展的交互框架
 
-Created a complete environment art pipeline
+设计可复用的蓝图架构
 
-Solved complex packaging and deployment issues
+实现全局环境转换系统
 
-Integrated artistic and technical workflows
+建立完整的环境美术流程
 
+解决复杂的打包与部署问题
 
+整合美术与技术工作流
 
-## Background
+<a id="background"></a>
 
-Bachelor's degree in Lighting & Environmental Design.Communication university of China
+## 背景
 
-Recipient of multiple awards at the 21st Asian Design Academy Awards, including Gold Award, Silver Award, and Excellence Awards in lighting, spatial, cultural, and ecological design.
+中国传媒大学灯光与环境设计相关专业学士。
 
-This background strongly influences the project's focus on atmosphere, storytelling, player guidance, and environmental composition.
+在第 21 届 Asian Design Academy Awards 中，获得灯光、空间、文化和生态设计领域的金奖、银奖及优秀奖等多项奖项。
 
-
+这一背景深刻影响了项目对氛围、叙事、玩家引导和环境构图的关注。

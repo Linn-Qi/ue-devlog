@@ -1,61 +1,79 @@
+<!-- language-switch:start -->
+<p align="right">
+  <a href="Dream_System.md"><kbd>中文 ✓</kbd></a> ·
+  <a href="i18n/en/Dream_System.md"><kbd>English</kbd></a> ·
+  <a href="i18n/de/Dream_System.md"><kbd>Deutsch</kbd></a>
+</p>
+<!-- language-switch:end -->
 
 
-## Overview
 
-The Dream Transformation System was developed to control large-scale environment transitions during narrative sequences.
+<a id="overview"></a>
 
-The goal was to transform the entire scene from a normal environment into a dream state while keeping all visual changes synchronized.
+## 概述
 
-The system controls:
+梦境转换系统用于在叙事序列中控制大范围的环境转换。
 
-* Material transitions
-* Lighting transitions
-* Sequencer events
-* Environmental effects
-* Story progression
+目标是在保持所有视觉变化同步的同时，将整个场景从常态环境转换为梦境状态。
 
-through a centralized manager architecture.
+该系统控制：
+
+* 材质转换
+* 灯光转换
+* Sequencer 事件
+* 环境效果
+* 故事推进
+
+并通过集中式管理器架构统一协调。
 
 <img width="3216" height="1733" alt="屏幕截图 2026-05-31 163612" src="https://github.com/user-attachments/assets/0be5eef6-9744-44ad-bed0-6d2f0fd630f6" />
 
 
 ---
 
-## Design Goal
+<a id="design-goal"></a>
 
-The transformation needed to feel like a world-scale event rather than an isolated object animation.
+## 设计目标
 
-Requirements included:
+转换需要呈现整个世界发生变化的感觉，而不是一个孤立物体的动画。
 
-* Multiple materials changing simultaneously
-* Lighting changes occurring in sync
-* Story events triggering automatically
-* Future scalability for additional effects
+需求包括：
+
+* 多种材质同时变化
+* 灯光变化保持同步
+* 故事事件自动触发
+* 为后续扩展更多效果保留空间
 
 ---
 
-## Dream Transformation Manager
+<a id="dream-transformation-manager"></a>
 
-### Solution
+## 梦境转换管理器
 
-A dedicated Blueprint Manager was created:
+<a id="solution"></a>
+
+### 解决方案
+
+创建了专用的蓝图管理器：
 
 **BP_DreamTransformManager**
 
-This Blueprint acts as the global controller for the transformation process.
+该蓝图作为转换过程的全局控制器。
 
-Responsibilities:
+职责包括：
 
-* Start Dream Event
-* Control timing
-* Trigger material transitions
-* Trigger lighting transitions
-* Communicate with Sequencer
-* Coordinate global state changes
+* 启动梦境事件
+* 控制时序
+* 触发材质转换
+* 触发灯光转换
+* 与 Sequencer 通信
+* 协调全局状态变化
 
-### Result
+<a id="result"></a>
 
-All transformation logic became centralized and easier to manage.
+### 结果
+
+所有转换逻辑得以集中管理，也更容易维护。
 
 <img width="2900" height="1352" alt="屏幕截图 2026-06-01 102503" src="https://github.com/user-attachments/assets/57e31d72-7a50-481d-bd85-732930c5087e" />
 <img width="2492" height="1083" alt="屏幕截图 2026-06-01 102517" src="https://github.com/user-attachments/assets/f2102a11-ba11-420e-bdfa-72bfdfb7981e" />
@@ -64,25 +82,33 @@ All transformation logic became centralized and easier to manage.
 
 ---
 
-## Material Transition Workflow
+<a id="material-transition-workflow"></a>
 
-### Challenge
+## 材质转换工作流
 
-Dozens of scene materials needed to change simultaneously.
+<a id="challenge"></a>
 
-Managing individual materials manually would be difficult to maintain.
+### 挑战
 
-### Solution
+场景中的数十种材质需要同时变化。
 
-A shared material workflow was created.
+逐一手动管理材质会难以维护。
 
-Materials expose transformation parameters and blend between two visual states.
+<a id="solution-1"></a>
 
-The transition is controlled through a single global value.
+### 解决方案
 
-### Result
+建立了共用的材质工作流。
 
-Entire environments can transition using one centralized control source.
+材质暴露转换参数，并在两种视觉状态之间混合。
+
+整个转换由一个全局数值控制。
+
+<a id="result-1"></a>
+
+### 结果
+
+整个环境可以通过一个集中的控制源完成转换。
 
 <img width="3344" height="1685" alt="屏幕截图 2026-06-01 103121" src="https://github.com/user-attachments/assets/edc05500-d05c-48df-bd9c-34e27c3dfd60" />
 
@@ -92,138 +118,181 @@ Entire environments can transition using one centralized control source.
 
 ---
 
-## Sequencer Integration
+<a id="sequencer-integration"></a>
 
-### Goal
+## Sequencer 集成
 
-Synchronize visual transformation with narrative events.
+<a id="goal"></a>
 
-### Workflow
+### 目标
 
-Sequencer was integrated into the Dream System.
+让视觉转换与叙事事件同步。
 
-This allowed:
+<a id="workflow"></a>
 
-* Video playback
-* Camera events
-* Lighting changes
-* Material transitions
+### 工作流
 
-to occur at the same moment.
+将 Sequencer 集成到了梦境系统中。
 
-### Result
+由此可以让：
 
-The transformation feels like a unified cinematic event rather than separate effects.
+* 视频播放
+* 相机事件
+* 灯光变化
+* 材质转换
+
+在同一时刻发生。
+
+<a id="result-2"></a>
+
+### 结果
+
+转换呈现为统一的电影化事件，而不是彼此独立的效果。
 
 <img width="3799" height="1953" alt="屏幕截图 2026-06-01 135239" src="https://github.com/user-attachments/assets/81b09ac9-2aa0-4cf1-856d-272db88eb4f9" />
 
 
 ---
 
-## Editor Preview Workflow
+<a id="editor-preview-workflow"></a>
 
-### Challenge
+## 编辑器预览工作流
 
-Testing the transformation required repeatedly launching the level and replaying the sequence.
+<a id="challenge-1"></a>
 
-This significantly slowed iteration.
+### 挑战
 
-### Solution
+测试转换需要反复启动关卡并重播序列。
 
-A custom Preview function was added directly into the Dream System.
+这明显拖慢了迭代速度。
 
-The Preview button allows the final dream state to be visualized instantly inside the editor.
+<a id="solution-2"></a>
 
-### Benefits
+### 解决方案
 
-* Faster iteration
-* Faster debugging
-* Easier art direction
-* Immediate visual feedback
+直接在梦境系统中加入了自定义预览函数。
 
-### Key Takeaway
+通过预览按钮，可以在编辑器中即时查看最终梦境状态。
 
-Building editor-side preview tools significantly improves production efficiency during look development.
+<a id="benefits"></a>
+
+### 优势
+
+* 加快迭代
+* 加快调试
+* 更便于美术指导
+* 即时获得视觉反馈
+
+<a id="key-takeaway"></a>
+
+### 核心经验
+
+在视觉开发阶段，制作编辑器侧预览工具可以显著提高生产效率。
 
 <img width="3563" height="1565" alt="屏幕截图 2026-06-01 140213" src="https://github.com/user-attachments/assets/4eaf0749-cab7-4931-ae25-82b7fd555815" />
 
 
 ---
 
-## Mirror Trigger System
+<a id="mirror-trigger-system"></a>
 
-### Goal
+## 镜子触发系统
 
-Use the mirror interaction as the narrative trigger for entering the dream state.
+<a id="goal-1"></a>
 
-### Workflow
+### 目标
 
-The mirror event triggers:
+以镜子交互作为进入梦境状态的叙事触发点。
 
-* Delayed events
-* Object animations
-* Visibility changes
-* Dream Transformation Manager
+<a id="workflow-1"></a>
 
-The system uses chained Blueprint events to create a staged transformation sequence.
+### 工作流
 
-### Result
+镜子事件会触发：
 
-The dream transition becomes part of the narrative experience rather than a simple visual effect.
+* 延迟事件
+* 物体动画
+* 可见性变化
+* 梦境转换管理器
+
+系统通过串联蓝图事件，形成分阶段的转换序列。
+
+<a id="result-3"></a>
+
+### 结果
+
+梦境转换成为叙事体验的一部分，而不只是简单的视觉效果。
 
 <img width="3344" height="1623" alt="屏幕截图 2026-06-01 135516" src="https://github.com/user-attachments/assets/137d6404-e614-49f6-8cdd-f0723ee383d9" />
 
 
 ---
 
-## State Persistence
+<a id="state-persistence"></a>
 
-### Challenge
+## 状态保留
 
-After the sequence finished, transformed objects returned to their original state.
+<a id="challenge-2"></a>
 
-### Solution
+### 挑战
 
-Sequencer settings were modified to preserve transformed states after playback.
+序列结束后，已经转换的物体会恢复原始状态。
 
-This allowed the environment to remain inside the dream state permanently.
+<a id="solution-3"></a>
 
-### Result
+### 解决方案
 
-The transformed world persists after the sequence completes.
+修改了 Sequencer 设置，使播放结束后保留转换后的状态。
+
+由此可以让环境持续保持在梦境状态中。
+
+<a id="result-4"></a>
+
+### 结果
+
+序列完成后，转换后的世界状态仍然保留。
 
 <img width="2454" height="1559" alt="屏幕截图 2026-06-01 135807" src="https://github.com/user-attachments/assets/63df3911-a9c9-44fd-b3ba-f5b3eaa3365f" />
 
 
 ---
 
-## Technical Highlights
+<a id="technical-highlights"></a>
 
-* Global Blueprint Manager
-* Centralized Transition Control
-* Material Parameter Workflow
-* Sequencer Integration
-* Editor Preview Tool
-* Mirror Trigger Events
-* State Persistence System
+## 技术亮点
+
+* 全局蓝图管理器
+* 集中式转换控制
+* 材质参数工作流
+* Sequencer 集成
+* 编辑器预览工具
+* 镜子触发事件
+* 状态保留系统
 
 ---
 
-## Key Takeaway
+<a id="key-takeaway-1"></a>
 
-The Dream Transformation System evolved beyond a simple visual effect.
+## 核心经验
 
-It became a centralized framework for controlling environment transitions, narrative progression, material changes, and cinematic events through a single scalable system.
+梦境转换系统的作用已超出简单的视觉效果。
+
+它发展为一个集中式框架，通过单一且可扩展的系统控制环境转换、叙事推进、材质变化和电影化事件。
 
 
 
+
+<a id="2026-12-12-中文补充scenecue-与现有梦境蓝图的区别"></a>
 
 ## 2026-12-12 中文补充：SceneCue 与现有梦境蓝图的区别
 
 [查看完整制作与插件复盘](records/project/2026-12-12-classroom-dream-retrospective/README.md)。上文是仓库已有的 Blueprint Manager／材质／Sequencer 工作，不应直接当作 SceneCue C++ 插件实现或 BP_Lighting_Dream 父类的证据。新复盘分别记录 Cue 通道时序、受限 Preview／Restore、自带 SkyRig，以及 WorldLook 对照。两份上传插件包没有个人 uasset／umap，当前满意效果的具体蓝图、Cue 和绑定仍需单独归档。
+
+<a id="2026-12-12-技术补记原蓝图scenecue-与凉亭-hda-分开"></a>
 
 ## 2026-12-12 技术补记：原蓝图、SceneCue 与凉亭 HDA 分开
 
 同日完整复盘已记录 SceneCue／WorldLook 的实际上传包比较和分享准备，见[插件定位与来源说明](records/project/2026-12-12-classroom-dream-retrospective/05-sharing-and-attribution.md)。本会话早期口述“Dream 天气蓝图”不能替代这些具体资产身份，也不把它们与本页原 `BP_DreamTransformManager` 自动合并。
 
 另有[凉亭 HDA 封装](records/houdini/2026-12-11-pavilion-hda/README.md)任务：仅源脚本与离线检查已准备，尚无真实 HDA 和 UE Bake 验收。SceneCue 的类加载、分享 ZIP 或社区展示不能作为该 HDA 的完成证据。
+

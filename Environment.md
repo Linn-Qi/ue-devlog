@@ -1,10 +1,22 @@
-# Environment Art Pipeline
+<!-- language-switch:start -->
+<p align="right">
+  <a href="Environment.md"><kbd>中文 ✓</kbd></a> ·
+  <a href="i18n/en/Environment.md"><kbd>English</kbd></a> ·
+  <a href="i18n/de/Environment.md"><kbd>Deutsch</kbd></a>
+</p>
+<!-- language-switch:end -->
 
-## Overview
+<a id="environment-art-pipeline"></a>
 
-This environment was developed through an iterative production workflow combining environmental storytelling, lighting design, technical validation, and real-time optimization.
+# 环境美术制作流程
 
-The goal was not only to create a visually appealing scene, but also to support narrative delivery, player navigation, and future gameplay interactions.
+<a id="overview"></a>
+
+## 概览
+
+这一环境通过迭代制作流程完成，将环境叙事、灯光设计、技术验证和实时优化结合起来。
+
+目标不仅是建立有视觉吸引力的场景，也要支持叙事传达、玩家导航和未来的玩法交互。
 
 <img width="1785" height="1057" alt="屏幕截图 2026-05-22 113804" src="https://github.com/user-attachments/assets/e979823a-bf38-489a-a8a3-2e777af62d99" />
 <img width="3208" height="1593" alt="屏幕截图 2026-05-31 163056" src="https://github.com/user-attachments/assets/730fa32b-0bd0-4bd8-a630-4da66ad75dfa" />
@@ -12,61 +24,77 @@ The goal was not only to create a visually appealing scene, but also to support 
 
 ---
 
-## Phase 1 — Whiteboxing & Spatial Exploration
+<a id="phase-1--whiteboxing--spatial-exploration"></a>
 
-### Goal
+## 阶段 1——空间草模与空间探索
 
-Establish the overall spatial structure before investing time into assets and materials.
+<a id="goal"></a>
 
-### Workflow
+### 目标
 
-The environment was initially built using simple whitebox geometry.
+在投入资产和材质制作前，先建立整体空间结构。
 
-Focus areas:
+<a id="workflow"></a>
 
-* Room proportions
-* Navigation flow
-* Camera composition
-* Interaction locations
-* Storytelling layout
+### 流程
 
-At this stage, visual quality was intentionally ignored.
+最初使用简单的白盒几何搭建环境。
 
-The objective was to validate space and player movement as early as possible.
+重点包括：
 
-### Result
+* 房间比例
+* 导航动线
+* 相机构图
+* 交互位置
+* 叙事布局
 
-A playable environment structure was established before asset production began.
+这一阶段有意暂不追求最终视觉品质。
+
+目的是尽早验证空间与玩家移动。
+
+<a id="result"></a>
+
+### 结果
+
+在资产制作开始前建立了可游玩的环境结构。
 
 <img width="1570" height="1678" alt="屏幕截图 2026-06-01 132706" src="https://github.com/user-attachments/assets/b44578e5-13c7-4a50-b31e-eedab33f29d8" />
 
 
 ---
 
-## Phase 2 — Lighting Exploration
+<a id="phase-2--lighting-exploration"></a>
 
-### Challenge
+## 阶段 2——灯光探索
 
-The scene relied heavily on atmosphere and environmental storytelling.
+<a id="challenge"></a>
 
-Lighting needed to guide player attention while supporting the emotional tone of the narrative.
+### 挑战
 
-### Workflow
+场景很大程度依赖氛围与环境叙事。
 
-Instead of waiting until the end of production, lighting development started immediately after the whitebox stage.
+灯光需要引导玩家注意，同时支撑叙事的情绪基调。
 
-Key goals:
+<a id="workflow-1"></a>
 
-* Establish visual focal points
-* Define player navigation paths
-* Build emotional contrast
-* Test environmental mood
+### 流程
 
-### Result
+灯光开发在白盒阶段后立即开始，没有等到制作末期。
 
-A clear visual language was established before asset integration.
+主要目标：
 
-This allowed lighting to become part of the design process rather than a final polish step.
+* 建立视觉焦点
+* 明确玩家导航路径
+* 建立情绪对比
+* 测试环境情绪
+
+<a id="result-1"></a>
+
+### 结果
+
+在整合资产前建立了明确的视觉语言。
+
+灯光因此成为设计过程的一部分，而不只是最后的润色。
 
 <img width="2893" height="1499" alt="屏幕截图 2026-05-01 164334" src="https://github.com/user-attachments/assets/29368e38-3562-46a7-b587-290bf0bfa5da" />
 <img width="1697" height="1486" alt="屏幕截图 2026-05-01 164218" src="https://github.com/user-attachments/assets/614b42e9-7305-428f-adec-4198f6796cec" />
@@ -74,65 +102,83 @@ This allowed lighting to become part of the design process rather than a final p
 
 ---
 
-## Phase 3 — Large Scale Asset Integration
+<a id="phase-3--large-scale-asset-integration"></a>
 
-### Workflow
+## 阶段 3——大规模资产整合
 
-After the environment layout and lighting direction were approved:
+<a id="workflow-2"></a>
 
-* Downloaded assets were imported in bulk
-* Scene composition was prioritized over asset quality
-* Materials were left unrefined during early assembly
+### 流程
 
-The objective was to evaluate:
+环境布局与灯光方向确定后：
 
-* Scene density
-* Composition
-* Visual balance
-* Narrative potential
+* 批量导入下载的资产
+* 优先处理场景构图，再细化资产质量
+* 初期组装暂不细化材质
 
-before entering the refinement phase.
+目标是先评估：
 
-### Result
+* 场景密度
+* 构图
+* 视觉平衡
+* 叙事潜力
 
-A complete environmental prototype was created rapidly, allowing faster iteration and evaluation.
+之后再进入细化阶段。
+
+<a id="result-2"></a>
+
+### 结果
+
+快速建立完整环境原型，以便更快地迭代和评估。
 
 <img width="3037" height="1808" alt="屏幕截图 2026-05-03 211844" src="https://github.com/user-attachments/assets/e27de46d-4e73-4065-bbae-b1370aa3ec19" />
 
 
 ---
 
-## Lighting Investigation
+<a id="lighting-investigation"></a>
 
-### Challenge
+## 灯光方案调查
 
-Multiple Unreal Engine lighting workflows were tested during production.
+<a id="challenge-1"></a>
 
-Explored options:
+### 挑战
 
-* Baked Lighting
-* Dynamic Lighting
+制作中测试了多种 Unreal Engine 灯光流程。
+
+探索过的方案：
+
+* 烘焙灯光
+* 动态灯光
 * Lumen
 
-### Observation
+<a id="observation"></a>
 
-Baked lighting produced inconsistent results within this project and reduced iteration speed.
+### 观察
 
-### Final Decision
+烘焙灯光在本项目中结果不够稳定，也降低了迭代速度。
 
-The project adopted a fully dynamic lighting workflow.
+<a id="final-decision"></a>
 
-### Reasons
+### 最终选择
 
-* Faster iteration
-* Better artistic control
-* Easier debugging
-* Compatible with real-time environment transitions
-* Supports Dream Transformation System
+项目采用了完全动态的灯光流程。
 
-### Result
+<a id="reasons"></a>
 
-Improved workflow flexibility and faster scene development.
+### 原因
+
+* 迭代更快
+* 更便于美术控制
+* 更容易调试
+* 兼容实时环境转换
+* 支持梦境转换系统
+
+<a id="result-3"></a>
+
+### 结果
+
+提高了流程灵活性，加快了场景开发。
 
 <img width="3278" height="1818" alt="屏幕截图 2026-05-06 135431" src="https://github.com/user-attachments/assets/d97ec700-2a55-4bfa-bcbb-fda60f4300af" />
 <img width="1202" height="691" alt="屏幕截图 2026-05-05 152921" src="https://github.com/user-attachments/assets/71ce9f90-7d4a-451e-ac1d-474d37ec771e" />
@@ -141,116 +187,140 @@ Improved workflow flexibility and faster scene development.
 
 ---
 
-## Environmental Animation
+<a id="environmental-animation"></a>
 
-### Challenge
+## 环境动画
 
-Static environments felt visually lifeless.
+<a id="challenge-2"></a>
 
-### Solution A — Alembic Animation
+### 挑战
 
-Environmental cloth motion was simulated in Blender and exported using Alembic Cache.
+静态环境在视觉上缺少生命感。
 
-Pipeline:
+<a id="solution-a--alembic-animation"></a>
 
-Blender Cloth Simulation
+### 方案 A——Alembic 动画
+
+环境中的布料运动在 Blender 中模拟，并通过 Alembic Cache 导出。
+
+流程：
+
+Blender 布料模拟
 
 ↓
 
-Alembic Export (.abc)
+Alembic 导出（.abc）
 
 ↓
 
 Unreal Engine
 
-### Advantages
+<a id="advantages"></a>
 
-* Natural movement
-* Realistic cloth behavior
-* Fast setup
+### 优点
 
-### Limitations
+* 自然运动
+* 真实的布料表现
+* 搭建较快
 
-* Limited runtime control
-* Difficult to modify after export
+<a id="limitations"></a>
+
+### 限制
+
+* 运行时控制有限
+* 导出后难以修改
 
 <img width="3773" height="1504" alt="屏幕截图 2026-06-01 133533" src="https://github.com/user-attachments/assets/da156dbf-6073-4b45-812a-9286c81d659a" />
 
 ---
 
-### Solution B — World Position Offset
+<a id="solution-b--world-position-offset"></a>
 
-Additional motion was created directly inside Unreal Engine using World Position Offset animation.
+### 方案 B——World Position Offset
 
-Applications:
+另外使用 World Position Offset，直接在 Unreal Engine 中增加运动。
 
-* Secondary movement
-* Subtle environmental motion
-* Real-time parameter control
+用途：
 
-### Final Workflow
+* 次级运动
+* 轻微的环境运动
+* 实时参数控制
 
-Large Motion:
+<a id="final-workflow"></a>
 
-* Alembic Animation
+### 最终流程
 
-Small Motion:
+大幅运动：
+
+* Alembic 动画
+
+小幅运动：
 
 * World Position Offset
 
-This hybrid workflow provided both realism and runtime flexibility.
+这种混合流程兼顾真实感与运行时灵活性。
 
 <img width="2293" height="1611" alt="屏幕截图 2026-06-01 103205" src="https://github.com/user-attachments/assets/80e0bad9-cc66-4ee0-88ff-26ca76cbb5cc" />
 
 
 ---
 
-## Environment Validation
+<a id="environment-validation"></a>
 
-### Challenge
+## 环境验证
 
-As scene complexity increased, asset quality issues became more noticeable.
+<a id="challenge-3"></a>
 
-Common issues included:
+### 挑战
 
-* Incorrect pivots
-* Collision errors
-* Scale inconsistencies
-* Broken imported assets
+随着场景复杂度增加，资产质量问题更加明显。
 
-### Solution
+常见问题包括：
 
-A dedicated validation pass was performed throughout production.
+* 枢轴错误
+* 碰撞错误
+* 尺度不一致
+* 导入资产损坏
 
-Validation areas:
+<a id="solution"></a>
 
-* Scale
-* Pivot placement
-* Collision setup
-* Asset organization
+### 解决方案
 
-### Result
+制作过程中持续进行专项检查。
 
-Improved scene stability and reduced debugging time later in production.
+检查范围：
+
+* 尺度
+* 枢轴位置
+* 碰撞设置
+* 资产组织
+
+<a id="result-4"></a>
+
+### 结果
+
+提高场景稳定性，减少了制作后期的调试时间。
 
 <img width="698" height="640" alt="屏幕截图 2026-05-26 093216" src="https://github.com/user-attachments/assets/e70f7420-5355-42a8-8550-79a4976df625" />
 
 
 ---
 
-## Visual Storytelling
+<a id="visual-storytelling"></a>
 
-Lighting and composition were used as storytelling tools throughout the environment.
+## 视觉叙事
 
-Design considerations included:
+整个环境中，灯光和构图都被用作叙事工具。
 
-* Warm vs cool contrast
-* Player guidance
-* Visual focal points
-* Emotional atmosphere
-* Narrative framing
+设计考虑包括：
 
-The objective was to support storytelling through environmental design rather than relying solely on dialogue or UI.
+* 冷暖对比
+* 玩家引导
+* 视觉焦点
+* 情绪氛围
+* 叙事取景
+
+目标是用环境设计支撑叙事，而不只是依靠对话或 UI。
 
 
 <img width="1472" height="792" alt="屏幕截图 2026-06-01 091652" src="https://github.com/user-attachments/assets/bd195f75-588b-4cf9-823c-a008d400a971" />
@@ -259,29 +329,36 @@ The objective was to support storytelling through environmental design rather th
 
 ---
 
-## Key Takeaway
+<a id="key-takeaway"></a>
 
-The environment production process evolved from simple scene assembly into a structured workflow involving:
+## 主要认识
 
-* Spatial design
-* Lighting development
-* Asset integration
-* Environmental animation
-* Technical validation
-* Real-time optimization
+环境制作从简单的场景组装发展为结构化流程，包括：
 
-The final result combines artistic direction with technical implementation to create an interactive narrative environment.
+* 空间设计
+* 灯光开发
+* 资产整合
+* 环境动画
+* 技术验证
+* 实时优化
+
+最终结果结合美术方向与技术实现，形成交互式叙事环境。
 
 
 
-## 2026-12-12 中文补充：正常教室与梦境空间
+<a id="2026-12-12-中文补充正常教室与梦境空间"></a>
+
+## 2026-12-12 补充：正常教室与梦境空间
 
 [查看场景制作、技术排错和分享完整复盘](records/project/2026-12-12-classroom-dream-retrospective/README.md)。新增中文稿记录正常／梦境完成画面的设计关系、作者与 Codex 的实际分工、Houdini 后续试错、灯光工具比较及社区展示，并预留逐张配图位置。旧日志保留，新问题按独立版本和证据记录。
 
 ---
+
+<a id="2026-12-12近期教室镜头视觉评审"></a>
 
 ## 2026-12-12：近期教室镜头视觉评审
 
 对常态教室与梦境解构／悬浮教室视频进行了帧图评审，讨论主视觉、轮廓分离、窗口亮度、次要亮点和镜头节奏，并按请求制作了图片方向参考。用户反馈改图差别不明显；之后目标细化为天花板彩云的强光混色。
 
 本轮没有修改 UE 关卡、灯光、曝光、材质、UV 或动画。所谓“类 3A”是对所见画面的目标和评价，不认证整款游戏的制作规格或性能，详见[视频评审与参考图反馈](records/unreal/2026-12-11-classroom-visual/README.md)。
+

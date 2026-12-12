@@ -1,9 +1,21 @@
+<!-- language-switch:start -->
+<p align="right">
+  <a href="README.md"><kbd>中文 ✓</kbd></a> ·
+  <a href="../../../i18n/en/records/unreal/2026-12-11-ceiling-hardlight/README.md"><kbd>English</kbd></a> ·
+  <a href="../../../i18n/de/records/unreal/2026-12-11-ceiling-hardlight/README.md"><kbd>Deutsch</kbd></a>
+</p>
+<!-- language-switch:end -->
+
+<a id="ue5-教室天花板彩云与-ps-强光混合讨论整理"></a>
+
 # UE5 教室天花板彩云与 PS 强光混合：讨论整理
 
 - 整理日期：2026-12-12
 - 记录性质：技术调研、视觉目标说明与待实施方案
 - 当前状态：未实施到 UE / Painter 工程，未完成 UE 渲染验收
 - 本文范围：补齐此前讨论的设计依据和验证边界，不代表已有材质资产、代码提交或最终效果产出。
+
+<a id="1-用户参考图与视觉目标"></a>
 
 ## 1. 用户参考图与视觉目标
 
@@ -16,11 +28,15 @@
 
 本轮讨论没有重新打开参考图源文件，也没有做图像取色、分辨率检查或像素对比。因此，本文不补写参考图的具体色值、图层不透明度、云纹布局、镜头参数或已达到的相似程度。
 
+<a id="2-已提供的解释与方案"></a>
+
 ## 2. 已提供的解释与方案
 
 此前已解释 Hard Light 的输入含义、计算规则和 UE 材质节点接法，并核对了相关官方文档。已提出的主要路径是：在天花板的普通表面材质中，对原 Base Color 与彩云纹理进行强光混合，再用遮罩和强度控制混合范围及程度。
 
 该路径属于材质方案建议，没有生成或修改实际 UE 材质，也没有把方案应用到教室场景。
+
+<a id="21-hard-light-的输入与公式"></a>
 
 ### 2.1 Hard Light 的输入与公式
 
@@ -42,6 +58,8 @@
 阈值判断来自上层 `Blend` 输入 `B`，不是底层 `Base` 输入 `A`。交换输入可能改变结果。
 
 公式中的 `0.5` 是参与运算的颜色数值所在空间中的中点。讨论 PS 与 UE 的效果差异时，不能忽略纹理采样和颜色空间转换。
+
+<a id="22-ue-材质节点建议"></a>
 
 ### 2.2 UE 材质节点建议
 
@@ -79,11 +97,15 @@ FinalBaseColor = lerp(A, HardLight(A, B), Alpha)
 
 只调整颜色时，可沿用原材质的法线、粗糙度等连接；是否需要其他材质属性变化，应由具体参考图和工程状态决定。此前未对这些属性作出实际修改。
 
+<a id="23-emissive-的处理建议"></a>
+
 ### 2.3 Emissive 的处理建议
 
 建议先保持 `Emissive Color` 为零，先判断 Base Color 混合、场景灯光和曝光是否足以达到目标。若用户确实需要彩云或天花板自发光，再单独调整 Emissive。
 
 Emissive 不能被视为没有其他影响的颜色提亮按钮。在 Path Tracer 中，自发光材质可能参与场景照明，从而改变间接光和周围表面的颜色。此前没有测量该场景所需的发光强度，也没有验证发光噪点、反弹光或渲染收敛表现，因此没有可记录的已验收数值。
+
+<a id="3-ps-最终像素与-ue-表面颜色的区别"></a>
 
 ## 3. PS 最终像素与 UE 表面颜色的区别
 
@@ -100,9 +122,13 @@ UE 材质中的 Base Color 则是表面颜色输入。对 Base Color 做强光�
 
 若后续需要精确匹配，应记录参考 PS 文档设置、纹理导入设置、曝光与输出色彩处理，再进行受控对比。本次没有完成这些核对，也没有实现颜色空间转换节点。
 
+<a id="4-pt-的含义尚待对应到具体软件"></a>
+
 ## 4. PT 的含义尚待对应到具体软件
 
 在本轮讨论可见的讨论中，`PT` 可能指 UE 的 Path Tracer，也可能指 Substance 3D Painter。此前提供了两条条件路径，没有擅自把缩写固定解释为其中一种。
+
+<a id="41-如果-pt-指-ue-path-tracer"></a>
 
 ### 4.1 如果 PT 指 UE Path Tracer
 
@@ -112,11 +138,15 @@ UE 材质中的 Base Color 则是表面颜色输入。对 Base Color 做强光�
 
 还需避免沿用过时的笼统判断：此前查阅的在线支持表将 Light Functions 列为支持，并注明彩色 Light Function 的相关开关。本文不据此推荐改用 Light Function，也不记录为“Path Tracer 不支持 Light Function”或“Path Tracer 不支持后处理”。具体功能应结合用户版本逐项核对。
 
+<a id="42-如果-pt-指-substance-3d-painter"></a>
+
 ### 4.2 如果 PT 指 Substance 3D Painter
 
 此前给出的条件建议是：在彩云图层的 Base Color 通道上使用 Hard Light，并通过该通道的不透明度和遮罩控制效果；其他不需要修改的通道按需求关闭或保留。随后导出 Base Color 贴图，并在 UE 中使用。
 
 这条路径是备选工作流说明。没有打开 Painter 工程，没有验证具体版本的界面位置、图层设置、导出预设或导出贴图，也没有把贴图重新接入 UE。实施前仍需确认用户所指的软件与版本。
+
+<a id="5-变形天花板与稳定-uv"></a>
 
 ## 5. 变形天花板与稳定 UV
 
@@ -127,6 +157,8 @@ UE 材质中的 Base Color 则是表面颜色输入。对 Base Color 做强光�
 此前核对的 UE 官方文档明确指出，`WorldAlignedTexture` 在世界空间投射纹理，动画物体可能从纹理下方移动，产生纹理“滑动 / swimming”。因此，它不能直接保证彩云随天花板变形而附着。若天花板只是静态的变形外形，是否采用世界投射则可结合接缝、拉伸和视觉需求评估。
 
 上述内容是坐标选择建议。本次没有检查实际网格、UV 通道、拓扑、Alembic 缓存或变形方式，也没有修复 UV 或测试纹理是否滑动。
+
+<a id="6-实际完成状态与验证边界"></a>
 
 ## 6. 实际完成状态与验证边界
 
@@ -149,6 +181,8 @@ UE 材质中的 Base Color 则是表面颜色输入。对 Base Color 做强光�
 
 开发记录可使用“完成视觉目标梳理、材质混合方案设计与官方文档调研；待在实际 UE 工程中实施和验收”的表述。现有证据不足以写成“已实现天花板强光混色”“已达到 PS 参考效果”或“已通过 Path Tracer 验证”。
 
+<a id="7-后续实施与验收建议"></a>
+
 ## 7. 后续实施与验收建议
 
 以下为待办建议，尚未执行：
@@ -159,6 +193,8 @@ UE 材质中的 Base Color 则是表面颜色输入。对 Base Color 做强光�
 4. 固定镜头、灯光、曝光和输出条件，渲染与 PS 参考一致的视角，并对照颜色、对比和覆盖范围。
 5. 若存在动画或变形，检查多个时刻的纹理附着、拉伸和接缝，再记录实际资产路径、设置与验收结果。
 
+<a id="8-参考文档"></a>
+
 ## 8. 参考文档
 
 - [Epic：Blend Material Functions](https://dev.epicgames.com/documentation/en-us/unreal-engine/blend-material-functions-in-unreal-engine)：`Blend_HardLight` 的 Base / Blend 输入与依据 Blend 颜色进行判断的规则。
@@ -167,3 +203,4 @@ UE 材质中的 Base Color 则是表面颜色输入。对 Base Color 做强光�
 - [Adobe：Photoshop 混合模式](https://helpx.adobe.com/photoshop/using/blending-modes.html)：Hard Light 按混合颜色在 50% 灰两侧分别产生变亮或变暗效果的说明。
 
 以上为此前调研使用的在线文档链接。在线文档可能随产品版本更新，尚未与用户工程的具体 UE5 / Painter 版本逐项核对；本文也没有把 Painter 备选方案记录为经项目验证的功能结果。
+

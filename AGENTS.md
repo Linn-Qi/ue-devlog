@@ -1,67 +1,90 @@
-# Project handoff rules
+<!-- language-switch:start -->
+<p align="right">
+  <a href="AGENTS.md"><kbd>中文 ✓</kbd></a> ·
+  <a href="i18n/en/AGENTS.md"><kbd>English</kbd></a> ·
+  <a href="i18n/de/AGENTS.md"><kbd>Deutsch</kbd></a>
+</p>
+<!-- language-switch:end -->
 
-## Supplemental evidence — 2026-12-12
+<a id="project-handoff-rules"></a>
 
-- Read [the technical status supplement](RECENT_WORK.md) together with the full retrospective below. Keep its later SceneCue package/display evidence and both stopped UV scopes; do not replace them with older uncertainty or resume installers.
-- Desktop randomization has native frame-1 checks for eight stacks, seed 83308 / spread 0.24 / yaw range 22 degrees. It preserves the original child animation; it is distinct from permanently binding cubby books to desks and does not certify full-animation collision avoidance.
-- The Boolean UV correspondence statistics are offline evidence only. The three imported assets' post-reduction unwrap and API patches have no accepted native/SP result; the later empty-output record remains unfinished.
-- `hou.Attrib.typeInfo()` / `setTypeInfo()` are unsupported in the audited workflow. The old classroom `audit_export_shell.py` still uses this API and has no native acceptance; do not paste it unchanged or remove safety checks to mask the error.
-- The pavilion packager is source-only and offline-checked, with no received HDA binary, native new-instance test or UE Cook/Bake success. The original formal generator has six SOPs; its checker/reverse preview branch is separate.
-- Hard Light blending is a proposal, not an implemented UE change. The two image references and subjective class-3A discussion do not certify project changes or full-game production quality.
-- This documentation publication excludes new source scripts and binaries. Filenames in evidence indexes identify prior session deliveries, not files included in this commit.
+# 项目交接规则
 
+<a id="supplemental-evidence--2026-12-12"></a>
 
-## Latest documented scope — 2026-12-12
+## 补充证据 — 2026-12-12
 
-- Read [the Chinese classroom/dream retrospective](records/project/2026-12-12-classroom-dream-retrospective/README.md) for the later work. Earlier successful scoped records remain valid for their documented versions and acceptance ranges.
-- The later chair UV repair after added screws/Boolean holes failed the user's acceptance and was explicitly stopped. The subsequent 120 imported-book/material/UV work is also unfinished after native empty-output errors. Do not silently resume either installer or describe them as fixed.
-- For the narrowed 120 scope, the audited imported branches were `booookl`, `post`, `booookl1`. External FBX files were not embedded in the uploaded HIP. Re-audit current native geometry before attempting changes; preserve approved desks, room, animation and materials.
-- SceneCue/WorldLook comparison is static analysis of the two uploaded versions, not proof of pristine original authorship, a clean-room implementation or all-feature runtime acceptance. Both packages contain editor DLLs but no uasset/umap visual presets. Screenshot evidence confirms SceneCue classes/actors in the user's editor, not every playback/restore/export path.
-- No module dependency between the two plugins was found. This does not prove the user's current level or Blueprints have no references to either plugin. Never remove one merely to demonstrate independence.
-- The user chose to upload the archive to Google Drive manually; no public download link or cross-machine installation success has been confirmed. The documentation commit is not a plugin release and does not change either plugin.
-- Maintain separate evidence for source reading, offline math/mocks, native execution, visual acceptance, Painter use, complete export, UE import and third-party installation. Preserve failed outcomes and explicit stop decisions.
-- The new Chinese draft has numbered image placeholders and an images guide. Future supplied images should be matched to their real state/version; adding a finished render does not retroactively validate an old failed repair.
-
-
-## Rigid child-follow handoff — 2026-12-09
-
-- For rigid child objects that should stay attached to an animated parent, read [the user-confirmed Stash/rest-pose method](records/houdini/2026-12-09-rigid-follow-stash/README.md).
-- Bind by stable parent identity and preserve the initial relative pose with two rest snapshots. Read the actual final live parent transform; duplicated random-animation code does not guarantee matching motion after point deletion or renumbering.
-- Preserve UV coordinates and material assignments/group ordering. Normals and tangent directions must be checked against the expected rigid rotation rather than required to stay numerically unchanged.
-- Native acceptance covered driver points at every integer frame 1–240 and actual geometry samples at frames 1, 25, 48, 240. Do not claim all geometry corners, new exports, or engine imports were independently verified.
-- Re-audit identities and transform assumptions when reusing the method; do not blindly reuse an old mapping or stack another installer on a successful bind.
-
-## Current classroom lights/UV handoff — 2026-12-06
-
-- For classroom lights moved upstream and `ROOM_UV_ANIM_INPUT` reporting topology mismatch, first read [the Dec 6 successful repair](records/houdini/2026-12-06-classroom-lights-uv/README.md). The user confirmed native frame 1 success for the updated UV reference; this is the latest scoped UV handoff.
-- Keep input 0 as the current live model. The successful V2 operation replaced only input 1 with a verified, topology-matching reference and compared UVs by primitive/local corner. Do not compare cross-detail bulk vertex arrays as though their storage order were guaranteed.
-- Preserve the original UV reference, Python guards, paper-gap logic, approved bookcase/material layout, original animation, subdivision and export settings. Do not remove topology guards, use nearest-point guessing, re-unwrap the whole room, or reinstall the archived connector on an already fixed scene.
-- Restoring the upstream lamp offset then adding a final Transform did not pass the user's native run and was rolled back; do not describe it as this repair's successful method. Future final-stage-only translations require a currently valid UV pipeline first.
-- The archived connector is scoped to one audited cache and its identity checks must remain. A newly edited model requires a new verified correspondence/cache, not forced reuse of these identities. Confirm the actual active HIP and protected output connections, including any later bookcase branch.
-- Source/reference counts are not final subdivided/export mesh counts. Native V2 success does not certify the subsequent audit script, all animation frames, new Alembic/UE import or an export-speed cause.
+- 请将[技术状态补充说明](RECENT_WORK.md)与下方完整回顾一起阅读。保留其中较晚的 SceneCue 打包／显示证据，以及两项已经停止的 UV 工作范围；不要用较早的不确定状态替代这些证据，也不要恢复运行安装脚本。
+- 桌面随机摆放已在原生环境中对第 1 帧的八摞书完成检查，参数为种子 83308／分散幅度 0.24／水平转角范围 22 度。它保留原有子物体动画；这与把桌肚里的书永久绑定到桌子上是两项不同工作，也不代表已经确认完整动画中不会发生碰撞。
+- Boolean UV 对应关系统计仅属于离线证据。三个导入资产在减面后的展开及 API 补丁尚无被接受的原生／SP 结果；后续的空输出记录仍未完成。
+- 在已审查的工作流程中，`hou.Attrib.typeInfo()`／`setTypeInfo()` 不受支持。旧教室 `audit_export_shell.py` 仍然使用该 API，尚未通过原生验收；不要原样粘贴运行，也不要为了掩盖错误而移除保护检查。
+- 凉亭封装器目前只有源代码并完成了离线检查，尚未收到 HDA 二进制、原生新实例测试或 UE Cook／Bake 成功结果。原有正式生成器包含六个 SOP；它的棋盘格／反转预览分支与正式主链分开。
+- 强光混合是一个提案，不是已经实施的 UE 改动。两张图像参考和主观的类 3A 讨论，不足以证明项目已经发生改动或达到完整游戏的制作质量。
+- 本次文档发布不包含新的源脚本和二进制。证据索引中的文件名用于标识此前会话的交付物，不代表这些文件已包含在本次提交中。
 
 
-- After that success the user changed the upstream lamp Z to 0.35 and reported another break plus changed UE material-slot indices. These new issues are unresolved. Cache ROOM group enumeration differs from the original reference; this alone does not establish the UE slot order. Preserve old slot names and indices against the actual UE/known-good export baseline; do not alphabetize, prefix or guess slots. Preserve per-face assignments and current group order when adding scoped lamp controls.
+<a id="latest-documented-scope--2026-12-12"></a>
 
-- The user has now dictated the original 18 UE material slots; use [the exact index/name manifest](records/houdini/2026-12-06-classroom-lights-uv/material_slots.json). Preserve these indices and existing bound material assets; the current UE asset type and new import mapping still need confirmation. A prepared post-UV lamp Z control has offline checks only, not native acceptance.
+## 最新记录范围 — 2026-12-12
 
-## Current scoped handoff — 2026-12-05
+- 请阅读[中文教室／梦境项目回顾](records/project/2026-12-12-classroom-dream-retrospective/README.md)，了解较晚的工作。更早已成功的限定范围记录，仍然对其记录的版本和验收范围有效。
+- 后来在新增螺丝／Boolean 孔洞之后进行的椅子 UV 修复，未通过用户验收，并被明确停止。随后 120 工程的导入书本／材质／UV 工作，在原生空输出错误之后也仍未完成。不要悄悄恢复运行其中任一安装脚本，也不要将它们描述为已经修好。
+- 对于缩小后的 120 工作范围，已审查的导入分支是 `booookl`、`post`、`booookl1`。上传的 HIP 中没有嵌入外部 FBX 文件。尝试修改前，要重新审查当前原生几何；保留已批准的桌椅、房间、动画和材质。
+- SceneCue／WorldLook 对比是对两个上传版本进行的静态分析，不足以证明原始作者身份完全清晰、采用了净室实现，或所有功能已通过运行时验收。两个包都包含编辑器 DLL，但不包含 uasset／umap 视觉预设。截图证据确认了用户编辑器中的 SceneCue 类／Actor，不能证明每一条播放／恢复／导出路径都已验证。
+- 未发现这两个插件之间存在模块依赖。这不代表用户当前关卡或蓝图完全没有引用其中任一插件。绝不能仅为证明独立性而移除其中一个。
+- 用户选择手动将压缩包上传到 Google Drive；目前尚未确认公开下载链接或跨机器安装成功。本次文档提交不是插件发布，也不会修改任何一个插件。
+- 将源码阅读、离线数学／模拟、原生执行、视觉验收、Painter 使用、完整导出、UE 导入和第三方安装的证据分别记录。保留失败结果和明确停止的决定。
+- 新的中文草稿包含编号图像占位符和图片指南。今后提供的图片应与其真实状态／版本对应；补上一张成品渲染图，并不能追溯证明旧的失败修复有效。
 
-- Before continuing wall-paper or bookcase work, read [the Dec 5 technical summary](records/houdini/2026-12-05-paper-bookcase/README.md). Wall-paper spacing, the rebuilt bookcase UV/material layout, and the new final output are approved scoped work; protect them from unrelated repacking or rollback.
-- The bookcase has three separate material sets: `BOOKCASE_Wood`, `BOOKCASE_Covers`, and `BOOKCASE_Pages`. Use the actual `OUT_ROOM_BOOKCASE_FIXED` and `EXPORT_ROOM_BOOKCASE_FBX` connections, not an old preview/export merely because its name looks appropriate.
-- Native frame 1 bookcase checks and the subsequent Painter result are confirmed. The algorithm runs per frame, but the complete new animation/export and updated UE result are not certified.
-- Empty output and non-quad geometry must have separate diagnostics. AutoUpdate with ordered cooks succeeded for this isolated branch; do not infer that Manual mode can never cook or that historical global node-definition problems have been repaired.
 
-## Houdini classroom work
+<a id="rigid-child-follow-handoff--2026-12-09"></a>
 
-- Before diagnosing or modifying this project, read the latest successful record relevant to the asset. The [1126 combined baseline](Houdini.md#baseline-1126-merged-20261126) documents the full table/chair and classroom merge; the [Dec 5 paper/bookcase summary](records/houdini/2026-12-05-paper-bookcase/README.md) takes priority for its later scoped changes. Do not silently replace newer approved work with an older source.
-- The Nov 26 user-confirmed combined working file was `E:/1126/1126.hip`; this is the historical full-merge reference, not an instruction to overwrite later approved paper/bookcase work. `E:/1126/tableright.hip` and `E:/1126/wallright.hip` are protected correct sources. `E:/1126/_merge_rollback/1126.hip` is the pre-merge rollback, not the successful result.
-- Confirm the actual full open path, using `hou.hipFile.path()` when available. A filename alone or stale saved `HIPFILE` variable does not identify the active version.
-- Keep work within the user's current scope. Preserve already approved assets, original animation, node parameters, UV caches, material dependencies, and source files unless the task authorizes changing them.
-- The successful 1126 operation transplanted the complete `/obj/other` asset from tableright while preserving every other target record. It did not generate new chair UVs or rebuild animation. Do not redo whole-scene UV or reduction as a default repair.
-- The archived merge script and byte ranges are specific to two checked SHA-256 inputs. Never remove its identity guards or reuse offsets against a changed/re-saved HIP.
-- A disk write does not refresh an open Houdini scene. Distinguish archive validation, native loading, user visual confirmation, and full animation/export testing; report only the checks actually completed.
-- User delivery preference: standalone, copyable Houdini Python Shell code, with one clear result path and a clearly identified rollback. Avoid dependence on previous Shell variables and avoid unnecessary full-frame cook/export or application restarts.
-- Preserve both successful and failed evidence accurately. Nov 26 confirmed the combined shape at frame 20; Dec 5 additionally confirmed scoped native bookcase checks at frame 1 and Painter use. Neither is a new full-animation or updated UE/Alembic export certification.
+## 刚性子物体跟随交接 — 2026-12-09
+
+- 对于需要附着在有动画父物体上的刚性子物体，请阅读[用户已确认的 Stash／静止姿态方法](records/houdini/2026-12-09-rigid-follow-stash/README.md)。
+- 按稳定的父物体身份绑定，并用两份静止快照保留初始相对姿态。读取实际最终的实时父物体变换；复制随机动画代码，不能保证在删点或点号重排之后仍有一致的运动。
+- 保留 UV 坐标、材质分配和分组顺序。法线与切线方向应按预期的刚性旋转进行核对，而不是要求其数值保持完全不变。
+- 原生验收覆盖了 1–240 的每一个整数帧的驱动点，以及第 1、25、48、240 帧的实际几何采样。不要声称所有几何面角、新导出或引擎导入都已独立验证。
+- 复用该方法时，要重新审查身份和变换假设；不要盲目复用旧映射，也不要在已经成功的绑定之上再叠加安装脚本。
+
+<a id="current-classroom-lightsuv-handoff--2026-12-06"></a>
+
+## 当前教室灯光／UV 交接 — 2026-12-06
+
+- 对于上游灯具被移动、`ROOM_UV_ANIM_INPUT` 报拓扑不一致的教室，请先阅读[12 月 6 日的成功修复](records/houdini/2026-12-06-classroom-lights-uv/README.md)。用户已确认更新后的 UV 参考在原生第 1 帧成功；这是目前最新的限定范围 UV 交接记录。
+- 保持输入 0 为当前实时模型。成功的 V2 操作仅将输入 1 替换为已验证、拓扑匹配的参考，并按面／局部面角比较 UV。不要将跨几何细节的整批 vertex 数组直接比较，并假定它们的存储顺序必然一致。
+- 保留原 UV 参考、Python 保护检查、纸张间距逻辑、已批准的书柜／材质布局、原始动画、细分与导出设置。不要移除拓扑保护、用最近点猜测对应关系、重新展开整个房间，或在已经修好的场景上重新安装归档连接器。
+- 恢复上游灯具偏移后再添加最终 Transform 的做法，未通过用户的原生运行，且已经回滚；不要将其描述为本次修复的成功方法。今后若只在末端做平移，首先必须确保当前 UV 管线有效。
+- 归档连接器仅针对一个已审查的缓存，其身份检查必须保留。新编辑过的模型需要新的已验证对应关系／缓存，而不是强行复用这些身份。确认实际活动 HIP 与受保护的输出接线，包括后来可能新增的书柜分支。
+- 源／参考的数量不等于最终细分／导出网格的数量。原生 V2 成功不能证明后续审计脚本、所有动画帧、新的 Alembic／UE 导入或某个导出速度原因已经得到确认。
+
+
+- 在那次成功之后，用户将上游灯具 Z 改为 0.35，并报告再次出错以及 UE 材质槽索引变化。这些新问题尚未解决。缓存中 ROOM 分组的枚举顺序与原参考不同；仅凭这一点不能确定 UE 的槽位顺序。应参照实际 UE／已知正确导出的基线，保留原槽位名称和索引；不要按字母排序、加前缀或猜测槽位。添加限定范围的灯光控制时，保留逐面分配和当前分组顺序。
+
+- 用户现已口述了原有的 18 个 UE 材质槽；使用[精确的索引／名称清单](records/houdini/2026-12-06-classroom-lights-uv/material_slots.json)。保留这些索引和现有绑定的材质资产；当前 UE 资产类型和新的导入映射仍需确认。已准备的 UV 处理后灯具 Z 控制仅完成离线检查，尚无原生验收。
+
+<a id="current-scoped-handoff--2026-12-05"></a>
+
+## 当前限定范围交接 — 2026-12-05
+
+- 继续墙纸或书柜工作之前，请阅读[12 月 5 日技术总结](records/houdini/2026-12-05-paper-bookcase/README.md)。墙纸间距、重建的书柜 UV／材质布局以及新的最终输出，均为已批准的限定范围工作；应防止无关的重新打包或回滚破坏它们。
+- 书柜有三套独立材质：`BOOKCASE_Wood`、`BOOKCASE_Covers`、`BOOKCASE_Pages`。使用实际的 `OUT_ROOM_BOOKCASE_FIXED` 和 `EXPORT_ROOM_BOOKCASE_FBX` 接线，不要仅因旧预览／导出的名字看起来合适就使用它。
+- 原生第 1 帧的书柜检查与后续 Painter 结果已确认。算法逐帧运行，但完整的新动画／导出和更新后的 UE 结果尚未得到认证。
+- 空输出与非四边面几何必须有各自独立的诊断。对这个独立分支，AutoUpdate 配合有序 Cook 已成功；不要据此推断 Manual 模式永远不能 Cook，也不要认为历史上的全局节点定义问题已经修好。
+
+<a id="houdini-classroom-work"></a>
+
+## Houdini 教室工作
+
+- 诊断或修改本项目之前，请阅读与该资产相关的最新成功记录。[1126 合并基线](Houdini.md#baseline-1126-merged-20261126)记录了桌椅与教室的完整合并；对于后来限定范围的改动，以[12 月 5 日墙纸／书柜总结](records/houdini/2026-12-05-paper-bookcase/README.md)为优先。不要悄悄用旧源替换较新的已批准工作。
+- 11 月 26 日用户确认的合并后可用文件是 `E:/1126/1126.hip`；这是历史上的完整合并参考，不是覆盖后来已批准墙纸／书柜工作的指令。`E:/1126/tableright.hip` 和 `E:/1126/wallright.hip` 是受保护的正确源。`E:/1126/_merge_rollback/1126.hip` 是合并前的回滚文件，不是成功结果。
+- 确认实际完整的打开路径，条件允许时使用 `hou.hipFile.path()`。仅凭文件名或过期的已保存 `HIPFILE` 变量，不能确定当前活动版本。
+- 将工作保持在用户当前授权范围内。保留已经批准的资产、原始动画、节点参数、UV 缓存、材质依赖和源文件，除非任务授权修改它们。
+- 成功的 1126 操作从 tableright 移植了完整的 `/obj/other` 资产，同时保留目标中的所有其他记录。它没有生成新的椅子 UV，也没有重建动画。不要把全场景 UV 或减面重做当作默认修复。
+- 归档合并脚本及其字节范围仅适用于两份已核对 SHA-256 的输入。绝不能移除身份保护，或对修改／重新保存后的 HIP 复用偏移量。
+- 写入磁盘不会刷新已打开的 Houdini 场景。区分归档验证、原生加载、用户视觉确认以及完整动画／导出测试；只报告实际完成的检查。
+- 用户交付偏好：独立、可复制的 Houdini Python Shell 代码，提供一个清晰的结果路径并明确标识回滚。避免依赖此前 Shell 变量，避免不必要的全帧 Cook／导出或重启应用。
+- 准确保留成功和失败的证据。11 月 26 日确认了第 20 帧的合并造型；12 月 5 日另确认了限定范围内第 1 帧的原生书柜检查及 Painter 使用。两者都不构成对新的完整动画或更新后的 UE／Alembic 导出的认证。
+
 
 
