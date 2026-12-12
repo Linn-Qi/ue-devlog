@@ -187,3 +187,7 @@ Visual Studio 工具链排错
 在第 21 届 Asian Design Academy Awards 中，获得灯光、空间、文化和生态设计领域的金奖、银奖及优秀奖等多项奖项。
 
 这一背景深刻影响了项目对氛围、叙事、玩家引导和环境构图的关注。
+
+## 新增制作经验（2026-12-12）
+
+[桌椅制作与 UE 资产更新：面朝向、Transform 与文件命名](records/houdini/2026-12-12-deskchair-production-lessons/README.md)。根据本人口述记录三点经验，区分 Pack／Reverse、Transform 职责和重新导入／Bake，并登记本轮三张过程图的配图位置。

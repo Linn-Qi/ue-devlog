@@ -187,3 +187,7 @@ Bachelorabschluss in Licht- und Umgebungsdesign an der Communication University 
 Mehrere Auszeichnungen bei den 21. Asian Design Academy Awards, darunter Gold-, Silber- und Excellence-Auszeichnungen in den Bereichen Licht-, Raum-, Kultur- und ökologisches Design.
 
 Dieser Hintergrund prägt den Schwerpunkt des Projekts auf Atmosphäre, Erzählen, Spielerführung und räumliche Komposition.
+
+## Neue Produktionserfahrungen (2026-12-12)
+
+[Tisch- und Stuhlproduktion sowie UE-Updates: Flächenausrichtung, Transform und Dateinamen](records/houdini/2026-12-12-deskchair-production-lessons/README.md). Drei rückblickende Erfahrungen unterscheiden Pack/Reverse, Transform-Aufgaben und Reimport/Bake; Positionen für drei Prozessbilder sind vorgesehen.

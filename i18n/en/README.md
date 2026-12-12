@@ -187,3 +187,7 @@ Bachelor's degree in Lighting & Environmental Design, Communication University o
 Recipient of multiple awards at the 21st Asian Design Academy Awards, including Gold Award, Silver Award, and Excellence Awards in lighting, spatial, cultural, and ecological design.
 
 This background strongly influences the project's focus on atmosphere, storytelling, player guidance, and environmental composition.
+
+## New Production Lessons (2026-12-12)
+
+[Desk/chair production and UE updates: face orientation, Transform nodes, and file naming](records/houdini/2026-12-12-deskchair-production-lessons/README.md). Three retrospective lessons distinguish Pack/Reverse, transform responsibilities, and reimport/Bake, with positions reserved for three process screenshots.
