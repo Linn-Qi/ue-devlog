@@ -2,6 +2,12 @@
 
 Narrative Environment & Technical Art Project (UE5)
 
+## 最新中文完整复盘（2026-12-12）
+
+[教室与梦境场景：制作、UV 排错、SceneCue／WorldLook 对比与分享记录](records/project/2026-12-12-classroom-dream-retrospective/README.md)
+
+包含场景视觉与 AI 协作、成功基线、后来失败并停止的桌椅修复、尚未完成的三组外部书本文具材质／UV、插件源码功能比较、分享包与来源说明。已预留逐张配图位置；各项状态与验证范围分别记录。
+
 ## Project Overview
 
 Ein Leben Mehr is a narrative environment project developed in Unreal Engine 5, focusing on interactive storytelling, environmental atmosphere, and technical problem-solving.
@@ -137,3 +143,4 @@ Bachelor's degree in Lighting & Environmental Design.Communication university of
 Recipient of multiple awards at the 21st Asian Design Academy Awards, including Gold Award, Silver Award, and Excellence Awards in lighting, spatial, cultural, and ecological design.
 
 This background strongly influences the project's focus on atmosphere, storytelling, player guidance, and environmental composition.
+

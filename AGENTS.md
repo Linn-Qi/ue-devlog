@@ -1,5 +1,17 @@
 # Project handoff rules
 
+## Latest documented scope — 2026-12-12
+
+- Read [the Chinese classroom/dream retrospective](records/project/2026-12-12-classroom-dream-retrospective/README.md) for the later work. Earlier successful scoped records remain valid for their documented versions and acceptance ranges.
+- The later chair UV repair after added screws/Boolean holes failed the user's acceptance and was explicitly stopped. The subsequent 120 imported-book/material/UV work is also unfinished after native empty-output errors. Do not silently resume either installer or describe them as fixed.
+- For the narrowed 120 scope, the audited imported branches were `booookl`, `post`, `booookl1`. External FBX files were not embedded in the uploaded HIP. Re-audit current native geometry before attempting changes; preserve approved desks, room, animation and materials.
+- SceneCue/WorldLook comparison is static analysis of the two uploaded versions, not proof of pristine original authorship, a clean-room implementation or all-feature runtime acceptance. Both packages contain editor DLLs but no uasset/umap visual presets. Screenshot evidence confirms SceneCue classes/actors in the user's editor, not every playback/restore/export path.
+- No module dependency between the two plugins was found. This does not prove the user's current level or Blueprints have no references to either plugin. Never remove one merely to demonstrate independence.
+- The user chose to upload the archive to Google Drive manually; no public download link or cross-machine installation success has been confirmed. The documentation commit is not a plugin release and does not change either plugin.
+- Maintain separate evidence for source reading, offline math/mocks, native execution, visual acceptance, Painter use, complete export, UE import and third-party installation. Preserve failed outcomes and explicit stop decisions.
+- The new Chinese draft has numbered image placeholders and an images guide. Future supplied images should be matched to their real state/version; adding a finished render does not retroactively validate an old failed repair.
+
+
 ## Rigid child-follow handoff — 2026-12-09
 
 - For rigid child objects that should stay attached to an animated parent, read [the user-confirmed Stash/rest-pose method](records/houdini/2026-12-09-rigid-follow-stash/README.md).
@@ -40,3 +52,4 @@
 - A disk write does not refresh an open Houdini scene. Distinguish archive validation, native loading, user visual confirmation, and full animation/export testing; report only the checks actually completed.
 - User delivery preference: standalone, copyable Houdini Python Shell code, with one clear result path and a clearly identified rollback. Avoid dependence on previous Shell variables and avoid unnecessary full-frame cook/export or application restarts.
 - Preserve both successful and failed evidence accurately. Nov 26 confirmed the combined shape at frame 20; Dec 5 additionally confirmed scoped native bookcase checks at frame 1 and Painter use. Neither is a new full-animation or updated UE/Alembic export certification.
+

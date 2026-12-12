@@ -235,3 +235,9 @@ Successful delivery requires:
 
 This process provided practical experience with the complete Unreal Engine delivery pipeline from project development to public release.
 
+
+
+
+## 2026-12-12 中文补充：SceneCue 插件分享包
+
+[查看插件定位、候选包和分享说明](records/project/2026-12-12-classroom-dream-retrospective/05-sharing-and-attribution.md)。此次插件分享与上文的游戏 Windows 打包不是同一项验收：候选包保留源码与已有编辑器 DLL，去除构建缓存／调试符号，做归档与文件完整性检查，未重新编译或跨机安装；作者选择自行上传 Google Drive，当前没有已确认公开下载链接。

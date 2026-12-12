@@ -271,3 +271,9 @@ The environment production process evolved from simple scene assembly into a str
 * Real-time optimization
 
 The final result combines artistic direction with technical implementation to create an interactive narrative environment.
+
+
+
+## 2026-12-12 中文补充：正常教室与梦境空间
+
+[查看场景制作、技术排错和分享完整复盘](records/project/2026-12-12-classroom-dream-retrospective/README.md)。新增中文稿记录正常／梦境完成画面的设计关系、作者与 Codex 的实际分工、Houdini 后续试错、灯光工具比较及社区展示，并预留逐张配图位置。旧日志保留，新问题按独立版本和证据记录。

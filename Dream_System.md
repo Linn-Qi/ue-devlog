@@ -215,3 +215,9 @@ The Dream Transformation System evolved beyond a simple visual effect.
 
 It became a centralized framework for controlling environment transitions, narrative progression, material changes, and cinematic events through a single scalable system.
 
+
+
+
+## 2026-12-12 中文补充：SceneCue 与现有梦境蓝图的区别
+
+[查看完整制作与插件复盘](records/project/2026-12-12-classroom-dream-retrospective/README.md)。上文是仓库已有的 Blueprint Manager／材质／Sequencer 工作，不应直接当作 SceneCue C++ 插件实现或 BP_Lighting_Dream 父类的证据。新复盘分别记录 Cue 通道时序、受限 Preview／Restore、自带 SkyRig，以及 WorldLook 对照。两份上传插件包没有个人 uasset／umap，当前满意效果的具体蓝图、Cue 和绑定仍需单独归档。
