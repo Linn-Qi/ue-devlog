@@ -12,6 +12,10 @@
 
 Projekt für narrative Umgebungen und Technical Art (UE5)
 
+## Kompetenzen und Lesewege durch das Portfolio
+
+[Prozedurale Umgebungen, Echtzeit-Technical-Art und Cinematic-Produktion](CAPABILITIES.md): der Übergang von Cinematic-Forschung zur Spiele- und Engine-Entwicklung, gegliedert in Engine, Licht, digitale Menschen und filmische Erzählung; XR/VR ist eine bereichsübergreifende Anwendung.
+
 <a id="最新中文完整复盘2026-12-12"></a>
 
 ## Neuester vollständiger Rückblick (2026-12-12)
@@ -190,4 +194,4 @@ Dieser Hintergrund prägt den Schwerpunkt des Projekts auf Atmosphäre, Erzähle
 
 ## Neue Produktionserfahrungen (2026-12-12)
 
-[Tisch- und Stuhlproduktion sowie UE-Updates: Flächenausrichtung, Transform und Dateinamen](records/houdini/2026-12-12-deskchair-production-lessons/README.md). Drei rückblickende Erfahrungen unterscheiden Pack/Reverse, Transform-Aufgaben und Reimport/Bake; Positionen für drei Prozessbilder sind vorgesehen.
+[Tisch- und Stuhlproduktion sowie UE-Updates: Flächenausrichtung, Transform und Dateinamen](records/houdini/2026-12-12-deskchair-production-lessons/README.md). Drei rückblickende Erfahrungen unterscheiden Pack/Reverse, Transform-Aufgaben und Reimport/Bake; drei originale Prozessbilder sind eingebunden.

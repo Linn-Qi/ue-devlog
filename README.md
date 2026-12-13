@@ -12,6 +12,10 @@
 
 叙事环境与技术美术项目（UE5）
 
+## 能力总览与作品阅读路线
+
+[程序化环境、实时技术美术与 Cinematic](CAPABILITIES.md)：从 Cinematic 到游戏与引擎开发的经历，按游戏与引擎、灯光、数字人、电影叙事四个板块组织，XR／VR 作为跨板块应用方向。
+
 <a id="最新中文完整复盘2026-12-12"></a>
 
 ## 最新完整复盘（2026-12-12）
@@ -190,4 +194,4 @@ Visual Studio 工具链排错
 
 ## 新增制作经验（2026-12-12）
 
-[桌椅制作与 UE 资产更新：面朝向、Transform 与文件命名](records/houdini/2026-12-12-deskchair-production-lessons/README.md)。根据本人口述记录三点经验，区分 Pack／Reverse、Transform 职责和重新导入／Bake，并登记本轮三张过程图的配图位置。
+[桌椅制作与 UE 资产更新：面朝向、Transform 与文件命名](records/houdini/2026-12-12-deskchair-production-lessons/README.md)。根据本人口述记录三点经验，区分 Pack／Reverse、Transform 职责和重新导入／Bake，并附三张已入库的过程原图。

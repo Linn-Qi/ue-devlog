@@ -12,6 +12,10 @@
 
 Narrative Environment & Technical Art Project (UE5)
 
+## Capabilities and portfolio reading paths
+
+[Procedural environments, real-time technical art, and Cinematic production](CAPABILITIES.md): the transition from Cinematic research to game and engine development, organized into game/engine, lighting, digital humans, and film storytelling, with XR/VR as a cross-disciplinary application.
+
 <a id="最新中文完整复盘2026-12-12"></a>
 
 ## Latest Full Retrospective (2026-12-12)
@@ -190,4 +194,4 @@ This background strongly influences the project's focus on atmosphere, storytell
 
 ## New Production Lessons (2026-12-12)
 
-[Desk/chair production and UE updates: face orientation, Transform nodes, and file naming](records/houdini/2026-12-12-deskchair-production-lessons/README.md). Three retrospective lessons distinguish Pack/Reverse, transform responsibilities, and reimport/Bake, with positions reserved for three process screenshots.
+[Desk/chair production and UE updates: face orientation, Transform nodes, and file naming](records/houdini/2026-12-12-deskchair-production-lessons/README.md). Three retrospective lessons distinguish Pack/Reverse, transform responsibilities, and reimport/Bake, with three original process screenshots embedded.
