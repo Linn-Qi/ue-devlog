@@ -27,7 +27,8 @@ The operations have different roles: **Pack packages geometry; Reverse changes p
 
 The lesson is to **address orientation in the source model before output and verify it in UE**. Diagnosis still depends on winding, normals, and transforms; this is not a rule to Reverse every imported curved surface. This entry records the approach I used, without independently reproducing the cause in this round.
 
-<!-- Figure 01 position: the first Houdini screenshot in this conversation; original image file not available in the workspace. -->
+![Houdini desk/chair generation and node network](../../../../../records/houdini/2026-12-12-deskchair-production-lessons/images/01-houdini-deskchair.png)
+
 **Figure 01 | Houdini desk/chair generation and node network.** Shows prototypes, copied layout, and node organization as modeling-stage context. The exact Reverse connection and before/after orientation comparison can be added later.
 
 ## 2. Reduce redundant, scattered Transform nodes to keep the source editable
@@ -40,7 +41,8 @@ Each transform should have a clear purpose. Transform is a normal procedural mod
 
 The principle is to **keep prototype structure and transform responsibilities clear so later changes remain manageable**.
 
-<!-- Figure 02 position: the second screenshot, from UE; original image file not available in the workspace. -->
+![Desk/chair layout and Houdini asset parameters in UE](../../../../../records/houdini/2026-12-12-deskchair-production-lessons/images/02-ue-deskchair-layout.png)
+
 **Figure 02 | Desk/chair layout and Houdini asset parameters in UE.** Records scene adjustment after import and illustrates why source-model controls and scene placement need distinct responsibilities.
 
 ## 3. Keep output naming stable and update through the existing asset
@@ -53,7 +55,8 @@ Besides the filename, verify **the output location, the source path stored by th
 
 The convention is to **keep output naming and the source-to-asset relationship stable within the same update workflow, then update the existing asset**. `space4` is retained as the spoken base name; the extension, output node, and exact interface can be added when corresponding material is available.
 
-<!-- Figure 03 position: the third screenshot, from UE; original image file not available in the workspace. -->
+![Houdini assets and a camera preview in the UE level](../../../../../records/houdini/2026-12-12-deskchair-production-lessons/images/03-ue-houdini-camera-preview.png)
+
 **Figure 03 | Houdini assets and a camera preview in the UE level.** Shows engine integration, but not the `space4` filename or reimport operation.
 
 ## Summary
@@ -64,4 +67,4 @@ The convention is to **keep output naming and the source-to-asset relationship s
 
 These are retrospective production lessons. This round documents the experience; the screenshots provide process context. Orientation comparisons, transform-chain comparisons, and the `space4` update interface can be added when discussed or supplied.
 
-Image status: all three chat screenshots have figure numbers and captions. Their original files have not been archived, so image positions remain reserved.
+Image status: all three process screenshots are archived as original PNG files and embedded in the corresponding sections.

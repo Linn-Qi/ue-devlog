@@ -27,7 +27,8 @@ Die Aufgaben unterscheiden sich: **Pack packt Geometrie; Reverse ändert die Eck
 
 Die Erkenntnis lautet: **Ausrichtungsprobleme möglichst vor der Ausgabe am Quellmodell behandeln und in UE überprüfen.** Für die Diagnose sind weiterhin Eckpunktreihenfolge, Normalen und Transformationen relevant; nicht jede importierte gekrümmte Fläche braucht Reverse. Hier wird mein verwendeter Ansatz festgehalten, ohne die Ursache in dieser Runde unabhängig nachzustellen.
 
-<!-- Abbildung 01: erster Houdini-Screenshot dieses Gesprächs; Originaldatei im Arbeitsbereich nicht verfügbar. -->
+![Tisch- und Stuhlgenerierung mit Node-Netzwerk in Houdini](../../../../../records/houdini/2026-12-12-deskchair-production-lessons/images/01-houdini-deskchair.png)
+
 **Abbildung 01 | Tisch- und Stuhlgenerierung mit Node-Netzwerk in Houdini.** Zeigt Prototypen, Kopieranordnung und Node-Struktur als Kontext der Modellierungsphase. Die konkrete Reverse-Verbindung und ein Vorher-Nachher-Vergleich können später ergänzt werden.
 
 ## 2. Redundante, verstreute Transform-Nodes reduzieren und das Quellmodell bearbeitbar halten
@@ -40,7 +41,8 @@ Jede Transformation sollte einen eindeutigen Zweck haben. Transform ist ein norm
 
 Der Grundsatz lautet: **Prototypstruktur und Transform-Aufgaben klar halten, damit spätere Änderungen überschaubar bleiben.**
 
-<!-- Abbildung 02: zweiter Screenshot aus UE; Originaldatei im Arbeitsbereich nicht verfügbar. -->
+![Tisch- und Stuhlanordnung sowie Houdini-Asset-Parameter in UE](../../../../../records/houdini/2026-12-12-deskchair-production-lessons/images/02-ue-deskchair-layout.png)
+
 **Abbildung 02 | Tisch- und Stuhlanordnung sowie Houdini-Asset-Parameter in UE.** Dokumentiert Anpassungen in der Szene und verdeutlicht die Trennung zwischen Quellmodellsteuerung und Platzierung.
 
 ## 3. Ausgabenamen stabil halten und das bestehende Asset aktualisieren
@@ -53,7 +55,8 @@ Neben dem Namen sind **Ausgabeort, der im UE-Asset gespeicherte Quellpfad und di
 
 Die Vereinbarung lautet: **Innerhalb desselben Aktualisierungsablaufs Ausgabename, Pfad und Asset-Zuordnung stabil halten und das vorhandene Asset aktualisieren.** `space4` bleibt als mündlich genannter Basisname erhalten; Erweiterung, Ausgabe-Node und konkrete Bedienoberfläche werden ergänzt, sobald entsprechende Unterlagen vorliegen.
 
-<!-- Abbildung 03: dritter Screenshot aus UE; Originaldatei im Arbeitsbereich nicht verfügbar. -->
+![Houdini-Assets und Kameravorschau im UE-Level](../../../../../records/houdini/2026-12-12-deskchair-production-lessons/images/03-ue-houdini-camera-preview.png)
+
 **Abbildung 03 | Houdini-Assets und Kameravorschau im UE-Level.** Zeigt die Integration in die Engine, jedoch nicht den Dateinamen `space4` oder den Reimport.
 
 ## Zusammenfassung
@@ -64,4 +67,4 @@ Die Vereinbarung lautet: **Innerhalb desselben Aktualisierungsablaufs Ausgabenam
 
 Diese Punkte sind rückblickende Produktionserfahrungen. In dieser Runde wurde die Erfahrung dokumentiert; die Screenshots liefern Prozesskontext. Vergleiche der Flächenausrichtung und Transform-Kette sowie die Update-Oberfläche für `space4` können später ergänzt werden.
 
-Bildstatus: Die drei Chat-Screenshots sind mit Abbildungsnummern und Bildunterschriften erfasst. Die Originaldateien sind noch nicht archiviert; die Bildpositionen bleiben daher reserviert.
+Bildstatus: Alle drei Prozess-Screenshots sind als unveränderte PNG-Originaldateien archiviert und in die zugehörigen Abschnitte eingebunden.
