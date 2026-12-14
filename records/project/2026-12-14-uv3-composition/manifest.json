@@ -1,0 +1,183 @@
+{
+  "source_archives": [
+    "UV3.7z.001",
+    "UV3.7z.002"
+  ],
+  "recorded": "2026-12-14",
+  "policy": "All 12 originals preserved unchanged. WebP previews max 1600px, quality 93. No quality-based deletion.",
+  "images": [
+    {
+      "filename": "下载 (1).png",
+      "width": 1776,
+      "height": 1026,
+      "sha256": "7ef384ee1a547a0f7a41c08d36b64d5ab255763b37dce34f767a15197922251c",
+      "original": "records/project/2026-12-14-uv3-composition/images/01-original.png",
+      "preview": "records/project/2026-12-14-uv3-composition/images/01-preview.webp",
+      "captions": [
+        "本人手绘色稿与色样：比较蓝紫空间、粉暖亮部与暗形。",
+        "My painted color study and swatches: blue-violet space, warm pink light, and dark shapes.",
+        "Eigene Farbstudie: blauvioletter Raum, warme rosa Lichtflächen und dunkle Formen."
+      ],
+      "placement": "environment/composition"
+    },
+    {
+      "filename": "下载 (2).png",
+      "width": 1618,
+      "height": 1701,
+      "sha256": "01e6566da92b7e5cd8945d9e76509535fe6958de882eecfe3ac5ddc5f223b426",
+      "original": "records/project/2026-12-14-uv3-composition/images/02-original.png",
+      "preview": "records/project/2026-12-14-uv3-composition/images/02-preview.webp",
+      "captions": [
+        "黑白／彩色对照图，用于判断明暗层级与主视觉落点。",
+        "Grayscale/color comparison for value hierarchy and visual focus.",
+        "Schwarzweiß-/Farbvergleich für Tonwerthierarchie und Blickpunkt."
+      ],
+      "placement": "environment/composition"
+    },
+    {
+      "filename": "下载 (3).png",
+      "width": 1269,
+      "height": 694,
+      "sha256": "40346e87765af762b6f8872623a986e126816135beec5a73a14310de88fc4359",
+      "original": "records/project/2026-12-14-uv3-composition/images/03-original.png",
+      "preview": "records/project/2026-12-14-uv3-composition/images/03-preview.webp",
+      "captions": [
+        "构图深化与画面调整图；不推定具体后期或引擎参数。",
+        "Composition refinement/adjustment image; exact post-processing and engine settings unspecified.",
+        "Kompositions-/Anpassungsbild; konkrete Nachbearbeitung und Engine-Parameter nicht bestimmt."
+      ],
+      "placement": "environment/composition"
+    },
+    {
+      "filename": "下载 (4).png",
+      "width": 2215,
+      "height": 1318,
+      "sha256": "5f06b5d2dac232efa35c70fa565badae691f01bb4ed47343c1f1df6f634b0e18",
+      "original": "records/project/2026-12-14-uv3-composition/images/04-original.png",
+      "preview": "records/project/2026-12-14-uv3-composition/images/04-preview.webp",
+      "captions": [
+        "常态教室的灯光、桌椅与摄影机预览。",
+        "Normal-classroom lighting, furniture, and camera preview.",
+        "Licht-, Möbel- und Kameravorschau des normalen Klassenraums."
+      ],
+      "placement": "environment/composition"
+    },
+    {
+      "filename": "下载.png",
+      "width": 1854,
+      "height": 1018,
+      "sha256": "8ccc139d1e7b65848608309a03388b930c3290407ce63cc3430eb47f285e4a80",
+      "original": "records/project/2026-12-14-uv3-composition/images/05-original.png",
+      "preview": "records/project/2026-12-14-uv3-composition/images/05-preview.webp",
+      "captions": [
+        "早期梦境动态画面：倾斜空间与悬浮桌椅。",
+        "Early dream-motion image: tilted space and floating furniture.",
+        "Frühe Traumbewegungsansicht mit geneigtem Raum und schwebenden Möbeln."
+      ],
+      "placement": "environment/composition"
+    },
+    {
+      "filename": "屏幕截图 2026-11-09 144802.png",
+      "width": 3724,
+      "height": 1978,
+      "sha256": "c94b181eeb7df52f3137fd7931ce859a8ff5300824cac1b7c420ba0362f24f5c",
+      "original": "records/project/2026-12-14-uv3-composition/images/06-original.png",
+      "preview": "records/project/2026-12-14-uv3-composition/images/06-preview.webp",
+      "captions": [
+        "144802：Painter 中的房间与少量大块二维形状。",
+        "144802: room and a few large 2D shapes in Painter.",
+        "144802: Raum und wenige große 2D-Formen in Painter."
+      ],
+      "placement": "wall UV/window integration"
+    },
+    {
+      "filename": "屏幕截图 2026-11-09 152616.png",
+      "width": 1593,
+      "height": 1321,
+      "sha256": "88138739169649bc4356e42c25a56c7b7cc8b833f66caa6eae4dc11e227ff00a",
+      "original": "records/project/2026-12-14-uv3-composition/images/07-original.png",
+      "preview": "records/project/2026-12-14-uv3-composition/images/07-preview.webp",
+      "captions": [
+        "152616：窗户、墙体等构件的三维预览。",
+        "152616: 3D preview of windows, walls, and components.",
+        "152616: 3D-Vorschau von Fenstern, Wänden und Bauteilen."
+      ],
+      "placement": "wall UV/window integration"
+    },
+    {
+      "filename": "屏幕截图 2026-11-09 152848.png",
+      "width": 3241,
+      "height": 2118,
+      "sha256": "251706a3126e5194e474c9fc49a2d3fb65835ab4e6f7618561881a9cc4f72cb1",
+      "original": "records/project/2026-12-14-uv3-composition/images/08-original.png",
+      "preview": "records/project/2026-12-14-uv3-composition/images/08-preview.webp",
+      "captions": [
+        "152848：Houdini 中的大块和圆形 UV 区域。",
+        "152848: large and circular UV regions in Houdini.",
+        "152848: große und kreisförmige UV-Bereiche in Houdini."
+      ],
+      "placement": "wall UV/window integration"
+    },
+    {
+      "filename": "屏幕截图 2026-11-09 170120.png",
+      "width": 3195,
+      "height": 2011,
+      "sha256": "65dac91c8c2bef888b64ec6c1c10e8e0700043d7cfa229c2bd38faf7873d63ac",
+      "original": "records/project/2026-12-14-uv3-composition/images/09-original.png",
+      "preview": "records/project/2026-12-14-uv3-composition/images/09-preview.webp",
+      "captions": [
+        "170120：教室静态材质与灯光检查，不代表全动画验收。",
+        "170120: static classroom material/lighting check, not full-animation acceptance.",
+        "170120: statische Material-/Lichtprüfung, keine vollständige Animationsabnahme."
+      ],
+      "placement": "wall UV and environment context"
+    },
+    {
+      "filename": "屏幕截图 2026-11-09 183921.png",
+      "width": 3138,
+      "height": 1345,
+      "sha256": "4e81114f19af936212ff6771a70583c77fa985c3a1593a5beb4efd627814840a",
+      "original": "records/project/2026-12-14-uv3-composition/images/10-original.png",
+      "preview": "records/project/2026-12-14-uv3-composition/images/10-preview.webp",
+      "captions": [
+        "183921：Painter 中的房间几何与更细分的 UV 布局。",
+        "183921: room geometry and more subdivided UV layout in Painter.",
+        "183921: Raumgeometrie und feineres UV-Layout in Painter."
+      ],
+      "placement": "wall UV/window integration"
+    },
+    {
+      "filename": "屏幕截图 2026-11-10 083546.png",
+      "width": 2031,
+      "height": 1783,
+      "sha256": "ed32cef09822053f1497b327e2e19535f326cbfcab6f3a2bcb92673a824b447e",
+      "original": "records/project/2026-12-14-uv3-composition/images/11-original.png",
+      "preview": "records/project/2026-12-14-uv3-composition/images/11-preview.webp",
+      "captions": [
+        "083546：11 月 10 日的 UV 布局与检查界面。",
+        "083546: November 10 UV layout and inspection interface.",
+        "083546: UV-Layout und Prüfoberfläche vom 10. November."
+      ],
+      "placement": "wall UV/window integration"
+    },
+    {
+      "filename": "屏幕截图 2026-11-11 111919.png",
+      "width": 2797,
+      "height": 1993,
+      "sha256": "fa25794e1871ae6a8c7020cc5f563f8711de02be34c7e56e8c51182f989a8282",
+      "original": "records/project/2026-12-14-uv3-composition/images/12-original.png",
+      "preview": "records/project/2026-12-14-uv3-composition/images/12-preview.webp",
+      "captions": [
+        "111919：11 月 11 日墙窗构件、分类颜色与节点网络。",
+        "111919: November 11 wall/window parts, category colors, and node network.",
+        "111919: Wand-/Fensterteile, Farbkategorien und Node-Netzwerk vom 11. November."
+      ],
+      "placement": "wall UV/window integration"
+    }
+  ],
+  "timeline_corrections": {
+    "dates": "Timestamped source images are Nov 9–11; downloaded composition images are undated.",
+    "codex": "Author now explicitly states Codex was not yet used during this early phase. Earlier generic AI/Codex wording is superseded.",
+    "spoken_163519": "No archive filename directly matches this time; matched by content without asserting date."
+  }
+}

@@ -8,7 +8,7 @@
 
 # UVs und Materialien: Vom ersten Unwrap zur animierten Zuordnung
 
-Stand: 2026-12-14. Grundlage sind meine Schilderung und siebzehn historische Screenshots. Dateinamen ergeben eine Zeitleiste von 2026-10-30 bis 11-09, keine exakten Arbeitszeiträume. Zunächst wird vollständig archiviert, später kuratiert. Modelle oder Reparaturen werden hier nicht neu ausgeführt.
+Stand: 2026-12-14. Grundlage sind meine Schilderung und vierundzwanzig historische Screenshots. Dateinamen ergeben eine Zeitleiste von 2026-10-30 bis 11-11, keine exakten Arbeitszeiträume. Zunächst wird vollständig archiviert, später kuratiert. Modelle oder Reparaturen werden hier nicht neu ausgeführt.
 
 [Zurück zu Houdini](../../../Houdini.md) · [Kapitel 1: Modellierung und erste Bewegung](../modeling-and-initial-motion/README.md)
 
@@ -192,7 +192,65 @@ Ich entschied mich für die Untersuchung von Codex-/KI-unterstützter prozedural
 
 Das war eine neue Produktions- und Forschungsrichtung, **kein damals bereits fertiger parametrischer Klimagerät-Generator**. Code allein garantiert keine Korrektheit. Parameter, Bauteilaufgaben, stabile Identität, UV-Planung und Prüfungen müssen entworfen werden. Die weitere Forschung wird gesondert dokumentiert.
 
-## 11. Spätere Einträge und Prüfablauf
+<a id="wall-uv-and-window-integration"></a>
+
+## 11. 9.–11. November: Wand-UVs werden lokal bemalbar
+
+Die Dateinamen nennen 2026-11-09. Eine mündliche Angabe „9. Januar“ wird hier entsprechend als 9. November eingeordnet. 144802 zeigt in Painter den Raum und wenige große 2D-Formen. 152616 zeigt Wände/Fenster im 3D-Raum; 152848 große und kreisförmige UV-Bereiche in Houdini.
+
+[![UV3-06 | 144802: Raum und wenige große 2D-Formen in Painter.](../../../../../records/project/2026-12-14-uv3-composition/images/06-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/06-original.png)
+
+**UV3-06｜144802: Raum und wenige große 2D-Formen in Painter.**
+[![UV3-07 | 152616: 3D-Vorschau von Fenstern, Wänden und Bauteilen.](../../../../../records/project/2026-12-14-uv3-composition/images/07-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/07-original.png)
+
+**UV3-07｜152616: 3D-Vorschau von Fenstern, Wänden und Bauteilen.**
+[![UV3-08 | 152848: große und kreisförmige UV-Bereiche in Houdini.](../../../../../records/project/2026-12-14-uv3-composition/images/08-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/08-original.png)
+
+**UV3-08｜152848: große und kreisförmige UV-Bereiche in Houdini.**
+
+Diese „großen weißen Platten“ verstand ich damals nicht und konnte nicht wie gewünscht malen. **Große Inseln, weiße Darstellung oder Kreisformen sind nicht automatisch falsch.** Auswahl, Projektion, Maßstab, Verzerrung und Materialsätze müssen berücksichtigt werden. Die Zuordnung sämtlicher Inseln zu Bauteilen ist aus den Bildern nicht bestimmbar.
+
+Mit KI-Unterstützung versuchte ich die Wand-UVs besser zu organisieren. Laut meiner Erinnerung war die statische Darstellung bei 170120 brauchbar; 183921 in Painter und die Aufnahme vom 10. November zeigen feiner gegliederte Layouts. Für mich war nun das Malen auf den Flächen möglich.
+
+[![UV3-09 | 170120: statische Material-/Lichtprüfung, keine vollständige Animationsabnahme.](../../../../../records/project/2026-12-14-uv3-composition/images/09-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/09-original.png)
+
+**UV3-09｜170120: statische Material-/Lichtprüfung, keine vollständige Animationsabnahme.**
+[![UV3-10 | 183921: Raumgeometrie und feineres UV-Layout in Painter.](../../../../../records/project/2026-12-14-uv3-composition/images/10-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/10-original.png)
+
+**UV3-10｜183921: Raumgeometrie und feineres UV-Layout in Painter.**
+[![UV3-11 | 083546: UV-Layout und Prüfoberfläche vom 10. November.](../../../../../records/project/2026-12-14-uv3-composition/images/11-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/11-original.png)
+
+**UV3-11｜083546: UV-Layout und Prüfoberfläche vom 10. November.**
+
+Das ist **meine rückblickende Bewertung einer lokalen statischen Bemalbarkeit**, kein numerischer Texeldichtetest und keine Abnahme aller Wände, Frames oder Exporte. Die geschätzten drei Tage für diese Wandphase ersetzen nicht die zuvor genannten über zwei Wochen der gesamten UV-Arbeit.
+
+### Time Shift anschaulich erklärt
+
+Time Shift wertet die upstream Geometrie zu einer vorgegebenen Zeit aus. Ein konstanter Frame wie Frame eins liefert eine Ruhereferenz. Mit zeitabhängigem Parameter kann der Node auch Zeitabläufe verändern; Einfrieren ist nicht seine einzige Aufgabe.
+
+Ein fehlendes weiteres Unwrap downstream ist nicht zwangsläufig problematisch. Bei gültiger Topologie und Zuordnung können Ruhe-UVs auf Live-Animationsgeometrie übertragen werden, ohne ihre Werte pro Frame zu ändern. Entscheidend ist, welcher Zweig die finale Geometrie liefert. Die konkrete historische Fehlerursache bleibt aus diesen Bildern allein unbestimmt.
+
+## 12. Fensterplatzierung benötigt auch räumliche Ausrichtung
+
+Nach Fortschritten beim Bemalen der Wände untersuchte ich die automatische Platzierung von Fenstern an Öffnungen. Punkte und stabile Kennungen sollten die Zuordnung übernehmen. Einige Quellmodelle waren jedoch ungefähr um minus 90 Grad verdreht und mussten in Houdini korrigiert werden.
+
+[![UV3-12 | 111919: Wand-/Fensterteile, Farbkategorien und Node-Netzwerk vom 11. November.](../../../../../records/project/2026-12-14-uv3-composition/images/12-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/12-original.png)
+
+**UV3-12｜111919: Wand-/Fensterteile, Farbkategorien und Node-Netzwerk vom 11. November.**
+
+**ID, Position, räumliche Ausrichtung und UVs erfüllen verschiedene Aufgaben:** Bauteil bestimmen, platzieren, ausrichten und 2D-Texturkoordinaten beschreiben. IDs oder UVs allein reichen nicht. Künftig können Template-Punkte etwa `orient` oder geeignete `N/up`-Daten erhalten. Quellachsen, Einheiten, Pivot und Maße müssen ebenfalls abgestimmt werden. Das ist ein Entwurfsvorschlag, keine damals vollständig umgesetzte Funktion.
+
+Match Size und Transform führen definierte Skalierungen, Verschiebungen und Drehungen aus, nicht automatisch fehlerhafte Versätze. Referenzbegrenzung, Pivot, Reihenfolge und erwartete Koordinaten müssen zusammenpassen. Auch hochwertige oder teure Assets brauchen Achsen-, Einheiten- und Pivot-Prüfungen.
+
+Wegen Rechnerlast und unsicherer Quellassets wollte ich Ausrichtung, Maße und Simulation möglichst in Houdini abschließen und danach die UE-Integration prüfen. Diese Entscheidung reduzierte Wechsel zwischen Anwendungen, ist aber keine allgemeine Produktionsregel.
+
+## 13. Zeitliche Korrektur: In dieser Phase noch kein Codex
+
+Meine aktuelle Schilderung korrigiert die Zuordnung ausdrücklich: Um den 9.–11. November arbeitete ich noch manuell und mit anderen KI-Versuchen und **verwendete Codex noch nicht**. Frühere Schilderungen benutzten „KI“ und „Codex“ teilweise austauschbar. Für frühe Ratschläge gilt diese Korrektur; die konkreten Werkzeuge bleiben unbestätigt. Spätere Codex-Arbeit wird anhand ihrer eigenen Belege dokumentiert.
+
+Danach rückten Farbe, Tonwerte und Komposition in den Vordergrund. Siehe [Environment Art: von Bewegung zu Komposition und Blickführung](../../environment/composition-and-value-development/README.md). Funktionierende Technik ersetzt keine Bildgestaltung.
+
+## 14. Spätere Einträge und Prüfablauf
 
 Der spätere [Eintrag zur UV-Ruhereferenz und Animation](../../../Houdini.md#room-uv-animation-20261125) bewahrt den Erfolg für eine konkrete Version. Er bestätigt nicht jede Kombination aus Time Shift und Attribute Copy und löst weder die spätere unvollständige/gestoppte [Boolean-Möbelreparatur](../2026-12-10-desk-boolean-uv/README.md) noch die [UV-Arbeit an Requisiten im Projekt 120](../2026-12-10-new-props-uv/README.md). Diese Aufgaben werden hier nicht wieder aufgenommen.
 

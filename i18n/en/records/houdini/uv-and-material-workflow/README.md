@@ -8,7 +8,7 @@
 
 # UVs and Materials: From Initial Unwrapping to Animated Mapping
 
-Updated: 2026-12-14. This chapter combines my account with seventeen historical screenshots. Filenames provide a 2026-10-30 to 11-09 timeline, not exact start/end dates for every task. Material is archived before later curation; no model or repair is rerun here.
+Updated: 2026-12-14. This chapter combines my account with twenty-four historical screenshots. Filenames provide a 2026-10-30 to 11-11 timeline, not exact start/end dates for every task. Material is archived before later curation; no model or repair is rerun here.
 
 [Back to Houdini](../../../Houdini.md) · [Chapter 1: Modeling and initial motion](../modeling-and-initial-motion/README.md)
 
@@ -192,7 +192,65 @@ I chose to investigate Codex/AI-assisted procedural-model development rather tha
 
 This was a change of production goals and research direction, **not a completed parametric air-conditioner generator at that date**. Code alone guarantees no correctness: parameters, component responsibilities, stable identity, UV planning, and validation still need to be designed. Subsequent research will be documented separately.
 
-## 11. Later records and a reusable check order
+<a id="wall-uv-and-window-integration"></a>
+
+## 11. November 9–11: wall UVs become locally usable for painting
+
+Filenames establish 2026-11-09; one spoken reference to January 9 is therefore recorded as November 9 here. The 144802 Painter view contains the room and a few large 2D shapes. 152616 shows walls/windows in 3D; 152848 shows large and circular UV regions in Houdini.
+
+[![UV3-06 | 144802: room and a few large 2D shapes in Painter.](../../../../../records/project/2026-12-14-uv3-composition/images/06-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/06-original.png)
+
+**UV3-06｜144802: room and a few large 2D shapes in Painter.**
+[![UV3-07 | 152616: 3D preview of windows, walls, and components.](../../../../../records/project/2026-12-14-uv3-composition/images/07-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/07-original.png)
+
+**UV3-07｜152616: 3D preview of windows, walls, and components.**
+[![UV3-08 | 152848: large and circular UV regions in Houdini.](../../../../../records/project/2026-12-14-uv3-composition/images/08-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/08-original.png)
+
+**UV3-08｜152848: large and circular UV regions in Houdini.**
+
+I did not understand these “large white panels” and could not paint as intended. **Large islands, white display, or circular islands are not automatically wrong.** Interpretation requires selected geometry, projection, scale, distortion, and texture sets. The screenshots do not establish which part every island belongs to.
+
+I sought AI assistance with wall-UV organization/distribution. In my account, the 170120 stage gave usable static results; 183921 in Painter and the November 10 record show more subdivided layouts. My practical assessment was that I could now paint on the surface.
+
+[![UV3-09 | 170120: static classroom material/lighting check, not full-animation acceptance.](../../../../../records/project/2026-12-14-uv3-composition/images/09-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/09-original.png)
+
+**UV3-09｜170120: static classroom material/lighting check, not full-animation acceptance.**
+[![UV3-10 | 183921: room geometry and more subdivided UV layout in Painter.](../../../../../records/project/2026-12-14-uv3-composition/images/10-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/10-original.png)
+
+**UV3-10｜183921: room geometry and more subdivided UV layout in Painter.**
+[![UV3-11 | 083546: November 10 UV layout and inspection interface.](../../../../../records/project/2026-12-14-uv3-composition/images/11-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/11-original.png)
+
+**UV3-11｜083546: November 10 UV layout and inspection interface.**
+
+This is **my retrospective assessment of local static paintability**, not a numerical texel-density test or complete acceptance of every wall, frame, and export. I estimated about three days for this wall stage; that local recollection does not replace the earlier two-plus-week account across the broader UV work.
+
+### An intuitive explanation of Time Shift
+
+Time Shift evaluates upstream geometry at a specified time. A constant frame, such as frame one, produces a rest reference. With a time-varying parameter, it can also retime data; freezing is not its only use.
+
+No additional downstream unwrap is not necessarily a problem. With valid topology and correspondence, rest UVs can be transferred to live animated geometry without changing their values every frame. Check which branch supplies final geometry rather than treating the node's presence as the cause. These images still do not independently identify the historical failure.
+
+## 12. Window placement needs orientation as well as identity and position
+
+After wall painting improved, I investigated placing windows automatically at openings. The idea used points and stable identifiers, but some source models had an approximately minus-90-degree orientation difference requiring correction in Houdini.
+
+[![UV3-12 | 111919: November 11 wall/window parts, category colors, and node network.](../../../../../records/project/2026-12-14-uv3-composition/images/12-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/12-original.png)
+
+**UV3-12｜111919: November 11 wall/window parts, category colors, and node network.**
+
+**An ID identifies the component, point position locates it, 3D orientation directs it, and UVs describe 2D surface texture coordinates.** IDs or UVs alone are insufficient for placement. A future pipeline could supply template orientation through `orient` or suitable `N/up`, while standardizing source forward/up axes, units, pivots, and dimensions. This is a recommendation, not a claim that those controls were all implemented then.
+
+Match Size and Transform perform defined scale/translation/rotation operations; they do not inherently introduce erroneous offsets. Reference bounds, pivots, operation order, and expected coordinates need to agree. Expensive or high-quality assets still require axis, unit, and pivot checks.
+
+Given workstation load and uncertainty in source assets, I preferred completing alignment, sizing, and simulation in Houdini before UE integration checks, reducing repeated adjustments across applications. This was a resource-dependent decision, not a universal pipeline rule.
+
+## 13. Timeline correction: Codex was not yet used in this stage
+
+My latest account explicitly corrects the timeline: around November 9–11 I still relied on manual modeling and other AI experiments and **had not yet used Codex**. Earlier accounts sometimes used “AI” and “Codex” interchangeably. This correction governs attribution of the early advice; the specific earlier tools remain unconfirmed. Later Codex work is documented through its own evidence.
+
+Attention then shifted toward color, value, and composition. See [environment art: from motion to composition and visual focus](../../environment/composition-and-value-development/README.md). Functional technology was a starting point, not a substitute for visual organization.
+
+## 14. Later records and a reusable check order
 
 The later [rest-reference UV-to-animation record](../../../Houdini.md#room-uv-animation-20261125) preserves scoped success for a particular version. It does not validate every Time Shift/Attribute Copy arrangement, nor resolve the later unfinished/stopped [Boolean furniture repair](../2026-12-10-desk-boolean-uv/README.md) or [120 imported-prop UV work](../2026-12-10-new-props-uv/README.md). This chapter documents the early process without restarting those tasks.
 

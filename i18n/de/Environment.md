@@ -10,6 +10,10 @@
 
 # Produktionsablauf für Environment Art
 
+## Thema | Von Bewegung zu Komposition und Blickführung
+
+[Gemalte Studien, Tonwertvergleich und Traumklassenraum-Komposition](records/environment/composition-and-value-development/README.md): zuerst das Blickziel bestimmen, danach Licht und Materialien vertiefen. Sechs Bilder trennen eigene Entscheidungen und Bildanalyse.
+
 <a id="overview"></a>
 
 ## Überblick

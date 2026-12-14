@@ -10,6 +10,10 @@
 
 # Environment Art Pipeline
 
+## Topic | From motion to composition and visual focus
+
+[Painted studies, value comparison, and dream-classroom composition](records/environment/composition-and-value-development/README.md): establish an attention destination before lighting/material refinement. Six images distinguish my decisions from visual analysis.
+
 <a id="overview"></a>
 
 ## Overview

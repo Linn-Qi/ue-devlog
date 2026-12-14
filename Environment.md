@@ -10,6 +10,10 @@
 
 # 环境美术制作流程
 
+## 专题｜从动态到构图与视觉焦点
+
+[手绘色稿、黑白对照与梦境教室的构图演变](records/environment/composition-and-value-development/README.md)：先确定画面的注意力落点，再深化灯光与材质。附本批 6 张画面记录，区分本人决策和读图分析。
+
 <a id="overview"></a>
 
 ## 概览
