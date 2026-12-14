@@ -339,3 +339,10 @@
 
 另有[凉亭 HDA 封装](records/houdini/2026-12-11-pavilion-hda/README.md)任务：仅源脚本与离线检查已准备，尚无真实 HDA 和 UE Bake 验收。SceneCue 的类加载、分享 ZIP 或社区展示不能作为该 HDA 的完成证据。
 
+
+
+<a id="photoshop-to-dream-art"></a>
+
+## 空间推敲与异变教室的精修起点
+
+[Photoshop 拼贴、走廊复用、Blender 窗帘与明亮条件下的调光](records/environment/exterior-depth-and-detail/README.md#photoshop-reuse-and-lighting)。本人口述在这一阶段复用了此前 Dream System，并行推敲常态与异变画面，下一步转向精细痕迹和表面塑造。图片分卷缺少 .001，尚未逐图核对；这里不新增蓝图或插件运行验收。

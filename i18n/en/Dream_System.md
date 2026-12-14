@@ -339,3 +339,10 @@ The complete retrospective from the same day records the comparison of the actua
 
 A separate task concerns [pavilion HDA packaging](records/houdini/2026-12-11-pavilion-hda/README.md): only source scripts and offline checks have been prepared; there is no actual HDA or UE Bake acceptance yet. SceneCue class loading, a shared ZIP, or a community presentation cannot serve as evidence that this HDA is complete.
 
+
+
+<a id="photoshop-to-dream-art"></a>
+
+## Spatial planning and the next refinement of the transformed classroom
+
+[Photoshop collage, corridor reuse, Blender curtain and brighter-light inspection](records/environment/exterior-depth-and-detail/README.md#photoshop-reuse-and-lighting)。My account describes reusing the earlier Dream System while developing normal and transformed views, with fine surface refinement next. Archive volume .001 is missing, so image matching is pending; this is not new Blueprint or plugin runtime acceptance.

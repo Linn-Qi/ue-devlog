@@ -339,3 +339,10 @@ Der vollständige Rückblick vom selben Tag enthält den Vergleich der tatsächl
 
 Eine weitere Aufgabe betrifft die [Paketierung der Pavillon-HDA](records/houdini/2026-12-11-pavilion-hda/README.md): Nur Quellskripte und Offline-Prüfungen sind vorbereitet; eine tatsächliche HDA und eine UE-Bake-Abnahme liegen noch nicht vor. Das Laden von SceneCue-Klassen, ein ZIP zum Teilen oder eine Präsentation in der Community belegen nicht den Abschluss dieser HDA.
 
+
+
+<a id="photoshop-to-dream-art"></a>
+
+## Raumplanung und nächste Verfeinerung des veränderten Klassenraums
+
+[Photoshop-Collage, Flurwiederverwendung, Blender-Vorhang und Prüfung bei hellerem Licht](records/environment/exterior-depth-and-detail/README.md#photoshop-reuse-and-lighting)。Mein Bericht beschreibt die Wiederverwendung des früheren Dream System für normale und veränderte Ansichten; als Nächstes folgt die feine Oberflächenarbeit. Archivteil .001 fehlt, die Bildzuordnung steht aus. Dies ist keine neue Laufzeitabnahme von Blueprint oder Plugin.

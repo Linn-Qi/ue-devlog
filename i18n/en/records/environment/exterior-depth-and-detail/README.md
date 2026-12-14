@@ -110,3 +110,38 @@ Lighting remained iterative: each building, tree band and surface addition requi
 **DEPTH14 | 2026-12-03 230818 — Interior close view of the textured display boards**
 
 [Source-image manifest](../../../../../records/project/2026-12-14-exterior-depth/manifest.json)
+
+
+<a id="photoshop-reuse-and-lighting"></a>
+
+## 7. Photoshop spatial collage: decide what belongs before building it
+
+After establishing buildings, tree bands and the sports ground, I used Photoshop to draw architectural/perspective guides and arrange small images. The exterior backdrop helped me decide where objects belonged, which masses to retain and where to leave space. This included both texture creation and visual planning; not every Photoshop operation represents a UV texture already applied to a mesh.
+
+The approach extends my architectural presentation-board experience: compare the whole image in 2D, choose a direction, then implement assets, placement and materials in 3D. It reduces adding objects one at a time without a plan, while still requiring spatial checks. Images await the complete archive; older screenshots are not substituted for this Photoshop process.
+
+## 8. First practical shell reuse: classroom to corridor
+
+I reused the classroom shell for a corridor by adjusting length, width, height and proportions. This was a tangible turning point: the earlier parametric box/shell work served a new spatial requirement.
+
+The modular value lies in reusable editable logic, beyond duplicating a finished mesh. My account confirms reuse of the corridor form; UVs, openings, collision and engine results at new dimensions remain version-specific checks.
+
+I also placed an AI-assisted pavilion on the left, complementing the opposite backdrop to organize exterior depth and occlusion. In my account its size/asset scale remained excessive, but it was in the scene. This historical integration report does not certify the separately documented later HDA packaging or performance tests.
+
+## 9. Small props, a Blender curtain and lighting in a brighter state
+
+I added small props such as bags. My tested AI-assisted approach still struggled with their curved structure and needed judgment and revision; this is not a general claim that AI cannot produce curved surfaces.
+
+For the curtain, I reused a model I had previously made in Blender and continued working there, drawing on an existing asset and my curtain-animation goal. Tool choices adapt to the task rather than permanently excluding an application. Spoken reference 152856 awaits image matching; complete curtain animation or UE import is not certified here.
+
+I noticed a tendency to make the scene progressively darker: darkness can strengthen mood but also conceal weak assets and surfaces. My response was to inspect the scene in brighter daylight first, checking models, materials, depth and the subject before refining atmosphere. **Brighter does not mean maximizing every light or eliminating value contrast.** Exposure, indirect light, material response and the final camera need consideration together.
+
+I continued revising models, producing textures, reusing assets from other scenes and comparing the overall result. Spoken references 20514, 193/32/5 and 21103 remain unmatched clues, not reconstructed timestamps or dates.
+
+## 10. Back to Dream System: developing normal and transformed classroom views
+
+With the foundation established, I reused the earlier Dream System for the transformed classroom while considering both normal and transformed images. I found the view referred to as 23093 clean and attractive, yet still needing refinement. Its precise image, version and system implementation await matching.
+
+The next question is **fine surface traces and local refinement** on top of the established composition and lighting. More dirt, darkness or polygons is not automatically higher quality. The actual method belongs to the next account and images. This record stops at identifying that need, without inventing completed sculpting, wear layers or runtime tests.
+
+**Images pending:** only `建筑生就是骚操作多.7z.002` and `.003` were received; the matching `.001` is missing, so the archive cannot yet be fully extracted. These notes preserve the dictation first. Images will be matched after the first volume arrives.

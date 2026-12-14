@@ -110,3 +110,38 @@ Die Beleuchtung blieb ein iterativer Prozess: Nach Gebäuden, Baumkulisse oder O
 **DEPTH14 | 2026-12-03 230818 — Innenraumnahansicht der texturierten Wandtafeln**
 
 [Originalbildverzeichnis](../../../../../records/project/2026-12-14-exterior-depth/manifest.json)
+
+
+<a id="photoshop-reuse-and-lighting"></a>
+
+## 7. Räumliche Photoshop-Collage: erst entscheiden, dann umsetzen
+
+Nach Gebäuden, Baumkulisse und Sportplatz zeichnete ich in Photoshop Architektur- und Perspektivhilfslinien und ordnete kleine Bilder an. Der Außenhintergrund half mir zu entscheiden, wo Objekte hingehören, welche Volumen bleiben und wo Freiraum nötig ist. Das umfasst Texturerstellung und Bildplanung; nicht jeder Photoshop-Schritt ist bereits eine am Mesh angewandte UV-Textur.
+
+Der Ansatz setzt meine Erfahrung mit Architekturpräsentationen fort: das Gesamtbild in 2D vergleichen, die Richtung festlegen und anschließend Assets, Positionen und Materialien in 3D umsetzen. Das reduziert planloses Hinzufügen einzelner Objekte, ersetzt aber keine räumliche Prüfung. Bilder werden nach Eingang des vollständigen Archivs zugeordnet; ältere Screenshots ersetzen diesen Photoshop-Prozess nicht.
+
+## 8. Erste praktische Wiederverwendung: vom Klassenraum zum Flur
+
+Für einen Flur verwendete ich die Klassenraumhülle erneut und änderte Länge, Breite, Höhe und Proportionen. Damit wurde der frühere parametrische Quader-/Hüllenansatz erstmals für eine neue räumliche Aufgabe praktisch genutzt.
+
+Der modulare Nutzen liegt in wiederverwendbarer, editierbarer Logik statt nur im Kopieren eines fertigen Meshes. Mein Bericht bestätigt die Wiederverwendung der Flurform; UVs, Öffnungen, Kollision und Engine-Ergebnis bei neuen Maßen benötigen weiterhin versionsbezogene Prüfungen.
+
+Links setzte ich außerdem einen KI-unterstützt erzeugten Pavillon ein. Zusammen mit dem gegenüberliegenden Hintergrund organisierte er Tiefe und Abschattung. Laut Rückblick war sein Größen-/Assetumfang noch zu groß, er befand sich aber bereits in der Szene. Diese historische Integrationsmeldung bestätigt weder die separat dokumentierte spätere HDA-Paketierung noch Performanceprüfungen.
+
+## 9. Kleine Requisiten, Blender-Vorhang und Prüfung bei hellerem Licht
+
+Ich ergänzte kleine Requisiten wie Taschen. Der getestete KI-Ansatz hatte weiterhin Probleme mit deren gekrümmter Struktur und erforderte Beurteilung und Überarbeitung. Daraus folgt keine generelle Unfähigkeit der KI, gekrümmte Flächen zu erzeugen.
+
+Für den Vorhang verwendete ich ein früher in Blender erstelltes Modell wieder und arbeitete dort weiter. Vorhandenes Asset und Animationsziel bestimmten die Werkzeugwahl; eine Anwendung wurde nicht grundsätzlich ausgeschlossen. Der mündliche Verweis 152856 wartet auf Bildzuordnung. Eine vollständige Vorhanganimation oder ein UE-Import wird hier nicht abgenommen.
+
+Ich bemerkte die Tendenz, die Szene immer dunkler zu machen: Dunkelheit stärkt Atmosphäre, kann aber Schwächen von Assets und Oberflächen verdecken. Deshalb prüfte ich zuerst bei hellerem Tageslicht, ob Modelle, Materialien, Tiefe und Motiv bestehen, und verfeinerte danach die Stimmung. **Heller heißt weder maximale Leistung aller Lichter noch Verzicht auf Helligkeitskontraste.** Belichtung, indirektes Licht, Materialreaktion und finale Kamera müssen zusammen beurteilt werden.
+
+Es folgten Modelländerungen, Texturen, wiederverwendete Assets anderer Szenen und weitere Bildvergleiche. Die mündlichen Angaben 20514, 193/32/5 und 21103 bleiben ungeprüfte Hinweise statt ergänzter Zeitstempel oder Daten.
+
+## 10. Zurück zu Dream System: normaler und veränderter Klassenraum
+
+Nach dem Aufbau der Grundlage verwendete ich das frühere Dream System für den veränderten Klassenraum wieder und betrachtete normale und veränderte Bildzustände parallel. Das als 23093 bezeichnete Bild empfand ich als sauber und ansprechend, aber noch nicht fertig verfeinert. Bild, Version und Systemimplementierung sind noch zuzuordnen.
+
+Die nächste Frage betrifft **feine Oberflächenspuren und lokale Ausarbeitung** auf Basis der bestehenden Komposition und Beleuchtung. Mehr Schmutz, Dunkelheit oder Polygone bedeutet nicht automatisch höhere Qualität. Die konkrete Methode folgt im nächsten Bericht mit Bildern. Dieser Eintrag endet bei der Aufgabenstellung und erfindet keine fertige Bildhauerei, Abnutzungsebenen oder Laufzeittests.
+
+**Bilder ausstehend:** Empfangen wurden nur `建筑生就是骚操作多.7z.002` und `.003`; die zugehörige `.001` fehlt. Deshalb ist noch keine vollständige Extraktion möglich. Zuerst wird das Diktat gesichert; die Bildzuordnung folgt nach Eingang des ersten Teils.
