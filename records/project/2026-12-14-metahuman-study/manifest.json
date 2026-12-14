@@ -1,0 +1,123 @@
+{
+  "source_archive": "这简直就他妈的是伪人.7z.001",
+  "recorded": "2026-12-14",
+  "policy": "All four original PNG screenshots retained byte-for-byte with WebP previews. Self-portrait workflow and non-adoption reasons reported by author; no new capture or runtime validation.",
+  "images": [
+    {
+      "id": 1,
+      "name": "屏幕截图 2024-05-21 201759.png",
+      "width": 1555,
+      "height": 999,
+      "bytes": 946219,
+      "sha256": "eb594c8c2c65a59c667d864196bdf9b6a97f17134f69505a3bbb4d8f3c6771ca",
+      "caption": [
+        "脸部网格与 UE 显示状态",
+        "Facial mesh and UE display state",
+        "Gesichtsmesh und UE-Darstellungszustand"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-metahuman-study/images/01-original.png",
+          "bytes": 946219,
+          "sha256": "eb594c8c2c65a59c667d864196bdf9b6a97f17134f69505a3bbb4d8f3c6771ca",
+          "git_sha": "b9ba0f11148d3d0453646520b7f7047a1d06ef3b"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-metahuman-study/images/01-preview.webp",
+          "bytes": 114330,
+          "sha256": "3bba014a3f3871c8f7db494304eacb517e4bd87d21b4eed8ede7ebf8ca67771a",
+          "git_sha": "7d11c1a2e684f21ddba27fa4cc5518ca23089ddb"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "屏幕截图 2024-05-22 093646.png",
+      "width": 1919,
+      "height": 1046,
+      "bytes": 971110,
+      "sha256": "7ba71dc4d8676615168f95a490aa9c913a638adc73aa64e2a67f74e5d6390220",
+      "caption": [
+        "脸部模型与 MetaHuman 角色制作",
+        "Face model and MetaHuman character work",
+        "Gesichtsmodell und MetaHuman-Figurenarbeit"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-metahuman-study/images/02-original.png",
+          "bytes": 971110,
+          "sha256": "7ba71dc4d8676615168f95a490aa9c913a638adc73aa64e2a67f74e5d6390220",
+          "git_sha": "b0ceff90e30bfea0c7cd89ada282e75001780148"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-metahuman-study/images/02-preview.webp",
+          "bytes": 113224,
+          "sha256": "882ab4591fdf90c11da0dff7460bce97197fa1356cfe1cad7d752d0c29c1a608",
+          "git_sha": "750bb16bf325031d9976ac2184257c9928b2b891"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "屏幕截图 2024-05-22 132447.png",
+      "width": 1918,
+      "height": 1015,
+      "bytes": 1123981,
+      "sha256": "985d493ce3475ad694ce53eab8b2c93bb0bf69dcb1c0d4dcab43cf34328b6c18",
+      "caption": [
+        "摄像画面与数字脸部控制对照",
+        "Camera image and digital-face control comparison",
+        "Kamerabild und Vergleich der digitalen Gesichtssteuerung"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-metahuman-study/images/03-original.png",
+          "bytes": 1123981,
+          "sha256": "985d493ce3475ad694ce53eab8b2c93bb0bf69dcb1c0d4dcab43cf34328b6c18",
+          "git_sha": "b7f8162d50433c0ffde7f1dd87b61bcdc0b8aa66"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-metahuman-study/images/03-preview.webp",
+          "bytes": 149132,
+          "sha256": "b3d3629d19f15e2b8d530411c71730e0112a8be1a728ff96523fa0637eb13cee",
+          "git_sha": "9034c11064adf81ad50a18423d4a3a734f5d86d5"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "屏幕截图 2024-05-22 213053.png",
+      "width": 1231,
+      "height": 882,
+      "bytes": 703598,
+      "sha256": "69ef0f5ed013fb3e8b9f6e72ac0f7ba86c25c1291ca265c1d354763276ffbcfb",
+      "caption": [
+        "全身角色呈现",
+        "Full-body character presentation",
+        "Ganzkörperdarstellung"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-metahuman-study/images/04-original.png",
+          "bytes": 703598,
+          "sha256": "69ef0f5ed013fb3e8b9f6e72ac0f7ba86c25c1291ca265c1d354763276ffbcfb",
+          "git_sha": "50897641063c364f2e3f651775173b978b27b0d5"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-metahuman-study/images/04-preview.webp",
+          "bytes": 64612,
+          "sha256": "a1f20af4367b26f4ad33d32cc03765d10ad1acdb723f0b2c5158cdc14bc5b2d0",
+          "git_sha": "c3880757658be65d84271ee6a8344e42dd2311b1"
+        }
+      ]
+    }
+  ]
+}

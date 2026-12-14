@@ -1,0 +1,819 @@
+{
+  "source_archives": [
+    "两年前的记忆公级我.7z.001",
+    "两年前的记忆公级我.7z.002"
+  ],
+  "recorded": "2026-12-14",
+  "earlier_chat_image_mapping": [
+    {
+      "chat_image": 1,
+      "id": 5
+    },
+    {
+      "chat_image": 2,
+      "id": 6
+    },
+    {
+      "chat_image": 3,
+      "id": 1
+    },
+    {
+      "chat_image": 4,
+      "id": 2
+    },
+    {
+      "chat_image": 5,
+      "id": 3
+    },
+    {
+      "chat_image": 6,
+      "id": 4
+    }
+  ],
+  "policy": "All 27 original PNG files retained byte-for-byte. Shared WebP previews; no native execution. Original graduation project currently unavailable according to author.",
+  "images": [
+    {
+      "id": 1,
+      "name": "下载 (1).png",
+      "width": 1427,
+      "height": 855,
+      "bytes": 1069742,
+      "sha256": "be94c66e471cd60ef4e831dc85f1307288b85de738efd5ac162431b5f63a5cec",
+      "caption": [
+        "红色空间与悬浮线框球体",
+        "Red space and suspended wire spheres",
+        "Roter Raum mit schwebenden Drahtkugeln"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/01-original.png",
+          "bytes": 1069742,
+          "sha256": "be94c66e471cd60ef4e831dc85f1307288b85de738efd5ac162431b5f63a5cec",
+          "git_sha": "10852698914bee89fb3e98e3bdd1aeeeb65a8edc"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/01-preview.webp",
+          "bytes": 202758,
+          "sha256": "7cb8903a845f3bfc4cf364d208178c8bd2da5ef09087c7ae085ad14539ab5122",
+          "git_sha": "1205bc2d6f5de88b090e18d5c75899b479f086fa"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "下载 (2).png",
+      "width": 1421,
+      "height": 856,
+      "bytes": 1307660,
+      "sha256": "44d0dabe0d6467f42ddc6c26b8e24838adac2a05e50596fe82d8738a069ebfbd",
+      "caption": [
+        "暖色生成视觉与建筑表面",
+        "Warm generative visual on architectural surfaces",
+        "Warmes generatives Visual auf Architekturflächen"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/02-original.png",
+          "bytes": 1307660,
+          "sha256": "44d0dabe0d6467f42ddc6c26b8e24838adac2a05e50596fe82d8738a069ebfbd",
+          "git_sha": "9c67d3c9d81e9bc16cea724ac0ccf7d5f2752e77"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/02-preview.webp",
+          "bytes": 150140,
+          "sha256": "e84ecce6ebf4eca2ccd49a8f6e342b36e859d14ef496d213fc388789c4a089a8",
+          "git_sha": "4146b555276bf48e356e7db57b74e013c6dfdeef"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "下载 (3).png",
+      "width": 1919,
+      "height": 839,
+      "bytes": 1658382,
+      "sha256": "9ab36ba878b94a41f4af7bb1701230843d241c27c3c3d5338079b9828c777cfc",
+      "caption": [
+        "UE Media Player 与空间媒体整合",
+        "UE Media Player and spatial media integration",
+        "UE Media Player und räumliche Medienintegration"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/03-original.png",
+          "bytes": 1658382,
+          "sha256": "9ab36ba878b94a41f4af7bb1701230843d241c27c3c3d5338079b9828c777cfc",
+          "git_sha": "1ba5ea37ff6ffe03ae389ef64d296d75c3f3ba72"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/03-preview.webp",
+          "bytes": 228956,
+          "sha256": "3cdc390f479738b4d3e4a2ab389337f4e61c3e85355fb9a5d8240eee0828f876",
+          "git_sha": "e76652f4540d526473d135e838b99dd1630c3828"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "下载 (4).png",
+      "width": 1132,
+      "height": 609,
+      "bytes": 464920,
+      "sha256": "c3da814dec6f66e0abc50100ca45c4cc9b2fd5ae32c17a2f952d583468326c16",
+      "caption": [
+        "UE DMX Fixture Patch 与 WashLED",
+        "UE DMX Fixture Patch and WashLED",
+        "UE DMX Fixture Patch und WashLED"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/04-original.png",
+          "bytes": 464920,
+          "sha256": "c3da814dec6f66e0abc50100ca45c4cc9b2fd5ae32c17a2f952d583468326c16",
+          "git_sha": "a790b712c5c54b07c73293e02b57312eae7a09a6"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/04-preview.webp",
+          "bytes": 103578,
+          "sha256": "d775d42ed01680bfe7278274d66ed0b29a86b994b1742def7b5d946143d8075b",
+          "git_sha": "bf9217028894278a886a04a0719ca46d074ae835"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "下载 (5).png",
+      "width": 1251,
+      "height": 827,
+      "bytes": 580160,
+      "sha256": "e0f45c03771d62e1f231e1bac309dc508f6346603c5c31a04a495bf7a1e46d2a",
+      "caption": [
+        "TouchDesigner 金橙色视觉与网络",
+        "Gold/orange TouchDesigner visual and network",
+        "Goldoranges TouchDesigner-Visual und Netzwerk"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/05-original.png",
+          "bytes": 580160,
+          "sha256": "e0f45c03771d62e1f231e1bac309dc508f6346603c5c31a04a495bf7a1e46d2a",
+          "git_sha": "10da7f6e393976e418168ca8200879b70c414f5d"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/05-preview.webp",
+          "bytes": 175718,
+          "sha256": "5f067df2a7ebe75b884951c699000a2ff95fc729a184cd114bf3d3893b6c608a",
+          "git_sha": "40e5028933f3a26f153db95938f64c0d0a389eca"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "下载.png",
+      "width": 1919,
+      "height": 1079,
+      "bytes": 821056,
+      "sha256": "ba739efb0eb3f551e0e676c2f17d6cc7df0ac450afe0555f3a99881971e8eab4",
+      "caption": [
+        "TouchDesigner 点状形体与节点",
+        "TouchDesigner point-like form and nodes",
+        "Punktform und Nodes in TouchDesigner"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/06-original.png",
+          "bytes": 821056,
+          "sha256": "ba739efb0eb3f551e0e676c2f17d6cc7df0ac450afe0555f3a99881971e8eab4",
+          "git_sha": "b7ad3f8cddef2e3c1f0a19950f058f5de5329ecc"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/06-preview.webp",
+          "bytes": 260572,
+          "sha256": "438ff04554ee8c97e05310785a8f7c032621fd2c85c9d11bd0afc04ff29d5ec1",
+          "git_sha": "541f008101983ef2789ba75d28139cfdc80a9d3d"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "屏幕截图 2024-05-02 140851.png",
+      "width": 1615,
+      "height": 834,
+      "bytes": 2351127,
+      "sha256": "e094de9cef75be95320e4bd3b73aeef66c36c6a34a71dcf41c0e9a56c6c0edfe",
+      "caption": [
+        "空间表面的彩色区块检查视图",
+        "Colour-block inspection of spatial surfaces",
+        "Farbblock-Prüfansicht der Raumflächen"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/07-original.png",
+          "bytes": 2351127,
+          "sha256": "e094de9cef75be95320e4bd3b73aeef66c36c6a34a71dcf41c0e9a56c6c0edfe",
+          "git_sha": "87690509b93a67eea0a9da527182de270ea42818"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/07-preview.webp",
+          "bytes": 252340,
+          "sha256": "2058f77f3d673fa515c66172ca724f33e27587aa8b6cf307818ef1faa69e3d88",
+          "git_sha": "a5190de1e6cebb2ff285c9281224b58434395198"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "屏幕截图 2024-05-02 142006.png",
+      "width": 866,
+      "height": 745,
+      "bytes": 136689,
+      "sha256": "6de2c72e34c1896c5fb45857e0d97256286988983db870b761a84a31f95bfe69",
+      "caption": [
+        "BP_MovingMirror 蓝图与 DMX Component",
+        "BP_MovingMirror Blueprint and DMX Component",
+        "BP_MovingMirror-Blueprint und DMX Component"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/08-original.png",
+          "bytes": 136689,
+          "sha256": "6de2c72e34c1896c5fb45857e0d97256286988983db870b761a84a31f95bfe69",
+          "git_sha": "172ee6957eada5e0d2f4f2264e73cfa0d52933ea"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/08-preview.webp",
+          "bytes": 58506,
+          "sha256": "393b9aa01353ba8ec8bf89e4ec99f70a0149ce4b4b10039a46460ebad8a8f17b",
+          "git_sha": "0ac1f78bdd1645e20f477750ab9069ef0edf5136"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "屏幕截图 2024-05-02 162832.png",
+      "width": 1914,
+      "height": 813,
+      "bytes": 221678,
+      "sha256": "a26f1d603177b6699a0ae8daaa1d2afae97c5f2ffd3b8aa5d17fd3dbb4b89f8c",
+      "caption": [
+        "Grasshopper 参数化生成节点网络",
+        "Grasshopper parametric geometry network",
+        "Parametrisches Geometrienetzwerk in Grasshopper"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/09-original.png",
+          "bytes": 221678,
+          "sha256": "a26f1d603177b6699a0ae8daaa1d2afae97c5f2ffd3b8aa5d17fd3dbb4b89f8c",
+          "git_sha": "1f0dc2b6731c8788be2379edaee0f937dc89ba28"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/09-preview.webp",
+          "bytes": 59802,
+          "sha256": "fd2c4230b8569f9dc45f6f47a9f6e2cb41ba274af7d3293d8902279660fa0034",
+          "git_sha": "a9d9a38263aa344acfdaa048472707faf4212f35"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "屏幕截图 2024-05-02 163049.png",
+      "width": 1600,
+      "height": 630,
+      "bytes": 819293,
+      "sha256": "1cf4d3fdfd2fa2c7e6593eec79948aa9e69149d38d01b45a651334f54e0c218e",
+      "caption": [
+        "TouchDesigner 粒子视觉网络",
+        "TouchDesigner particle-visual network",
+        "Partikelvisual-Netzwerk in TouchDesigner"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/10-original.png",
+          "bytes": 819293,
+          "sha256": "1cf4d3fdfd2fa2c7e6593eec79948aa9e69149d38d01b45a651334f54e0c218e",
+          "git_sha": "0f22e4d7b836ac7c6b958708caf20f5f596ca0de"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/10-preview.webp",
+          "bytes": 246282,
+          "sha256": "4f3bc86807717589a9d42101b9daa7714c4a0fb71315b7f82da4c309486a8a67",
+          "git_sha": "f8ad3bc6af3777877babce0dd78df6b0acc23f9d"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "屏幕截图 2024-05-03 114918.png",
+      "width": 1432,
+      "height": 721,
+      "bytes": 1074997,
+      "sha256": "8c5da7371ab788c9590167e1bd47fcb60c11262ae85d42b424b593a0676b3bbd",
+      "caption": [
+        "冷暖影像覆盖与人物尺度",
+        "Warm/cool imagery and figure for scale",
+        "Warm-kalte Bildflächen und Figur als Maßstab"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/11-original.png",
+          "bytes": 1074997,
+          "sha256": "8c5da7371ab788c9590167e1bd47fcb60c11262ae85d42b424b593a0676b3bbd",
+          "git_sha": "dccaff17f3a8e6c2677f100a6ca477d4aed12a96"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/11-preview.webp",
+          "bytes": 145334,
+          "sha256": "b7321a27b22be00b721b2419a36c601aee0df2100753a4d91ca6ddd1c32a9509",
+          "git_sha": "0e7a2ffb504818918538bf9583d9dfc13e615138"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "屏幕截图 2024-05-03 142213.png",
+      "width": 1820,
+      "height": 749,
+      "bytes": 1648278,
+      "sha256": "1e85694e4e22d37e0d68aa337e5e752ae90273c46ffa81dbed8a22ef9ffbc29b",
+      "caption": [
+        "暖金灯光、坡道与人物剪影",
+        "Gold light, ramp and figure silhouette",
+        "Goldenes Licht, Rampe und Figurensilhouette"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/12-original.png",
+          "bytes": 1648278,
+          "sha256": "1e85694e4e22d37e0d68aa337e5e752ae90273c46ffa81dbed8a22ef9ffbc29b",
+          "git_sha": "9154a1552b363cc8c28379961bea4bd4078e8c1b"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/12-preview.webp",
+          "bytes": 178414,
+          "sha256": "da40bdadc87475047a564e7e98c9617014086e9d793d03a6e2b238e9c4bc5172",
+          "git_sha": "a1874ff3d505e3c0f4bec417d36ffcd553fe6aea"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "屏幕截图 2024-05-03 153948.png",
+      "width": 1498,
+      "height": 723,
+      "bytes": 1459022,
+      "sha256": "d2b4a3d08cd78c8d970a37faf00bb0ac7be1ad69684234b82364feb32db283e6",
+      "caption": [
+        "红暖空间与地面影像",
+        "Red/warm space and ground imagery",
+        "Rotwarmer Raum und Bodenbild"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/13-original.png",
+          "bytes": 1459022,
+          "sha256": "d2b4a3d08cd78c8d970a37faf00bb0ac7be1ad69684234b82364feb32db283e6",
+          "git_sha": "6e7b490f80bb4ad20030ae7bb6f2cff6d41b026e"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/13-preview.webp",
+          "bytes": 233036,
+          "sha256": "0f1acb3f2dbbee30a59bef15f302d768bdb9ff4bb36f124211b15e529103f863",
+          "git_sha": "21d70c60d0d07d3be22e49b61708b4fb386adea4"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "屏幕截图 2024-05-03 161409.png",
+      "width": 1845,
+      "height": 772,
+      "bytes": 2194354,
+      "sha256": "42e0822b4c3f701033f45538b32607eac416ce5dcc060d50f9dd0b3f7db6d47c",
+      "caption": [
+        "161409：金色空间与线框结构",
+        "161409: gold space and wire structure",
+        "161409: goldener Raum und Drahtstruktur"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/14-original.png",
+          "bytes": 2194354,
+          "sha256": "42e0822b4c3f701033f45538b32607eac416ce5dcc060d50f9dd0b3f7db6d47c",
+          "git_sha": "1a0b4d1e8e4c63e5088af1097380bc46cf8d9dcc"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/14-preview.webp",
+          "bytes": 265832,
+          "sha256": "ca588eb5a6c910e504bab9928d28d8a462f8fd3afa7b5b027631f995a6eefb20",
+          "git_sha": "49ad5a23f212013ad46db2029f100bf1334e12ea"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "屏幕截图 2024-05-03 182842.png",
+      "width": 1453,
+      "height": 767,
+      "bytes": 2189704,
+      "sha256": "10e305435185977f76e30bce0062891404ac521804e3f4776a2eca00a42fdaf4",
+      "caption": [
+        "蓝紫碎片／马赛克式空间视觉",
+        "Blue-violet fragmented/mosaic-like spatial visual",
+        "Blauviolettes fragmentiertes/mosaikartiges Raumvisual"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/15-original.png",
+          "bytes": 2189704,
+          "sha256": "10e305435185977f76e30bce0062891404ac521804e3f4776a2eca00a42fdaf4",
+          "git_sha": "06550517bb2bc456b20886f18321818305000ac5"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/15-preview.webp",
+          "bytes": 360530,
+          "sha256": "e33082f6f742df9d75070bc3afff5dee34637dadd075281df797658365d7df1a",
+          "git_sha": "d2cb340166f3d3752953e0d6d550ed6070e4c093"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "屏幕截图 2024-05-04 014026.png",
+      "width": 1480,
+      "height": 739,
+      "bytes": 980275,
+      "sha256": "928ec9a470f56be8731ce15587af990f8c84dddbf7b842b6c8d7eb169e85f9a9",
+      "caption": [
+        "空间中的交叉线性光束",
+        "Crossing linear beams in the space",
+        "Gekreuzte lineare Strahlen im Raum"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/16-original.png",
+          "bytes": 980275,
+          "sha256": "928ec9a470f56be8731ce15587af990f8c84dddbf7b842b6c8d7eb169e85f9a9",
+          "git_sha": "a4b53f3dd0d084752c167d528aa5fe980c822bba"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/16-preview.webp",
+          "bytes": 146848,
+          "sha256": "fd21816c437d7f865879d4c13f2c446b664884b6a44e3f2af164e0fabf84ebde",
+          "git_sha": "453d20569b72f6ec0fb418691296a24474162f66"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "屏幕截图 2024-05-04 095534.png",
+      "width": 1839,
+      "height": 731,
+      "bytes": 1695088,
+      "sha256": "74b0d94649b31058190fb3e732b2f6235bd07f61cc9528b54468bad28be88927",
+      "caption": [
+        "放射状线束与空间背景",
+        "Radial beams and spatial background",
+        "Radiale Strahlen und Raumhintergrund"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/17-original.png",
+          "bytes": 1695088,
+          "sha256": "74b0d94649b31058190fb3e732b2f6235bd07f61cc9528b54468bad28be88927",
+          "git_sha": "42246ff6c1291c266552a56cf5341e97e576b430"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/17-preview.webp",
+          "bytes": 196936,
+          "sha256": "49416f5f43b831340120d273d48253e8c815ad7f55195e2bba885df064e386e4",
+          "git_sha": "87a9c354365e1e35446019d872fb65b3a732dada"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "屏幕截图 2024-05-04 160703.png",
+      "width": 1427,
+      "height": 733,
+      "bytes": 1555248,
+      "sha256": "1c1a48607f2f956c6e4efdc3276a62f88342fa1c29890c33c592fea8d41f176e",
+      "caption": [
+        "线束交汇与反射表面",
+        "Intersecting beams and reflective surfaces",
+        "Strahlenkreuzung und reflektierende Flächen"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/18-original.png",
+          "bytes": 1555248,
+          "sha256": "1c1a48607f2f956c6e4efdc3276a62f88342fa1c29890c33c592fea8d41f176e",
+          "git_sha": "dff172c4ab4594a8941d02f8590488948d707c11"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/18-preview.webp",
+          "bytes": 209074,
+          "sha256": "7700d99df8aea838546a33595ecb49e1e89119600a0ba8aceb77c4140c78dbd2",
+          "git_sha": "000096d4f354d3b128524d83c62a5397cbe507db"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "屏幕截图 2024-05-05 094250.png",
+      "width": 849,
+      "height": 626,
+      "bytes": 300360,
+      "sha256": "3a4f17ecaea2d15b1f4f7bda0446d68c8ae3ba28add5bf0b1f3f099f5330dd49",
+      "caption": [
+        "094250：空间白模与多边形结构",
+        "094250: spatial white model and polygonal form",
+        "094250: räumliches Weißmodell und Polygonform"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/19-original.png",
+          "bytes": 300360,
+          "sha256": "3a4f17ecaea2d15b1f4f7bda0446d68c8ae3ba28add5bf0b1f3f099f5330dd49",
+          "git_sha": "4167d186c212416a42326a55a21cb99242cd058d"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/19-preview.webp",
+          "bytes": 30136,
+          "sha256": "00e19fe882729d483382fcf3d589b1bc90c40dde8227e5ccd037c3bbd17e8b03",
+          "git_sha": "f11a70042ac2da370478b17c4b8eb8daf7c2221b"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "屏幕截图 2024-05-10 213158.png",
+      "width": 733,
+      "height": 696,
+      "bytes": 795840,
+      "sha256": "6f9ad78617d9cde8f087015c63b27496db1a7110312660f418df341ca66ae829",
+      "caption": [
+        "绿色与暖白灯条实验",
+        "Green and warm-white linear-light experiment",
+        "Grüner und warmweißer Linienlichtversuch"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/20-original.png",
+          "bytes": 795840,
+          "sha256": "6f9ad78617d9cde8f087015c63b27496db1a7110312660f418df341ca66ae829",
+          "git_sha": "a3d3bbd4ba3109f2198cdc9056d3437062f9a762"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/20-preview.webp",
+          "bytes": 141504,
+          "sha256": "0a601dbadf4688659b261ef01b0f86c25fc6c7fdfde97764d05fec04c0614943",
+          "git_sha": "b5fbbce5c4ceb83aa7533b79927bb49247947716"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "屏幕截图 2024-05-11 095442.png",
+      "width": 742,
+      "height": 980,
+      "bytes": 565924,
+      "sha256": "2d0eea624d8307d05424cec06343b79a8615e9bb7f11c56450703311c98e17eb",
+      "caption": [
+        "录屏／视频界面的彩色灯光状态",
+        "Colour-light state in a recording/video interface",
+        "Farblichtzustand in einer Aufnahme-/Videooberfläche"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/21-original.png",
+          "bytes": 565924,
+          "sha256": "2d0eea624d8307d05424cec06343b79a8615e9bb7f11c56450703311c98e17eb",
+          "git_sha": "41737ad588fbc7d0c591140ad1e3693f0f55a3c2"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/21-preview.webp",
+          "bytes": 121818,
+          "sha256": "62b99d83775a335ab88eae8f81a57d4c72c7005ab1b287320a1bc690e3149a0f",
+          "git_sha": "b8aa6ffe89b94ef924ea597360639e5b34c69c13"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "屏幕截图 2024-05-11 113918.png",
+      "width": 1332,
+      "height": 873,
+      "bytes": 389458,
+      "sha256": "bd4926a4431f54baa834ef88f91c554723a234e1f7087154f1b71033eb6f34ac",
+      "caption": [
+        "fog 材质图与半透明设置",
+        "fog material graph and translucency settings",
+        "fog-Materialgraph und Transluzenzeinstellungen"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/22-original.png",
+          "bytes": 389458,
+          "sha256": "bd4926a4431f54baa834ef88f91c554723a234e1f7087154f1b71033eb6f34ac",
+          "git_sha": "4487916758cf7b8512490ffe3a1d9726af5200a3"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/22-preview.webp",
+          "bytes": 114512,
+          "sha256": "ee27652203f9a261d442bf176915d36bd6ad0f2e0d22076535ad8b49a529b8bb",
+          "git_sha": "51b82369a4342f1eb0d6269516f930804a04920e"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "name": "屏幕截图 2024-05-11 140411.png",
+      "width": 1160,
+      "height": 705,
+      "bytes": 1074270,
+      "sha256": "6041ddd5d18fc035217a054c2be2a6dd23df4a1f86ffa7f56f7fb6bf50f54e0e",
+      "caption": [
+        "金色空间纵深与人物尺度",
+        "Gold spatial depth and figure for scale",
+        "Goldene Raumtiefe und Figur als Maßstab"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/23-original.png",
+          "bytes": 1074270,
+          "sha256": "6041ddd5d18fc035217a054c2be2a6dd23df4a1f86ffa7f56f7fb6bf50f54e0e",
+          "git_sha": "1fb66a23ca7d0e7b05637438ff7220f146a789fa"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/23-preview.webp",
+          "bytes": 161234,
+          "sha256": "7aaa25939f03f2bca2f1de4f1e62edc7ae2257db30676a538982bb8eb3944651",
+          "git_sha": "7ff4d064665607176e8c595426342069e155eeaa"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "name": "屏幕截图 2024-05-11 200004.png",
+      "width": 1919,
+      "height": 1019,
+      "bytes": 985010,
+      "sha256": "3216c580c789b3c3f35e14fbfa6a634f70a2e24f37a022a3091c0aa2f9ddf947",
+      "caption": [
+        "UE 半透明／发光材质实验",
+        "UE translucent/emissive material experiment",
+        "Transluzenter/emissiver UE-Materialversuch"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/24-original.png",
+          "bytes": 985010,
+          "sha256": "3216c580c789b3c3f35e14fbfa6a634f70a2e24f37a022a3091c0aa2f9ddf947",
+          "git_sha": "1fc28bdfe3d6bd997e12605114721e793dac1aa4"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/24-preview.webp",
+          "bytes": 151170,
+          "sha256": "a57eb28ff309ca2e7b8bdb4067cac95ec1a514624bf99723fb2722d625dabd93",
+          "git_sha": "1d3e09b0d7d299edf87f551cb42f460b25cd4522"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "屏幕截图 2024-05-12 233533.png",
+      "width": 1347,
+      "height": 718,
+      "bytes": 1063550,
+      "sha256": "98dd5a4445fbeede90fab4d55215aab106b8254bc05bd217b550692b420efaf5",
+      "caption": [
+        "蓝紫立体碎片的视觉探索",
+        "Blue-violet volumetric-fragment visual study",
+        "Blauviolette räumliche Fragmentstudie"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/25-original.png",
+          "bytes": 1063550,
+          "sha256": "98dd5a4445fbeede90fab4d55215aab106b8254bc05bd217b550692b420efaf5",
+          "git_sha": "02c94e5c751d152ac567785963cf16fd2aa89f5f"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/25-preview.webp",
+          "bytes": 175734,
+          "sha256": "1d5fe512bf6586946f8c5d93a20d9c7c3717e1c6dffef0511c76f0f9ad4568d5",
+          "git_sha": "20e96966dbc3bd84a6cb18332c335c8ef9da19a9"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "屏幕截图 2024-05-13 020232.png",
+      "width": 1019,
+      "height": 546,
+      "bytes": 488571,
+      "sha256": "a60e78ccbb50a3092d6059b1c7701b930bbbff27acc7d8df8956bd455a063106",
+      "caption": [
+        "青色射灯与可见光束",
+        "Cyan spots and visible beams",
+        "Cyanfarbene Spots und sichtbare Strahlen"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/26-original.png",
+          "bytes": 488571,
+          "sha256": "a60e78ccbb50a3092d6059b1c7701b930bbbff27acc7d8df8956bd455a063106",
+          "git_sha": "8efd8771d23c3df248164adef6ca56f8ef4f8883"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/26-preview.webp",
+          "bytes": 79676,
+          "sha256": "0c2a1612fdc9693e57d826ed82a77bb0b703115ac4f57ac03fd618b5e68ed0b4",
+          "git_sha": "31b549e1a3b0d4355f37bc1cc76b3f4d560ea443"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "name": "屏幕截图 2024-05-13 101527.png",
+      "width": 1686,
+      "height": 870,
+      "bytes": 1589885,
+      "sha256": "07b45564bbe71aee3390d77555a7802178548b4b57614ae9098f2525300b27c9",
+      "caption": [
+        "粉红投影、立柱与地面反射",
+        "Pink projection, columns and floor reflections",
+        "Rosa Projektion, Stützen und Bodenreflexionen"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/27-original.png",
+          "bytes": 1589885,
+          "sha256": "07b45564bbe71aee3390d77555a7802178548b4b57614ae9098f2525300b27c9",
+          "git_sha": "6d0b1f715f42eb4fc3090b0f5328da96d44e706e"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-graduation-audiovisual/images/27-preview.webp",
+          "bytes": 128242,
+          "sha256": "16d01bc6b1d7b67f79785c617aef706a29bc2f7b6dcc14e1f52f3b9654ec3a40",
+          "git_sha": "c15ccfa317ce0ad3dad9c54edf0791ece2e93052"
+        }
+      ]
+    }
+  ]
+}

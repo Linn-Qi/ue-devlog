@@ -8,6 +8,13 @@
 
 # 2024 | Audiovisual and Lighting Integration: TouchDesigner × Rhino × UE × MagicQ
 
+> Historical graduation project · optional further reading
+
+[![AV12 | 2024-05-03 142213 — Gold light, ramp and figure silhouette](../../../../../records/project/2026-12-14-graduation-audiovisual/images/12-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/12-original.png)
+
+**AV12 | 2024-05-03 142213 — Gold light, ramp and figure silhouette**
+
+
 [Capabilities](../../../CAPABILITIES.md)
 
 
@@ -20,10 +27,13 @@
 - [Goal](#case-section-1)
 - [Pipeline and evidence](#case-section-2)
 - [Visual development](#case-section-3)
-- [Original screenshot sequence (image uploads pending)](#case-section-4)
+- [Earlier screenshot grouping](#case-section-4)
 - [Relevance to Technical Art](#case-section-5)
 - [Still to verify](#case-section-6)
 - [Added retrospective: architectural form, visuals and lighting](#case-section-7)
+
+- [Graduation-project retrospective](#graduation-retrospective)
+- [Original-image archive](#original-image-archive)
 
 <a id="case-section-1"></a>
 
@@ -64,7 +74,7 @@ This is an **architectural overview**, not a verified wiring or protocol diagram
 
 <a id="case-section-4"></a>
 
-## Original screenshot sequence (image uploads pending)
+## Earlier screenshot grouping
 
 1. **Hero / 2024-05-02:** large amber-lit installation with figure for scale and projected-looking imagery.
 2. **Cool/warm spatial states / 2024-04:** purple wireframe rig and red/orange wireframe sphere.
@@ -74,7 +84,7 @@ This is an **architectural overview**, not a verified wiring or protocol diagram
 6. **UE DMX / 2024-04-25 and 04-29:** fixture patches and lighting setup.
 7. **Projection scene / 2024-04-29:** bright generative content across the architectural surface.
 
-The source screenshots were supplied in the conversation but **have not been uploaded to the repository**; no substitute or stock images are used.
+The complete archive is now supplied: 27 originals and shared previews are included in section 9. The seven entries above preserve earlier groupings, not a count of individual source images. No substitute images are used.
 
 <a id="case-section-5"></a>
 
@@ -96,7 +106,7 @@ MagicQ protocol and direction, live vs prerecorded TD media, trigger/timecode lo
 
 This early experiment did not use Houdini. In my current account, the core was **Unreal Engine, TouchDesigner and MagicQ working together, with spatial forms made in Rhino**. I originally wanted to explore parametric generation in Rhino but was still learning; this was an experiment, not an established production tool.
 
-My reference to “Thiessen polygons” means Voronoi forms. I made the relevant geometry in Rhino and brought it into UE. These and the previously described ribbon studies belong to the form exploration. The six images in this message do not show Rhino generation nodes or parameters, so Grasshopper, a particular algorithm or an automated geometry pipeline cannot be inferred.
+My reference to “Thiessen polygons” means Voronoi forms. I made the relevant geometry in Rhino and brought it into UE. These and the previously described ribbon studies belong to the form exploration. The earlier six images did not show Rhino generation nodes. The newly supplied 162832 explicitly shows Grasshopper; section 8 updates this evidence without claiming a recovered runnable definition.
 
 TouchDesigner produced the particle/line visuals. According to my recollection, I brought the content into UE and projected it onto surfaces using projection lights. Images show warm patterns across walls, columns and the floor, as well as similar content in UE Media Player. They support media integration and a spatial projection effect, without establishing the exact light-material wiring or whether every segment used a live stream. Media, lighting control and geometry should not automatically be described as one continuously synchronized system.
 
@@ -113,6 +123,179 @@ MagicQ participated in fixture numbering and control organization. **Fixture IDs
 | 5 | UE scene and Media Player with gold visual content | Media integration, not proof of a live TD stream |
 | 6 | UE DMX Fixture Patch, entries and BP_WashLED actors | Virtual fixture/address organization, not a physical-lamp test |
 
-The seven image slots in the earlier catalogue are groupings of earlier material, not seven individual originals in this message. The six chat images are visually reviewed here; readable source files are still needed for repository image upload. Chat display images, placeholders and generated illustrations are not represented as uploaded originals.
+The seven image slots in the earlier catalogue are groupings of earlier material, not seven individual originals in this message. The six earlier chat images are now archived: table rows 1–6 map to AV05, AV06, AV01, AV02, AV03 and AV04 respectively.
 
 This case belongs to my **lighting and audiovisual-system integration** research, separate from the later game-environment and Houdini work. Its contribution is the early exploration of architectural form, generative media, projection and fixture control together.
+
+
+<a id="graduation-retrospective"></a>
+
+## 8. Graduation-project retrospective: early procedural work and surviving evidence
+
+This was my university graduation project, retained as an optional historical case study. In my account I learned modeling, node-based visuals, early Blueprints, lighting and materials independently without AI assistance, then combined them. It is not an early version of the later Houdini classroom project.
+
+The recovered **2024-05-02 162832** shows a Grasshopper network with parameters, connections and geometry operations. It establishes that my early procedural interest had already become practical Rhino/Grasshopper exploration. Coordinates, radii, counts, curve/extrusion and Pipe-related components are visible; without the definition file, it is not a certified runnable or reusable tool. My later preference for Houdini's organization does not erase this earlier work.
+
+**2024-05-05 094250** is a spatial white-model/polygonal-form study, not a Rhino editing screenshot. **2024-05-03 161409** records gold light, truss/wire structures and reflective surfaces. Other images explore warm/cool states, fragmented or mosaic-like visuals, spots, linear beams and what I described as “holographic projection.” This records virtual visual experiments, not verified physical holographic equipment.
+
+142006 shows BP_MovingMirror's Event Graph and a DMX Component update node, documenting early Blueprint/fixture-logic exploration. A fog material and another translucent/emissive material graph also survive. They are distinct from today's Dream System and cannot reconstruct complete Blueprint behavior from stills.
+
+Hardware limitations led me to preserve the effect mainly through screen recording rather than the intended high-quality offline render. I can no longer locate the original project. These screenshots support a retrospective, not promises of rerunning, re-rendering or performance tests; stronger present hardware does not replace the missing project and dependencies.
+
+<a id="original-image-archive"></a>
+
+## 9. Original-image archive and reading groups
+
+All 27 originals are retained with shared lightweight previews; click for the original PNG. They are grouped by content before later curation. The six earlier chat images now have explicit source-file matches, preserving correspondence despite filename changes.
+
+### A. Rhino/Grasshopper, white model and early Blueprints
+
+[![AV09 | 2024-05-02 162832 — Grasshopper parametric geometry network](../../../../../records/project/2026-12-14-graduation-audiovisual/images/09-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/09-original.png)
+
+**AV09 | 2024-05-02 162832 — Grasshopper parametric geometry network**
+
+<details>
+<summary>More process images · 3</summary>
+
+[![AV19 | 2024-05-05 094250 — 094250: spatial white model and polygonal form](../../../../../records/project/2026-12-14-graduation-audiovisual/images/19-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/19-original.png)
+
+**AV19 | 2024-05-05 094250 — 094250: spatial white model and polygonal form**
+
+[![AV07 | 2024-05-02 140851 — Colour-block inspection of spatial surfaces](../../../../../records/project/2026-12-14-graduation-audiovisual/images/07-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/07-original.png)
+
+**AV07 | 2024-05-02 140851 — Colour-block inspection of spatial surfaces**
+
+[![AV08 | 2024-05-02 142006 — BP_MovingMirror Blueprint and DMX Component](../../../../../records/project/2026-12-14-graduation-audiovisual/images/08-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/08-original.png)
+
+**AV08 | 2024-05-02 142006 — BP_MovingMirror Blueprint and DMX Component**
+
+</details>
+
+### B. TouchDesigner visual generation
+
+[![AV05 | 下载 (5) — Gold/orange TouchDesigner visual and network](../../../../../records/project/2026-12-14-graduation-audiovisual/images/05-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/05-original.png)
+
+**AV05 | 下载 (5) — Gold/orange TouchDesigner visual and network**
+
+<details>
+<summary>More process images · 2</summary>
+
+[![AV06 | 下载 — TouchDesigner point-like form and nodes](../../../../../records/project/2026-12-14-graduation-audiovisual/images/06-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/06-original.png)
+
+**AV06 | 下载 — TouchDesigner point-like form and nodes**
+
+[![AV10 | 2024-05-02 163049 — TouchDesigner particle-visual network](../../../../../records/project/2026-12-14-graduation-audiovisual/images/10-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/10-original.png)
+
+**AV10 | 2024-05-02 163049 — TouchDesigner particle-visual network**
+
+</details>
+
+### C. Media and spatial lighting/colour
+
+[![AV02 | 下载 (2) — Warm generative visual on architectural surfaces](../../../../../records/project/2026-12-14-graduation-audiovisual/images/02-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/02-original.png)
+
+**AV02 | 下载 (2) — Warm generative visual on architectural surfaces**
+
+<details>
+<summary>More process images · 6</summary>
+
+[![AV03 | 下载 (3) — UE Media Player and spatial media integration](../../../../../records/project/2026-12-14-graduation-audiovisual/images/03-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/03-original.png)
+
+**AV03 | 下载 (3) — UE Media Player and spatial media integration**
+
+[![AV11 | 2024-05-03 114918 — Warm/cool imagery and figure for scale](../../../../../records/project/2026-12-14-graduation-audiovisual/images/11-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/11-original.png)
+
+**AV11 | 2024-05-03 114918 — Warm/cool imagery and figure for scale**
+
+[![AV12 | 2024-05-03 142213 — Gold light, ramp and figure silhouette](../../../../../records/project/2026-12-14-graduation-audiovisual/images/12-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/12-original.png)
+
+**AV12 | 2024-05-03 142213 — Gold light, ramp and figure silhouette**
+
+[![AV13 | 2024-05-03 153948 — Red/warm space and ground imagery](../../../../../records/project/2026-12-14-graduation-audiovisual/images/13-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/13-original.png)
+
+**AV13 | 2024-05-03 153948 — Red/warm space and ground imagery**
+
+[![AV14 | 2024-05-03 161409 — 161409: gold space and wire structure](../../../../../records/project/2026-12-14-graduation-audiovisual/images/14-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/14-original.png)
+
+**AV14 | 2024-05-03 161409 — 161409: gold space and wire structure**
+
+[![AV15 | 2024-05-03 182842 — Blue-violet fragmented/mosaic-like spatial visual](../../../../../records/project/2026-12-14-graduation-audiovisual/images/15-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/15-original.png)
+
+**AV15 | 2024-05-03 182842 — Blue-violet fragmented/mosaic-like spatial visual**
+
+</details>
+
+### D. Fixtures, beams and patching
+
+[![AV01 | 下载 (1) — Red space and suspended wire spheres](../../../../../records/project/2026-12-14-graduation-audiovisual/images/01-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/01-original.png)
+
+**AV01 | 下载 (1) — Red space and suspended wire spheres**
+
+<details>
+<summary>More process images · 6</summary>
+
+[![AV04 | 下载 (4) — UE DMX Fixture Patch and WashLED](../../../../../records/project/2026-12-14-graduation-audiovisual/images/04-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/04-original.png)
+
+**AV04 | 下载 (4) — UE DMX Fixture Patch and WashLED**
+
+[![AV16 | 2024-05-04 014026 — Crossing linear beams in the space](../../../../../records/project/2026-12-14-graduation-audiovisual/images/16-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/16-original.png)
+
+**AV16 | 2024-05-04 014026 — Crossing linear beams in the space**
+
+[![AV17 | 2024-05-04 095534 — Radial beams and spatial background](../../../../../records/project/2026-12-14-graduation-audiovisual/images/17-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/17-original.png)
+
+**AV17 | 2024-05-04 095534 — Radial beams and spatial background**
+
+[![AV18 | 2024-05-04 160703 — Intersecting beams and reflective surfaces](../../../../../records/project/2026-12-14-graduation-audiovisual/images/18-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/18-original.png)
+
+**AV18 | 2024-05-04 160703 — Intersecting beams and reflective surfaces**
+
+[![AV20 | 2024-05-10 213158 — Green and warm-white linear-light experiment](../../../../../records/project/2026-12-14-graduation-audiovisual/images/20-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/20-original.png)
+
+**AV20 | 2024-05-10 213158 — Green and warm-white linear-light experiment**
+
+[![AV26 | 2024-05-13 020232 — Cyan spots and visible beams](../../../../../records/project/2026-12-14-graduation-audiovisual/images/26-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/26-original.png)
+
+**AV26 | 2024-05-13 020232 — Cyan spots and visible beams**
+
+</details>
+
+### E. UE material experiments
+
+[![AV22 | 2024-05-11 113918 — fog material graph and translucency settings](../../../../../records/project/2026-12-14-graduation-audiovisual/images/22-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/22-original.png)
+
+**AV22 | 2024-05-11 113918 — fog material graph and translucency settings**
+
+<details>
+<summary>More process images · 1</summary>
+
+[![AV24 | 2024-05-11 200004 — UE translucent/emissive material experiment](../../../../../records/project/2026-12-14-graduation-audiovisual/images/24-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/24-original.png)
+
+**AV24 | 2024-05-11 200004 — UE translucent/emissive material experiment**
+
+</details>
+
+### F. Recording and further visual states
+
+[![AV21 | 2024-05-11 095442 — Colour-light state in a recording/video interface](../../../../../records/project/2026-12-14-graduation-audiovisual/images/21-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/21-original.png)
+
+**AV21 | 2024-05-11 095442 — Colour-light state in a recording/video interface**
+
+<details>
+<summary>More process images · 3</summary>
+
+[![AV23 | 2024-05-11 140411 — Gold spatial depth and figure for scale](../../../../../records/project/2026-12-14-graduation-audiovisual/images/23-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/23-original.png)
+
+**AV23 | 2024-05-11 140411 — Gold spatial depth and figure for scale**
+
+[![AV25 | 2024-05-12 233533 — Blue-violet volumetric-fragment visual study](../../../../../records/project/2026-12-14-graduation-audiovisual/images/25-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/25-original.png)
+
+**AV25 | 2024-05-12 233533 — Blue-violet volumetric-fragment visual study**
+
+[![AV27 | 2024-05-13 101527 — Pink projection, columns and floor reflections](../../../../../records/project/2026-12-14-graduation-audiovisual/images/27-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/27-original.png)
+
+**AV27 | 2024-05-13 101527 — Pink projection, columns and floor reflections**
+
+</details>
+
+[Source-image manifest and checksums](../../../../../records/project/2026-12-14-graduation-audiovisual/manifest.json)

@@ -45,6 +45,9 @@ Material to add: earlier lighting projects, integration workflows, control inter
 
 ## 3. Characters and digital humans
 
+[2024 additional case: MetaHuman self-portrait and Live Link Face experiment](records/digital-humans/2024-metahuman-self-portrait/README.md) — Blender face preparation, character generation and facial-control exploration, with four originals. Not adopted further because of resource demands and control results; not a currently deployed complete character pipeline.
+
+
 My earlier research included the **full MetaHuman production workflow**. This area remains distinct so that future cases can show how character production connects with lighting, cameras, and engine presentation.
 
 Material to add: specific work, stages actually completed, inputs and outputs, my responsibilities, and result comparisons. Rigging and animation-system skills will be documented through actual cases rather than inferred from MetaHuman research alone.
@@ -75,3 +78,11 @@ Each case will develop the sequence “goal → my contribution → method → r
 ### Earlier case study: audiovisual staging and DMX (2024)
 
 [Read the 2024 TouchDesigner × Rhino × Unreal Engine × DMX / MagicQ case study](records/virtual-production/2024-realtime-audiovisual-dmx/README.md). Documents procedural visual work, Rhino/Datasmith, UE media and DMX fixture setup, plus the author's description of MagicQ involvement. Exact protocols, time synchronization and physical fixture operation remain unverified. An independent historical project, not a 2026 AI workflow.
+
+
+### Early independent research · further reading
+
+- [2024 graduation work: space, generative visuals and lighting (27 originals)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+- [2024 MetaHuman character experiment (four originals)](records/digital-humans/2024-metahuman-self-portrait/README.md)
+
+These preserve my reported independent learning before AI assistance; later AI/Codex code and workflow research is documented separately.

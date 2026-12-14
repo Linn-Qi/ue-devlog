@@ -8,6 +8,13 @@
 
 # 2024｜实时视听与灯光联动：TouchDesigner × Rhino × UE × MagicQ
 
+> 历史毕业作品 · 可选补充阅读
+
+[![AV12 | 2024-05-03 142213 — 暖金灯光、坡道与人物剪影](../../project/2026-12-14-graduation-audiovisual/images/12-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/12-original.png)
+
+**AV12 | 2024-05-03 142213 — 暖金灯光、坡道与人物剪影**
+
+
 [能力总览](../../../CAPABILITIES.md)
 
 
@@ -22,10 +29,13 @@
 - [1. 项目目标和个人工作](#case-section-1)
 - [2. 工作流程与组件职责](#case-section-2)
 - [3. 视觉设计：从二维生成图像到三维光空间](#case-section-3)
-- [4. 截图证据目录（原图尚待入库）](#case-section-4)
+- [4. 早期截图分组索引](#case-section-4)
 - [5. 项目价值与范围](#case-section-5)
 - [6. 未核对的技术细节（诚实披露）](#case-section-6)
 - [7. 本次补充：从建筑形体到视听与灯光联动](#case-section-7)
+
+- [8. 毕业作品与早期研究补记](#graduation-retrospective)
+- [9. 原图归档](#original-image-archive)
 
 <a id="case-section-1"></a>
 
@@ -88,9 +98,9 @@ UE 界面中的 Fixture Patch 表列展示多个 Universe、WashLED、Pyro 等�
 
 <a id="case-section-4"></a>
 
-## 4. 截图证据目录（原图尚待入库）
+## 4. 早期截图分组索引
 
-以下是作者本次提供的、日期为 2024 年 4–5 月的原始截图；**本次 GitHub 提交只有文字和配图位置，没有将聊天附件上传为 GitHub 图片**。
+早期材料按下列七个图位归组。现已收到完整压缩包，27 张原图及预览见第 9 节；日期依据文件名或可见界面，未命名下载图不额外推定日期。
 
 | 图位 | 画面内容 | 证据范围 |
 | --- | --- | --- |
@@ -102,7 +112,7 @@ UE 界面中的 Fixture Patch 表列展示多个 Universe、WashLED、Pyro 等�
 | 06 — DMX / Fixture Patch | 2024-04-25、04-29：UE 中的灯具分配和灯光调试 | DMX 虚拟舞台配置 |
 | 07 — 投影呈现 | 2024-04-29：暖色生成视觉在高大厅墙面展示 | 场景表现 / 影像整合 |
 
-建议补图时将原图存为同级 `images/` 下、用上述编号命名，再添加 Markdown 图片引用。此处暂不添加无法访问的图片链接，也不使用 AI 图像替代原始工程证据。
+原始 PNG 与共享 WebP 预览现已归档；这张表保留原有分组思路，不把七个图位当成七张单独图片。
 
 <a id="case-section-5"></a>
 
@@ -133,7 +143,7 @@ UE 界面中的 Fixture Patch 表列展示多个 Universe、WashLED、Pyro 等�
 
 这项早期实验没有使用 Houdini。按我本次回顾，核心是 **Unreal Engine、TouchDesigner 与 MagicQ 的联动，再结合 Rhino 制作的空间形体**。当时我希望在 Rhino 探索参数化生成，但经验尚浅，属于方法探索，不将它描述为已经成熟的参数化工具。
 
-我提到的“泰森多边形”指 Voronoi（泰森／沃罗诺伊）形式：先在 Rhino 制作相关形体，再导入 UE 组织空间。该形式与弯曲带状草模都属于本项目的形体探索；当前六张补充图没有展示 Rhino 的生成节点或参数，不能推定使用了 Grasshopper、某一种生成算法或全自动的几何管线。
+我提到的“泰森多边形”指 Voronoi（泰森／沃罗诺伊）形式：先在 Rhino 制作相关形体，再导入 UE 组织空间。该形式与弯曲带状草模都属于本项目的形体探索；早先六张图没有 Rhino 生成网络；新提供的 162832 已明确展示 Grasshopper 节点，更新见第 8 节，具体源定义及完整运行仍未恢复。
 
 TouchDesigner 负责粒子／线性视觉的制作。我将这些视觉内容带入 UE，并据本人的描述，以投影灯的方式投放到空间表面。截图能看到暖色图案覆盖墙面、立柱和地面，也能看到 UE Media Player 播放相似内容。这支持“媒体整合与空间投影效果”的记录，但不足以确认投影灯材质接线，或判定所有段落都采用实时传输。视觉内容、灯具控制与场景建模应分开描述，不自动推导为三个软件全程实时同步。
 
@@ -150,6 +160,179 @@ MagicQ 在我的流程中参与灯具编号与控制组织。这里需区分 **�
 | 5 | UE 场景与 Media Player 中的金色视觉内容 | 媒体资源与空间效果的整合；不直接认定为 TD 实时串流 |
 | 6 | UE DMX Fixture Patch、灯具条目与 BP_WashLED | 虚拟灯光配置与地址组织；不是实体灯具实测记录 |
 
-本次文字按聊天中可见的六张图核对；之前目录中的七个图位是早先材料的分组，不与这里一一等同。原图仍需以可读取的图片文件入库，不能把聊天显示图、旧目录占位或生成示意图冒充已上传的原始文件。
+此前六张聊天图现已入库，按本段表格 1–6 顺序对应 AV05、AV06、AV01、AV02、AV03、AV04。之前目录的七个图位仍作为分组，不与六张图一一等同。
 
 这一案例归入我的**灯光与视听系统联动**研究，与后来的游戏环境、Houdini 程序化资产记录分别保留。它体现的是早期把建筑形体、生成视觉、投影和灯具控制组合起来的实验思路。
+
+
+<a id="graduation-retrospective"></a>
+
+## 8. 毕业作品补记：早期程序化、空间实验与保存边界
+
+这是我的大学毕业作品，作为可选阅读的历史补充案例保留。按我本次回顾，当时没有 AI 辅助，主要靠自己逐步学习建模、节点视觉、初步蓝图、灯光和材料，再把它们组合起来；不是后来 Houdini 教室项目的早期版本。
+
+新找回的 **2024-05-02 162832** 展示 Grasshopper 的参数、连线及几何操作网络。这补充了真实的早期程序化证据：当时并非只有参数化的想法，已经在 Rhino／Grasshopper 中搭建和探索。可辨认坐标、半径、数量、曲线／拉伸和 Pipe 等构件，但缺少源定义文件，不能把截图解释成完整可运行或可复用工具。现在我觉得 Houdini 的组织方式更适合自己，这是后来的个人工作流偏好，不改写早期已经做过的探索。
+
+**2024-05-05 094250** 是空间白模和多边形结构的造型记录，不是 Rhino 操作界面。**2024-05-03 161409** 则记录金色光照、桁架／线框和反射表面的空间组合。其他图还包含冷暖切换、碎片／马赛克式视觉、射灯与线性光束，以及我称为“全息投影”的视觉实验。这里记录的是虚拟空间的视觉尝试，不把“全息”直接当作已完成的实体全息设备。
+
+142006 中可见 BP_MovingMirror 的 Event Graph 与 DMX Component 更新节点，表明当时已有初步蓝图与灯具逻辑探索；后续还留下 fog 材质图和另一张半透明／发光材质图。它们不等于现在的 Dream System，也不足以从截图恢复完整蓝图行为。
+
+当时的电脑性能限制了我的输出选择，所以主要通过录屏保留效果，而不是完成预期的高质量离线渲染。按我目前的情况，原工程已经找不到；现有截图用于回顾，不能据此承诺恢复运行、重渲染或性能测试。更强的当前硬件也不能替代丢失的工程与依赖。
+
+<a id="original-image-archive"></a>
+
+## 9. 原图归档与阅读分组
+
+本批 27 张原图全部保留，共用轻量预览；点击图片查看原始 PNG。先按内容分组，后续仍可筛选。此前六张聊天图现已与实际文件对应，文件名变化不会丢失这层对应关系。
+
+### A. Rhino／Grasshopper、白模与初步蓝图
+
+[![AV09 | 2024-05-02 162832 — Grasshopper 参数化生成节点网络](../../project/2026-12-14-graduation-audiovisual/images/09-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/09-original.png)
+
+**AV09 | 2024-05-02 162832 — Grasshopper 参数化生成节点网络**
+
+<details>
+<summary>更多过程图 · 3</summary>
+
+[![AV19 | 2024-05-05 094250 — 094250：空间白模与多边形结构](../../project/2026-12-14-graduation-audiovisual/images/19-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/19-original.png)
+
+**AV19 | 2024-05-05 094250 — 094250：空间白模与多边形结构**
+
+[![AV07 | 2024-05-02 140851 — 空间表面的彩色区块检查视图](../../project/2026-12-14-graduation-audiovisual/images/07-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/07-original.png)
+
+**AV07 | 2024-05-02 140851 — 空间表面的彩色区块检查视图**
+
+[![AV08 | 2024-05-02 142006 — BP_MovingMirror 蓝图与 DMX Component](../../project/2026-12-14-graduation-audiovisual/images/08-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/08-original.png)
+
+**AV08 | 2024-05-02 142006 — BP_MovingMirror 蓝图与 DMX Component**
+
+</details>
+
+### B. TouchDesigner 视觉生成
+
+[![AV05 | 下载 (5) — TouchDesigner 金橙色视觉与网络](../../project/2026-12-14-graduation-audiovisual/images/05-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/05-original.png)
+
+**AV05 | 下载 (5) — TouchDesigner 金橙色视觉与网络**
+
+<details>
+<summary>更多过程图 · 2</summary>
+
+[![AV06 | 下载 — TouchDesigner 点状形体与节点](../../project/2026-12-14-graduation-audiovisual/images/06-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/06-original.png)
+
+**AV06 | 下载 — TouchDesigner 点状形体与节点**
+
+[![AV10 | 2024-05-02 163049 — TouchDesigner 粒子视觉网络](../../project/2026-12-14-graduation-audiovisual/images/10-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/10-original.png)
+
+**AV10 | 2024-05-02 163049 — TouchDesigner 粒子视觉网络**
+
+</details>
+
+### C. 媒体投放与空间光色
+
+[![AV02 | 下载 (2) — 暖色生成视觉与建筑表面](../../project/2026-12-14-graduation-audiovisual/images/02-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/02-original.png)
+
+**AV02 | 下载 (2) — 暖色生成视觉与建筑表面**
+
+<details>
+<summary>更多过程图 · 6</summary>
+
+[![AV03 | 下载 (3) — UE Media Player 与空间媒体整合](../../project/2026-12-14-graduation-audiovisual/images/03-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/03-original.png)
+
+**AV03 | 下载 (3) — UE Media Player 与空间媒体整合**
+
+[![AV11 | 2024-05-03 114918 — 冷暖影像覆盖与人物尺度](../../project/2026-12-14-graduation-audiovisual/images/11-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/11-original.png)
+
+**AV11 | 2024-05-03 114918 — 冷暖影像覆盖与人物尺度**
+
+[![AV12 | 2024-05-03 142213 — 暖金灯光、坡道与人物剪影](../../project/2026-12-14-graduation-audiovisual/images/12-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/12-original.png)
+
+**AV12 | 2024-05-03 142213 — 暖金灯光、坡道与人物剪影**
+
+[![AV13 | 2024-05-03 153948 — 红暖空间与地面影像](../../project/2026-12-14-graduation-audiovisual/images/13-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/13-original.png)
+
+**AV13 | 2024-05-03 153948 — 红暖空间与地面影像**
+
+[![AV14 | 2024-05-03 161409 — 161409：金色空间与线框结构](../../project/2026-12-14-graduation-audiovisual/images/14-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/14-original.png)
+
+**AV14 | 2024-05-03 161409 — 161409：金色空间与线框结构**
+
+[![AV15 | 2024-05-03 182842 — 蓝紫碎片／马赛克式空间视觉](../../project/2026-12-14-graduation-audiovisual/images/15-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/15-original.png)
+
+**AV15 | 2024-05-03 182842 — 蓝紫碎片／马赛克式空间视觉**
+
+</details>
+
+### D. 灯具、光束与编号
+
+[![AV01 | 下载 (1) — 红色空间与悬浮线框球体](../../project/2026-12-14-graduation-audiovisual/images/01-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/01-original.png)
+
+**AV01 | 下载 (1) — 红色空间与悬浮线框球体**
+
+<details>
+<summary>更多过程图 · 6</summary>
+
+[![AV04 | 下载 (4) — UE DMX Fixture Patch 与 WashLED](../../project/2026-12-14-graduation-audiovisual/images/04-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/04-original.png)
+
+**AV04 | 下载 (4) — UE DMX Fixture Patch 与 WashLED**
+
+[![AV16 | 2024-05-04 014026 — 空间中的交叉线性光束](../../project/2026-12-14-graduation-audiovisual/images/16-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/16-original.png)
+
+**AV16 | 2024-05-04 014026 — 空间中的交叉线性光束**
+
+[![AV17 | 2024-05-04 095534 — 放射状线束与空间背景](../../project/2026-12-14-graduation-audiovisual/images/17-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/17-original.png)
+
+**AV17 | 2024-05-04 095534 — 放射状线束与空间背景**
+
+[![AV18 | 2024-05-04 160703 — 线束交汇与反射表面](../../project/2026-12-14-graduation-audiovisual/images/18-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/18-original.png)
+
+**AV18 | 2024-05-04 160703 — 线束交汇与反射表面**
+
+[![AV20 | 2024-05-10 213158 — 绿色与暖白灯条实验](../../project/2026-12-14-graduation-audiovisual/images/20-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/20-original.png)
+
+**AV20 | 2024-05-10 213158 — 绿色与暖白灯条实验**
+
+[![AV26 | 2024-05-13 020232 — 青色射灯与可见光束](../../project/2026-12-14-graduation-audiovisual/images/26-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/26-original.png)
+
+**AV26 | 2024-05-13 020232 — 青色射灯与可见光束**
+
+</details>
+
+### E. UE 材质试验
+
+[![AV22 | 2024-05-11 113918 — fog 材质图与半透明设置](../../project/2026-12-14-graduation-audiovisual/images/22-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/22-original.png)
+
+**AV22 | 2024-05-11 113918 — fog 材质图与半透明设置**
+
+<details>
+<summary>更多过程图 · 1</summary>
+
+[![AV24 | 2024-05-11 200004 — UE 半透明／发光材质实验](../../project/2026-12-14-graduation-audiovisual/images/24-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/24-original.png)
+
+**AV24 | 2024-05-11 200004 — UE 半透明／发光材质实验**
+
+</details>
+
+### F. 录屏与其他视觉状态
+
+[![AV21 | 2024-05-11 095442 — 录屏／视频界面的彩色灯光状态](../../project/2026-12-14-graduation-audiovisual/images/21-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/21-original.png)
+
+**AV21 | 2024-05-11 095442 — 录屏／视频界面的彩色灯光状态**
+
+<details>
+<summary>更多过程图 · 3</summary>
+
+[![AV23 | 2024-05-11 140411 — 金色空间纵深与人物尺度](../../project/2026-12-14-graduation-audiovisual/images/23-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/23-original.png)
+
+**AV23 | 2024-05-11 140411 — 金色空间纵深与人物尺度**
+
+[![AV25 | 2024-05-12 233533 — 蓝紫立体碎片的视觉探索](../../project/2026-12-14-graduation-audiovisual/images/25-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/25-original.png)
+
+**AV25 | 2024-05-12 233533 — 蓝紫立体碎片的视觉探索**
+
+[![AV27 | 2024-05-13 101527 — 粉红投影、立柱与地面反射](../../project/2026-12-14-graduation-audiovisual/images/27-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/27-original.png)
+
+**AV27 | 2024-05-13 101527 — 粉红投影、立柱与地面反射**
+
+</details>
+
+[原图来源与校验清单](../../project/2026-12-14-graduation-audiovisual/manifest.json)

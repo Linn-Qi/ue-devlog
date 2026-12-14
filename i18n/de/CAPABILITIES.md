@@ -45,6 +45,9 @@ Noch zu ergänzen: frühere Lichtprojekte, Verknüpfungsabläufe, Bedienoberflä
 
 ## 3. Figuren und digitale Menschen
 
+[Ergänzender Fall 2024: MetaHuman-Porträt und Live-Link-Face-Versuch](records/digital-humans/2024-metahuman-self-portrait/README.md) — Blender-Gesichtsvorbereitung, Figurenerzeugung und Gesichtssteuerung mit vier Originalen. Wegen Ressourcenbedarf und Steuerungsergebnis nicht weiter übernommen; keine aktuell eingesetzte vollständige Figurenpipeline.
+
+
 Meine frühere Forschung umfasste den **vollständigen MetaHuman-Produktionsablauf**. Dieser Bereich bleibt eigenständig, um später das Zusammenspiel von Figurenproduktion, Licht, Kamera und Engine-Darstellung zu zeigen.
 
 Noch zu ergänzen: konkrete Arbeiten, tatsächlich abgeschlossene Produktionsschritte, Ein- und Ausgaben, meine Aufgaben und Ergebnisvergleiche. Kompetenzen in Rigging und Animationssystemen werden anhand tatsächlicher Fälle dokumentiert und nicht allein aus MetaHuman-Forschung abgeleitet.
@@ -75,3 +78,11 @@ Jede Fallstudie wird nach „Ziel → mein Beitrag → Methode → Ergebnis → 
 ### Frühere Fallstudie: Audiovisuelle Inszenierung und DMX (2024)
 
 [Fallstudie TouchDesigner × Rhino × Unreal Engine × DMX / MagicQ (2024)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md). Dokumentiert generative Visuals, Rhino/Datasmith, UE-Medien und DMX-Fixture-Konfiguration sowie die von der Autorin beschriebene MagicQ-Anbindung. Protokolle, Zeitsynchronisation und reale Leuchten sind nicht geprüft. Eigenständiges Projekt von 2024, keine KI-Pipeline von 2026.
+
+
+### Frühe selbstständige Forschung · Vertiefung
+
+- [Abschlussarbeit 2024: Raum, generative Visuals und Licht (27 Originale)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+- [MetaHuman-Figurenversuch 2024 (vier Originale)](records/digital-humans/2024-metahuman-self-portrait/README.md)
+
+Diese Berichte bewahren mein beschriebenes selbstständiges Lernen vor KI-Hilfe; spätere KI-/Codex-Arbeit an Code und Abläufen wird getrennt dokumentiert.

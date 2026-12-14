@@ -45,6 +45,9 @@
 
 ## 3. 人物与数字人
 
+[2024 补充案例：MetaHuman 肖像角色与 Live Link Face 尝试](records/digital-humans/2024-metahuman-self-portrait/README.md) — Blender 脸部准备、角色生成与面部控制探索，附 4 张原图。因当时的资源负担和控制效果未继续采用，不作为当前完整角色管线。
+
+
 本人较早研究过 **MetaHuman 全流程制作**。这一方向单独保留，便于后续展示人物制作如何与灯光、镜头和引擎呈现结合。
 
 待补材料：具体作品、实际完成的流程阶段、输入与输出、本人负责范围及结果对照。角色绑定、动画系统等能力将按提供的案例记录，不能仅凭 MetaHuman 研究经历推定。
@@ -75,3 +78,11 @@ XR／VR 作为上述能力的应用方向单独索引。灯光、电影叙事和
 ### 2024 年独立案例：虚拟展演、程序化视觉与 DMX 灯光
 
 [查看完整案例：TouchDesigner × Rhino × UE × DMX / MagicQ（2024）](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)。本次补入了 2024 年 4–5 月的原始截图线索、TouchDesigner 粒子生成、Rhino/Datasmith 空间资产、UE Media Player 和 UE DMX Fixture Patch，以及作者描述的 MagicQ 参与控制。MagicQ 具体信号协议、实时同步和实体灯具测试仍待原工程验证；它是独立于 2026 年游戏项目的历史作品。
+
+
+### 早期独立研究 · 补充阅读
+
+- [2024 毕业作品：空间、生成视觉与灯光联动（27 张原图）](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+- [2024 MetaHuman 人物实验（4 张原图）](records/digital-humans/2024-metahuman-self-portrait/README.md)
+
+这两项记录保留了本人所述没有 AI 辅助时的学习与试验状态；后来 AI／Codex 协作的代码和流程研发另行记录。
