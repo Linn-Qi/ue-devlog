@@ -8,9 +8,35 @@
 
 # Texturierung, Materialien und Umgebungsgestaltung
 
+<!-- layout:v1:start -->
+[Prozessübersicht](../../project/classroom-process-guide/README.md) · [← Komposition, Farbe und Blickpunkt](../composition-and-value-development/README.md) · [Hintergrund, Raumwiederverwendung und Licht →](../exterior-depth-and-detail/README.md)
+<!-- layout:v1:end -->
+
+
+
 Aktualisiert: 2026-12-14
 
 [Umgebung](../../../Environment.md) · [Materialien](../../../Material.md) · [UV](../../../records/houdini/uv-and-material-workflow/README.md) · [Painter Python](../../../Substance_Painter_AI_Codec.md) · [Dream System](../../../Dream_System.md)
+
+
+
+<!-- layout:v1:start -->
+**Auf dieser Seite**
+
+- [1. Umfang und Ergebnis](#layout-section-1)
+- [2. UVs, Materialzuweisung und bemalbares Layout](#layout-section-2)
+- [3. Painter: Entwurf automatisieren, Details beurteilen](#layout-section-3)
+- [4. Sampler, Designer und Vorschau am tatsächlichen Asset](#layout-section-4)
+- [5. UE-Materialien, Licht und Traumbild](#layout-section-5)
+- [6. Offen: Bodenflimmern](#layout-section-6)
+- [Danach: Hintergrundtiefe und Kompositionsverfeinerung](#layout-section-7)
+<!-- layout:v1:end -->
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-1"></a>
+<!-- layout:v1:end -->
 
 ## 1. Umfang und Ergebnis
 
@@ -21,6 +47,12 @@ Die UV-Erkundung dauerte laut meinem Rückblick ungefähr vom 8. bis zum 24.–2
 [![LOOK01 | 2026-11-23 225208 — Studie des verformten Klassenzimmers](../../../../../records/project/2026-12-14-environment-lookdev/images/01-preview.webp)](../../../../../records/project/2026-12-14-environment-lookdev/images/01-original.png)
 
 **LOOK01 | 2026-11-23 225208 — Studie des verformten Klassenzimmers**
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-2"></a>
+<!-- layout:v1:end -->
 
 ## 2. UVs, Materialzuweisung und bemalbares Layout
 
@@ -33,6 +65,13 @@ Prozedurale Assets wie Leitungen machten getrennte Prüfungen erforderlich: gül
 [![LOOK02 | 2026-11-23 233650 — Houdini-Raum und nummerierte Schachbrettprüfung](../../../../../records/project/2026-12-14-environment-lookdev/images/02-preview.webp)](../../../../../records/project/2026-12-14-environment-lookdev/images/02-original.png)
 
 **LOOK02 | 2026-11-23 233650 — Houdini-Raum und nummerierte Schachbrettprüfung**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 5 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
 
 [![LOOK03 | 2026-11-24 190259 — Auffällige Painter-Darstellung und 2D-Layout](../../../../../records/project/2026-12-14-environment-lookdev/images/03-preview.webp)](../../../../../records/project/2026-12-14-environment-lookdev/images/03-original.png)
 
@@ -54,6 +93,18 @@ Prozedurale Assets wie Leitungen machten getrennte Prüfungen erforderlich: gül
 
 **LOOK14 | 2026-11-27 223603 — Verformte Szene und Schachbrett an Büchern/Möbeln**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-3"></a>
+<!-- layout:v1:end -->
+
 ## 3. Painter: Entwurf automatisieren, Details beurteilen
 
 Ich testete Grundfarben und wiederkehrende Arbeitsschritte über die Python-Konsole von Painter; Wand und Tafelbereich sind Beispiele dieser Phase. 180208 dokumentiert einen detaillierteren Versuch sowie Konsolenfehler. Der genaue Fehler wird nicht aus einer Miniaturansicht abgeleitet; ein Ergebnisbild beweist keinen vollständigen fehlerfreien Skriptlauf.
@@ -66,9 +117,28 @@ Ich nutzte KI deshalb für Modellrichtung, Grundfarben und Entwürfe. Anschließ
 
 **LOOK06 | 2026-11-25 151314 — Painter-Grundfarbe und Python-Konsolentest**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 [![LOOK07 | 2026-11-25 180208 — Detailversuch und Konsolenfehler](../../../../../records/project/2026-12-14-environment-lookdev/images/07-preview.webp)](../../../../../records/project/2026-12-14-environment-lookdev/images/07-original.png)
 
 **LOOK07 | 2026-11-25 180208 — Detailversuch und Konsolenfehler**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-4"></a>
+<!-- layout:v1:end -->
 
 ## 4. Sampler, Designer und Vorschau am tatsächlichen Asset
 
@@ -80,9 +150,28 @@ Eine Kugelvorschau hilft beim Beurteilen der Lichtreaktion, ersetzt aber nicht d
 
 **LOOK09 | 2026-11-26 212115 — Sampler-Konvertierung und Kugelvorschau**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 [![LOOK10 | 2026-11-26 213840 — Oberflächenbearbeitung und 2D-Layout in Painter](../../../../../records/project/2026-12-14-environment-lookdev/images/10-preview.webp)](../../../../../records/project/2026-12-14-environment-lookdev/images/10-original.png)
 
 **LOOK10 | 2026-11-26 213840 — Oberflächenbearbeitung und 2D-Layout in Painter**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-5"></a>
+<!-- layout:v1:end -->
 
 ## 5. UE-Materialien, Licht und Traumbild
 
@@ -96,6 +185,13 @@ Unterschiede bei Glas und Reflexionen zwischen Anwendungen bleiben zu prüfen. G
 
 **LOOK11 | 2026-11-26 215526 — UE-Materialgraph und Vorschau**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 2 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 [![LOOK12 | 2026-11-26 215957 — Wandmaterial und Lichtintegration in UE](../../../../../records/project/2026-12-14-environment-lookdev/images/12-preview.webp)](../../../../../records/project/2026-12-14-environment-lookdev/images/12-original.png)
 
 **LOOK12 | 2026-11-26 215957 — Wandmaterial und Lichtintegration in UE**
@@ -103,6 +199,18 @@ Unterschiede bei Glas und Reflexionen zwischen Anwendungen bleiben zu prüfen. G
 [![LOOK13 | 2026-11-26 224813 — Gestaltungsstand des verformten Traumraums](../../../../../records/project/2026-12-14-environment-lookdev/images/13-preview.webp)](../../../../../records/project/2026-12-14-environment-lookdev/images/13-original.png)
 
 **LOOK13 | 2026-11-26 224813 — Gestaltungsstand des verformten Traumraums**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-6"></a>
+<!-- layout:v1:end -->
 
 ## 6. Offen: Bodenflimmern
 
@@ -118,6 +226,12 @@ Damit endet vorerst der Kunstrückblick; anschließend folgt die technische Entw
 
 [Originalbilder und Prüfsummen](../../../../../records/project/2026-12-14-environment-lookdev/manifest.json)
 
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-7"></a>
+<!-- layout:v1:end -->
 
 ## Danach: Hintergrundtiefe und Kompositionsverfeinerung
 

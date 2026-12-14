@@ -8,9 +8,37 @@
 
 # 从动态到构图：梦境教室的色彩、明暗与视觉焦点
 
+<!-- layout:v1:start -->
+[过程总览](../../project/classroom-process-guide/README.md) · [贴图、材质与场景整合 →](../texturing-and-look-development/README.md)
+<!-- layout:v1:end -->
+
+
+
 整理：2026-12-14。来源为本人口述、手绘色稿和场景迭代截图。本章记录美术决策；图像中可见的组织关系另作为读图分析，不虚构具体剧情、渲染设置或未说明的后期步骤。下载图没有可靠的制作日期，故按内容演变组织，不强行接成逐日时间线。
 
 [返回环境美术](../../../Environment.md) · [关联：墙体 UV 与窗户整合](../../houdini/uv-and-material-workflow/README.md#wall-uv-and-window-integration)
+
+
+
+<!-- layout:v1:start -->
+**本页目录**
+
+- [1. 常态教室：先建立可辨认的空间](#layout-section-1)
+- [2. 有运动，不等于画面已经成立](#layout-section-2)
+- [3. 手绘色稿：先比较大的冷暖与形状关系](#layout-section-3)
+- [4. 黑白与彩色对照：建立主视觉落点](#layout-section-4)
+- [5. 从重点明确到继续深化](#layout-section-5)
+- [6. 下次复用](#layout-section-6)
+- [7. 11 月 19—22 日：用拼贴方法加速，而不把审美交给工具](#layout-section-7)
+- [8. 创作方法论：让技术服务于艺术表达](#layout-section-8)
+- [后续：远景补全与构图细化](#layout-section-9)
+<!-- layout:v1:end -->
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-1"></a>
+<!-- layout:v1:end -->
 
 ## 1. 常态教室：先建立可辨认的空间
 
@@ -19,9 +47,28 @@
 [![UV3-04 | 常态教室的灯光、桌椅与摄影机预览。](../../../records/project/2026-12-14-uv3-composition/images/04-preview.webp)](../../../records/project/2026-12-14-uv3-composition/images/04-original.png)
 
 **UV3-04｜常态教室的灯光、桌椅与摄影机预览。**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![UV3-09 | 170120：教室静态材质与灯光检查，不代表全动画验收。](../../../records/project/2026-12-14-uv3-composition/images/09-preview.webp)](../../../records/project/2026-12-14-uv3-composition/images/09-original.png)
 
 **UV3-09｜170120：教室静态材质与灯光检查，不代表全动画验收。**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-2"></a>
+<!-- layout:v1:end -->
 
 ## 2. 有运动，不等于画面已经成立
 
@@ -35,6 +82,12 @@
 
 读图时可见：近处模糊的椅背形成前景，中部悬浮桌椅构成主体，弯曲墙面建立纵深；此时中部深色桌斗较醒目，但缺少足够明确的亮度终点。这里是对可见画面的分析，不是声称我当时已逐项提出这些术语。
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-3"></a>
+<!-- layout:v1:end -->
+
 ## 3. 手绘色稿：先比较大的冷暖与形状关系
 
 我在已有空间和动态基础上画色稿，用大块颜色比较方向。顶部色样、蓝紫色空间、粉暖色亮部和深色构件，把注意力从零碎材质转回整体关系。
@@ -44,6 +97,12 @@
 **UV3-01｜本人手绘色稿与色样：比较蓝紫空间、粉暖亮部与暗形。**
 
 这张是本人的手绘色彩／构图探索，不与前一组 AI 生成云团参考混为一谈。它表达冷暖分区、明暗概括和形状走势，不是实际引擎灯光参数的记录。
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-4"></a>
+<!-- layout:v1:end -->
 
 ## 4. 黑白与彩色对照：建立主视觉落点
 
@@ -57,6 +116,12 @@
 
 黑白对照的价值在于暂时去掉色彩干扰，判断亮点是否足够集中、轮廓是否还能读。它不是亮度校准或光照物理测试。
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-5"></a>
+<!-- layout:v1:end -->
+
 ## 5. 从重点明确到继续深化
 
 [![UV3-03 | 构图深化与画面调整图；不推定具体后期或引擎参数。](../../../records/project/2026-12-14-uv3-composition/images/03-preview.webp)](../../../records/project/2026-12-14-uv3-composition/images/03-original.png)
@@ -66,6 +131,12 @@
 后续调整图延续了右侧亮区、前景暗形与冷暖分离，并加入其他亮源和材质信息。读图时还需要检查次要亮源是否与主亮区竞争；这是一项后续观察，不说明已测得某盏灯的数值问题。
 
 本章把过程概括为：**动态原型 → 手绘色稿 → 明暗对照 → 确定主亮点 → 在既定构图内深化。** 画面表现支持本人关于构图、配色和视觉判断的工作记录，但不单独证明完整动画节奏、实时性能或所有技术设置。
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-6"></a>
+<!-- layout:v1:end -->
 
 ## 6. 下次复用
 
@@ -78,6 +149,12 @@
 本批文件中没有可直接核对到口述“163519”的时间命名图，因此按画面内容匹配，不替这张底稿补写未经确认的日期。全部原图保留，先补齐记录，再进行作品集筛选与排版。
 
 <a id="collage-and-ai-direction"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-7"></a>
+<!-- layout:v1:end -->
 
 ## 7. 11 月 19—22 日：用拼贴方法加速，而不把审美交给工具
 
@@ -93,21 +170,54 @@
 
 192804 是本人口述确认的 AI 生成参考。我认可其光色与气氛方向，但也觉得有明显的工业化 CG 感，不希望原样照搬。
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![ART4-02 | 192804：AI 生成的美术方向参考，不是本人已完成的 UE 场景。](../../../records/project/2026-12-14-art-and-code-props/images/02-preview.webp)](../../../records/project/2026-12-14-art-and-code-props/images/02-original.png)
 
 **ART4-02｜192804：AI 生成的美术方向参考，不是本人已完成的 UE 场景。**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 我把 AI 图像、Pinterest 等平台上收集的视觉素材作为比较与组合的输入，再用自己的审美决定颜色、比例、材质和取舍。视觉参考、实际用于表面的纹理、AI 图像及本人制作的结果应分别记录；本页不把外部素材归为本人原创，也不假设同一张图能直接替代完整的 PBR 材质。
 
 005447 的 Painter 界面记录仍在进行的贴图实验。它也是 UV 问题尚未完全解决时的材料探索，不能因为材质有了观感就当作技术流程已通过。
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![ART4-05 | 005447：Painter 中的材质、纹理与 UV 试验。](../../../records/project/2026-12-14-art-and-code-props/images/05-preview.webp)](../../../records/project/2026-12-14-art-and-code-props/images/05-original.png)
 
 **ART4-05｜005447：Painter 中的材质、纹理与 UV 试验。**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 ### 截至 11 月 22 日的方向对照
 
 194219 和 204137 保存了实际画面与方向参考的对照拼图。它们包含不同来源的画面，不能把整个拼图都写成本人完成的 UE 渲染，也不能把 AI 参考中的细节当作已实现功能。
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 2 张 · 点击展开</summary>
+<!-- layout:v1:end -->
 
 [![ART4-11 | 194219：实际制作与方向参考的混合来源对照；并非全部已实现画面。](../../../records/project/2026-12-14-art-and-code-props/images/11-preview.webp)](../../../records/project/2026-12-14-art-and-code-props/images/11-original.png)
 
@@ -116,11 +226,23 @@
 
 **ART4-12｜204137：截至 11 月 22 日的画面／参考对照，AI 参考不作为实现证据。**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 按与前面素材的内容对应，拼图中可辨认常态教室、紫暖梦境空间以及更丰富的 AI 方向参考。我的判断标准不是逐像素模仿，而是：主视觉是否清楚，冷暖和明暗是否服务于情绪，资产密度是否支持构图，实际实现是否能承担其技术成本。
 
 这一阶段的认识是：**拼贴的速度来自既有的美术积累和快速取舍，不是素材越多就越好。** 先用大关系找到可行方向，再逐步调整为自己的场景。技术研发仍在并行进行，见[代码辅助的小型资产制作](../../houdini/code-assisted-prop-production/README.md)与[UV 棋盘格的后续记录](../../houdini/uv-and-material-workflow/README.md#checker-tests-nov19-20)。
 
 
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-8"></a>
+<!-- layout:v1:end -->
 
 ## 8. 创作方法论：让技术服务于艺术表达
 
@@ -176,6 +298,12 @@
 - John Dewey, *Art as Experience* (1934)：[Stanford Encyclopedia of Philosophy — Dewey’s Aesthetics](https://plato.stanford.edu/entries/dewey-aesthetics/)。
 - Immanuel Kant, *Critique of the Power of Judgment* (1790)：[Stanford Encyclopedia of Philosophy — Kant’s Aesthetics and Teleology](https://plato.stanford.edu/entries/kant-aesthetics/)。
 
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-9"></a>
+<!-- layout:v1:end -->
 
 ## 后续：远景补全与构图细化
 

@@ -8,9 +8,43 @@
 
 # UV 与材质：从首次展开到动画联动排错
 
+<!-- layout:v1:start -->
+[过程总览](../../project/classroom-process-guide/README.md) · [← 建模与初步运动](../modeling-and-initial-motion/README.md) · [代码辅助资产制作 →](../code-assisted-prop-production/README.md)
+<!-- layout:v1:end -->
+
+
+
 更新：2026-12-14。本章根据本人口述及 27 张历史截图整理。文件名提供了 2026-10-30 至 11-20 的时间线，代表截图记录，不代表每一步工作的精确起止日期。先完整归档，后续继续补充与筛选；这轮不修改模型或重跑修复。
 
 [返回 Houdini](../../../Houdini.md) · [第一章：模型制作与初步运动](../modeling-and-initial-motion/README.md)
+
+
+
+<!-- layout:v1:start -->
+**本页目录**
+
+- [1. 前置探索：小物件动画与桌椅系统](#layout-section-1)
+- [2. 210415：颜色分类不等于正确的 UV 岛](#layout-section-2)
+- [3. 225637 与 104548：在发现 UV 问题之前，我先投入了材质](#layout-section-3)
+- [4. 081224：Painter 中暴露出严重的碎岛问题](#layout-section-4)
+- [5. 转向代码辅助：从让 AI 给结果，到让它参与可检查的操作](#layout-section-5)
+- [6. 115219：UV 视图看似规整，不等于动画映射正确](#layout-section-6)
+- [7. 11 月 8 日中午：反复展开、破碎外观与无法导入](#layout-section-7)
+- [8. 191548、192735、120908：静态改善还不是动画通过](#layout-section-8)
+- [9. 11 月 9 日：直接生成空调模型的尝试与放弃](#layout-section-9)
+- [10. 制作方法转向：让代码控制生成，而非只拿到一次性网格](#layout-section-10)
+- [11. 11 月 9—11 日：墙体 UV 从难以绘制到局部可用](#layout-section-11)
+- [12. 窗户放置：位置编码还需要完整的空间方向](#layout-section-12)
+- [13. 时间线修订：这个阶段尚未使用 Codex](#layout-section-13)
+- [14. 11 月 19—20 日：静止棋盘格可看，动画仍有问题](#layout-section-14)
+- [15. 后续记录与下一次的检查顺序](#layout-section-15)
+<!-- layout:v1:end -->
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-1"></a>
+<!-- layout:v1:end -->
 
 ## 1. 前置探索：小物件动画与桌椅系统
 
@@ -30,6 +64,13 @@
 
 11 月 2 日两张图分别记录进一步完善的桌椅，以及房间／楼体结构与桌椅的整合。这些画面是模型和运动探索的阶段记录，不是 UV、完整动画或 UE 性能已通过的证明。
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 2 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![UV02 | 160722：进一步完善的桌椅与节点组织。](images/02-preview.webp)](images/02-original.png)
 
 **UV02｜160722：进一步完善的桌椅与节点组织。**
@@ -37,11 +78,23 @@
 
 **UV03｜193146：房间结构与桌椅整合的初步记录。**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 ### Pack、子网络和 Transform 的维护代价
 
 我在内部使用了大量打包与 Transform，起初把它们理解成类似 Photoshop 分组的组织方式。实际深入某个部件编辑时，经常失去外部环境参照，叠加变换也使后续修改变得困难，因此希望以后减少不必要的封装，并用代码辅助组织重复操作。
 
 这里需区分：**Pack 是几何打包，Subnet 是网络组织，Transform 是变换。** 进入部件后看不到其他内容，也可能与上下文、显示旗标或其他对象的显示设置有关，不能只归因于 Pack。Python 也不会自动解决层级、身份与显示问题。要减少的是无明确职责的嵌套和累积变换，保留必要的实例化与打包用途。
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-2"></a>
+<!-- layout:v1:end -->
 
 ## 2. 210415：颜色分类不等于正确的 UV 岛
 
@@ -53,6 +106,12 @@
 
 **颜色、分类 ID、材质分配与 UV 坐标是不同的数据。** 颜色有助于检查，编码有助于稳定分类，但无论哪一种都不能代替 UV 展开。图里的彩色模型不能证明 UV 岛正确。本轮也不把这张图认定为特定 UV 算法的结果。
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-3"></a>
+<!-- layout:v1:end -->
+
 ## 3. 225637 与 104548：在发现 UV 问题之前，我先投入了材质
 
 11 月 5 日的 Painter 桌椅预览看起来可以继续制作，我当时还没有充分意识到 UV 布局问题。
@@ -63,13 +122,32 @@
 
 之后，我参考教程尝试构建通用 Master Material，希望一个母材质覆盖多种表现。口述称为“SSR 万能材质”，但仅凭截图无法确定这里的 SSR 是什么含义，不将它直接解释为屏幕空间反射功能。
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![UV06 | 104548：通用 Master Material 的图表与预览。](images/06-preview.webp)](images/06-original.png)
 
 **UV06｜104548：通用 Master Material 的图表与预览。**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 在我的这套实现中，依赖与参数越叠越多，迁移到其他目录／工程和逐项调整都变得麻烦，视觉结果也没有因此更真实。这里说的母材质与材质实例，不等同于网格的材质槽；复杂图表也不必然代表高质量。
 
 因此我逐渐选择**在 Substance Painter 完成主要贴图绘制和外观制作，在 UE 保留所需的材质实现**，而不是先建设覆盖所有需求的通用母材质。UE 中仍需正确连接贴图、采样设置、材质参数及必要的动态效果。这是我的制作取舍，不代表 UE Shader 工作流普遍低效，也不说明移动文件夹必然代价巨大；当时具体的依赖迁移问题没有在本轮复现。
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-4"></a>
+<!-- layout:v1:end -->
 
 ## 4. 081224：Painter 中暴露出严重的碎岛问题
 
@@ -83,11 +161,23 @@
 
 教训是：**贴图绘制不能替代源 UV 的结构修正。** 小岛多不一定都错误，但若岛的尺度、切缝、密度、拉伸或对应关系不适合目标，就应该先验证 UV，再继续投入精细绘制。我仍缺少一套足够成熟、可重复使用的通用展开流程。
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-5"></a>
+<!-- layout:v1:end -->
+
 ## 5. 转向代码辅助：从让 AI 给结果，到让它参与可检查的操作
 
 这一阶段，我在群里听说可以让相关工具通过代码辅助制作，开始尝试让 AI 读取工程、生成和调整操作代码。口述中的工具名称为“Quixel”，身份尚未确认，不能据此断言 Quixel 执行了 UV 修复，也不擅自替换成其他产品名。
 
 这成为我的协作方式转折：与其只要求一个视觉结果，不如明确输入、节点、属性和检查方法，让 AI 协助形成可查看、可修改的步骤。后来确实取得过限定范围的改进，但本节 11 月 8 日的截图仍属于早期尝试，不能用后来的成功反推当时已经正确。
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-6"></a>
+<!-- layout:v1:end -->
 
 ## 6. 115219：UV 视图看似规整，不等于动画映射正确
 
@@ -110,6 +200,12 @@
 
 <a id="nov08-09-continuation"></a>
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-7"></a>
+<!-- layout:v1:end -->
+
 ## 7. 11 月 8 日中午：反复展开、破碎外观与无法导入
 
 接下来的阶段，是我与 AI 反复试错、同时寻找教程的过程。我发现教程需要按目标判断：静态程序化建模、视觉特效和实时游戏资产，对拓扑、动画与性能的要求不同。某教程没有解决我的问题，不等于它在原适用范围内必然错误。
@@ -121,12 +217,25 @@
 [![UVB01 | 124510：另一份 UV 展开与导出设置尝试。](images/nov08-09/01-preview.webp)](images/nov08-09/01-original.png)
 
 **UVB01｜124510：另一份 UV 展开与导出设置尝试。**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 2 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![UVB02 | 124821：静止参考 UV 复制后接 PolyReduce；存在警告标记，详情未知。](images/nov08-09/02-preview.webp)](images/nov08-09/02-original.png)
 
 **UVB02｜124821：静止参考 UV 复制后接 PolyReduce；存在警告标记，详情未知。**
 [![UVB03 | 125941：Painter 中零件分离、缺失或破碎般的外观。](images/nov08-09/03-preview.webp)](images/nov08-09/03-original.png)
 
 **UVB03｜125941：Painter 中零件分离、缺失或破碎般的外观。**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 需要区分**实际几何断开、法线／显示异常、UV 属性缺失和导入失败**。截图不能证明它们来自同一个原因，也不能证明一次重新展开 UV 就必然破坏了几何。
 
@@ -141,6 +250,12 @@
 
 这里只能根据截图提出排查路径。要判断“当时为什么没了”，仍需要该版本 HIP、实际导出文件和日志；本轮不恢复运行旧脚本。
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-8"></a>
+<!-- layout:v1:end -->
+
 ## 8. 191548、192735、120908：静态改善还不是动画通过
 
 11 月 8 日晚的 191548 展示更规整的 UV 布局。按我的回顾，持续导入检查后，静态贴图终于能够得到较均匀的木质表现；11 月 9 日的 120908 则记录 UE 中的桌椅与材质预览。
@@ -148,23 +263,55 @@
 [![UVB04 | 191548：更规整的静态 UV 布局；不是动画验收。](images/nov08-09/04-preview.webp)](images/nov08-09/04-original.png)
 
 **UVB04｜191548：更规整的静态 UV 布局；不是动画验收。**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![UVB06 | 120908：11 月 9 日 UE 桌椅与木质材质预览，不能代表其他帧。](images/nov08-09/06-preview.webp)](images/nov08-09/06-original.png)
 
 **UVB06｜120908：11 月 9 日 UE 桌椅与木质材质预览，不能代表其他帧。**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 但木纹方向仍不统一：有的零件横纹、有的竖纹，后续铺贴与调整很困难。**纹理密度、UV 岛朝向、接缝和动画附着是不同检查项。** 画面上木纹均匀，不代表方向正确，也不代表其他帧通过。
 
 192735 中的二维视图还能看到显著的三角形／斜向块状表现：
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![UVB05 | 192735：二维视图中的三角形／斜向块状表现，成因未确认。](images/nov08-09/05-preview.webp)](images/nov08-09/05-original.png)
 
 **UVB05｜192735：二维视图中的三角形／斜向块状表现，成因未确认。**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 这与我报告的三角面观感问题对应，但单凭图不能判断是实际三角化、UV 拉伸、材质方向还是法线造成。不能笼统地把所有三角面视为错误，更不能据此认定新增了某个特定节点。
 
 截至本次回顾的 11 月 9 日阶段，我认为第一帧／静态状态已经可用，**动画其他帧仍出现纹理异常**；这不是全帧、全资产或完整导出的验收。我当时一直把 AI 建议的“固定第一帧”当成不能动的规则，误把单帧成功当成流程成功。应保留这个沟通教训，同时继续遵守前节的技术区分：Time Shift 作为参考可以成立，具体失败在于哪项对应或输出设置，本轮尚不能确证。
 
 此前累计两周以上返工与这里的反复尝试，是同一段挫折经历的延续，不重复累加工期。后来的多次 UV 修订还涉及模型、数量和拓扑变化，以及木纹密度、方向等不同问题，不能全部归因于同一个 Time Shift。后续素材会继续按版本补齐。
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-9"></a>
+<!-- layout:v1:end -->
 
 ## 9. 11 月 9 日：直接生成空调模型的尝试与放弃
 
@@ -173,6 +320,13 @@
 [![UVB07 | 121917：生成空调样本在 UE 中的外观检查。](images/nov08-09/07-preview.webp)](images/nov08-09/07-original.png)
 
 **UVB07｜121917：生成空调样本在 UE 中的外观检查。**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 2 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![UVB08 | 122051：生成页面显示 Trellis 3D 及网页统计值。](images/nov08-09/08-preview.webp)](images/nov08-09/08-original.png)
 
 **UVB08｜122051：生成页面显示 Trellis 3D 及网页统计值。**
@@ -180,11 +334,23 @@
 
 **UVB09｜122651：空调样本的三角网格线框检查。**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 截图分别对应 UE 中的样本、生成页面和线框检查。页面可读到 **Model: Trellis 3D**，显示 13,639 个顶点、22,040 个三角形；这是网页显示值，不是独立网格审计。网页截图没有显示足够信息以确定服务域名、免费额度或模型版本。UE 线框不能单独证明所有三角形断开，但能看到不规则三角网格；外观也没有达到我需要的硬表面精度。
 
 我认为这个样本难以按零件修改、展开和贴图，远近观看都不能满足目标，因此没有采用。这里的“做不了 UV／不能修”，指当时在我的时间、技能与工具条件下不具备实用性，不等于该文件在技术上绝无修复可能。
 
 我也联想到约两年前使用 RealityCapture 的不理想体验。摄影测量与生成式建模是不同路线；两次个人经历不能证明所有免费产品都产生相同结果。真正影响我选择的是：**这份结果无法方便地进行结构化修改，继续消耗额度也不能保证得到可维护资产。**
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-10"></a>
+<!-- layout:v1:end -->
 
 ## 10. 制作方法转向：让代码控制生成，而非只拿到一次性网格
 
@@ -194,6 +360,12 @@
 
 <a id="wall-uv-and-window-integration"></a>
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-11"></a>
+<!-- layout:v1:end -->
+
 ## 11. 11 月 9—11 日：墙体 UV 从难以绘制到局部可用
 
 本批文件名明确标为 2026-11-09，而口述有一处说成“1 月 9 日”；这里按文件名归档。144802 的 Painter 视图中，房间与二维区域只有少数大块形状；152616 是墙面、窗户等构件的三维预览，152848 则展示 Houdini 中的大块及圆形 UV 区域。
@@ -201,6 +373,13 @@
 [![UV3-06 | 144802：Painter 中的房间与少量大块二维形状。](../../../records/project/2026-12-14-uv3-composition/images/06-preview.webp)](../../../records/project/2026-12-14-uv3-composition/images/06-original.png)
 
 **UV3-06｜144802：Painter 中的房间与少量大块二维形状。**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 2 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![UV3-07 | 152616：窗户、墙体等构件的三维预览。](../../../records/project/2026-12-14-uv3-composition/images/07-preview.webp)](../../../records/project/2026-12-14-uv3-composition/images/07-original.png)
 
 **UV3-07｜152616：窗户、墙体等构件的三维预览。**
@@ -208,9 +387,22 @@
 
 **UV3-08｜152848：Houdini 中的大块和圆形 UV 区域。**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 我当时不知道为什么会得到这些“大白板”，只觉得无法按预期绘制。**大岛、白色显示或圆形岛本身并不证明错误**；需要结合选中的几何、实际投影、比例、拉伸和材质集来判断。截图不足以确定当时各块分别属于哪个部件。
 
 随后我尝试让 AI 协助调整墙面 UV 的组织与分布。按本次回顾，170120 阶段已能获得可用的静态表现；183921 的 Painter 图和后续 11 月 10 日记录展示了更细分的布局。我的评价是“可以在上面画东西了”。
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 3 张 · 点击展开</summary>
+<!-- layout:v1:end -->
 
 [![UV3-09 | 170120：教室静态材质与灯光检查，不代表全动画验收。](../../../records/project/2026-12-14-uv3-composition/images/09-preview.webp)](../../../records/project/2026-12-14-uv3-composition/images/09-original.png)
 
@@ -222,6 +414,12 @@
 
 **UV3-11｜083546：11 月 10 日的 UV 布局与检查界面。**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 这里确认的是本人回顾中的**局部、静态绘制可用性**，不是均匀纹理密度的数值测试，也不代表所有墙面、动画帧和新导出均已通过。口述估计这段墙面探索约三天，属于局部时间印象，不能替换此前整段 UV 返工两周以上的回顾。
 
 ### Time Shift 的直观理解
@@ -229,6 +427,12 @@
 Time Shift 把上游几何按指定时间重新求值。指定固定帧，例如第 1 帧，就得到该帧的静止参考；参数随时间变化时，也可以用于重定时，并非只能冻结。
 
 下游没有再次展开 UV，不一定有问题：拓扑及对应关系有效时，静止参考上的 UV 可以传给实时动画几何，UV 数值无需每帧重新变化。应确认最终输出取自哪个分支，而不是只看有没有 Time Shift。之前记录的具体历史错误仍不能由这些截图独立定位。
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-12"></a>
+<!-- layout:v1:end -->
 
 ## 12. 窗户放置：位置编码还需要完整的空间方向
 
@@ -244,6 +448,12 @@ Match Size 与 Transform 会产生各自定义的缩放、平移或旋转，不�
 
 面对当时的工作站负担和源资产不确定性，我选择尽量在 Houdini 内完成对齐、尺寸和模拟，再到 UE 做实际整合检查，减少多软件反复调整。这是当时资源条件下的取舍，不是所有项目都只能这样工作。
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-13"></a>
+<!-- layout:v1:end -->
+
 ## 13. 时间线修订：这个阶段尚未使用 Codex
 
 本次口述明确更正：到约 11 月 9—11 日的早期探索，我仍主要依靠手动建模和其他 AI 尝试，**尚未使用 Codex**。此前口述有时把“AI”与“Codex”混用；本页以这次更正为准，不再把早期代码建议归给 Codex。早期工具的具体身份仍待补充，后来使用 Codex 的研发过程按其自身证据记录。
@@ -251,6 +461,12 @@ Match Size 与 Transform 会产生各自定义的缩放、平移或旋转，不�
 接下来开始把注意力从模型与 UV 转向配色、明暗和构图，见[环境美术：从动态到构图与视觉焦点](../../environment/composition-and-value-development/README.md)。技术能运转只是起点，画面需要自己的视觉组织。
 
 <a id="checker-tests-nov19-20"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-14"></a>
+<!-- layout:v1:end -->
 
 ## 14. 11 月 19—20 日：静止棋盘格可看，动画仍有问题
 
@@ -270,9 +486,22 @@ Match Size 与 Transform 会产生各自定义的缩放、平移或旋转，不�
 
 > RuntimeError: UV unwrap changed topology; stopped before installing UV copy.
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![ART4-04 | 222708：运动状态棋盘与拓扑保护报错；复制安装前已停止。](../../../records/project/2026-12-14-art-and-code-props/images/04-preview.webp)](../../../records/project/2026-12-14-art-and-code-props/images/04-original.png)
 
 **ART4-04｜222708：运动状态棋盘与拓扑保护报错；复制安装前已停止。**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 这条日志直接支持的结论是：**该次 UV 展开改变了脚本所检查的拓扑条件，安装复制前触发保护并停止。** 不应删除保护让它强行通过，也不能把停止后的画面算作新方案生效。日志中的几个采样帧数量／拓扑摘要相同，仍不等于所有帧、所有面角对应都已经验收。
 
@@ -280,11 +509,30 @@ Match Size 与 Transform 会产生各自定义的缩放、平移或旋转，不�
 
 ### 005447：技术未稳定时仍在投入贴图
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![ART4-05 | 005447：Painter 中的材质、纹理与 UV 试验。](../../../records/project/2026-12-14-art-and-code-props/images/05-preview.webp)](../../../records/project/2026-12-14-art-and-code-props/images/05-original.png)
 
 **ART4-05｜005447：Painter 中的材质、纹理与 UV 试验。**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 我当时继续在 Painter 中探索材质与拼贴，静态可画的经验让我容易忽略运动后的问题。按本次口述，20 日前后是“有进展，但还没有完全解决”，之后暂时把注意力转向代码辅助建模。这里不写成 20 日已完整修好，也不覆盖后面已有记录中各自的局部验收和停止决策。
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-15"></a>
+<!-- layout:v1:end -->
 
 ## 15. 后续记录与下一次的检查顺序
 

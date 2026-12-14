@@ -8,6 +8,12 @@
 
 # 模型制作与初步运动
 
+<!-- layout:v1:start -->
+[过程总览](../../project/classroom-process-guide/README.md) · [UV 与材质排错 →](../uv-and-material-workflow/README.md)
+<!-- layout:v1:end -->
+
+
+
 记录更新：2026-12-14。来源为本次口述、此前制作记录及 Word 中提取的过程图。实际制作跨越多个阶段，本页按主题梳理，不把整理日期当成制作日期。
 
 这项研究从程序化桌椅和墙体草模出发，逐步连接参数封装、Houdini Engine、随机运动、房间变形和缓存导入。重点是理解**模型结构、零件身份、UV 和运动如何共同影响后续修改**。
@@ -15,6 +21,12 @@
 我负责制作目标、早期手工节点实验、参数与视觉判断，以及在 Houdini 和 UE 中检查结果；之后由 Codex 协助编写 Python／Attribute Wrangle 和节点连接代码。我也通过反复反馈修正方案。代码辅助不替代这些制作决策，也不代表所有尝试都已验证。
 
 [返回 Houdini 主题入口](../../../Houdini.md) · [全部 29 张原图](../../project/2026-12-14-word-process-images/README.md)
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-1"></a>
+<!-- layout:v1:end -->
 
 ## 本章导航
 
@@ -30,6 +42,12 @@
 
 <a id="asset-packaging"></a>
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-2"></a>
+<!-- layout:v1:end -->
+
 ## 1. HDA 封装：先固定命名和参数接口
 
 创建资产时，Internal Name／命名空间设置曾带入与本机环境相关的名称。在我当时使用的配置中，需要取消默认勾选的命名空间选项；口述中称其为 **“Add Branch to Namespace”**，准确名称应以该版本界面为准。这是该次配置经验，不是所有 HDA 都必须禁用命名空间的通用规则。
@@ -39,11 +57,30 @@
 ![IMG001 | HDA 创建对话框与资产节点](../../../records/project/2026-12-14-word-process-images/images/img001-3fa0a2d7d7e8.png)
 
 **IMG001｜HDA 创建对话框与资产节点**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 ![IMG008 | Houdini 门体控制参数的界面编辑](../../../records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png)
 
 **IMG008｜Houdini 门体控制参数的界面编辑**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 <a id="session"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-3"></a>
+<!-- layout:v1:end -->
 
 ## 2. Houdini Engine 与 Session：先核对版本，再处理连接
 
@@ -54,11 +91,30 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 ![IMG007 | UE 插件列表中的 Houdini 相关插件](../../../records/project/2026-12-14-word-process-images/images/img007-94f58b8570a1.png)
 
 **IMG007｜UE 插件列表中的 Houdini 相关插件**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 ![IMG021 | UE Message Log：诊断过程界面](../../../records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png)
 
 **IMG021｜UE Message Log：诊断过程界面**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 <a id="desk-height"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-4"></a>
+<!-- layout:v1:end -->
 
 ## 3. 第一版程序化桌椅：高度控制与上下部件分离
 
@@ -69,9 +125,22 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 ![IMG019 | Houdini 桌椅分布与生成网络](../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
 
 **IMG019｜Houdini 桌椅分布与生成网络**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 ![IMG022 | 桌椅散布结果与参数／节点界面](../../../records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png)
 
 **IMG022｜桌椅散布结果与参数／节点界面**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 ### 零件身份必须早于手动编辑建立
 
@@ -81,11 +150,30 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 今后的结构设计应把**实例身份、零件身份、材质分类**分开，并在合并前验证身份不会碰撞。尽量通过稳定标识、命名分组和上游参数选择对象；不要把临时点号当成长期身份。之前“少加 Transform”的经验也应理解为减少职责重叠的累积变换，而不是禁止正常的 Transform 节点。
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 ![IMG005 | Houdini 中的桌椅阵列与属性表](../../../records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png)
 
 **IMG005｜Houdini 中的桌椅阵列与属性表**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 <a id="curves"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-5"></a>
+<!-- layout:v1:end -->
 
 ## 4. 曲面与朝向：问题不等于 UE 不支持曲面
 
@@ -101,6 +189,12 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 <a id="boolean"></a>
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-6"></a>
+<!-- layout:v1:end -->
+
 ## 5. 墙体草模：Boolean 开洞必须考虑后续门窗
 
 我的流程是先做草模，再确定灯光和开口位置。最初手工连接 Boolean 节点；后来让 Codex 根据实验结构编写代码、自动连接节点。红蓝墙段是这段实验的可视化区分。
@@ -110,6 +204,13 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 ![IMG010 | 分段墙体的颜色区分预览](../../../records/project/2026-12-14-word-process-images/images/img010-f4d12a073dde.png)
 
 **IMG010｜分段墙体的颜色区分预览**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 2 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 ![IMG012 | 门体与两侧墙段的拆分预览](../../../records/project/2026-12-14-word-process-images/images/img012-b8dfb64bd1e0.png)
 
 **IMG012｜门体与两侧墙段的拆分预览**
@@ -117,9 +218,22 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 **IMG015｜窗洞墙体与参数编辑界面**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 口述确认深蓝墙体与白色占位构件进入 UE 后在模型层面显示可用；占位块用于门窗位置实验，单张图片不能确定每个构件的最终用途。**当时尚未验证 Pack 之后的 UV 是否正确。**
 
 另一个现象是墙面出现多条分割线／三角化显示。我当时在加入 Reverse 与 Pack 后，看到粉色房间示例的表面显示改善。由于几步处理一起发生，不能据此证明 Pack 删除了三角面，也不能把“看不到分割线”当成拓扑已变成四边面的证据。几何面、法线、导入三角化和视口显示需要分别检查。
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 2 张 · 点击展开</summary>
+<!-- layout:v1:end -->
 
 ![IMG014 | UE 中的墙体与桌椅场景预览](../../../records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png)
 
@@ -128,7 +242,19 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 **IMG017｜UE 中的房间资产与参数面板**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 <a id="preview"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-7"></a>
+<!-- layout:v1:end -->
 
 ## 6. 预览决策：优先在 Houdini 完成运动调节
 
@@ -142,6 +268,12 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 <a id="animation"></a>
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-8"></a>
+<!-- layout:v1:end -->
+
 ## 7. 随机飞散与初步运动：明确时间来源与控制职责
 
 在后续随机飞散实验中，我让 Codex 编写 Attribute Wrangle／运动计算代码，再由我调整、检查视觉效果。口述把它描述为按物理规律计算的模拟；没有求解器记录，不能直接等同于经过验证的刚体物理系统。
@@ -153,12 +285,25 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 ![IMG024 | Houdini 中的桌椅与房间变形预览](../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
 
 **IMG024｜Houdini 中的桌椅与房间变形预览**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 2 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 ![IMG023 | 暖色灯光下的解构教室预览](../../../records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png)
 
 **IMG023｜暖色灯光下的解构教室预览**
 ![IMG027 | 暖光下的悬浮构件与教室画面](../../../records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png)
 
 **IMG027｜暖光下的悬浮构件与教室画面**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 ### 缓存导入成功，不等于游戏逻辑已经接通
 
@@ -173,6 +318,12 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 在 Substance Painter 中，可以通过项目的网格更新入口重新选择文件；仍要检查材质集、UV 与已有绘制结果。UE 文件重新导入、Geometry Cache 更新、Houdini Engine Recook／Bake 是不同操作，更新前应确认实际使用哪条路径。详见[此前桌椅经验](../2026-12-12-deskchair-production-lessons/README.md)。
 
 <a id="uv"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-9"></a>
+<!-- layout:v1:end -->
 
 ## 8. 墙体弯曲、Subdivision 与 UV：先设计变形所需结构
 
@@ -192,6 +343,12 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 <a id="props"></a>
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-10"></a>
+<!-- layout:v1:end -->
+
 ## 9. 后续扩展：灯光、书本、纸张与运动关系
 
 房间和桌椅进入 UE 后，我继续布置灯光，并通过代码扩展书本、纸张系统与部分书本动画。最后的节点图可看到资产按分支组织、桌椅及物件进入运动实验。
@@ -199,6 +356,13 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 ![IMG003 | UE 中的日光教室与桌椅材质预览](../../../records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png)
 
 **IMG003｜UE 中的日光教室与桌椅材质预览**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 2 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 ![IMG028 | 桌面物件、桌椅布局与节点组织](../../../records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png)
 
 **IMG028｜桌面物件、桌椅布局与节点组织**
@@ -206,9 +370,21 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 **IMG029｜教室资产与分类节点网络**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 这些内容后续分别整理到道具生成、附着／运动和 UV／材质章节，避免一篇建模章节承担全部细节。已有[双 Stash 刚体跟随](../2026-12-09-rigid-follow-stash/README.md)和[桌面叠书随机摆放](../2026-12-09-desktop-books-random/README.md)的限定范围结果；它们不证明后来的桌椅 Boolean UV 或 120 新道具修复成功，后两项仍按原记录保留未完成／停止状态。
 
 <a id="early-effects-experiment"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-11"></a>
+<!-- layout:v1:end -->
 
 ## 补充实验｜程序化气团与连线形态：两天探索后停止
 
@@ -236,11 +412,31 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 可复用的过程为：**本人底稿／目标 → 文字描述与分析 → AI 生成参考 → 本人比较取舍 → Houdini／UE 实验 → 依据视觉与性能结果决定继续或停止。**
 
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![FX04 | AI 生成的视觉参考拼图；不是本人手绘或 UE 实现结果。下载 (4).png 与下载 (8).png 内容完全相同。](../../../records/houdini/modeling-and-initial-motion/images/effects/04-preview.webp)](../../../records/houdini/modeling-and-initial-motion/images/effects/04-original.png)
 
 **FX04｜AI 生成的视觉参考拼图；不是本人手绘或 UE 实现结果。下载 (4).png 与下载 (8).png 内容完全相同。**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 本次补充确认了此前多视图气团拼图是 AI 生成参考，因此应明确标注为 AI 参考图，不当作本人手绘、UE 最终渲染或已经实现的动态效果。它展示的是期望的空间分布、色彩和形态。新的 UE 截图还展示材质测试以及代理网格转换为静态网格的处理界面；界面进度显示 100% 也不能单独证明后续编辑器恢复、动画或性能检查完成。
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 2 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![FX06 | UE 中有机造型的材质与场景测试。](../../../records/houdini/modeling-and-initial-motion/images/effects/06-preview.webp)](../../../records/houdini/modeling-and-initial-motion/images/effects/06-original.png)
 
 **FX06｜UE 中有机造型的材质与场景测试。**
@@ -249,6 +445,12 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 **FX07｜Houdini Engine 代理网格转换为静态网格的处理界面；进度 100% 不等于完整测试通过。**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 
 ### 方法与可见结果
 
@@ -256,27 +458,79 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 - 球体复制到点后，经 VDB 转换、形态调整、平滑和转回多边形，形成团块；网络中还能看到随机选择和最短路径节点。
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![FX09 | 球体复制、VDB 团块和随机选择的早期节点实验。](../../../records/houdini/modeling-and-initial-motion/images/effects/09-preview.webp)](../../../records/houdini/modeling-and-initial-motion/images/effects/09-original.png)
 
 **FX09｜球体复制、VDB 团块和随机选择的早期节点实验。**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 - 另一分支包含 Voronoi、Remesh、噪声与 VDB，形成带色彩变化的有机形态。
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
 
 [![FX01 | Houdini 有机气团造型与 VDB 节点实验。](../../../records/houdini/modeling-and-initial-motion/images/effects/01-preview.webp)](../../../records/houdini/modeling-and-initial-motion/images/effects/01-original.png)
 
 **FX01｜Houdini 有机气团造型与 VDB 节点实验。**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 - 连线形态实验使用相邻连接、PolyWire 与 VDB 等节点，尝试网状或分支结构。
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
 
 [![FX03 | Houdini 连线、PolyWire 与 VDB 形态实验。](../../../records/houdini/modeling-and-initial-motion/images/effects/03-preview.webp)](../../../records/houdini/modeling-and-initial-motion/images/effects/03-original.png)
 
 **FX03｜Houdini 连线、PolyWire 与 VDB 形态实验。**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 - UE 场景截图展示了形态与教室的组合测试；其中一张 Sequencer 画面可见名为 `air1` 的 Geometry Cache 轨道。这只说明有测试记录，不证明完整动画、性能或 Gameplay 已通过。
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
 
 [![FX02 | UE 中的教室与气团组合测试；不是最终效果。](../../../records/houdini/modeling-and-initial-motion/images/effects/02-preview.webp)](../../../records/houdini/modeling-and-initial-motion/images/effects/02-original.png)
 
 **FX02｜UE 中的教室与气团组合测试；不是最终效果。**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 - 最后一张多视图气团拼图是 AI 生成参考，用于表达两侧包围、中央留通道和高度层次，不计作本人手绘或已实现效果。
 
@@ -293,6 +547,12 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 本节记录的是**视觉探索、技术试验和停止决策**，不是最终特效交付，也不作为已经完成性能优化的证明。
 
 <a id="next-time"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-12"></a>
+<!-- layout:v1:end -->
 
 ## 10. 下次制作时的顺序
 

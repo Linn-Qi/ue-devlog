@@ -8,14 +8,50 @@
 
 # Background depth, foreground framing and detail refinement
 
+<!-- layout:v1:start -->
+[Process overview](../../project/classroom-process-guide/README.md) · [← Texturing, materials and scene integration](../texturing-and-look-development/README.md) · [Focal refinement and final images →](../focal-detail-and-color-finishing/README.md)
+<!-- layout:v1:end -->
+
+
+
 Updated: 2026-12-14
 
 [Environment](../../../Environment.md) · [Previous stage: texturing and materials](../texturing-and-look-development/README.md) · [Composition development](../composition-and-value-development/README.md) · [Earlier city/background-vegetation technical record](../../../Houdini.md#city-forest-20261129)
+
+
+
+<!-- layout:v1:start -->
+**On this page**
+
+- [1. From interior to layered depth](#layout-section-1)
+- [2. Houdini buildings: describe controllable modules](#layout-section-2)
+- [3. Clay-assisted communication of spatial intent](#layout-section-3)
+- [4. Separate background tree bands from foreground trees](#layout-section-4)
+- [5. A sports-ground texture: spend effort by camera need](#layout-section-5)
+- [6. Foreground framing, surface detail and lighting iteration](#layout-section-6)
+- [7. Photoshop spatial collage: decide what belongs before building it](#layout-section-7)
+- [8. First practical shell reuse: classroom to corridor](#layout-section-8)
+- [9. Small props, a Blender curtain and lighting in a brighter state](#layout-section-9)
+- [10. Back to Dream System: developing normal and transformed classroom views](#layout-section-10)
+- [Next: focal surfaces and final images](#layout-section-11)
+<!-- layout:v1:end -->
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-1"></a>
+<!-- layout:v1:end -->
 
 ## 1. From interior to layered depth
 
 Desks supply the foreground, the classroom the middle ground, and windows and light already establish space. What remained was a convincing background outside. Instead of only adding interior props, I developed buildings, vegetation and ground to connect inside and outside from the intended camera. The first 14 screenshots are dated 29 November and 3 December 2026; eleven later additions cover 5–8 December. All 25 historical originals are retained, alongside one explicitly labeled AI method illustration. The archive's AAA-themed title is a source filename, not a production-quality certification.
 
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-2"></a>
+<!-- layout:v1:end -->
 
 ## 2. Houdini buildings: describe controllable modules
 
@@ -26,6 +62,13 @@ My analogy is asking a robot to build with Lego: specify massing, dimensions, op
 [![DEPTH01 | 2026-11-29 105307 — Single-building procedural study](../../../../../records/project/2026-12-14-exterior-depth/images/01-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/01-original.png)
 
 **DEPTH01 | 2026-11-29 105307 — Single-building procedural study**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 3 images · expand</summary>
+<!-- layout:v1:end -->
 
 [![DEPTH02 | 2026-11-29 113236 — Building arrangement and nodes in Houdini](../../../../../records/project/2026-12-14-exterior-depth/images/02-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/02-original.png)
 
@@ -39,6 +82,18 @@ My analogy is asking a robot to build with Lego: specify massing, dimensions, op
 
 **DEPTH04 | 2026-11-29 134647 — Interior camera and buildings beyond the windows**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-3"></a>
+<!-- layout:v1:end -->
+
 ## 3. Clay-assisted communication of spatial intent
 
 This is my proposed communication aid: sculpt a mass in clay or sketch it, photograph front and side views, and mark dimensions, openings and relationships that must be retained. Ask AI to analyze the reference and formulate modeling requirements. Compare a simple blockout manually before expanding nodes and parameters.
@@ -49,6 +104,12 @@ The illustration below is a newly generated **AI method diagram**, not a photogr
 
 **DEPTH15 | Generated for this record — AI method illustration: clay, annotated views, parametric blockout, human comparison**
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-4"></a>
+<!-- layout:v1:end -->
+
 ## 4. Separate background tree bands from foreground trees
 
 135800 records collecting tree-image references on Pinterest. Drawing on architectural visualization, I brought tree imagery/transparent cards into Houdini and arranged a distant band: 145357 shows the arrangement and 154518 the view from inside. These references are not evidence of downloading full 3D tree meshes. Initial colours were too dark, requiring camera-based comparison with the buildings.
@@ -58,6 +119,13 @@ A nearer tree needed a different detail level. The 200921 interface explicitly r
 [![DEPTH05 | 2026-11-29 135800 — Tree-image references on Pinterest](../../../../../records/project/2026-12-14-exterior-depth/images/05-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/05-original.png)
 
 **DEPTH05 | 2026-11-29 135800 — Tree-image references on Pinterest**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 3 images · expand</summary>
+<!-- layout:v1:end -->
 
 [![DEPTH06 | 2026-11-29 145357 — Distant tree band in Houdini](../../../../../records/project/2026-12-14-exterior-depth/images/06-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/06-original.png)
 
@@ -71,6 +139,18 @@ A nearer tree needed a different detail level. The 200921 interface explicitly r
 
 **DEPTH12 | 2026-12-03 200921 — Tree-model preview in SpeedTree**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-5"></a>
+<!-- layout:v1:end -->
+
 ## 5. A sports-ground texture: spend effort by camera need
 
 213730 shows the sports ground between buildings and its UE material graph. I used an architectural collage approach: a sports-ground image carries ground information, followed by colour/material adjustments, rather than modeling every track detail. It serves this background view, not a complete playable sports field, and no performance gain was benchmarked. A closer camera, stronger parallax or interaction would require reassessing which elements need geometry.
@@ -78,6 +158,12 @@ A nearer tree needed a different detail level. The 200921 interface explicitly r
 [![DEPTH13 | 2026-12-03 213730 — Sports-ground imagery and UE material integration](../../../../../records/project/2026-12-14-exterior-depth/images/13-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/13-original.png)
 
 **DEPTH13 | 2026-12-03 213730 — Sports-ground imagery and UE material integration**
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-6"></a>
+<!-- layout:v1:end -->
 
 ## 6. Foreground framing, surface detail and lighting iteration
 
@@ -92,6 +178,13 @@ Lighting remained iterative: each building, tree band and surface addition requi
 [![DEPTH08 | 2026-11-29 173111 — Door and frame establish foreground depth](../../../../../records/project/2026-12-14-exterior-depth/images/08-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/08-original.png)
 
 **DEPTH08 | 2026-11-29 173111 — Door and frame establish foreground depth**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 4 images · expand</summary>
+<!-- layout:v1:end -->
 
 [![DEPTH09 | 2026-11-29 173411 — Interior composition from the opposite side](../../../../../records/project/2026-12-14-exterior-depth/images/09-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/09-original.png)
 
@@ -109,12 +202,24 @@ Lighting remained iterative: each building, tree band and surface addition requi
 
 **DEPTH14 | 2026-12-03 230818 — Interior close view of the textured display boards**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 [Source-image manifest](../../../../../records/project/2026-12-14-exterior-depth/manifest.json)
 
 
 <a id="photoshop-reuse-and-lighting"></a>
 
 Eleven screenshots dated 5–8 December 2026 have been added here. Original PNGs are retained with lightweight previews linking to them. File dates organize the sequence and do not replace project acceptance checks.
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-7"></a>
+<!-- layout:v1:end -->
 
 ## 7. Photoshop spatial collage: decide what belongs before building it
 
@@ -127,9 +232,28 @@ The approach extends my architectural presentation-board experience: compare the
 
 **PS01 | 2026-12-05 121210 — Photoshop architectural guides and interior/exterior collage**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 1 images · expand</summary>
+<!-- layout:v1:end -->
+
 [![PS02 | 2026-12-05 130921 — Further integrated image plan in Photoshop](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/02-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/02-original.png)
 
 **PS02 | 2026-12-05 130921 — Further integrated image plan in Photoshop**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-8"></a>
+<!-- layout:v1:end -->
 
 ## 8. First practical shell reuse: classroom to corridor
 
@@ -144,6 +268,13 @@ I also placed an AI-assisted pavilion on the left, complementing the opposite ba
 
 **PS03 | 2026-12-05 174924 — Corridor shell and Houdini node organization**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 2 images · expand</summary>
+<!-- layout:v1:end -->
+
 [![PS04 | 2026-12-06 132519 — Pavilion model and controls in Houdini](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/04-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/04-original.png)
 
 **PS04 | 2026-12-06 132519 — Pavilion model and controls in Houdini**
@@ -151,6 +282,18 @@ I also placed an AI-assisted pavilion on the left, complementing the opposite ba
 [![PS05 | 2026-12-06 205114 — Exterior scenery and interior occlusion study](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/05-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/05-original.png)
 
 **PS05 | 2026-12-06 205114 — Exterior scenery and interior occlusion study**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-9"></a>
+<!-- layout:v1:end -->
 
 ## 9. Small props, a Blender curtain and lighting in a brighter state
 
@@ -166,6 +309,13 @@ I continued revising models, producing textures, reusing assets from other scene
 [![PS06 | 2026-12-07 155907 — Backpack-model experiment in Houdini](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/06-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/06-original.png)
 
 **PS06 | 2026-12-07 155907 — Backpack-model experiment in Houdini**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 4 images · expand</summary>
+<!-- layout:v1:end -->
 
 [![PS07 | 2026-12-07 162557 — Backpack surface and 2D layout in Painter](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/07-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/07-original.png)
 
@@ -183,6 +333,18 @@ I continued revising models, producing textures, reusing assets from other scene
 
 **PS10 | 2026-12-08 211003 — Further lighting and colour integration of the normal classroom**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-10"></a>
+<!-- layout:v1:end -->
+
 ## 10. Back to Dream System: developing normal and transformed classroom views
 
 With the foundation established, I reused the earlier Dream System for the transformed classroom while considering both normal and transformed images. I found the view referred to as 23093 clean and attractive, yet still needing refinement. That reference now matches 2026-12-08 230903: flying furniture, curved space, local highlights and a blue-violet environment are visible. It contrasts with the normal classroom in 211003, without independently validating Dream System Blueprint, triggering, transitions or plugin implementation.
@@ -196,6 +358,12 @@ The next question is **fine surface traces and local refinement** on top of the 
 
 [Source images and checksums for this batch](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/manifest.json)
 
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-11"></a>
+<!-- layout:v1:end -->
 
 ## Next: focal surfaces and final images
 

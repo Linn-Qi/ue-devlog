@@ -8,6 +8,12 @@
 
 # Modeling and Initial Motion
 
+<!-- layout:v1:start -->
+[Process overview](../../project/classroom-process-guide/README.md) · [UV and material troubleshooting →](../uv-and-material-workflow/README.md)
+<!-- layout:v1:end -->
+
+
+
 Updated: 2026-12-14. Sources: my account in this conversation, earlier production records, and process images extracted from Word. Production spans several stages; this chapter is organized by topic, not by the date of documentation.
 
 The work began with procedural desks/chairs and room blockouts, then connected parameter exposure, Houdini Engine, random motion, room deformation, and cache import. Its central question is **how model structure, part identity, UVs, and motion affect later changes**.
@@ -15,6 +21,12 @@ The work began with procedural desks/chairs and room blockouts, then connected p
 I defined the production goals, built the early manual node experiments, made parameter and visual decisions, and checked results in Houdini and UE. Codex subsequently assisted with Python, Attribute Wrangle, and node-connection code, with corrections driven by my feedback. Coding assistance does not replace those production decisions or mean that every attempt was validated.
 
 [Back to Houdini topics](../../../Houdini.md) · [All 29 original images](../../project/2026-12-14-word-process-images/README.md)
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-1"></a>
+<!-- layout:v1:end -->
 
 ## Chapter navigation
 
@@ -30,6 +42,12 @@ I defined the production goals, built the early manual node experiments, made pa
 
 <a id="asset-packaging"></a>
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-2"></a>
+<!-- layout:v1:end -->
+
 ## 1. HDA packaging: establish names and the parameter interface first
 
 During asset creation, Internal Name/namespace settings included a name associated with the local machine environment. In the configuration I used, I needed to disable the namespace option that was checked by default. I referred to it as **“Add Branch to Namespace”**; the exact label should be checked in that version's interface. This records one configuration experience, not a universal rule to disable namespaces for every HDA.
@@ -39,11 +57,30 @@ To make the asset adjustable in UE, I promoted the required parameters and confi
 ![IMG001 | HDA creation dialog and asset node](../../../../../records/project/2026-12-14-word-process-images/images/img001-3fa0a2d7d7e8.png)
 
 **IMG001｜HDA creation dialog and asset node**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 1 images · expand</summary>
+<!-- layout:v1:end -->
+
 ![IMG008 | Interface editing for Houdini door-control parameters](../../../../../records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png)
 
 **IMG008｜Interface editing for Houdini door-control parameters**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 <a id="session"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-3"></a>
+<!-- layout:v1:end -->
 
 ## 2. Houdini Engine and sessions: check versions before reconnecting
 
@@ -54,11 +91,30 @@ Session connectivity depends on a compatible Houdini, UE, and plugin combination
 ![IMG007 | Houdini-related entries in the UE plugin list](../../../../../records/project/2026-12-14-word-process-images/images/img007-94f58b8570a1.png)
 
 **IMG007｜Houdini-related entries in the UE plugin list**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 1 images · expand</summary>
+<!-- layout:v1:end -->
+
 ![IMG021 | UE Message Log: diagnostic interface](../../../../../records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png)
 
 **IMG021｜UE Message Log: diagnostic interface**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 <a id="desk-height"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-4"></a>
+<!-- layout:v1:end -->
 
 ## 3. First procedural desk/chair version: random height and separated components
 
@@ -69,9 +125,22 @@ I mentioned two systems. The two developed in this account are **random height c
 ![IMG019 | Desk/chair distribution and generation network in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
 
 **IMG019｜Desk/chair distribution and generation network in Houdini**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 1 images · expand</summary>
+<!-- layout:v1:end -->
+
 ![IMG022 | Desk/chair scatter with parameters and nodes](../../../../../records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png)
 
 **IMG022｜Desk/chair scatter with parameters and nodes**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 ### Establish part identity before local edits
 
@@ -81,11 +150,30 @@ I had assigned identifiers to wood and metal separately. After merging, selectio
 
 Future designs should distinguish **instance identity, part identity, and material classification**, checking for collisions before merging. Prefer stable identifiers, named groups, and upstream parameters over temporary point numbers. Likewise, the earlier advice to use fewer Transform nodes means reducing overlapping accumulated adjustments, not prohibiting ordinary Transform nodes.
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 1 images · expand</summary>
+<!-- layout:v1:end -->
+
 ![IMG005 | Desk/chair array and attribute table in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png)
 
 **IMG005｜Desk/chair array and attribute table in Houdini**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 <a id="curves"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-5"></a>
+<!-- layout:v1:end -->
 
 ## 4. Surfaces and orientation: UE surface support was not the problem
 
@@ -101,6 +189,12 @@ My experience of the modeling methods was mixed: repeated subdivision of a squar
 
 <a id="boolean"></a>
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-6"></a>
+<!-- layout:v1:end -->
+
 ## 5. Wall blockouts: Boolean openings need a plan for doors and windows
 
 My process starts with a blockout to establish lighting and opening positions. I first connected Boolean nodes manually, then asked Codex to generate code and node connections based on those experiments. Red/blue wall segments visualize that stage.
@@ -110,6 +204,13 @@ After cutting an opening, a new question emerged: should a door/window be placed
 ![IMG010 | Color-coded wall segments](../../../../../records/project/2026-12-14-word-process-images/images/img010-f4d12a073dde.png)
 
 **IMG010｜Color-coded wall segments**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 2 images · expand</summary>
+<!-- layout:v1:end -->
+
 ![IMG012 | Door element and separated wall segments](../../../../../records/project/2026-12-14-word-process-images/images/img012-b8dfb64bd1e0.png)
 
 **IMG012｜Door element and separated wall segments**
@@ -117,9 +218,22 @@ After cutting an opening, a new question emerged: should a door/window be placed
 
 **IMG015｜Window openings and parameter-editing interface**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 In my account, the dark-blue wall and white placeholder displayed successfully in UE at the geometry level. The blocks were used for door/window placement experiments; a single screenshot does not establish every element's final purpose. **UV correctness after Pack had not been checked at that stage.**
 
 I also saw multiple division lines or triangulation across walls. After adding Reverse and Pack, the pink-room example appeared visually improved. Because multiple changes happened together, this does not show that Pack removed triangles. Hidden division lines are not proof of quad topology. Geometry, normals, import triangulation, and viewport display need separate inspection.
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 2 images · expand</summary>
+<!-- layout:v1:end -->
 
 ![IMG014 | Wall and desk/chair scene preview in UE](../../../../../records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png)
 
@@ -128,7 +242,19 @@ I also saw multiple division lines or triangulation across walls. After adding R
 
 **IMG017｜Room asset and parameter panel in UE**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 <a id="preview"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-7"></a>
+<!-- layout:v1:end -->
 
 ## 6. Preview strategy: adjust motion mainly in Houdini
 
@@ -142,6 +268,12 @@ For comparison, match camera position, orientation, focal length, aspect ratio, 
 
 <a id="animation"></a>
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-8"></a>
+<!-- layout:v1:end -->
+
 ## 7. Random flying motion: define timing and control responsibilities
 
 For later flying/deconstruction experiments, Codex assisted with Attribute Wrangle/motion-calculation code, and I adjusted and evaluated the visual result. I described it as motion based on physical rules; without solver records, it should not be equated with a validated rigid-body physics system.
@@ -153,12 +285,25 @@ My priority is **procedural control for large-scale environment motion, with a f
 ![IMG024 | Desk/chair and room deformation preview in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
 
 **IMG024｜Desk/chair and room deformation preview in Houdini**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 2 images · expand</summary>
+<!-- layout:v1:end -->
+
 ![IMG023 | Deconstructed classroom under warm lighting](../../../../../records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png)
 
 **IMG023｜Deconstructed classroom under warm lighting**
 ![IMG027 | Floating elements and classroom view in warm light](../../../../../records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png)
 
 **IMG027｜Floating elements and classroom view in warm light**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 ### Cache import does not complete gameplay integration
 
@@ -173,6 +318,12 @@ I retain the base name `space4` to maintain correspondence with the existing ass
 Substance Painter allows selecting a replacement mesh through project mesh-update settings, but material sets, UVs, and existing paint still need checking. UE reimport, Geometry Cache updates, and Houdini Engine Recook/Bake are distinct operations. Confirm which route is being used. See the [earlier desk/chair lessons](../2026-12-12-deskchair-production-lessons/README.md).
 
 <a id="uv"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-9"></a>
+<!-- layout:v1:end -->
 
 ## 8. Wall bending, subdivision, and UVs: design the deformation structure early
 
@@ -192,6 +343,12 @@ A method suitable for a short visual test is not automatically suitable for a re
 
 <a id="props"></a>
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-10"></a>
+<!-- layout:v1:end -->
+
 ## 9. Extensions: lighting, books, paper, and motion relationships
 
 After importing the room and desks/chairs into UE, I added lighting and used code to expand book/paper systems and some book animation. The later node views show branches organizing assets and the environment-motion experiments.
@@ -199,6 +356,13 @@ After importing the room and desks/chairs into UE, I added lighting and used cod
 ![IMG003 | Daylit classroom and desk/chair material preview in UE](../../../../../records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png)
 
 **IMG003｜Daylit classroom and desk/chair material preview in UE**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 2 images · expand</summary>
+<!-- layout:v1:end -->
+
 ![IMG028 | Desktop props, desk/chair layout, and node organization](../../../../../records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png)
 
 **IMG028｜Desktop props, desk/chair layout, and node organization**
@@ -206,9 +370,21 @@ After importing the room and desks/chairs into UE, I added lighting and used cod
 
 **IMG029｜Classroom assets and organized node network**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 Further details belong in prop generation, attachment/motion, and UV/material topics. The existing [dual-Stash rigid-follow](../2026-12-09-rigid-follow-stash/README.md) and [desktop book-stack randomization](../2026-12-09-desktop-books-random/README.md) records contain scoped results. They do not establish success for the later desk/chair Boolean UV or 120 imported-prop repairs, which retain their unfinished/stopped status.
 
 <a id="early-effects-experiment"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-11"></a>
+<!-- layout:v1:end -->
 
 ## Supplementary experiment | Procedural cloud-like and connected forms: stopped after two days
 
@@ -236,11 +412,31 @@ I establish my own composition and intent first, then describe the effect and us
 The reusable sequence is **my study/goal → description and analysis → AI-generated references → my evaluation and choices → Houdini/UE experiments → continue or stop based on visual and practical results**.
 
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 1 images · expand</summary>
+<!-- layout:v1:end -->
+
 [![FX04 | AI-generated visual reference collage, not my painting or a UE implementation. 下载 (4).png and 下载 (8).png are identical.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/04-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/04-original.png)
 
 **FX04｜AI-generated visual reference collage, not my painting or a UE implementation. 下载 (4).png and 下载 (8).png are identical.**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 This update confirms that the earlier multi-view cloud collage was AI-generated. It must be labeled as an AI reference, not my painting, a final UE render, or an implemented animated effect. It illustrates intended spatial distribution, color, and form. The newer UE screenshots also show material tests and a proxy-to-static-mesh processing dialog. A displayed 100% progress value alone does not establish editor recovery or completed animation/performance checks.
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 2 images · expand</summary>
+<!-- layout:v1:end -->
+
 [![FX06 | Material and scene test of organic forms in UE.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/06-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/06-original.png)
 
 **FX06｜Material and scene test of organic forms in UE.**
@@ -249,6 +445,12 @@ This update confirms that the earlier multi-view cloud collage was AI-generated.
 
 **FX07｜Houdini Engine proxy-to-static-mesh processing dialog; 100% progress does not certify complete validation.**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 
 ### Methods and visible results
 
@@ -256,27 +458,79 @@ The supplied screenshots show several experimental branches, not a single fully 
 
 - Spheres copied to points, followed by VDB conversion, reshaping, smoothing, and conversion back to polygons produced clustered forms. Random selection and shortest-path nodes are also visible.
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 1 images · expand</summary>
+<!-- layout:v1:end -->
+
 [![FX09 | Early sphere-copying, VDB-cluster, and random-selection node experiment.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/09-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/09-original.png)
 
 **FX09｜Early sphere-copying, VDB-cluster, and random-selection node experiment.**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 - Another branch includes Voronoi, Remesh, noise, and VDB operations, producing colored organic forms.
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 1 images · expand</summary>
+<!-- layout:v1:end -->
 
 [![FX01 | Organic cloud-form and VDB node experiment in Houdini.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/01-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/01-original.png)
 
 **FX01｜Organic cloud-form and VDB node experiment in Houdini.**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 - A connected-form experiment uses adjacency connections, PolyWire, and VDB nodes to explore net-like or branching structures.
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 1 images · expand</summary>
+<!-- layout:v1:end -->
 
 [![FX03 | Connection, PolyWire, and VDB form experiment in Houdini.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/03-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/03-original.png)
 
 **FX03｜Connection, PolyWire, and VDB form experiment in Houdini.**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 - UE screenshots show classroom integration tests. One Sequencer view contains a Geometry Cache track named `air1`. This records a test, not validated complete animation, performance, or Gameplay.
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 1 images · expand</summary>
+<!-- layout:v1:end -->
 
 [![FX02 | Classroom/cloud-form test in UE; not the final effect.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/02-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/02-original.png)
 
 **FX02｜Classroom/cloud-form test in UE; not the final effect.**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 - The final multi-view cloud collage is an AI-generated reference for side forms, a central route, and height layers, not my painting or an implemented result.
 
@@ -293,6 +547,12 @@ Before expanding to an entire classroom, evaluate both appearance and computatio
 This section documents **visual exploration, a technical experiment, and a stop decision**, not a delivered final effect or validated performance optimization.
 
 <a id="next-time"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-12"></a>
+<!-- layout:v1:end -->
 
 ## 10. Sequence for the next production
 

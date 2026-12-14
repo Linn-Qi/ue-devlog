@@ -8,9 +8,35 @@
 
 # 贴图、材质与环境美术整合
 
+<!-- layout:v1:start -->
+[过程总览](../../project/classroom-process-guide/README.md) · [← 构图、色彩与视觉焦点](../composition-and-value-development/README.md) · [远景、空间复用与调光 →](../exterior-depth-and-detail/README.md)
+<!-- layout:v1:end -->
+
+
+
 更新: 2026-12-14
 
 [环境美术](../../../Environment.md) · [材质](../../../Material.md) · [UV](../../../records/houdini/uv-and-material-workflow/README.md) · [Painter Python](../../../Substance_Painter_AI_Codec.md) · [Dream System](../../../Dream_System.md)
+
+
+
+<!-- layout:v1:start -->
+**本页目录**
+
+- [1. 阶段范围与结果](#layout-section-1)
+- [2. UV、材质槽与可绘制布局](#layout-section-2)
+- [3. Painter：自动化底稿，人工判断细节](#layout-section-3)
+- [4. Sampler、Designer 与实际表面的预览](#layout-section-4)
+- [5. UE 材质整合、光色与梦境画面](#layout-section-5)
+- [6. 未解决：地板闪烁](#layout-section-6)
+- [后续：远景补全与构图细化](#layout-section-7)
+<!-- layout:v1:end -->
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-1"></a>
+<!-- layout:v1:end -->
 
 ## 1. 阶段范围与结果
 
@@ -21,6 +47,12 @@
 [![LOOK01 | 2026-11-23 225208 — 变形教室的阶段画面](../../project/2026-12-14-environment-lookdev/images/01-preview.webp)](../../project/2026-12-14-environment-lookdev/images/01-original.png)
 
 **LOOK01 | 2026-11-23 225208 — 变形教室的阶段画面**
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-2"></a>
+<!-- layout:v1:end -->
 
 ## 2. UV、材质槽与可绘制布局
 
@@ -33,6 +65,13 @@
 [![LOOK02 | 2026-11-23 233650 — Houdini 房间与编号棋盘格检查](../../project/2026-12-14-environment-lookdev/images/02-preview.webp)](../../project/2026-12-14-environment-lookdev/images/02-original.png)
 
 **LOOK02 | 2026-11-23 233650 — Houdini 房间与编号棋盘格检查**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 5 张 · 点击展开</summary>
+<!-- layout:v1:end -->
 
 [![LOOK03 | 2026-11-24 190259 — Painter 中的异常外观与二维布局](../../project/2026-12-14-environment-lookdev/images/03-preview.webp)](../../project/2026-12-14-environment-lookdev/images/03-original.png)
 
@@ -54,6 +93,18 @@
 
 **LOOK14 | 2026-11-27 223603 — 变形场景与书本／桌椅棋盘格**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-3"></a>
+<!-- layout:v1:end -->
+
 ## 3. Painter：自动化底稿，人工判断细节
 
 我用 Painter Python 控制台尝试底色与批量操作，墙面和黑板区域是这一阶段的例子。180208 则记录更细的制作尝试与控制台错误。具体错误不由缩略图猜测，也不把一张结果图当作脚本全程通过。
@@ -66,9 +117,28 @@
 
 **LOOK06 | 2026-11-25 151314 — Painter 底色与 Python 控制台试验**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![LOOK07 | 2026-11-25 180208 — 细节制作试验与控制台错误](../../project/2026-12-14-environment-lookdev/images/07-preview.webp)](../../project/2026-12-14-environment-lookdev/images/07-original.png)
 
 **LOOK07 | 2026-11-25 180208 — 细节制作试验与控制台错误**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-4"></a>
+<!-- layout:v1:end -->
 
 ## 4. Sampler、Designer 与实际表面的预览
 
@@ -80,9 +150,28 @@
 
 **LOOK09 | 2026-11-26 212115 — Sampler 材质转换与球体预览**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![LOOK10 | 2026-11-26 213840 — Painter 表面制作与二维布局](../../project/2026-12-14-environment-lookdev/images/10-preview.webp)](../../project/2026-12-14-environment-lookdev/images/10-original.png)
 
 **LOOK10 | 2026-11-26 213840 — Painter 表面制作与二维布局**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-5"></a>
+<!-- layout:v1:end -->
 
 ## 5. UE 材质整合、光色与梦境画面
 
@@ -96,6 +185,13 @@
 
 **LOOK11 | 2026-11-26 215526 — UE 材质图与预览**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 2 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![LOOK12 | 2026-11-26 215957 — UE 墙面材质与光照整合](../../project/2026-12-14-environment-lookdev/images/12-preview.webp)](../../project/2026-12-14-environment-lookdev/images/12-original.png)
 
 **LOOK12 | 2026-11-26 215957 — UE 墙面材质与光照整合**
@@ -103,6 +199,18 @@
 [![LOOK13 | 2026-11-26 224813 — 梦境变形空间的美术阶段](../../project/2026-12-14-environment-lookdev/images/13-preview.webp)](../../project/2026-12-14-environment-lookdev/images/13-original.png)
 
 **LOOK13 | 2026-11-26 224813 — 梦境变形空间的美术阶段**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-6"></a>
+<!-- layout:v1:end -->
 
 ## 6. 未解决：地板闪烁
 
@@ -118,6 +226,12 @@
 
 [原图来源与校验清单](../../project/2026-12-14-environment-lookdev/manifest.json)
 
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-7"></a>
+<!-- layout:v1:end -->
 
 ## 后续：远景补全与构图细化
 

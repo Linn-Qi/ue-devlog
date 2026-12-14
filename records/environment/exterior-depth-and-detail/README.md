@@ -8,14 +8,50 @@
 
 # 远景补全、前景框景与细节深化
 
+<!-- layout:v1:start -->
+[过程总览](../../project/classroom-process-guide/README.md) · [← 贴图、材质与场景整合](../texturing-and-look-development/README.md) · [重点精修与最终画面 →](../focal-detail-and-color-finishing/README.md)
+<!-- layout:v1:end -->
+
+
+
 更新: 2026-12-14
 
 [返回环境美术](../../../Environment.md) · [前一阶段：贴图与材质整合](../texturing-and-look-development/README.md) · [构图发展](../composition-and-value-development/README.md) · [城市／远景植被既有技术记录](../../../Houdini.md#city-forest-20261129)
+
+
+
+<!-- layout:v1:start -->
+**本页目录**
+
+- [1. 从室内到完整景深](#layout-section-1)
+- [2. Houdini 楼体：把需求拆成可控制的积木](#layout-section-2)
+- [3. 橡皮泥辅助法：把空间意图变得可见](#layout-section-3)
+- [4. 远景树带与近景树分开解决](#layout-section-4)
+- [5. 操场贴图：按镜头分配制作成本](#layout-section-5)
+- [6. 前景框景、表面细节与持续调光](#layout-section-6)
+- [7. Photoshop 空间拼贴：先决定放什么，再回到三维制作](#layout-section-7)
+- [8. 第一次实际复用壳体：由教室生成走廊](#layout-section-8)
+- [9. 小道具、Blender 窗帘与明亮状态下的调光](#layout-section-9)
+- [10. 回到 Dream System：常态教室与异变教室并行推进](#layout-section-10)
+- [后续：重点表面与最终画面](#layout-section-11)
+<!-- layout:v1:end -->
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-1"></a>
+<!-- layout:v1:end -->
 
 ## 1. 从室内到完整景深
 
 桌椅提供近景，教室形成中景，窗洞和灯光已经建立空间，但窗外缺少足够的远景。这一阶段不是继续堆满室内，而是补齐楼群、植被和地面，让相机视角中的室内外关系成立。本章前半 14 张截图为 2026-11-29 与 12-03，后半新增 11 张为 12-05 至 12-08；口述顺序据此整理。25 张历史原图全部保留，另有 1 张明确标注的 AI 方法示意图，后续再筛选。“3A美术师是如何炼成的”是上传包名，不作为已达到某种制作等级的认证。
 
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-2"></a>
+<!-- layout:v1:end -->
 
 ## 2. Houdini 楼体：把需求拆成可控制的积木
 
@@ -26,6 +62,13 @@
 [![DEPTH01 | 2026-11-29 105307 — 单体楼与参数化制作](../../project/2026-12-14-exterior-depth/images/01-preview.webp)](../../project/2026-12-14-exterior-depth/images/01-original.png)
 
 **DEPTH01 | 2026-11-29 105307 — 单体楼与参数化制作**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 3 张 · 点击展开</summary>
+<!-- layout:v1:end -->
 
 [![DEPTH02 | 2026-11-29 113236 — Houdini 楼群排列与节点](../../project/2026-12-14-exterior-depth/images/02-preview.webp)](../../project/2026-12-14-exterior-depth/images/02-original.png)
 
@@ -39,6 +82,18 @@
 
 **DEPTH04 | 2026-11-29 134647 — 室内机位与窗外楼体**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-3"></a>
+<!-- layout:v1:end -->
+
 ## 3. 橡皮泥辅助法：把空间意图变得可见
 
 这是我提出的沟通办法：先用橡皮泥捏出体块或用手绘表达，再拍摄正面、侧面，标注尺寸、开口和必须保留的关系，让 AI 分析并转成建模需求。先得到简单草模，人工对照修改，再扩展节点与参数。
@@ -49,6 +104,12 @@
 
 **DEPTH15 | 本次生成 — AI 方法示意：橡皮泥—拍照标注—参数化草模—人工对照**
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-4"></a>
+<!-- layout:v1:end -->
+
 ## 4. 远景树带与近景树分开解决
 
 135800 是 Pinterest 的树木图像参考收集。借鉴建筑表现的方法，我把树木图像／透明树卡引入 Houdini，在远处组织成树带；145357 展示排列，154518 展示从室内观察的阶段效果。这里不把参考截图误写成下载了完整三维树模型。最初颜色偏深，仍需回到相机机位判断植被和楼群的关系。
@@ -58,6 +119,13 @@
 [![DEPTH05 | 2026-11-29 135800 — Pinterest 树木图像参考](../../project/2026-12-14-exterior-depth/images/05-preview.webp)](../../project/2026-12-14-exterior-depth/images/05-original.png)
 
 **DEPTH05 | 2026-11-29 135800 — Pinterest 树木图像参考**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 3 张 · 点击展开</summary>
+<!-- layout:v1:end -->
 
 [![DEPTH06 | 2026-11-29 145357 — Houdini 远景树带](../../project/2026-12-14-exterior-depth/images/06-preview.webp)](../../project/2026-12-14-exterior-depth/images/06-original.png)
 
@@ -71,6 +139,18 @@
 
 **DEPTH12 | 2026-12-03 200921 — SpeedTree 树模型预览**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-5"></a>
+<!-- layout:v1:end -->
+
 ## 5. 操场贴图：按镜头分配制作成本
 
 213730 展示楼群之间的操场与 UE 材质图。我沿用建筑效果图的拼贴思路，用操场图像承载地面信息，再调整体颜色和材质表现，避免为这段背景把所有跑道细节逐件建模。它适合本次视角所需的背景，不等于完整可游玩的操场，也没有单独证明性能收益。相机更近、视差更强或需要交互时，应重新判断哪些部分需要真实几何。
@@ -78,6 +158,12 @@
 [![DEPTH13 | 2026-12-03 213730 — 操场图像与 UE 材质整合](../../project/2026-12-14-exterior-depth/images/13-preview.webp)](../../project/2026-12-14-exterior-depth/images/13-original.png)
 
 **DEPTH13 | 2026-12-03 213730 — 操场图像与 UE 材质整合**
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-6"></a>
+<!-- layout:v1:end -->
 
 ## 6. 前景框景、表面细节与持续调光
 
@@ -92,6 +178,13 @@
 [![DEPTH08 | 2026-11-29 173111 — 门框与门扇形成前景层次](../../project/2026-12-14-exterior-depth/images/08-preview.webp)](../../project/2026-12-14-exterior-depth/images/08-original.png)
 
 **DEPTH08 | 2026-11-29 173111 — 门框与门扇形成前景层次**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 4 张 · 点击展开</summary>
+<!-- layout:v1:end -->
 
 [![DEPTH09 | 2026-11-29 173411 — 另一侧机位的室内构图](../../project/2026-12-14-exterior-depth/images/09-preview.webp)](../../project/2026-12-14-exterior-depth/images/09-original.png)
 
@@ -109,12 +202,24 @@
 
 **DEPTH14 | 2026-12-03 230818 — 墙报完成贴图后的室内近景**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 [原图与来源索引](../../project/2026-12-14-exterior-depth/manifest.json)
 
 
 <a id="photoshop-reuse-and-lighting"></a>
 
 本段新增 11 张截图，文件名日期为 2026-12-05 至 12-08；均保留原始 PNG，并提供可点击查看原图的轻量预览。图片日期用于整理顺序，不替代各项工程验收。
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-7"></a>
+<!-- layout:v1:end -->
 
 ## 7. Photoshop 空间拼贴：先决定放什么，再回到三维制作
 
@@ -127,9 +232,28 @@
 
 **PS01 | 2026-12-05 121210 — Photoshop 建筑基准线与室内外拼贴**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![PS02 | 2026-12-05 130921 — Photoshop 中进一步整合的画面方案](../../project/2026-12-14-photoshop-reuse-lighting/images/02-preview.webp)](../../project/2026-12-14-photoshop-reuse-lighting/images/02-original.png)
 
 **PS02 | 2026-12-05 130921 — Photoshop 中进一步整合的画面方案**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-8"></a>
+<!-- layout:v1:end -->
 
 ## 8. 第一次实际复用壳体：由教室生成走廊
 
@@ -144,6 +268,13 @@
 
 **PS03 | 2026-12-05 174924 — 走廊壳体与 Houdini 节点组织**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 2 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![PS04 | 2026-12-06 132519 — Houdini 凉亭模型与控制界面](../../project/2026-12-14-photoshop-reuse-lighting/images/04-preview.webp)](../../project/2026-12-14-photoshop-reuse-lighting/images/04-original.png)
 
 **PS04 | 2026-12-06 132519 — Houdini 凉亭模型与控制界面**
@@ -151,6 +282,18 @@
 [![PS05 | 2026-12-06 205114 — 窗外景观与室内遮挡的阶段效果](../../project/2026-12-14-photoshop-reuse-lighting/images/05-preview.webp)](../../project/2026-12-14-photoshop-reuse-lighting/images/05-original.png)
 
 **PS05 | 2026-12-06 205114 — 窗外景观与室内遮挡的阶段效果**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-9"></a>
+<!-- layout:v1:end -->
 
 ## 9. 小道具、Blender 窗帘与明亮状态下的调光
 
@@ -166,6 +309,13 @@
 [![PS06 | 2026-12-07 155907 — Houdini 中的背包模型试验](../../project/2026-12-14-photoshop-reuse-lighting/images/06-preview.webp)](../../project/2026-12-14-photoshop-reuse-lighting/images/06-original.png)
 
 **PS06 | 2026-12-07 155907 — Houdini 中的背包模型试验**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 4 张 · 点击展开</summary>
+<!-- layout:v1:end -->
 
 [![PS07 | 2026-12-07 162557 — Painter 背包表面与二维布局](../../project/2026-12-14-photoshop-reuse-lighting/images/07-preview.webp)](../../project/2026-12-14-photoshop-reuse-lighting/images/07-original.png)
 
@@ -183,6 +333,18 @@
 
 **PS10 | 2026-12-08 211003 — 常态教室的进一步光色整合**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-10"></a>
+<!-- layout:v1:end -->
+
 ## 10. 回到 Dream System：常态教室与异变教室并行推进
 
 场景基础建立之后，我开始复用此前的 Dream System 推进异变教室，同时考虑常态与异变两种画面。按我的主观评价，口述 23093 对应的画面干净、好看，但仍有精修空间。该编号现对应 2026-12-08 230903：画面可见桌椅飞散、弯折空间、局部亮区和偏蓝紫的环境色。它与 211003 常态教室形成视觉对照，但不独立证明 Dream System 的蓝图、触发、过渡或插件实现。
@@ -196,6 +358,12 @@
 
 [本批原图与校验索引](../../project/2026-12-14-photoshop-reuse-lighting/manifest.json)
 
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-11"></a>
+<!-- layout:v1:end -->
 
 ## 后续：重点表面与最终画面
 

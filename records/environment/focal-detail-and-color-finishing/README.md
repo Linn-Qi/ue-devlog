@@ -8,11 +8,37 @@
 
 # 重点资产精修、冷暖组织与最终画面
 
+<!-- layout:v1:start -->
+[过程总览](../../project/classroom-process-guide/README.md) · [← 远景、空间复用与调光](../exterior-depth-and-detail/README.md)
+<!-- layout:v1:end -->
+
+
+
 更新: 2026-12-14
 
 根据本人口述与 2026-12-09 至 12-11 的 22 张历史截图整理。全部原始 PNG 保留，轻量预览可点击查看原图；先完整记录，后续再筛选。压缩包标题中的 AAA 表达我的制作目标和个人语气，正文用具体方法与画面说明成果。
 
 [环境美术](../../../Environment.md) · [材质](../../../Material.md) · [Dream System](../../../Dream_System.md) · [前一阶段：空间与调光](../exterior-depth-and-detail/README.md#photoshop-reuse-and-lighting) · [UV 问题与技术记录](../../../records/houdini/uv-and-material-workflow/README.md)
+
+
+
+<!-- layout:v1:start -->
+**本页目录**
+
+- [1. 按镜头与受光位置分配精修预算](#layout-section-1)
+- [2. UE 作为调色板，以及有授权的资产复用](#layout-section-2)
+- [3. 复用动画逻辑，也保留修改 UV 的失败](#layout-section-3)
+- [4. 达芬奇笑脸与 BP Dream System 的复用](#layout-section-4)
+- [5. 以油画的冷暖关系校正局部颜色](#layout-section-5)
+- [6. 印象派方向：从 PS 方案到 Painter 贴图](#layout-section-6)
+- [7. 定稿画面与后期交接](#layout-section-7)
+<!-- layout:v1:end -->
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-1"></a>
+<!-- layout:v1:end -->
 
 ## 1. 按镜头与受光位置分配精修预算
 
@@ -25,6 +51,13 @@
 [![FIN01 | 2026-12-09 115842 — 前景门与受光桌椅的精修前状态](../../project/2026-12-14-focal-detail-finishing/images/01-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/01-original.png)
 
 **FIN01 | 2026-12-09 115842 — 前景门与受光桌椅的精修前状态**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 4 张 · 点击展开</summary>
+<!-- layout:v1:end -->
 
 [![FIN02 | 2026-12-09 120943 — Painter 门表面与二维布局](../../project/2026-12-14-focal-detail-finishing/images/02-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/02-original.png)
 
@@ -42,6 +75,18 @@
 
 **FIN06 | 2026-12-09 162719 — 异变教室的阶段效果**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-2"></a>
+<!-- layout:v1:end -->
+
 ## 2. UE 作为调色板，以及有授权的资产复用
 
 123251 展示 UE 材质图和场景。我把 UE 当作调色板：借助 Lerp 和颜色混合，让局部材质接近整体光色，而不只逐件追求孤立的“好看”。这是我强调的美术职责，不是说 UE 只能用于混色，或我只使用了一个节点。
@@ -54,9 +99,28 @@ Lerp 按 Alpha 在两个输入之间插值；它是混合的工具，不会自�
 
 **FIN03 | 2026-12-09 123251 — UE 场景与颜色混合材质图**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![FIN07 | 2026-12-09 175449 — 复用第三方模型后的场景；授权据作者说明](../../project/2026-12-14-focal-detail-finishing/images/07-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/07-original.png)
 
 **FIN07 | 2026-12-09 175449 — 复用第三方模型后的场景；授权据作者说明**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-3"></a>
+<!-- layout:v1:end -->
 
 ## 3. 复用动画逻辑，也保留修改 UV 的失败
 
@@ -72,6 +136,13 @@ Lerp 按 Alpha 在两个输入之间插值；它是混合的工具，不会自�
 
 **FIN08 | 2026-12-09 195848 — Houdini 书本棋盘格与节点**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 3 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![FIN09 | 2026-12-10 112133 — 桌椅与书本的棋盘格检查](../../project/2026-12-14-focal-detail-finishing/images/09-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/09-original.png)
 
 **FIN09 | 2026-12-10 112133 — 桌椅与书本的棋盘格检查**
@@ -83,6 +154,18 @@ Lerp 按 Alpha 在两个输入之间插值；它是混合的工具，不会自�
 [![FIN11 | 2026-12-10 174428 — 加入书本后的异变教室](../../project/2026-12-14-focal-detail-finishing/images/11-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/11-original.png)
 
 **FIN11 | 2026-12-10 174428 — 加入书本后的异变教室**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-4"></a>
+<!-- layout:v1:end -->
 
 ## 4. 达芬奇笑脸与 BP Dream System 的复用
 
@@ -96,6 +179,13 @@ Lerp 按 Alpha 在两个输入之间插值；它是混合的工具，不会自�
 
 **FIN12 | 2026-12-10 195436 — DaVinci Resolve 笑脸制作**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 2 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![FIN13 | 2026-12-10 200854 — UE 中的笑脸资源与预览](../../project/2026-12-14-focal-detail-finishing/images/13-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/13-original.png)
 
 **FIN13 | 2026-12-10 200854 — UE 中的笑脸资源与预览**
@@ -103,6 +193,18 @@ Lerp 按 Alpha 在两个输入之间插值；它是混合的工具，不会自�
 [![FIN14 | 2026-12-10 212843 — 笑脸进入异变空间后的画面](../../project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/14-original.png)
 
 **FIN14 | 2026-12-10 212843 — 笑脸进入异变空间后的画面**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-5"></a>
+<!-- layout:v1:end -->
 
 ## 5. 以油画的冷暖关系校正局部颜色
 
@@ -116,6 +218,13 @@ Lerp 按 Alpha 在两个输入之间插值；它是混合的工具，不会自�
 
 **FIN15 | 2026-12-10 234543 — 红书包的 Painter 调整**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 2 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![FIN16 | 2026-12-11 002152 — 红书包加入后的常态画面](../../project/2026-12-14-focal-detail-finishing/images/16-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/16-original.png)
 
 **FIN16 | 2026-12-11 002152 — 红书包加入后的常态画面**
@@ -123,6 +232,18 @@ Lerp 按 Alpha 在两个输入之间插值；它是混合的工具，不会自�
 [![FIN17 | 2026-12-11 011554 — 异变画面、材质图与时间线](../../project/2026-12-14-focal-detail-finishing/images/17-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/17-original.png)
 
 **FIN17 | 2026-12-11 011554 — 异变画面、材质图与时间线**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-6"></a>
+<!-- layout:v1:end -->
 
 ## 6. 印象派方向：从 PS 方案到 Painter 贴图
 
@@ -136,6 +257,13 @@ Lerp 按 Alpha 在两个输入之间插值；它是混合的工具，不会自�
 
 **FIN18 | 2026-12-11 100506 — Photoshop 印象派方向的画面推敲**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 2 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![FIN19 | 2026-12-11 111511 — Painter 表面与条块状二维布局](../../project/2026-12-14-focal-detail-finishing/images/19-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/19-original.png)
 
 **FIN19 | 2026-12-11 111511 — Painter 表面与条块状二维布局**
@@ -143,6 +271,18 @@ Lerp 按 Alpha 在两个输入之间插值；它是混合的工具，不会自�
 [![FIN20 | 2026-12-11 183854 — 更丰富的光色与表面阶段](../../project/2026-12-14-focal-detail-finishing/images/20-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/20-original.png)
 
 **FIN20 | 2026-12-11 183854 — 更丰富的光色与表面阶段**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-7"></a>
+<!-- layout:v1:end -->
 
 ## 7. 定稿画面与后期交接
 
@@ -154,8 +294,21 @@ Lerp 按 Alpha 在两个输入之间插值；它是混合的工具，不会自�
 
 **FIN21 | 2026-12-11 214003 — 作者选定的常态教室定稿画面**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>更多过程图 · 1 张 · 点击展开</summary>
+<!-- layout:v1:end -->
+
 [![FIN22 | 2026-12-11 220359 — DaVinci Resolve 中的异变教室与后期](../../project/2026-12-14-focal-detail-finishing/images/22-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/22-original.png)
 
 **FIN22 | 2026-12-11 220359 — DaVinci Resolve 中的异变教室与后期**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 [本批原图与来源校验清单](../../project/2026-12-14-focal-detail-finishing/manifest.json)

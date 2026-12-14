@@ -8,6 +8,12 @@
 
 # Modellierung und erste Bewegungsabläufe
 
+<!-- layout:v1:start -->
+[Prozessübersicht](../../project/classroom-process-guide/README.md) · [UV- und Materialfehlersuche →](../uv-and-material-workflow/README.md)
+<!-- layout:v1:end -->
+
+
+
 Aktualisiert: 2026-12-14. Quellen sind meine aktuelle Schilderung, frühere Produktionsaufzeichnungen und aus Word extrahierte Prozessbilder. Die Produktion umfasst mehrere Phasen; das Kapitel ist thematisch geordnet. Das Dokumentationsdatum ist kein Produktionsdatum.
 
 Die Arbeit begann mit prozeduralen Tischen/Stühlen und Raum-Blockouts. Danach folgten Parameteroberflächen, Houdini Engine, Zufallsbewegung, Raumverformung und Cache-Import. Im Mittelpunkt steht, **wie Modellstruktur, Bauteilidentität, UVs und Bewegung spätere Änderungen beeinflussen**.
@@ -15,6 +21,31 @@ Die Arbeit begann mit prozeduralen Tischen/Stühlen und Raum-Blockouts. Danach f
 Ich legte Produktionsziele fest, erstellte frühe manuelle Node-Experimente, entschied über Parameter und Bildwirkung und prüfte Ergebnisse in Houdini und UE. Später unterstützte Codex beim Schreiben von Python-, Attribute-Wrangle- und Node-Verbindungscode; meine Rückmeldungen führten zu Korrekturen. Diese Unterstützung ersetzt die gestalterischen und technischen Entscheidungen nicht und bestätigt nicht automatisch jeden Versuch.
 
 [Zurück zu den Houdini-Themen](../../../Houdini.md) · [Alle 29 Originalbilder](../../project/2026-12-14-word-process-images/README.md)
+
+
+
+<!-- layout:v1:start -->
+**Auf dieser Seite**
+
+- [Kapitelübersicht](#layout-section-1)
+- [1. HDA-Verpackung: Namen und Parameteroberfläche zuerst festlegen](#layout-section-2)
+- [2. Houdini Engine und Sessions: Versionen vor dem Neuverbinden prüfen](#layout-section-3)
+- [3. Erste prozedurale Tisch-/Stuhlversion: Zufallshöhe und getrennte Bauteile](#layout-section-4)
+- [4. Gekrümmte Flächen und Ausrichtung: kein grundsätzliches UE-Kompatibilitätsproblem](#layout-section-5)
+- [5. Wand-Blockout: Boolean-Öffnungen mit Türen und Fenstern zusammen planen](#layout-section-6)
+- [6. Vorschauentscheidung: Bewegung hauptsächlich in Houdini einstellen](#layout-section-7)
+- [7. Zufällige Flugbewegung: Zeitquelle und Steuerungsaufgaben festlegen](#layout-section-8)
+- [8. Wandbiegung, Subdivision und UVs: Verformungsstruktur früh planen](#layout-section-9)
+- [9. Erweiterungen: Licht, Bücher, Papier und Bewegungsbeziehungen](#layout-section-10)
+- [Ergänzendes Experiment | Prozedurale Wolken- und Verbindungsformen: nach zwei Tagen gestoppt](#layout-section-11)
+- [10. Ablauf für die nächste Produktion](#layout-section-12)
+<!-- layout:v1:end -->
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-1"></a>
+<!-- layout:v1:end -->
 
 ## Kapitelübersicht
 
@@ -30,6 +61,12 @@ Ich legte Produktionsziele fest, erstellte frühe manuelle Node-Experimente, ent
 
 <a id="asset-packaging"></a>
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-2"></a>
+<!-- layout:v1:end -->
+
 ## 1. HDA-Verpackung: Namen und Parameteroberfläche zuerst festlegen
 
 Bei der Asset-Erstellung enthielten Internal Name beziehungsweise Namespace-Einstellungen einen Namen aus der lokalen Rechnerumgebung. In meiner damaligen Konfiguration musste ich die standardmäßig aktivierte Namespace-Option deaktivieren. Mündlich bezeichnete ich sie als **„Add Branch to Namespace“**; die genaue Bezeichnung ist in der jeweiligen Programmversion zu prüfen. Dies dokumentiert einen konkreten Konfigurationsfall und ist keine allgemeine Regel gegen Namespaces in HDAs.
@@ -39,11 +76,30 @@ Für die Bedienung in UE übernahm ich die benötigten Parameter in die Asset-Ob
 ![IMG001 | Dialog zur HDA-Erstellung und Asset-Node](../../../../../records/project/2026-12-14-word-process-images/images/img001-3fa0a2d7d7e8.png)
 
 **IMG001｜Dialog zur HDA-Erstellung und Asset-Node**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 ![IMG008 | Oberflächenbearbeitung für Houdini-Türparameter](../../../../../records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png)
 
 **IMG008｜Oberflächenbearbeitung für Houdini-Türparameter**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 <a id="session"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-3"></a>
+<!-- layout:v1:end -->
 
 ## 2. Houdini Engine und Sessions: Versionen vor dem Neuverbinden prüfen
 
@@ -54,11 +110,30 @@ Die Session-Verbindung benötigt eine kompatible Kombination aus Houdini, UE und
 ![IMG007 | Houdini-Einträge in der UE-Plugin-Liste](../../../../../records/project/2026-12-14-word-process-images/images/img007-94f58b8570a1.png)
 
 **IMG007｜Houdini-Einträge in der UE-Plugin-Liste**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 ![IMG021 | UE Message Log: Diagnoseansicht](../../../../../records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png)
 
 **IMG021｜UE Message Log: Diagnoseansicht**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 <a id="desk-height"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-4"></a>
+<!-- layout:v1:end -->
 
 ## 3. Erste prozedurale Tisch-/Stuhlversion: Zufallshöhe und getrennte Bauteile
 
@@ -69,9 +144,22 @@ Ich erwähnte zwei Systeme. Ausgeführt wurden in dieser Schilderung die **zufä
 ![IMG019 | Tisch/Stuhl-Verteilung und Generierungsnetzwerk in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
 
 **IMG019｜Tisch/Stuhl-Verteilung und Generierungsnetzwerk in Houdini**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 ![IMG022 | Tisch/Stuhl-Streuung mit Parametern und Nodes](../../../../../records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png)
 
 **IMG022｜Tisch/Stuhl-Streuung mit Parametern und Nodes**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 ### Bauteilidentität vor lokalen Änderungen festlegen
 
@@ -81,11 +169,30 @@ Ich hatte Holz und Metall getrennt mit Kennungen versehen. Nach dem Zusammenfüh
 
 Künftige Strukturen sollten **Instanzidentität, Bauteilidentität und Materialklassifikation** trennen und vor dem Zusammenführen auf Kollisionen prüfen. Stabile Kennungen, benannte Gruppen und upstream Parameter sind vorübergehenden Punktnummern vorzuziehen. Auch der frühere Rat zu weniger Transform-Nodes meint weniger überlappende, angesammelte Korrekturen, kein Verbot normaler Transform-Nodes.
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 ![IMG005 | Tisch/Stuhl-Anordnung und Attributtabelle in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png)
 
 **IMG005｜Tisch/Stuhl-Anordnung und Attributtabelle in Houdini**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 <a id="curves"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-5"></a>
+<!-- layout:v1:end -->
 
 ## 4. Gekrümmte Flächen und Ausrichtung: kein grundsätzliches UE-Kompatibilitätsproblem
 
@@ -101,6 +208,12 @@ Meine Erfahrung mit den Modelliermethoden war gemischt: Wiederholte Unterteilung
 
 <a id="boolean"></a>
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-6"></a>
+<!-- layout:v1:end -->
+
 ## 5. Wand-Blockout: Boolean-Öffnungen mit Türen und Fenstern zusammen planen
 
 Mein Ablauf beginnt mit einem Blockout, um Licht- und Öffnungspositionen festzulegen. Zunächst verband ich Boolean-Nodes manuell. Danach ließ ich Codex anhand dieser Experimente Code und Node-Verbindungen erstellen. Rote und blaue Wandabschnitte dienten der visuellen Unterscheidung.
@@ -110,6 +223,13 @@ Nach dem Ausschneiden stellte sich eine weitere Frage: Tür/Fenster manuell plat
 ![IMG010 | Farbcodierte Wandsegmente](../../../../../records/project/2026-12-14-word-process-images/images/img010-f4d12a073dde.png)
 
 **IMG010｜Farbcodierte Wandsegmente**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 2 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 ![IMG012 | Türelement und getrennte Wandsegmente](../../../../../records/project/2026-12-14-word-process-images/images/img012-b8dfb64bd1e0.png)
 
 **IMG012｜Türelement und getrennte Wandsegmente**
@@ -117,9 +237,22 @@ Nach dem Ausschneiden stellte sich eine weitere Frage: Tür/Fenster manuell plat
 
 **IMG015｜Fensteröffnungen und Parameterbearbeitung**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 Laut meiner Schilderung wurden die dunkelblaue Wand und der weiße Platzhalter in UE geometrisch brauchbar dargestellt. Die Blöcke dienten Experimenten zur Tür-/Fensterplatzierung; einzelne Bilder bestimmen nicht die endgültige Funktion jedes Bauteils. **Die UVs nach Pack waren zu diesem Zeitpunkt noch nicht geprüft.**
 
 Außerdem sah ich mehrere Teilungslinien beziehungsweise eine Triangulierung auf Wänden. Nach Reverse und Pack wirkte das rosa Raumbeispiel besser. Da mehrere Änderungen gemeinsam stattfanden, ist damit nicht bewiesen, dass Pack Dreiecke entfernte. Unsichtbare Teilungslinien belegen keine Quad-Topologie. Geometrie, Normalen, Import-Triangulierung und Viewport-Darstellung müssen getrennt untersucht werden.
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 2 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
 
 ![IMG014 | Wand- und Tisch/Stuhl-Vorschau in UE](../../../../../records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png)
 
@@ -128,7 +261,19 @@ Außerdem sah ich mehrere Teilungslinien beziehungsweise eine Triangulierung auf
 
 **IMG017｜Raum-Asset und Parameteransicht in UE**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 <a id="preview"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-7"></a>
+<!-- layout:v1:end -->
 
 ## 6. Vorschauentscheidung: Bewegung hauptsächlich in Houdini einstellen
 
@@ -142,6 +287,12 @@ Für Bildvergleiche sollten Kameraposition, Ausrichtung, Brennweite, Seitenverh�
 
 <a id="animation"></a>
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-8"></a>
+<!-- layout:v1:end -->
+
 ## 7. Zufällige Flugbewegung: Zeitquelle und Steuerungsaufgaben festlegen
 
 Bei späteren Flug-/Dekonstruktionsexperimenten unterstützte Codex mit Attribute-Wrangle- und Bewegungscode; ich stellte die Wirkung ein und prüfte sie. Ich beschrieb dies als an physikalischen Regeln orientierte Bewegung. Ohne Solver-Aufzeichnungen ist das kein Nachweis eines validierten Starrkörper-Physiksystems.
@@ -153,12 +304,25 @@ Meine Priorität ist **prozedurale Steuerung großer Umgebungsbewegungen mit wen
 ![IMG024 | Verformungsvorschau von Tischen/Stühlen und Raum in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
 
 **IMG024｜Verformungsvorschau von Tischen/Stühlen und Raum in Houdini**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 2 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 ![IMG023 | Dekonstruierter Klassenraum bei warmem Licht](../../../../../records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png)
 
 **IMG023｜Dekonstruierter Klassenraum bei warmem Licht**
 ![IMG027 | Schwebende Bauteile und Klassenraum bei warmem Licht](../../../../../records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png)
 
 **IMG027｜Schwebende Bauteile und Klassenraum bei warmem Licht**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 ### Cache-Import bedeutet noch keine Gameplay-Integration
 
@@ -173,6 +337,12 @@ Den Basisnamen `space4` behalte ich bei, um die Zuordnung zum bestehenden Asset 
 In Substance Painter lässt sich über die Mesh-Aktualisierung eine andere Datei auswählen. Materialsätze, UVs und vorhandene Malergebnisse sind dennoch zu prüfen. UE-Reimport, Geometry-Cache-Update und Houdini-Engine-Recook/Bake sind unterschiedliche Vorgänge. Vorher muss der tatsächliche Weg klar sein. Siehe [frühere Tisch-/Stuhlerfahrungen](../2026-12-12-deskchair-production-lessons/README.md).
 
 <a id="uv"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-9"></a>
+<!-- layout:v1:end -->
 
 ## 8. Wandbiegung, Subdivision und UVs: Verformungsstruktur früh planen
 
@@ -192,6 +362,12 @@ Ein Verfahren für einen kurzen Bildtest ist nicht automatisch für ein Echtzeit
 
 <a id="props"></a>
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-10"></a>
+<!-- layout:v1:end -->
+
 ## 9. Erweiterungen: Licht, Bücher, Papier und Bewegungsbeziehungen
 
 Nach dem Import von Raum und Tischen/Stühlen in UE richtete ich Licht ein und erweiterte über Code Buch-/Papiersysteme und Teile der Buchanimation. Spätere Node-Ansichten zeigen die Asset-Organisation in Zweigen und die Umgebungsbewegungsversuche.
@@ -199,6 +375,13 @@ Nach dem Import von Raum und Tischen/Stühlen in UE richtete ich Licht ein und e
 ![IMG003 | Klassenraum bei Tageslicht und Tisch/Stuhl-Materialvorschau in UE](../../../../../records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png)
 
 **IMG003｜Klassenraum bei Tageslicht und Tisch/Stuhl-Materialvorschau in UE**
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 2 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 ![IMG028 | Tischobjekte, Tisch/Stuhl-Anordnung und Node-Struktur](../../../../../records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png)
 
 **IMG028｜Tischobjekte, Tisch/Stuhl-Anordnung und Node-Struktur**
@@ -206,9 +389,21 @@ Nach dem Import von Raum und Tischen/Stühlen in UE richtete ich Licht ein und e
 
 **IMG029｜Klassenraum-Assets und gegliedertes Node-Netzwerk**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 Details werden später unter Requisitengenerierung, Anbindung/Bewegung und UV/Materialien geführt. Die vorhandenen Einträge zur [starren Mitführung mit zwei Stash-Referenzen](../2026-12-09-rigid-follow-stash/README.md) und [zufälligen Tisch-Bücherstapelanordnung](../2026-12-09-desktop-books-random/README.md) enthalten abgegrenzte Ergebnisse. Sie bestätigen keine erfolgreiche spätere Boolean-UV-Reparatur der Möbel oder Reparatur der importierten Requisiten im Projekt 120. Deren unvollständiger beziehungsweise gestoppter Status bleibt erhalten.
 
 <a id="early-effects-experiment"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-11"></a>
+<!-- layout:v1:end -->
 
 ## Ergänzendes Experiment | Prozedurale Wolken- und Verbindungsformen: nach zwei Tagen gestoppt
 
@@ -236,11 +431,31 @@ Zuerst bestimme ich meine Komposition und Absicht. Danach beschreibe ich die gew
 Der wiederverwendbare Ablauf lautet: **eigener Entwurf/Ziel → Beschreibung und Analyse → KI-Referenzen → eigene Bewertung und Auswahl → Houdini-/UE-Versuche → anhand visueller und praktischer Ergebnisse fortsetzen oder stoppen**.
 
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 [![FX04 | KI-generierte visuelle Referenzcollage, keine eigene Handmalerei oder UE-Umsetzung. 下载 (4).png und 下载 (8).png sind identisch.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/04-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/04-original.png)
 
 **FX04｜KI-generierte visuelle Referenzcollage, keine eigene Handmalerei oder UE-Umsetzung. 下载 (4).png und 下载 (8).png sind identisch.**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 Mit dieser Ergänzung ist bestätigt, dass die frühere Wolkencollage mit mehreren Ansichten KI-generiert war. Sie wird als KI-Referenz eingeordnet, nicht als meine Handmalerei, finales UE-Rendering oder implementierter Animationseffekt. Sie beschreibt gewünschte Raumverteilung, Farbe und Form. Die neuen UE-Bilder zeigen außerdem Materialtests und eine Verarbeitung von Proxy- zu Static-Meshes. Eine Fortschrittsanzeige von 100% allein bestätigt weder die anschließende Bedienbarkeit des Editors noch abgeschlossene Animations- oder Leistungstests.
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 2 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 [![FX06 | Material- und Szenentest organischer Formen in UE.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/06-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/06-original.png)
 
 **FX06｜Material- und Szenentest organischer Formen in UE.**
@@ -249,6 +464,12 @@ Mit dieser Ergänzung ist bestätigt, dass die frühere Wolkencollage mit mehrer
 
 **FX07｜Houdini-Engine-Dialog zur Umwandlung von Proxy- zu Static-Meshes; 100% Fortschritt ist keine vollständige Abnahme.**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 
 ### Methoden und sichtbare Ergebnisse
 
@@ -256,27 +477,79 @@ Die bereitgestellten Bilder zeigen mehrere Versuchszweige, keine vollständig ge
 
 - Auf Punkte kopierte Kugeln wurden über VDB-Umwandlung, Formänderung, Glättung und Rückwandlung in Polygone zu Gruppenformen verarbeitet. Zufallsauswahl und Shortest-Path-Nodes sind ebenfalls sichtbar.
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 [![FX09 | Frühes Node-Experiment mit Kugelkopien, VDB-Gruppen und Zufallsauswahl.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/09-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/09-original.png)
 
 **FX09｜Frühes Node-Experiment mit Kugelkopien, VDB-Gruppen und Zufallsauswahl.**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 - Ein weiterer Zweig enthält Voronoi, Remesh, Noise und VDB und zeigt farbige organische Formen.
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
 
 [![FX01 | Organische Wolkenform und VDB-Node-Experiment in Houdini.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/01-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/01-original.png)
 
 **FX01｜Organische Wolkenform und VDB-Node-Experiment in Houdini.**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 - Ein Verbindungsversuch nutzt Nachbarschaftsverbindungen, PolyWire und VDB für netzartige oder verzweigte Strukturen.
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
 
 [![FX03 | Verbindungs-, PolyWire- und VDB-Formexperiment in Houdini.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/03-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/03-original.png)
 
 **FX03｜Verbindungs-, PolyWire- und VDB-Formexperiment in Houdini.**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 - UE-Bilder zeigen Tests mit dem Klassenraum. In einer Sequencer-Ansicht ist eine Geometry-Cache-Spur namens `air1` zu sehen. Das dokumentiert einen Test, nicht die Abnahme vollständiger Animation, Leistung oder Gameplay-Anbindung.
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
 
 [![FX02 | Klassenraum-/Wolkenformtest in UE; kein finales Ergebnis.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/02-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/02-original.png)
 
 **FX02｜Klassenraum-/Wolkenformtest in UE; kein finales Ergebnis.**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 - Die letzte Wolkencollage ist eine KI-generierte Referenz für seitliche Formen, Mittelweg und Höhenstaffelung, keine eigene Handmalerei oder umgesetzte Wirkung.
 
@@ -293,6 +566,12 @@ Vor der Ausweitung auf den gesamten Raum sollten Bildwirkung und Rechenkosten an
 Dieser Abschnitt dokumentiert **visuelle Forschung, einen technischen Versuch und eine Stoppentscheidung**, keinen fertigen Effekt und keine bestätigte Leistungsoptimierung.
 
 <a id="next-time"></a>
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-12"></a>
+<!-- layout:v1:end -->
 
 ## 10. Ablauf für die nächste Produktion
 

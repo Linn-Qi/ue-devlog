@@ -8,14 +8,50 @@
 
 # Hintergrundtiefe, Vordergrundrahmung und Detailarbeit
 
+<!-- layout:v1:start -->
+[Prozessübersicht](../../project/classroom-process-guide/README.md) · [← Texturen, Materialien und Szenenintegration](../texturing-and-look-development/README.md) · [Gezielte Verfeinerung und finale Bilder →](../focal-detail-and-color-finishing/README.md)
+<!-- layout:v1:end -->
+
+
+
 Aktualisiert: 2026-12-14
 
 [Umgebung](../../../Environment.md) · [Vorherige Phase: Texturen und Materialien](../texturing-and-look-development/README.md) · [Kompositionsentwicklung](../composition-and-value-development/README.md) · [Früherer Technikbericht zu Stadt und Hintergrundvegetation](../../../Houdini.md#city-forest-20261129)
+
+
+
+<!-- layout:v1:start -->
+**Auf dieser Seite**
+
+- [1. Vom Innenraum zur räumlichen Tiefe](#layout-section-1)
+- [2. Houdini-Gebäude: steuerbare Module beschreiben](#layout-section-2)
+- [3. Räumliche Absicht mit Knetmasse vermitteln](#layout-section-3)
+- [4. Baumkulisse und nahe Bäume getrennt lösen](#layout-section-4)
+- [5. Sportplatztextur: Aufwand nach Kamerabedarf](#layout-section-5)
+- [6. Vordergrundrahmung, Oberflächendetails und Lichtiteration](#layout-section-6)
+- [7. Räumliche Photoshop-Collage: erst entscheiden, dann umsetzen](#layout-section-7)
+- [8. Erste praktische Wiederverwendung: vom Klassenraum zum Flur](#layout-section-8)
+- [9. Kleine Requisiten, Blender-Vorhang und Prüfung bei hellerem Licht](#layout-section-9)
+- [10. Zurück zu Dream System: normaler und veränderter Klassenraum](#layout-section-10)
+- [Danach: Fokusoberflächen und finale Bilder](#layout-section-11)
+<!-- layout:v1:end -->
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-1"></a>
+<!-- layout:v1:end -->
 
 ## 1. Vom Innenraum zur räumlichen Tiefe
 
 Tische bilden den Vordergrund, der Klassenraum den Mittelgrund; Fenster und Licht schaffen bereits Raum. Es fehlte ein überzeugender Hintergrund. Statt nur weitere Innenraumobjekte hinzuzufügen, ergänzte ich Gebäude, Vegetation und Boden, um Innen und Außen aus dem vorgesehenen Kamerablick zu verbinden. Die ersten 14 Screenshots stammen vom 29. November und 3. Dezember 2026; elf Ergänzungen umfassen den 5.–8. Dezember. Alle 25 historischen Originale bleiben erhalten, zusätzlich zu einer ausdrücklich gekennzeichneten KI-Methodenillustration. Der AAA-Titel des Archivs ist ein Quelldateiname, keine Qualitätszertifizierung.
 
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-2"></a>
+<!-- layout:v1:end -->
 
 ## 2. Houdini-Gebäude: steuerbare Module beschreiben
 
@@ -26,6 +62,13 @@ Mein Vergleich ist ein Roboter, der Lego zusammensetzt: Volumen, Abmessungen, Ö
 [![DEPTH01 | 2026-11-29 105307 — Prozedurale Studie eines Einzelgebäudes](../../../../../records/project/2026-12-14-exterior-depth/images/01-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/01-original.png)
 
 **DEPTH01 | 2026-11-29 105307 — Prozedurale Studie eines Einzelgebäudes**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 3 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
 
 [![DEPTH02 | 2026-11-29 113236 — Gebäudeanordnung und Nodes in Houdini](../../../../../records/project/2026-12-14-exterior-depth/images/02-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/02-original.png)
 
@@ -39,6 +82,18 @@ Mein Vergleich ist ein Roboter, der Lego zusammensetzt: Volumen, Abmessungen, Ö
 
 **DEPTH04 | 2026-11-29 134647 — Innenraumkamera und Gebäude vor den Fenstern**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-3"></a>
+<!-- layout:v1:end -->
+
 ## 3. Räumliche Absicht mit Knetmasse vermitteln
 
 Mein vorgeschlagenes Hilfsmittel: ein Volumen aus Knetmasse formen oder skizzieren, Vorder- und Seitenansicht aufnehmen und Abmessungen, Öffnungen sowie wichtige Beziehungen markieren. Die KI soll die Referenz analysieren und Modellierungsanforderungen formulieren. Zuerst einen einfachen Blockout manuell vergleichen, dann Nodes und Parameter erweitern.
@@ -49,6 +104,12 @@ Die folgende Abbildung ist eine neu erzeugte **KI-Methodenillustration**, kein F
 
 **DEPTH15 | Für diesen Eintrag erzeugt — KI-Methodenbild: Knetmasse, markierte Ansichten, parametrischer Blockout, menschlicher Vergleich**
 
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-4"></a>
+<!-- layout:v1:end -->
+
 ## 4. Baumkulisse und nahe Bäume getrennt lösen
 
 135800 dokumentiert die Suche nach Baumbildreferenzen auf Pinterest. Nach dem Vorbild der Architekturdarstellung brachte ich Baumbilder beziehungsweise transparente Karten nach Houdini und ordnete eine entfernte Baumkulisse an. 145357 zeigt die Anordnung, 154518 den Blick von innen. Die Referenzen belegen keinen Download vollständiger 3D-Baummodelle. Anfangs wirkten die Farben zu dunkel; Vegetation und Gebäude mussten aus der Kamera verglichen werden.
@@ -58,6 +119,13 @@ Ein näherer Baum benötigte einen anderen Detailgrad. In 200921 ist **SpeedTree
 [![DEPTH05 | 2026-11-29 135800 — Baumbildreferenzen auf Pinterest](../../../../../records/project/2026-12-14-exterior-depth/images/05-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/05-original.png)
 
 **DEPTH05 | 2026-11-29 135800 — Baumbildreferenzen auf Pinterest**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 3 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
 
 [![DEPTH06 | 2026-11-29 145357 — Entfernte Baumkulisse in Houdini](../../../../../records/project/2026-12-14-exterior-depth/images/06-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/06-original.png)
 
@@ -71,6 +139,18 @@ Ein näherer Baum benötigte einen anderen Detailgrad. In 200921 ist **SpeedTree
 
 **DEPTH12 | 2026-12-03 200921 — Baummodellvorschau in SpeedTree**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-5"></a>
+<!-- layout:v1:end -->
+
 ## 5. Sportplatztextur: Aufwand nach Kamerabedarf
 
 213730 zeigt den Sportplatz zwischen den Gebäuden und seinen UE-Materialgraphen. Ich nutzte den Collageansatz aus Architekturbildern: Ein Sportplatzbild trägt die Bodeninformation, ergänzt durch Farb- und Materialanpassungen, statt jedes Bahnendetail zu modellieren. Das dient diesem Hintergrundblick, nicht einem vollständig bespielbaren Sportplatz; ein Performancegewinn wurde nicht gemessen. Nähere Kameras, stärkere Parallaxe oder Interaktion erfordern eine neue Entscheidung über echte Geometrie.
@@ -78,6 +158,12 @@ Ein näherer Baum benötigte einen anderen Detailgrad. In 200921 ist **SpeedTree
 [![DEPTH13 | 2026-12-03 213730 — Sportplatzbild und UE-Materialintegration](../../../../../records/project/2026-12-14-exterior-depth/images/13-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/13-original.png)
 
 **DEPTH13 | 2026-12-03 213730 — Sportplatzbild und UE-Materialintegration**
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-6"></a>
+<!-- layout:v1:end -->
 
 ## 6. Vordergrundrahmung, Oberflächendetails und Lichtiteration
 
@@ -92,6 +178,13 @@ Die Beleuchtung blieb ein iterativer Prozess: Nach Gebäuden, Baumkulisse oder O
 [![DEPTH08 | 2026-11-29 173111 — Tür und Rahmen schaffen Vordergrundtiefe](../../../../../records/project/2026-12-14-exterior-depth/images/08-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/08-original.png)
 
 **DEPTH08 | 2026-11-29 173111 — Tür und Rahmen schaffen Vordergrundtiefe**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 4 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
 
 [![DEPTH09 | 2026-11-29 173411 — Innenraumkomposition von der anderen Seite](../../../../../records/project/2026-12-14-exterior-depth/images/09-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/09-original.png)
 
@@ -109,12 +202,24 @@ Die Beleuchtung blieb ein iterativer Prozess: Nach Gebäuden, Baumkulisse oder O
 
 **DEPTH14 | 2026-12-03 230818 — Innenraumnahansicht der texturierten Wandtafeln**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
 [Originalbildverzeichnis](../../../../../records/project/2026-12-14-exterior-depth/manifest.json)
 
 
 <a id="photoshop-reuse-and-lighting"></a>
 
 Hier wurden elf Screenshots vom 5.–8. Dezember 2026 ergänzt. Original-PNGs bleiben mit verlinkten leichten Vorschaubildern erhalten. Dateidaten ordnen den Ablauf, ersetzen aber keine Projektabnahme.
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-7"></a>
+<!-- layout:v1:end -->
 
 ## 7. Räumliche Photoshop-Collage: erst entscheiden, dann umsetzen
 
@@ -127,9 +232,28 @@ Der Ansatz setzt meine Erfahrung mit Architekturpräsentationen fort: das Gesamt
 
 **PS01 | 2026-12-05 121210 — Architekturhilfslinien und Innen-/Außencollage in Photoshop**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 [![PS02 | 2026-12-05 130921 — Weiter ausgearbeiteter Bildentwurf in Photoshop](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/02-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/02-original.png)
 
 **PS02 | 2026-12-05 130921 — Weiter ausgearbeiteter Bildentwurf in Photoshop**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-8"></a>
+<!-- layout:v1:end -->
 
 ## 8. Erste praktische Wiederverwendung: vom Klassenraum zum Flur
 
@@ -144,6 +268,13 @@ Links setzte ich außerdem einen KI-unterstützt erzeugten Pavillon ein. Zusamme
 
 **PS03 | 2026-12-05 174924 — Flurhülle und Node-Struktur in Houdini**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 2 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 [![PS04 | 2026-12-06 132519 — Pavillonmodell und Regler in Houdini](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/04-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/04-original.png)
 
 **PS04 | 2026-12-06 132519 — Pavillonmodell und Regler in Houdini**
@@ -151,6 +282,18 @@ Links setzte ich außerdem einen KI-unterstützt erzeugten Pavillon ein. Zusamme
 [![PS05 | 2026-12-06 205114 — Zwischenstand von Außenszenerie und Innenraumabschattung](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/05-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/05-original.png)
 
 **PS05 | 2026-12-06 205114 — Zwischenstand von Außenszenerie und Innenraumabschattung**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-9"></a>
+<!-- layout:v1:end -->
 
 ## 9. Kleine Requisiten, Blender-Vorhang und Prüfung bei hellerem Licht
 
@@ -166,6 +309,13 @@ Es folgten Modelländerungen, Texturen, wiederverwendete Assets anderer Szenen u
 [![PS06 | 2026-12-07 155907 — Rucksackmodellversuch in Houdini](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/06-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/06-original.png)
 
 **PS06 | 2026-12-07 155907 — Rucksackmodellversuch in Houdini**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 4 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
 
 [![PS07 | 2026-12-07 162557 — Rucksackoberfläche und 2D-Layout in Painter](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/07-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/07-original.png)
 
@@ -183,6 +333,18 @@ Es folgten Modelländerungen, Texturen, wiederverwendete Assets anderer Szenen u
 
 **PS10 | 2026-12-08 211003 — Weitere Licht- und Farbintegration des normalen Klassenraums**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-10"></a>
+<!-- layout:v1:end -->
+
 ## 10. Zurück zu Dream System: normaler und veränderter Klassenraum
 
 Nach dem Aufbau der Grundlage verwendete ich das frühere Dream System für den veränderten Klassenraum wieder und betrachtete normale und veränderte Bildzustände parallel. Das als 23093 bezeichnete Bild empfand ich als sauber und ansprechend, aber noch nicht fertig verfeinert. Der Verweis entspricht nun 2026-12-08 230903: sichtbar sind fliegende Möbel, gebogener Raum, lokale helle Bereiche und eine blauviolette Umgebung. Das bildet einen visuellen Kontrast zu 211003, bestätigt aber weder Blueprint, Auslösung, Übergänge noch Pluginimplementierung des Dream System.
@@ -196,6 +358,12 @@ Die nächste Frage betrifft **feine Oberflächenspuren und lokale Ausarbeitung**
 
 [Originalbilder und Prüfsummen dieser Serie](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/manifest.json)
 
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-11"></a>
+<!-- layout:v1:end -->
 
 ## Danach: Fokusoberflächen und finale Bilder
 

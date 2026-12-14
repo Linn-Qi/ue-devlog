@@ -8,11 +8,37 @@
 
 # Fokus-Assets, Warm-Kalt-Gestaltung und finale Bilder
 
+<!-- layout:v1:start -->
+[Prozessübersicht](../../project/classroom-process-guide/README.md) · [← Hintergrund, Raumwiederverwendung und Licht](../exterior-depth-and-detail/README.md)
+<!-- layout:v1:end -->
+
+
+
 Aktualisiert: 2026-12-14
 
 Grundlage sind mein Rückblick und 22 historische Screenshots vom 9.–11. Dezember 2026. Alle Original-PNGs bleiben mit anklickbaren leichten Vorschauen erhalten, vor späterer Auswahl. AAA im Archivtitel drückt meinen Anspruch aus; der Bericht beschreibt konkrete Methoden und Bilder.
 
 [Umgebung](../../../Environment.md) · [Materialien](../../../Material.md) · [Dream System](../../../Dream_System.md) · [Vorherige Phase: Raum und Licht](../exterior-depth-and-detail/README.md#photoshop-reuse-and-lighting) · [UV-Probleme und Technikbericht](../../../records/houdini/uv-and-material-workflow/README.md)
+
+
+
+<!-- layout:v1:start -->
+**Auf dieser Seite**
+
+- [1. Detailaufwand nach Kamera und Licht verteilen](#layout-section-1)
+- [2. UE als Farbpalette und autorisierte Asset-Wiederverwendung](#layout-section-2)
+- [3. Animationslogik wiederverwenden, gescheiterte UV-Änderung bewahren](#layout-section-3)
+- [4. Ein Lächeln aus Resolve und Wiederverwendung von BP Dream System](#layout-section-4)
+- [5. Lokalfarbe durch malerische Warm-Kalt-Beziehungen korrigieren](#layout-section-5)
+- [6. Impressionistische Richtung: vom Photoshop-Entwurf zu Painter-Texturen](#layout-section-6)
+- [7. Ausgewählte Endbilder und Übergabe an die Nachbearbeitung](#layout-section-7)
+<!-- layout:v1:end -->
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-1"></a>
+<!-- layout:v1:end -->
 
 ## 1. Detailaufwand nach Kamera und Licht verteilen
 
@@ -25,6 +51,13 @@ Mit „Sculpting“ meine ich hier vor allem die Verfeinerung von Oberflächente
 [![FIN01 | 2026-12-09 115842 — Tür und beleuchtete Möbel vor weiterer Verfeinerung](../../../../../records/project/2026-12-14-focal-detail-finishing/images/01-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/01-original.png)
 
 **FIN01 | 2026-12-09 115842 — Tür und beleuchtete Möbel vor weiterer Verfeinerung**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 4 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
 
 [![FIN02 | 2026-12-09 120943 — Türoberfläche und 2D-Layout in Painter](../../../../../records/project/2026-12-14-focal-detail-finishing/images/02-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/02-original.png)
 
@@ -42,6 +75,18 @@ Mit „Sculpting“ meine ich hier vor allem die Verfeinerung von Oberflächente
 
 **FIN06 | 2026-12-09 162719 — Zwischenstand des veränderten Klassenraums**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-2"></a>
+<!-- layout:v1:end -->
+
 ## 2. UE als Farbpalette und autorisierte Asset-Wiederverwendung
 
 123251 zeigt UE-Materialgraph und Szene. Ich nutzte UE als Farbpalette: Lerp und Farbmischung sollten lokale Materialien in das gesamte Licht- und Farbkonzept einbinden, statt jedes Objekt isoliert schön zu gestalten. Das beschreibt meinen künstlerischen Schwerpunkt, nicht den gesamten Funktionsumfang von UE oder die ausschließliche Nutzung eines Nodes.
@@ -54,9 +99,28 @@ Lerp interpoliert gemäß Alpha zwischen zwei Eingängen. Das ist ein Mischwerkz
 
 **FIN03 | 2026-12-09 123251 — UE-Szene und Farbmischungs-Materialgraph**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 [![FIN07 | 2026-12-09 175449 — Szene nach Fremdasset-Nutzung; Erlaubnis laut Autor](../../../../../records/project/2026-12-14-focal-detail-finishing/images/07-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/07-original.png)
 
 **FIN07 | 2026-12-09 175449 — Szene nach Fremdasset-Nutzung; Erlaubnis laut Autor**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-3"></a>
+<!-- layout:v1:end -->
 
 ## 3. Animationslogik wiederverwenden, gescheiterte UV-Änderung bewahren
 
@@ -72,6 +136,13 @@ Auch KI-Zusammenarbeit muss nachvollziehbar sein: Entweder kennt sie aktuelle No
 
 **FIN08 | 2026-12-09 195848 — Buch-Checker und Nodes in Houdini**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 3 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 [![FIN09 | 2026-12-10 112133 — Checker-Prüfung an Möbeln und Büchern](../../../../../records/project/2026-12-14-focal-detail-finishing/images/09-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/09-original.png)
 
 **FIN09 | 2026-12-10 112133 — Checker-Prüfung an Möbeln und Büchern**
@@ -83,6 +154,18 @@ Auch KI-Zusammenarbeit muss nachvollziehbar sein: Entweder kennt sie aktuelle No
 [![FIN11 | 2026-12-10 174428 — Veränderter Klassenraum nach Ergänzung der Bücher](../../../../../records/project/2026-12-14-focal-detail-finishing/images/11-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/11-original.png)
 
 **FIN11 | 2026-12-10 174428 — Veränderter Klassenraum nach Ergänzung der Bücher**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-4"></a>
+<!-- layout:v1:end -->
 
 ## 4. Ein Lächeln aus Resolve und Wiederverwendung von BP Dream System
 
@@ -96,6 +179,13 @@ Wenn mehrere Programme einen Effekt ermöglichen, wähle ich den vertrauten, eff
 
 **FIN12 | 2026-12-10 195436 — Erstellung des Lächelns in DaVinci Resolve**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 2 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 [![FIN13 | 2026-12-10 200854 — Lächeln-Ressourcen und Vorschau in UE](../../../../../records/project/2026-12-14-focal-detail-finishing/images/13-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/13-original.png)
 
 **FIN13 | 2026-12-10 200854 — Lächeln-Ressourcen und Vorschau in UE**
@@ -103,6 +193,18 @@ Wenn mehrere Programme einen Effekt ermöglichen, wähle ich den vertrauten, eff
 [![FIN14 | 2026-12-10 212843 — Lächeln-Motiv im veränderten Raum](../../../../../records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/14-original.png)
 
 **FIN14 | 2026-12-10 212843 — Lächeln-Motiv im veränderten Raum**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-5"></a>
+<!-- layout:v1:end -->
 
 ## 5. Lokalfarbe durch malerische Warm-Kalt-Beziehungen korrigieren
 
@@ -116,6 +218,13 @@ Mein Beitrag besteht darin, zu große Gleichförmigkeit zu erkennen, Kontrastste
 
 **FIN15 | 2026-12-10 234543 — Rote Taschenanpassung in Painter**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 2 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 [![FIN16 | 2026-12-11 002152 — Normales Bild mit roter Tasche](../../../../../records/project/2026-12-14-focal-detail-finishing/images/16-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/16-original.png)
 
 **FIN16 | 2026-12-11 002152 — Normales Bild mit roter Tasche**
@@ -123,6 +232,18 @@ Mein Beitrag besteht darin, zu große Gleichförmigkeit zu erkennen, Kontrastste
 [![FIN17 | 2026-12-11 011554 — Verändertes Bild, Materialgraph und Timeline](../../../../../records/project/2026-12-14-focal-detail-finishing/images/17-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/17-original.png)
 
 **FIN17 | 2026-12-11 011554 — Verändertes Bild, Materialgraph und Timeline**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-6"></a>
+<!-- layout:v1:end -->
 
 ## 6. Impressionistische Richtung: vom Photoshop-Entwurf zu Painter-Texturen
 
@@ -136,6 +257,13 @@ Mein Beitrag besteht darin, zu große Gleichförmigkeit zu erkennen, Kontrastste
 
 **FIN18 | 2026-12-11 100506 — Photoshop-Bildstudie in impressionistischer Richtung**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 2 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 [![FIN19 | 2026-12-11 111511 — Painter-Oberfläche und streifen-/blockartiges 2D-Layout](../../../../../records/project/2026-12-14-focal-detail-finishing/images/19-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/19-original.png)
 
 **FIN19 | 2026-12-11 111511 — Painter-Oberfläche und streifen-/blockartiges 2D-Layout**
@@ -143,6 +271,18 @@ Mein Beitrag besteht darin, zu große Gleichförmigkeit zu erkennen, Kontrastste
 [![FIN20 | 2026-12-11 183854 — Stand mit reicherem Licht, Farbe und Oberflächen](../../../../../records/project/2026-12-14-focal-detail-finishing/images/20-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/20-original.png)
 
 **FIN20 | 2026-12-11 183854 — Stand mit reicherem Licht, Farbe und Oberflächen**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-7"></a>
+<!-- layout:v1:end -->
 
 ## 7. Ausgewählte Endbilder und Übergabe an die Nachbearbeitung
 
@@ -154,8 +294,21 @@ Das in diesem Bericht ausgewählte normale Klassenraumbild trägt den Dateinamen
 
 **FIN21 | 2026-12-11 214003 — Vom Autor ausgewähltes finales normales Klassenraumbild**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
+<!-- layout:v1:end -->
+
 [![FIN22 | 2026-12-11 220359 — Veränderter Klassenraum und Nachbearbeitung in DaVinci Resolve](../../../../../records/project/2026-12-14-focal-detail-finishing/images/22-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/22-original.png)
 
 **FIN22 | 2026-12-11 220359 — Veränderter Klassenraum und Nachbearbeitung in DaVinci Resolve**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 [Originalbildverzeichnis und Prüfsummen](../../../../../records/project/2026-12-14-focal-detail-finishing/manifest.json)

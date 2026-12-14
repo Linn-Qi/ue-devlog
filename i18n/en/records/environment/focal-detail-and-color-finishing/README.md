@@ -8,11 +8,37 @@
 
 # Focal-asset refinement, warm/cool colour and final images
 
+<!-- layout:v1:start -->
+[Process overview](../../project/classroom-process-guide/README.md) · [← Background depth, spatial reuse and lighting](../exterior-depth-and-detail/README.md)
+<!-- layout:v1:end -->
+
+
+
 Updated: 2026-12-14
 
 Based on my retrospective and 22 historical screenshots dated 9–11 December 2026. All original PNGs are retained with clickable lightweight previews, before later curation. AAA in the archive title expresses my aspiration; the record describes concrete methods and images.
 
 [Environment](../../../Environment.md) · [Materials](../../../Material.md) · [Dream System](../../../Dream_System.md) · [Previous stage: space and lighting](../exterior-depth-and-detail/README.md#photoshop-reuse-and-lighting) · [UV issues and technical record](../../../records/houdini/uv-and-material-workflow/README.md)
+
+
+
+<!-- layout:v1:start -->
+**On this page**
+
+- [1. Allocate refinement by camera and lighting](#layout-section-1)
+- [2. UE as a palette, and authorized asset reuse](#layout-section-2)
+- [3. Reuse animation logic while retaining the failed UV revision](#layout-section-3)
+- [4. A Resolve smile and reuse of BP Dream System](#layout-section-4)
+- [5. Adjust local colour through painterly warm/cool relationships](#layout-section-5)
+- [6. An Impressionist direction: Photoshop plan to Painter textures](#layout-section-6)
+- [7. Selected final images and post-production handoff](#layout-section-7)
+<!-- layout:v1:end -->
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-1"></a>
+<!-- layout:v1:end -->
 
 ## 1. Allocate refinement by camera and lighting
 
@@ -25,6 +51,13 @@ Here my spoken term “sculpting” mainly refers to refining surface textures, 
 [![FIN01 | 2026-12-09 115842 — Door and lit furniture before further refinement](../../../../../records/project/2026-12-14-focal-detail-finishing/images/01-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/01-original.png)
 
 **FIN01 | 2026-12-09 115842 — Door and lit furniture before further refinement**
+
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 4 images · expand</summary>
+<!-- layout:v1:end -->
 
 [![FIN02 | 2026-12-09 120943 — Door surface and 2D layout in Painter](../../../../../records/project/2026-12-14-focal-detail-finishing/images/02-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/02-original.png)
 
@@ -42,6 +75,18 @@ Here my spoken term “sculpting” mainly refers to refining surface textures, 
 
 **FIN06 | 2026-12-09 162719 — Transformed classroom stage**
 
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-2"></a>
+<!-- layout:v1:end -->
+
 ## 2. UE as a palette, and authorized asset reuse
 
 123251 shows the UE material graph and scene. I used UE as a palette: Lerp and colour mixing helped local materials fit the overall lighting and colour rather than making each object attractive in isolation. This describes my artistic focus, not a claim that UE only mixes colours or that I used only one node.
@@ -54,9 +99,28 @@ Lerp interpolates between two inputs according to Alpha. It is a mixing tool, no
 
 **FIN03 | 2026-12-09 123251 — UE scene and colour-blending material graph**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 1 images · expand</summary>
+<!-- layout:v1:end -->
+
 [![FIN07 | 2026-12-09 175449 — Scene after third-party asset reuse; authorization reported by the author](../../../../../records/project/2026-12-14-focal-detail-finishing/images/07-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/07-original.png)
 
 **FIN07 | 2026-12-09 175449 — Scene after third-party asset reuse; authorization reported by the author**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-3"></a>
+<!-- layout:v1:end -->
 
 ## 3. Reuse animation logic while retaining the failed UV revision
 
@@ -72,6 +136,13 @@ AI collaboration also needs visibility: it must understand the current nodes and
 
 **FIN08 | 2026-12-09 195848 — Book checkers and nodes in Houdini**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 3 images · expand</summary>
+<!-- layout:v1:end -->
+
 [![FIN09 | 2026-12-10 112133 — Furniture and book checker inspection](../../../../../records/project/2026-12-14-focal-detail-finishing/images/09-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/09-original.png)
 
 **FIN09 | 2026-12-10 112133 — Furniture and book checker inspection**
@@ -83,6 +154,18 @@ AI collaboration also needs visibility: it must understand the current nodes and
 [![FIN11 | 2026-12-10 174428 — Transformed classroom after adding books](../../../../../records/project/2026-12-14-focal-detail-finishing/images/11-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/11-original.png)
 
 **FIN11 | 2026-12-10 174428 — Transformed classroom after adding books**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-4"></a>
+<!-- layout:v1:end -->
 
 ## 4. A Resolve smile and reuse of BP Dream System
 
@@ -96,6 +179,13 @@ When several applications can achieve an effect, my choice is the familiar route
 
 **FIN12 | 2026-12-10 195436 — Smile creation in DaVinci Resolve**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 2 images · expand</summary>
+<!-- layout:v1:end -->
+
 [![FIN13 | 2026-12-10 200854 — Smile resources and preview in UE](../../../../../records/project/2026-12-14-focal-detail-finishing/images/13-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/13-original.png)
 
 **FIN13 | 2026-12-10 200854 — Smile resources and preview in UE**
@@ -103,6 +193,18 @@ When several applications can achieve an effect, my choice is the familiar route
 [![FIN14 | 2026-12-10 212843 — Smile motif integrated into the transformed space](../../../../../records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/14-original.png)
 
 **FIN14 | 2026-12-10 212843 — Smile motif integrated into the transformed space**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-5"></a>
+<!-- layout:v1:end -->
 
 ## 5. Adjust local colour through painterly warm/cool relationships
 
@@ -116,6 +218,13 @@ My contribution is recognizing excessive similarity, deciding where contrast bel
 
 **FIN15 | 2026-12-10 234543 — Red-bag adjustment in Painter**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 2 images · expand</summary>
+<!-- layout:v1:end -->
+
 [![FIN16 | 2026-12-11 002152 — Normal scene with the red bag](../../../../../records/project/2026-12-14-focal-detail-finishing/images/16-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/16-original.png)
 
 **FIN16 | 2026-12-11 002152 — Normal scene with the red bag**
@@ -123,6 +232,18 @@ My contribution is recognizing excessive similarity, deciding where contrast bel
 [![FIN17 | 2026-12-11 011554 — Transformed image, material graph and timeline](../../../../../records/project/2026-12-14-focal-detail-finishing/images/17-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/17-original.png)
 
 **FIN17 | 2026-12-11 011554 — Transformed image, material graph and timeline**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-6"></a>
+<!-- layout:v1:end -->
 
 ## 6. An Impressionist direction: Photoshop plan to Painter textures
 
@@ -136,6 +257,13 @@ My contribution is recognizing excessive similarity, deciding where contrast bel
 
 **FIN18 | 2026-12-11 100506 — Photoshop image study toward an Impressionist direction**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 2 images · expand</summary>
+<!-- layout:v1:end -->
+
 [![FIN19 | 2026-12-11 111511 — Painter surface and strip/block-like 2D layout](../../../../../records/project/2026-12-14-focal-detail-finishing/images/19-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/19-original.png)
 
 **FIN19 | 2026-12-11 111511 — Painter surface and strip/block-like 2D layout**
@@ -143,6 +271,18 @@ My contribution is recognizing excessive similarity, deciding where contrast bel
 [![FIN20 | 2026-12-11 183854 — Richer lighting, colour and surface stage](../../../../../records/project/2026-12-14-focal-detail-finishing/images/20-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/20-original.png)
 
 **FIN20 | 2026-12-11 183854 — Richer lighting, colour and surface stage**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
+
+
+
+<!-- layout:v1:start -->
+<a id="layout-section-7"></a>
+<!-- layout:v1:end -->
 
 ## 7. Selected final images and post-production handoff
 
@@ -154,8 +294,21 @@ In this account, the selected normal-classroom image is **2026-12-11 214003**. T
 
 **FIN21 | 2026-12-11 214003 — Author-selected final normal-classroom image**
 
+
+
+<!-- layout:v1:start -->
+<details>
+<summary>More process images · 1 images · expand</summary>
+<!-- layout:v1:end -->
+
 [![FIN22 | 2026-12-11 220359 — Transformed classroom and finishing in DaVinci Resolve](../../../../../records/project/2026-12-14-focal-detail-finishing/images/22-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/22-original.png)
 
 **FIN22 | 2026-12-11 220359 — Transformed classroom and finishing in DaVinci Resolve**
+
+<!-- layout:v1:start -->
+</details>
+<!-- layout:v1:end -->
+
+
 
 [Source-image manifest and checksums](../../../../../records/project/2026-12-14-focal-detail-finishing/manifest.json)
