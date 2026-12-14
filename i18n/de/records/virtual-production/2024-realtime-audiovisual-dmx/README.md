@@ -1,6 +1,6 @@
 # 2024 | Audiovisuelle Echtzeitinstallation, Raumprojektion und DMX-Lichtsteuerung
 
-[中文原文](../../../../records/virtual-production/2024-realtime-audiovisual-dmx/README.md) · [English](../../../../i18n/en/records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+[中文原文](https://github.com/Linn-Qi/ue-devlog/blob/main/records/virtual-production/2024-realtime-audiovisual-dmx/README.md) · [English](https://github.com/Linn-Qi/ue-devlog/blob/main/i18n/en/records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
 **Zeitraum:** April–Mai 2024 (datierte Projektscreenshots). **Einordnung:** eigenständiges historisches Projekt für virtuelle Inszenierung und räumliche Lichtgestaltung; **nicht** das Projekt *Ein Leben Mehr* von 2026 und **keine** als KI-generiert ausgewiesene Arbeit.
 
