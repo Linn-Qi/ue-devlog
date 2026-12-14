@@ -214,6 +214,22 @@ Details werden später unter Requisitengenerierung, Anbindung/Bewegung und UV/Ma
 
 In einer frühen Untersuchung versuchte ich, mit Houdini-Nodes prozedurale Effekte für die Traumumgebung zu gestalten: umgebende, fließende oder verflochtene Formen im Klassenraum. Nach etwa zwei Tagen lagen mehrere Formstudien und Szenentests vor. Der Ansatz wurde jedoch nicht in die endgültig gewählte Lösung übernommen.
 
+### Ausgangspunkt ist mein eigener Entwurf, keine von KI festgelegte Richtung
+
+Das erste bereitgestellte Bild ist meine erste formale gemalte Kompositionsstudie für diese Untersuchung. Geneigte Möbel, große warme und kühle Farbflächen sowie ein heller Bereich strukturieren den Traumklassenraum. Rechts oben ist zusätzlich eine externe Gemäldereferenz sichtbar. Deren Quelle ist noch anzugeben; sie gehört nicht zu meiner eigenen Urheberschaft.
+
+Diese Komposition wollte ich mit partikel-/wolkenartigen Formen umsetzen. Ich wählte Niagara damals nicht, weil Partikelgröße, Verteilung und Bewegung der von mir betrachteten oder erprobten Ansätze nicht meinem Ziel entsprachen. Auch den damals erwogenen Blueprint-Ansatz hielt ich für meine Iteration nicht für passend. Das sind persönliche Projektentscheidungen, kein Nachweis, dass Niagara keine großen Wolkenformen erzeugen kann oder Blueprints grundsätzlich ineffizient sind.
+
+Deshalb untersuchte ich unregelmäßige polygonale beziehungsweise organische Formen in Houdini. Einige statische oder nahe Ansichten funktionierten visuell, die Bewegung wirkte jedoch unnatürlich und erreichte das Ziel nicht. Lange Berechnungen und starke Verzögerungen verschärften das Problem. Der Ansatz blieb bei Formprototypen und Szenentests; etwa zwei Tage Forschung führten zu keinem endgültig übernommenen Effekt. Ich empfand den damaligen Rechner als praktisch ausgelastet. Die mündliche Hardwareangabe ist jedoch mehrdeutig; GPU-Modell, VRAM und RAM werden daraus nicht abgeleitet.
+
+### KI-Referenzablauf: beschreiben, vergleichen, selbst anpassen
+
+Zuerst bestimme ich meine Komposition und Absicht. Danach beschreibe ich die gewünschte Wirkung und nutze KI für Analyse und generierte Bildreferenzen. Durch Vergleich dieser Bilder passe ich meine gestalterische Richtung an, ähnlich der Sammlung von Referenzen etwa auf Pinterest. Auswahl, Überarbeitung und Szenenproduktion bleiben meine Verantwortung.
+
+Der wiederverwendbare Ablauf lautet: **eigener Entwurf/Ziel → Beschreibung und Analyse → KI-Referenzen → eigene Bewertung und Auswahl → Houdini-/UE-Versuche → anhand visueller und praktischer Ergebnisse fortsetzen oder stoppen**.
+
+Mit dieser Ergänzung ist bestätigt, dass die frühere Wolkencollage mit mehreren Ansichten KI-generiert war. Sie wird als KI-Referenz eingeordnet, nicht als meine Handmalerei, finales UE-Rendering oder implementierter Animationseffekt. Sie beschreibt gewünschte Raumverteilung, Farbe und Form. Die neuen UE-Bilder zeigen außerdem Materialtests und eine Verarbeitung von Proxy- zu Static-Meshes. Eine Fortschrittsanzeige von 100% allein bestätigt weder die anschließende Bedienbarkeit des Editors noch abgeschlossene Animations- oder Leistungstests.
+
 ### Methoden und sichtbare Ergebnisse
 
 Die bereitgestellten Bilder zeigen mehrere Versuchszweige, keine vollständig geprüfte zusammenhängende Pipeline:
@@ -222,7 +238,7 @@ Die bereitgestellten Bilder zeigen mehrere Versuchszweige, keine vollständig ge
 - Ein weiterer Zweig enthält Voronoi, Remesh, Noise und VDB und zeigt farbige organische Formen.
 - Ein Verbindungsversuch nutzt Nachbarschaftsverbindungen, PolyWire und VDB für netzartige oder verzweigte Strukturen.
 - UE-Bilder zeigen Tests mit dem Klassenraum. In einer Sequencer-Ansicht ist eine Geometry-Cache-Spur namens `air1` zu sehen. Das dokumentiert einen Test, nicht die Abnahme vollständiger Animation, Leistung oder Gameplay-Anbindung.
-- Die letzte Collage mit mehreren Wolkenansichten beschreibt das visuelle Ziel: seitliche Formen, ein freier Mittelweg und Höhenstaffelung. Ihre Herstellungsquelle ist noch nicht angegeben. Sie gilt daher als Referenz, nicht als Beleg meiner implementierten Wirkung.
+- Die letzte Wolkencollage ist eine KI-generierte Referenz für seitliche Formen, Mittelweg und Höhenstaffelung, keine eigene Handmalerei oder umgesetzte Wirkung.
 
 ### Warum ich aufhörte
 

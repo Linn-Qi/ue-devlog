@@ -214,6 +214,22 @@ Further details belong in prop generation, attachment/motion, and UV/material to
 
 During early exploration, I used Houdini nodes to investigate procedural effects for the dream environment: surrounding, flowing, or interwoven forms within the classroom. About two days produced several shape studies and scene tests, but the approach was not used in the final selected solution.
 
+### Starting from my painted composition, not an AI-defined direction
+
+The first image I supplied is my first formal painted composition study for this exploration. Tilted furniture, large warm/cool color areas, and a bright region organize the dream-classroom image. An external painting reference is visible at the upper right; its source still needs attribution and it is not part of my original authorship.
+
+I wanted particle/cloud-like forms to realize that composition. I did not choose Niagara because the particle scale, distribution, and motion in the approaches I encountered or tried did not meet my intent. I also considered the Blueprint approach available to me unsuitable for my iteration needs. These were personal project decisions, not evidence that Niagara cannot make large cloud forms or that Blueprints are inherently inefficient.
+
+I therefore explored irregular polygonal/organic forms in Houdini. Some static or close-up shapes worked visually, but motion looked unnatural and fell short of the target. Long computations and severe stalls compounded this problem, and the route stopped at shape prototypes and scene tests. About two days of research did not produce an adopted final effect. I considered the workstation at its practical limit, but the spoken hardware description is ambiguous; no GPU model, VRAM, or RAM capacity is inferred.
+
+### AI reference workflow: describe, compare, then make my own adjustments
+
+I establish my own composition and intent first, then describe the effect and use AI for analysis and generated visual references. I compare those images and adjust my art direction, much as artists collect visual material from Pinterest or other sources. Selection, modification, and scene production remain my responsibility.
+
+The reusable sequence is **my study/goal → description and analysis → AI-generated references → my evaluation and choices → Houdini/UE experiments → continue or stop based on visual and practical results**.
+
+This update confirms that the earlier multi-view cloud collage was AI-generated. It must be labeled as an AI reference, not my painting, a final UE render, or an implemented animated effect. It illustrates intended spatial distribution, color, and form. The newer UE screenshots also show material tests and a proxy-to-static-mesh processing dialog. A displayed 100% progress value alone does not establish editor recovery or completed animation/performance checks.
+
 ### Methods and visible results
 
 The supplied screenshots show several experimental branches, not a single fully validated pipeline:
@@ -222,7 +238,7 @@ The supplied screenshots show several experimental branches, not a single fully 
 - Another branch includes Voronoi, Remesh, noise, and VDB operations, producing colored organic forms.
 - A connected-form experiment uses adjacency connections, PolyWire, and VDB nodes to explore net-like or branching structures.
 - UE screenshots show classroom integration tests. One Sequencer view contains a Geometry Cache track named `air1`. This records a test, not validated complete animation, performance, or Gameplay.
-- The final multi-view cloud collage communicates a visual target: forms along both sides, a clear central route, and height layers. Its production source has not been identified, so it remains a reference rather than evidence of my implemented result.
+- The final multi-view cloud collage is an AI-generated reference for side forms, a central route, and height layers, not my painting or an implemented result.
 
 ### Why I stopped
 
