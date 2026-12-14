@@ -25,6 +25,7 @@ Ich legte Produktionsziele fest, erstellte frühe manuelle Node-Experimente, ent
 - [Geometry Cache, Zeit und Asset-Updates](#animation)
 - [Subdivision, UVs und Datenumfang](#uv)
 - [Erweiterungen mit Büchern und Papier](#props)
+- [Frühes Effektexperiment und Stoppentscheidung](#early-effects-experiment)
 - [Nächster Produktionsablauf und aktueller Umfang](#next-time)
 
 <a id="asset-packaging"></a>
@@ -206,6 +207,34 @@ Nach dem Import von Raum und Tischen/Stühlen in UE richtete ich Licht ein und e
 **IMG029｜Klassenraum-Assets und gegliedertes Node-Netzwerk**
 
 Details werden später unter Requisitengenerierung, Anbindung/Bewegung und UV/Materialien geführt. Die vorhandenen Einträge zur [starren Mitführung mit zwei Stash-Referenzen](../2026-12-09-rigid-follow-stash/README.md) und [zufälligen Tisch-Bücherstapelanordnung](../2026-12-09-desktop-books-random/README.md) enthalten abgegrenzte Ergebnisse. Sie bestätigen keine erfolgreiche spätere Boolean-UV-Reparatur der Möbel oder Reparatur der importierten Requisiten im Projekt 120. Deren unvollständiger beziehungsweise gestoppter Status bleibt erhalten.
+
+<a id="early-effects-experiment"></a>
+
+## Ergänzendes Experiment | Prozedurale Wolken- und Verbindungsformen: nach zwei Tagen gestoppt
+
+In einer frühen Untersuchung versuchte ich, mit Houdini-Nodes prozedurale Effekte für die Traumumgebung zu gestalten: umgebende, fließende oder verflochtene Formen im Klassenraum. Nach etwa zwei Tagen lagen mehrere Formstudien und Szenentests vor. Der Ansatz wurde jedoch nicht in die endgültig gewählte Lösung übernommen.
+
+### Methoden und sichtbare Ergebnisse
+
+Die bereitgestellten Bilder zeigen mehrere Versuchszweige, keine vollständig geprüfte zusammenhängende Pipeline:
+
+- Auf Punkte kopierte Kugeln wurden über VDB-Umwandlung, Formänderung, Glättung und Rückwandlung in Polygone zu Gruppenformen verarbeitet. Zufallsauswahl und Shortest-Path-Nodes sind ebenfalls sichtbar.
+- Ein weiterer Zweig enthält Voronoi, Remesh, Noise und VDB und zeigt farbige organische Formen.
+- Ein Verbindungsversuch nutzt Nachbarschaftsverbindungen, PolyWire und VDB für netzartige oder verzweigte Strukturen.
+- UE-Bilder zeigen Tests mit dem Klassenraum. In einer Sequencer-Ansicht ist eine Geometry-Cache-Spur namens `air1` zu sehen. Das dokumentiert einen Test, nicht die Abnahme vollständiger Animation, Leistung oder Gameplay-Anbindung.
+- Die letzte Collage mit mehreren Wolkenansichten beschreibt das visuelle Ziel: seitliche Formen, ein freier Mittelweg und Höhenstaffelung. Ihre Herstellungsquelle ist noch nicht angegeben. Sie gilt daher als Referenz, nicht als Beleg meiner implementierten Wirkung.
+
+### Warum ich aufhörte
+
+Mit zunehmender Geometrie und Berechnung kam es auf meinem Rechner zu starken Verzögerungen. Normales Arbeiten und Iterieren war kaum möglich. Das Experiment **erreichte keinen praktikablen Produktionsablauf und keine endgültige Übernahme und wurde gestoppt**. Einige Formen blieben visuell interessant und werden als Untersuchung dokumentiert.
+
+Ich vermutete unzureichende Hardware, erfasste jedoch keine CPU-/GPU-, Speicher-, Voxelgrößen-, Polygonzahl- oder Node-Laufzeitmessungen. Belegt ist somit, dass der Ansatz auf dem damaligen Rechner mit diesen Einstellungen nicht effizient bearbeitbar war. Ein Hardwarewechsel allein ist keine nachgewiesene Lösung; ebenso sind VDB oder die Anzahl der Nodes nicht grundsätzlich als Ursache bestätigt.
+
+### Erkenntnisse für einen weiteren Versuch
+
+Vor der Ausweitung auf den gesamten Raum sollten Bildwirkung und Rechenkosten an einem kleinen Beispiel geprüft werden. Künftig könnten Kopieren, Voxelisierung, Glättung, Remeshing und Caching einzeln gemessen, Voxel-/Geometriedichte begrenzt und Zwischenergebnisse gespeichert werden. Danach ließe sich über Optimierung oder eine andere Darstellungsform entscheiden. Das sind Vorschläge, keine bereits umgesetzten Verbesserungen.
+
+Dieser Abschnitt dokumentiert **visuelle Forschung, einen technischen Versuch und eine Stoppentscheidung**, keinen fertigen Effekt und keine bestätigte Leistungsoptimierung.
 
 <a id="next-time"></a>
 

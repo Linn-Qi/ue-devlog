@@ -25,6 +25,7 @@ I defined the production goals, built the early manual node experiments, made pa
 - [Geometry Cache, timing, and asset updates](#animation)
 - [Subdivision, UVs, and data size](#uv)
 - [Books and paper extensions](#props)
+- [Early effects experiment and stop decision](#early-effects-experiment)
 - [Next production sequence and current scope](#next-time)
 
 <a id="asset-packaging"></a>
@@ -206,6 +207,34 @@ After importing the room and desks/chairs into UE, I added lighting and used cod
 **IMG029｜Classroom assets and organized node network**
 
 Further details belong in prop generation, attachment/motion, and UV/material topics. The existing [dual-Stash rigid-follow](../2026-12-09-rigid-follow-stash/README.md) and [desktop book-stack randomization](../2026-12-09-desktop-books-random/README.md) records contain scoped results. They do not establish success for the later desk/chair Boolean UV or 120 imported-prop repairs, which retain their unfinished/stopped status.
+
+<a id="early-effects-experiment"></a>
+
+## Supplementary experiment | Procedural cloud-like and connected forms: stopped after two days
+
+During early exploration, I used Houdini nodes to investigate procedural effects for the dream environment: surrounding, flowing, or interwoven forms within the classroom. About two days produced several shape studies and scene tests, but the approach was not used in the final selected solution.
+
+### Methods and visible results
+
+The supplied screenshots show several experimental branches, not a single fully validated pipeline:
+
+- Spheres copied to points, followed by VDB conversion, reshaping, smoothing, and conversion back to polygons produced clustered forms. Random selection and shortest-path nodes are also visible.
+- Another branch includes Voronoi, Remesh, noise, and VDB operations, producing colored organic forms.
+- A connected-form experiment uses adjacency connections, PolyWire, and VDB nodes to explore net-like or branching structures.
+- UE screenshots show classroom integration tests. One Sequencer view contains a Geometry Cache track named `air1`. This records a test, not validated complete animation, performance, or Gameplay.
+- The final multi-view cloud collage communicates a visual target: forms along both sides, a clear central route, and height layers. Its production source has not been identified, so it remains a reference rather than evidence of my implemented result.
+
+### Why I stopped
+
+As geometry and computation grew more complex, my workstation stalled severely, making normal operation and iteration impractical. The experiment **failed to reach a sustainable production workflow or final adoption and was stopped**. Some shapes retained visual value, so the exploration is worth preserving.
+
+I suspected insufficient hardware, but recorded no CPU/GPU, memory, voxel-size, polygon-count, or per-node timing measurements. The supported conclusion is that the approach was impractical to iterate on that workstation with those settings. It does not establish that a hardware upgrade alone would solve it, or that VDB or node count is inherently the problem.
+
+### Lessons for another attempt
+
+Before expanding to an entire classroom, evaluate both appearance and computation on a small sample. A future study could time copying, voxelization, smoothing, remeshing, and caching separately, control voxel/geometry density, and save intermediate results before deciding whether to optimize or change representation. These are proposed next steps, not completed optimizations.
+
+This section documents **visual exploration, a technical experiment, and a stop decision**, not a delivered final effect or validated performance optimization.
 
 <a id="next-time"></a>
 
