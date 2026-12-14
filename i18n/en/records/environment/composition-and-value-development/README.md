@@ -76,3 +76,47 @@ The process is **motion prototype → painted color study → value comparison �
 - Preserve studies and comparisons alongside result images.
 
 No file in this batch has a timestamp directly matching the spoken “163519.” Images are matched by content without assigning an unverified date. All originals remain archived; portfolio curation and layout come later.
+
+<a id="collage-and-ai-direction"></a>
+
+## 7. November 19–22: collage speeds production without outsourcing judgment
+
+My architecture/spatial-design background involved large presentation boards and composited visualizations. I began applying that method to textures and environment art: establish composition, lighting, and color, then combine suitable images, textures, and assets to approach the intended image without painting every element from scratch.
+
+[![ART4-01 | 175937: my classroom scene overview at this stage.](../../../../../records/project/2026-12-14-art-and-code-props/images/01-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/01-original.png)
+
+**ART4-01｜175937: my classroom scene overview at this stage.**
+
+175937 records the classroom overview. Lighting and color still came before material refinement. This does not dismiss painting or shader knowledge; it describes how I prioritized limited production time.
+
+### AI images suggest a direction, not a finished image to copy
+
+I identify 192804 as an AI-generated reference. I liked its atmosphere and lighting/color direction but found it visibly industrial/CG-like and did not want to reproduce it unchanged.
+
+[![ART4-02 | 192804: AI-generated art-direction reference, not my completed UE scene.](../../../../../records/project/2026-12-14-art-and-code-props/images/02-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/02-original.png)
+
+**ART4-02｜192804: AI-generated art-direction reference, not my completed UE scene.**
+
+AI images and material collected from platforms such as Pinterest served as inputs for comparison and composition. My judgment controlled color, proportion, materials, and selection. Visual references, surface textures, generated images, and my implemented results remain distinct; external material is not attributed as my original work, and a reference image is not assumed to replace a full PBR material.
+
+The 005447 Painter view records further texture exploration while UV issues were unresolved. An appealing material appearance did not establish a valid technical pipeline.
+
+[![ART4-05 | 005447: material, texture, and UV experiments in Painter.](../../../../../records/project/2026-12-14-art-and-code-props/images/05-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/05-original.png)
+
+**ART4-05｜005447: material, texture, and UV experiments in Painter.**
+
+### Direction comparisons through November 22
+
+194219 and 204137 preserve collages comparing production views and visual references. Their mixed origins mean neither the entire collage nor AI-reference detail can be presented as my implemented UE result.
+
+[![ART4-11 | 194219: mixed-source comparison of production and direction references; not all implemented.](../../../../../records/project/2026-12-14-art-and-code-props/images/11-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/11-original.png)
+
+**ART4-11｜194219: mixed-source comparison of production and direction references; not all implemented.**
+[![ART4-12 | 204137: production/reference comparison through November 22; AI references are not implementation evidence.](../../../../../records/project/2026-12-14-art-and-code-props/images/12-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/12-original.png)
+
+**ART4-12｜204137: production/reference comparison through November 22; AI references are not implementation evidence.**
+
+Content shared with earlier material identifies the normal classroom, the purple/warm dream space, and richer AI direction references. My criterion was not pixel-for-pixel imitation, but clear visual focus, emotionally useful color/value relationships, appropriate asset density, and affordable implementation cost.
+
+**Collage efficiency comes from accumulated visual judgment and quick selection, not simply more source material.** Start with broad relationships, then develop an individual scene. Technical research continued alongside it: [code-assisted small-prop production](../../houdini/code-assisted-prop-production/README.md) and [later checker-UV tests](../../houdini/uv-and-material-workflow/README.md#checker-tests-nov19-20).
+

@@ -8,7 +8,7 @@
 
 # UVs und Materialien: Vom ersten Unwrap zur animierten Zuordnung
 
-Stand: 2026-12-14. Grundlage sind meine Schilderung und vierundzwanzig historische Screenshots. Dateinamen ergeben eine Zeitleiste von 2026-10-30 bis 11-11, keine exakten Arbeitszeiträume. Zunächst wird vollständig archiviert, später kuratiert. Modelle oder Reparaturen werden hier nicht neu ausgeführt.
+Stand: 2026-12-14. Grundlage sind meine Schilderung und siebenundzwanzig historische Screenshots. Dateinamen ergeben eine Zeitleiste von 2026-10-30 bis 11-20, keine exakten Arbeitszeiträume. Zunächst wird vollständig archiviert, später kuratiert. Modelle oder Reparaturen werden hier nicht neu ausgeführt.
 
 [Zurück zu Houdini](../../../Houdini.md) · [Kapitel 1: Modellierung und erste Bewegung](../modeling-and-initial-motion/README.md)
 
@@ -250,7 +250,43 @@ Meine aktuelle Schilderung korrigiert die Zuordnung ausdrücklich: Um den 9.–1
 
 Danach rückten Farbe, Tonwerte und Komposition in den Vordergrund. Siehe [Environment Art: von Bewegung zu Komposition und Blickführung](../../environment/composition-and-value-development/README.md). Funktionierende Technik ersetzt keine Bildgestaltung.
 
-## 14. Spätere Einträge und Prüfablauf
+<a id="checker-tests-nov19-20"></a>
+
+## 14. 19.–20. November: statische Checker brauchbar, Animation weiter problematisch
+
+Die Arbeit endete nicht mit der statischen Verbesserung vom 9. November. Laut meiner Erinnerung bestanden Probleme vom 8. bis zum 19.–20. November weiter, parallel zu Kunst- und Modellversuchen. Überlappende Zeiträume werden nicht addiert und spätere Teilerfolge nicht vorverlegt.
+
+### 220821: UV Quick Shade macht Probleme sichtbar
+
+Mit UV Quick Shade lernte ich Checker-Vorschauen kennen. Die statischen Möbel in 220821 zeigen deren Verteilung und helfen bei Maßstab, Richtung und Verzerrung. Das Werkzeug prüft, repariert aber nicht automatisch. Ein plausibles Standbild bestätigt keine Animation.
+
+[![ART4-03 | 220821: statische Möbel und UV-Quick-Shade-Checker-Vorschau.](../../../../../records/project/2026-12-14-art-and-code-props/images/03-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/03-original.png)
+
+**ART4-03｜220821: statische Möbel und UV-Quick-Shade-Checker-Vorschau.**
+
+### 222708: Animationsprobleme und Topologieschutz
+
+In Bewegung wirkten Checker weiter verzerrt oder ungeordnet. 222708 enthält außerdem das Protokoll eines fehlgeschlagenen Versuchs:
+
+> RuntimeError: UV unwrap changed topology; stopped before installing UV copy.
+
+[![ART4-04 | 222708: Bewegungs-Checker und Topologieschutzfehler; vor Kopierinstallation gestoppt.](../../../../../records/project/2026-12-14-art-and-code-props/images/04-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/04-original.png)
+
+**ART4-04｜222708: Bewegungs-Checker und Topologieschutzfehler; vor Kopierinstallation gestoppt.**
+
+Belegt ist: **Dieses Unwrap veränderte die vom Skript geprüften Topologiebedingungen; die Installation stoppte vor der UV-Kopie.** Den Schutz nicht entfernen und die anschließende Ansicht nicht als wirksame neue Reparatur auslegen. Gleiche Anzahlen/Topologieangaben einiger Stichprobenframes bestätigen nicht sämtliche Frames und Eckzuordnungen.
+
+Upstream Animationstopologie, Strukturänderungen beim Referenz-Unwrap, Geometriezuordnung und spätere Reduktion/Export sind getrennt zu prüfen. Eine Time-Shift-Ruhereferenz ist davon zu unterscheiden. Die Bilder bestimmen nicht alle historischen Fehlerursachen.
+
+### 005447: Texturarbeit vor technischer Stabilität
+
+[![ART4-05 | 005447: Material-, Textur- und UV-Versuche in Painter.](../../../../../records/project/2026-12-14-art-and-code-props/images/05-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/05-original.png)
+
+**ART4-05｜005447: Material-, Textur- und UV-Versuche in Painter.**
+
+Ich untersuchte weiter Painter-Materialien und Collage, während die statische Bemalbarkeit von Bewegungsproblemen ablenkte. Meine aktuelle Schilderung beschreibt Fortschritte um den 20. November, keine vollständige Lösung. Danach verlagerte sich die Arbeit zur codegestützten Modellierung. Spätere Einträge behalten ihren eigenen Prüf- und Stoppumfang.
+
+## 15. Spätere Einträge und Prüfablauf
 
 Der spätere [Eintrag zur UV-Ruhereferenz und Animation](../../../Houdini.md#room-uv-animation-20261125) bewahrt den Erfolg für eine konkrete Version. Er bestätigt nicht jede Kombination aus Time Shift und Attribute Copy und löst weder die spätere unvollständige/gestoppte [Boolean-Möbelreparatur](../2026-12-10-desk-boolean-uv/README.md) noch die [UV-Arbeit an Requisiten im Projekt 120](../2026-12-10-new-props-uv/README.md). Diese Aufgaben werden hier nicht wieder aufgenommen.
 

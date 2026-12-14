@@ -76,3 +76,47 @@ Der Ablauf lautet **Bewegungsprototyp → gemalte Farbstudie → Tonwertvergleic
 - Studien und Vergleiche neben Ergebnisbildern speichern.
 
 Keine Datei dieses Stapels lässt sich anhand des Zeitnamens direkt der gesprochenen Angabe „163519“ zuordnen. Die Zuordnung erfolgt nach Inhalt, ohne ein Datum zu erfinden. Originale bleiben erhalten; Auswahl und Layout für das Portfolio folgen später.
+
+<a id="collage-and-ai-direction"></a>
+
+## 7. 19.–22. November: Collage beschleunigt die Arbeit, ersetzt aber kein Urteil
+
+Aus Architektur und Raumgestaltung kannte ich große Präsentationstafeln und zusammengesetzte Visualisierungen. Diesen Ansatz übertrug ich auf Texturen und Environment Art: Komposition, Licht und Farbe festlegen, danach passende Bilder, Texturen und Assets kombinieren, statt jedes Element neu zu malen.
+
+[![ART4-01 | 175937: eigene Klassenraumübersicht dieser Phase.](../../../../../records/project/2026-12-14-art-and-code-props/images/01-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/01-original.png)
+
+**ART4-01｜175937: eigene Klassenraumübersicht dieser Phase.**
+
+175937 dokumentiert die Klassenraumübersicht. Licht und Farbe hatten weiterhin Vorrang vor Materialdetails. Das wertet Malerei oder Shaderwissen nicht ab, sondern beschreibt meine Prioritäten bei begrenzter Produktionszeit.
+
+### KI-Bilder geben eine Richtung, keine unverändert zu kopierende Vorlage
+
+192804 bestätige ich als KI-generierte Referenz. Licht, Farbe und Atmosphäre gefielen mir; die Wirkung erschien jedoch deutlich industriell/CG-artig. Ich wollte sie nicht unverändert übernehmen.
+
+[![ART4-02 | 192804: KI-generierte Gestaltungsreferenz, keine eigene fertige UE-Szene.](../../../../../records/project/2026-12-14-art-and-code-props/images/02-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/02-original.png)
+
+**ART4-02｜192804: KI-generierte Gestaltungsreferenz, keine eigene fertige UE-Szene.**
+
+KI-Bilder und auf Plattformen wie Pinterest gesammelte Materialien dienten dem Vergleichen und Kombinieren. Farbe, Proportion, Materialien und Auswahl bestimmten sich nach meinem Urteil. Bildreferenzen, tatsächlich verwendete Oberflächentexturen, KI-Bilder und eigene Umsetzung bleiben getrennt. Fremdmaterial wird nicht als eigene Urheberschaft bezeichnet; ein Referenzbild ersetzt nicht automatisch ein vollständiges PBR-Material.
+
+Die Painter-Ansicht 005447 dokumentiert weitere Texturversuche bei noch ungelösten UV-Problemen. Eine ansprechende Materialwirkung bestätigte keinen korrekten technischen Ablauf.
+
+[![ART4-05 | 005447: Material-, Textur- und UV-Versuche in Painter.](../../../../../records/project/2026-12-14-art-and-code-props/images/05-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/05-original.png)
+
+**ART4-05｜005447: Material-, Textur- und UV-Versuche in Painter.**
+
+### Richtungsvergleiche bis zum 22. November
+
+194219 und 204137 bewahren Vergleichscollagen aus Produktionsansichten und Richtungsreferenzen. Wegen der unterschiedlichen Quellen sind weder die ganze Collage noch Details der KI-Referenzen als eigene UE-Umsetzung zu bezeichnen.
+
+[![ART4-11 | 194219: Vergleich aus Produktion und Richtungsreferenzen; nicht vollständig umgesetzt.](../../../../../records/project/2026-12-14-art-and-code-props/images/11-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/11-original.png)
+
+**ART4-11｜194219: Vergleich aus Produktion und Richtungsreferenzen; nicht vollständig umgesetzt.**
+[![ART4-12 | 204137: Produktions-/Referenzvergleich bis 22. November; KI ist kein Umsetzungsbeleg.](../../../../../records/project/2026-12-14-art-and-code-props/images/12-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/12-original.png)
+
+**ART4-12｜204137: Produktions-/Referenzvergleich bis 22. November; KI ist kein Umsetzungsbeleg.**
+
+Anhand früherer Materialien lassen sich der normale Klassenraum, der violett-warme Traumraum und reichere KI-Referenzen erkennen. Mein Maßstab war keine pixelgenaue Kopie, sondern ein klares Blickziel, stimmungsdienliche Farb-/Tonwertbeziehungen, passende Asset-Dichte und tragbare Umsetzungskosten.
+
+**Die Geschwindigkeit einer Collage entsteht aus gestalterischer Erfahrung und zügiger Auswahl, nicht aus möglichst viel Material.** Große Beziehungen zuerst prüfen, dann eine eigene Szene entwickeln. Parallel liefen technische Versuche weiter: [codegestützte Kleinasset-Produktion](../../houdini/code-assisted-prop-production/README.md) und [weitere Checker-UV-Prüfungen](../../houdini/uv-and-material-workflow/README.md#checker-tests-nov19-20).
+

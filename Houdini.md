@@ -22,9 +22,13 @@
 
 [打开图文过程与排错记录](records/houdini/uv-and-material-workflow/README.md)
 
-从手工桌椅原型、颜色分类与母材质尝试，到 Painter 碎岛问题、两周以上返工和 Time Shift 静止参考的早期误判。附 24 张历史截图，并补入 11 月 8—9 日的静态改善、动画失败与生成式建模路线转折，区分当时观察、技术解释与后来确认的结果。
+从手工桌椅原型、颜色分类与母材质尝试，到 Painter 碎岛问题、两周以上返工和 Time Shift 静止参考的早期误判。附 27 张历史截图，并补入 11 月 8—9 日的静态改善、动画失败与生成式建模路线转折，区分当时观察、技术解释与后来确认的结果。
 
 [继续阅读：墙体 UV、窗户朝向与早期工具时间线](records/houdini/uv-and-material-workflow/README.md#wall-uv-and-window-integration) · [转入环境美术：构图与明暗](records/environment/composition-and-value-development/README.md)
+
+## 第三章｜代码辅助的小型资产制作
+
+[书柜、树、展示板与 Python Shell 工作方法](records/houdini/code-assisted-prop-production/README.md)：记录 11 月 21—22 日的原型、取舍、修改成本、几何体量和重叠面问题，并链接已有五层研发总结。
 
 ## 按主题继续阅读
 

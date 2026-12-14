@@ -1,0 +1,188 @@
+{
+  "source_archives": [
+    "终于开始做美术了吗.7z.001",
+    "终于开始做美术了吗.7z.002"
+  ],
+  "recorded": "2026-12-14",
+  "source_date_range": "2026-11-19 to 2026-11-22",
+  "images": [
+    {
+      "filename": "屏幕截图 2026-11-19 175937.png",
+      "width": 2581,
+      "height": 1992,
+      "sha256": "ce944ffdce17df8b33f346fc856172bcccdf22f420f7eb4150be20a9b3e0d0b0",
+      "original": "records/project/2026-12-14-art-and-code-props/images/01-original.png",
+      "preview": "records/project/2026-12-14-art-and-code-props/images/01-preview.webp",
+      "captions": [
+        "175937：本人当时的教室场景总览。",
+        "175937: my classroom scene overview at this stage.",
+        "175937: eigene Klassenraumübersicht dieser Phase."
+      ],
+      "role": "production experiment screenshot"
+    },
+    {
+      "filename": "屏幕截图 2026-11-19 192804.png",
+      "width": 2514,
+      "height": 1420,
+      "sha256": "1c805847092c71b3b8edfd98d075ff590809b406df0fc66bd41b88b89ba2843a",
+      "original": "records/project/2026-12-14-art-and-code-props/images/02-original.png",
+      "preview": "records/project/2026-12-14-art-and-code-props/images/02-preview.webp",
+      "captions": [
+        "192804：AI 生成的美术方向参考，不是本人已完成的 UE 场景。",
+        "192804: AI-generated art-direction reference, not my completed UE scene.",
+        "192804: KI-generierte Gestaltungsreferenz, keine eigene fertige UE-Szene."
+      ],
+      "role": "AI-generated reference"
+    },
+    {
+      "filename": "屏幕截图 2026-11-19 220821.png",
+      "width": 2524,
+      "height": 1711,
+      "sha256": "4ff615064ccf4c6eefd9ef809e3577335da83d4af6033b388d96a81dc88b8d9f",
+      "original": "records/project/2026-12-14-art-and-code-props/images/03-original.png",
+      "preview": "records/project/2026-12-14-art-and-code-props/images/03-preview.webp",
+      "captions": [
+        "220821：静态桌椅与 UV Quick Shade 棋盘预览。",
+        "220821: static furniture and UV Quick Shade checker preview.",
+        "220821: statische Möbel und UV-Quick-Shade-Checker-Vorschau."
+      ],
+      "role": "production experiment screenshot"
+    },
+    {
+      "filename": "屏幕截图 2026-11-19 222708.png",
+      "width": 1414,
+      "height": 970,
+      "sha256": "84ea09ccc3a8a2ebc60e56be8c95b7b40506f0f74ee952c95d97f75343df63f4",
+      "original": "records/project/2026-12-14-art-and-code-props/images/04-original.png",
+      "preview": "records/project/2026-12-14-art-and-code-props/images/04-preview.webp",
+      "captions": [
+        "222708：运动状态棋盘与拓扑保护报错；复制安装前已停止。",
+        "222708: motion-state checkers and topology-guard error; stopped before copy installation.",
+        "222708: Bewegungs-Checker und Topologieschutzfehler; vor Kopierinstallation gestoppt."
+      ],
+      "role": "production experiment screenshot"
+    },
+    {
+      "filename": "屏幕截图 2026-11-20 005447.png",
+      "width": 3585,
+      "height": 2074,
+      "sha256": "7d3d7f4d395a92d7157b742a63d3a69d701e0679b872141c4922e61f2984cea9",
+      "original": "records/project/2026-12-14-art-and-code-props/images/05-original.png",
+      "preview": "records/project/2026-12-14-art-and-code-props/images/05-preview.webp",
+      "captions": [
+        "005447：Painter 中的材质、纹理与 UV 试验。",
+        "005447: material, texture, and UV experiments in Painter.",
+        "005447: Material-, Textur- und UV-Versuche in Painter."
+      ],
+      "role": "production experiment screenshot"
+    },
+    {
+      "filename": "屏幕截图 2026-11-21 005733.png",
+      "width": 2982,
+      "height": 1947,
+      "sha256": "8cf0eaf94652c4c819d350de5ded4ee96274b3fb4f728f85c074cb9f23f1201b",
+      "original": "records/project/2026-12-14-art-and-code-props/images/06-original.png",
+      "preview": "records/project/2026-12-14-art-and-code-props/images/06-preview.webp",
+      "captions": [
+        "005733：代码生成树的实验；本人未采用这一版本。",
+        "005733: code-generated tree experiment; I rejected this version.",
+        "005733: codegenerierter Baumversuch; diese Version wurde verworfen."
+      ],
+      "role": "production experiment screenshot"
+    },
+    {
+      "filename": "屏幕截图 2026-11-21 165744.png",
+      "width": 3585,
+      "height": 1762,
+      "sha256": "2563cc00da9bfbd47a4ef73af6cb86289e1d8287f48aca8134c7ac32a07941fb",
+      "original": "records/project/2026-12-14-art-and-code-props/images/07-original.png",
+      "preview": "records/project/2026-12-14-art-and-code-props/images/07-preview.webp",
+      "captions": [
+        "165744：书柜原型与 Python 界面，不代表完整动画验收。",
+        "165744: bookcase prototype/Python interface, not complete-animation acceptance.",
+        "165744: Regalprototyp/Python-Oberfläche, keine vollständige Animationsabnahme."
+      ],
+      "role": "production experiment screenshot"
+    },
+    {
+      "filename": "屏幕截图 2026-11-21 173653.png",
+      "width": 3190,
+      "height": 1830,
+      "sha256": "a908818c8faa987e104731ae29910c041ab19bcd0ba3a09720d879abc268a92c",
+      "original": "records/project/2026-12-14-art-and-code-props/images/08-original.png",
+      "preview": "records/project/2026-12-14-art-and-code-props/images/08-preview.webp",
+      "captions": [
+        "173653：展示板、纸张与生成代码的实验。",
+        "173653: display board, paper, and generation-code experiment.",
+        "173653: Versuch mit Wanddisplay, Papier und Generierungscode."
+      ],
+      "role": "production experiment screenshot"
+    },
+    {
+      "filename": "屏幕截图 2026-11-21 174020.png",
+      "width": 3379,
+      "height": 1723,
+      "sha256": "65622951d3566ae5546eef90f6fe9d057c6dbcfb274283678e5885f978e7e9a9",
+      "original": "records/project/2026-12-14-art-and-code-props/images/09-original.png",
+      "preview": "records/project/2026-12-14-art-and-code-props/images/09-preview.webp",
+      "captions": [
+        "174020：展示板构件、参数与节点组织。",
+        "174020: display-board components, parameters, and node organization.",
+        "174020: Wanddisplay-Bauteile, Parameter und Node-Struktur."
+      ],
+      "role": "production experiment screenshot"
+    },
+    {
+      "filename": "屏幕截图 2026-11-21 235647.png",
+      "width": 2392,
+      "height": 1491,
+      "sha256": "d79e3924413e343e204bbadb98176cc08d79b97872097209ac03222a1203ffae",
+      "original": "records/project/2026-12-14-art-and-code-props/images/10-original.png",
+      "preview": "records/project/2026-12-14-art-and-code-props/images/10-preview.webp",
+      "captions": [
+        "235647：黑板原型及几何信息界面。",
+        "235647: blackboard prototype and geometry information.",
+        "235647: Tafelprototyp und Geometrieinformationen."
+      ],
+      "role": "production experiment screenshot"
+    },
+    {
+      "filename": "屏幕截图 2026-11-22 194219.png",
+      "width": 2821,
+      "height": 1609,
+      "sha256": "0daf89f62407406544ca8c8b0fc8e2d958f445a0765c88860c8e13a244eae613",
+      "original": "records/project/2026-12-14-art-and-code-props/images/11-original.png",
+      "preview": "records/project/2026-12-14-art-and-code-props/images/11-preview.webp",
+      "captions": [
+        "194219：实际制作与方向参考的混合来源对照；并非全部已实现画面。",
+        "194219: mixed-source comparison of production and direction references; not all implemented.",
+        "194219: Vergleich aus Produktion und Richtungsreferenzen; nicht vollständig umgesetzt."
+      ],
+      "role": "mixed-source production/reference comparison"
+    },
+    {
+      "filename": "屏幕截图 2026-11-22 204137.png",
+      "width": 2892,
+      "height": 1615,
+      "sha256": "52a6152249eb5bd78510af0182ce2bd312de2f10fcf5f01fcac491516e3a55a5",
+      "original": "records/project/2026-12-14-art-and-code-props/images/12-original.png",
+      "preview": "records/project/2026-12-14-art-and-code-props/images/12-preview.webp",
+      "captions": [
+        "204137：截至 11 月 22 日的画面／参考对照，AI 参考不作为实现证据。",
+        "204137: production/reference comparison through November 22; AI references are not implementation evidence.",
+        "204137: Produktions-/Referenzvergleich bis 22. November; KI ist kein Umsetzungsbeleg."
+      ],
+      "role": "mixed-source production/reference comparison"
+    }
+  ],
+  "preservation": "All 12 original PNG files retained; previews resized max 1600px WebP quality 93.",
+  "scope": "Documentation, not new geometry/UV/performance validation.",
+  "missing_separate_archive_material": [
+    "003839 bookcase reference",
+    "004502 book animation",
+    "curtain original",
+    "separate 190710 reference"
+  ],
+  "existing_workflow_link": "records/houdini/2026-12-06-ai-workflow/README.md",
+  "reported_pavilion_file_sizes": "Author recollection; output type and exact sizes not independently established."
+}

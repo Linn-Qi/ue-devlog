@@ -22,9 +22,13 @@ HDA naming and sessions, procedural furniture, Boolean openings, face orientatio
 
 [Open the illustrated production and debugging record](records/houdini/uv-and-material-workflow/README.md)
 
-Hand-modeled furniture, color categories, a Master Material experiment, fragmented islands in Painter, and over two weeks of rework. Twenty-four historical screenshots now cover the November 8–9 static improvements, remaining animation problems, and the shift toward code-controlled modeling. Observations, technical interpretations, and later confirmed results remain distinct.
+Hand-modeled furniture, color categories, a Master Material experiment, fragmented islands in Painter, and over two weeks of rework. Twenty-seven historical screenshots now cover the November 8–9 static improvements, remaining animation problems, and the shift toward code-controlled modeling. Observations, technical interpretations, and later confirmed results remain distinct.
 
 [Continue: wall UVs, window orientation, and tool timeline](records/houdini/uv-and-material-workflow/README.md#wall-uv-and-window-integration) · [Environment art: composition and value](records/environment/composition-and-value-development/README.md)
+
+## Chapter 3 | Code-assisted small-prop production
+
+[Bookcases, trees, boards, and the Python Shell method](records/houdini/code-assisted-prop-production/README.md): November 21–22 prototypes, adoption decisions, edit costs, geometry size, and overlapping-surface problems, linked to the five-stage research account.
 
 ## Continue by topic
 

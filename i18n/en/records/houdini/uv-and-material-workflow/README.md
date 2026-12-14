@@ -8,7 +8,7 @@
 
 # UVs and Materials: From Initial Unwrapping to Animated Mapping
 
-Updated: 2026-12-14. This chapter combines my account with twenty-four historical screenshots. Filenames provide a 2026-10-30 to 11-11 timeline, not exact start/end dates for every task. Material is archived before later curation; no model or repair is rerun here.
+Updated: 2026-12-14. This chapter combines my account with twenty-seven historical screenshots. Filenames provide a 2026-10-30 to 11-20 timeline, not exact start/end dates for every task. Material is archived before later curation; no model or repair is rerun here.
 
 [Back to Houdini](../../../Houdini.md) · [Chapter 1: Modeling and initial motion](../modeling-and-initial-motion/README.md)
 
@@ -250,7 +250,43 @@ My latest account explicitly corrects the timeline: around November 9–11 I sti
 
 Attention then shifted toward color, value, and composition. See [environment art: from motion to composition and visual focus](../../environment/composition-and-value-development/README.md). Functional technology was a starting point, not a substitute for visual organization.
 
-## 14. Later records and a reusable check order
+<a id="checker-tests-nov19-20"></a>
+
+## 14. November 19–20: usable static checkers, unresolved animation
+
+The work did not end with the November 9 static improvement. I recall problems recurring from November 8 into November 19–20, with art and other modeling experiments in parallel. These overlapping periods are not added together, and later scoped successes are not backdated.
+
+### 220821: UV Quick Shade makes problems visible
+
+I learned to preview checker patterns with UV Quick Shade. Static furniture in 220821 shows their distribution, aiding inspection of scale, direction, and distortion. This is a diagnostic tool, not an automatic UV repair, and a plausible still does not validate the animation.
+
+[![ART4-03 | 220821: static furniture and UV Quick Shade checker preview.](../../../../../records/project/2026-12-14-art-and-code-props/images/03-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/03-original.png)
+
+**ART4-03｜220821: static furniture and UV Quick Shade checker preview.**
+
+### 222708: animated problems and a topology guard
+
+Motion still produced stretched or confused checker appearance. The 222708 image also preserves a failed attempt's log:
+
+> RuntimeError: UV unwrap changed topology; stopped before installing UV copy.
+
+[![ART4-04 | 222708: motion-state checkers and topology-guard error; stopped before copy installation.](../../../../../records/project/2026-12-14-art-and-code-props/images/04-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/04-original.png)
+
+**ART4-04｜222708: motion-state checkers and topology-guard error; stopped before copy installation.**
+
+The supported conclusion is that **this unwrap changed the topology conditions checked by the script, so installation stopped before UV copying**. Do not remove the guard to force a pass or interpret the post-stop view as a newly installed fix. Matching counts/topology summaries at a few sampled frames do not certify all frames or corner correspondence.
+
+Check upstream animation topology, structural changes during reference unwrapping, correspondence between the geometries, and later reduction/export independently. A Time Shift rest reference is a separate question. These images do not establish every historical failure's precise cause.
+
+### 005447: texturing continued before technical stability
+
+[![ART4-05 | 005447: material, texture, and UV experiments in Painter.](../../../../../records/project/2026-12-14-art-and-code-props/images/05-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/05-original.png)
+
+**ART4-05｜005447: material, texture, and UV experiments in Painter.**
+
+I continued exploring Painter materials and collage while static paintability distracted from motion problems. My current account describes progress around November 20, not complete resolution, before attention shifted toward code-assisted modeling. Later records retain their own scoped acceptance and stop decisions.
+
+## 15. Later records and a reusable check order
 
 The later [rest-reference UV-to-animation record](../../../Houdini.md#room-uv-animation-20261125) preserves scoped success for a particular version. It does not validate every Time Shift/Attribute Copy arrangement, nor resolve the later unfinished/stopped [Boolean furniture repair](../2026-12-10-desk-boolean-uv/README.md) or [120 imported-prop UV work](../2026-12-10-new-props-uv/README.md). This chapter documents the early process without restarting those tasks.
 
