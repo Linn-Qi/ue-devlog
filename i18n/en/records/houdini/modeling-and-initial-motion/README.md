@@ -1,0 +1,224 @@
+<!-- language-switch:start -->
+<p align="right">
+  <a href="../../../../../records/houdini/modeling-and-initial-motion/README.md"><kbd>中文</kbd></a> ·
+  <a href="README.md"><kbd>English ✓</kbd></a> ·
+  <a href="../../../../de/records/houdini/modeling-and-initial-motion/README.md"><kbd>Deutsch</kbd></a>
+</p>
+<!-- language-switch:end -->
+
+# Modeling and Initial Motion
+
+Updated: 2026-12-14. Sources: my account in this conversation, earlier production records, and process images extracted from Word. Production spans several stages; this chapter is organized by topic, not by the date of documentation.
+
+The work began with procedural desks/chairs and room blockouts, then connected parameter exposure, Houdini Engine, random motion, room deformation, and cache import. Its central question is **how model structure, part identity, UVs, and motion affect later changes**.
+
+I defined the production goals, built the early manual node experiments, made parameter and visual decisions, and checked results in Houdini and UE. Codex subsequently assisted with Python, Attribute Wrangle, and node-connection code, with corrections driven by my feedback. Coding assistance does not replace those production decisions or mean that every attempt was validated.
+
+[Back to Houdini topics](../../../Houdini.md) · [All 29 original images](../../project/2026-12-14-word-process-images/README.md)
+
+## Chapter navigation
+
+- [HDA naming, parameters, and sessions](#asset-packaging)
+- [Desk/chair height and stable identity](#desk-height)
+- [Surfaces, face orientation, and Boolean openings](#curves)
+- [Preview strategy and random motion](#preview)
+- [Geometry Cache, timing, and asset updates](#animation)
+- [Subdivision, UVs, and data size](#uv)
+- [Books and paper extensions](#props)
+- [Next production sequence and current scope](#next-time)
+
+<a id="asset-packaging"></a>
+
+## 1. HDA packaging: establish names and the parameter interface first
+
+During asset creation, Internal Name/namespace settings included a name associated with the local machine environment. In the configuration I used, I needed to disable the namespace option that was checked by default. I referred to it as **“Add Branch to Namespace”**; the exact label should be checked in that version's interface. This records one configuration experience, not a universal rule to disable namespaces for every HDA.
+
+To make the asset adjustable in UE, I promoted the required parameters and configured their ranges. Future interfaces should distinguish slider ranges from enforced limits. If a door's width must not exceed its wall's width, that relationship needs an explicit constraint rather than only a display range. This is a design recommendation, not a claim that the old asset already implements it.
+
+![IMG001 | HDA creation dialog and asset node](../../../../../records/project/2026-12-14-word-process-images/images/img001-3fa0a2d7d7e8.png)
+
+**IMG001｜HDA creation dialog and asset node**
+![IMG008 | Interface editing for Houdini door-control parameters](../../../../../records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png)
+
+**IMG008｜Interface editing for Houdini door-control parameters**
+
+<a id="session"></a>
+
+## 2. Houdini Engine and sessions: check versions before reconnecting
+
+This workflow used **Houdini Engine** in UE. I did not enable additional plugins such as Houdini FX LiveLink for this route; other projects may use them.
+
+Session connectivity depends on a compatible Houdini, UE, and plugin combination. Recreating/restarting a session sometimes restored a failed connection, and changing versions required checking configuration again. My account mentions green and orange buttons, but no close-up establishes their exact functions, so the procedure is not specified by button color. Record versions, connection state, and logs, then use the session controls appropriate to that version.
+
+![IMG007 | Houdini-related entries in the UE plugin list](../../../../../records/project/2026-12-14-word-process-images/images/img007-94f58b8570a1.png)
+
+**IMG007｜Houdini-related entries in the UE plugin list**
+![IMG021 | UE Message Log: diagnostic interface](../../../../../records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png)
+
+**IMG021｜UE Message Log: diagnostic interface**
+
+<a id="desk-height"></a>
+
+## 3. First procedural desk/chair version: random height and separated components
+
+One core feature was random height. Distribution points drove desk/chair sets, while the upper and lower desk components were separated so that the upper part could move relative to the lower structure. Results could be previewed in Houdini. This describes that stage's design, not an assertion that every image shows the same height settings.
+
+I mentioned two systems. The two developed in this account are **random height control** and the later **random flying/deconstruction motion**, so they are organized that way here.
+
+![IMG019 | Desk/chair distribution and generation network in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
+
+**IMG019｜Desk/chair distribution and generation network in Houdini**
+![IMG022 | Desk/chair scatter with parameters and nodes](../../../../../records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png)
+
+**IMG022｜Desk/chair scatter with parameters and nodes**
+
+### Establish part identity before local edits
+
+Distribution/template points and the thousands of mesh points inside each desk/chair belong to different levels. Changes to point order, geometry, or merged wood/metal branches can invalidate the meaning of old point numbers and identifiers. A local Edit may work initially, then select something else after an upstream change.
+
+I had assigned identifiers to wood and metal separately. After merging, selections or correspondences became confused, and I observed broken geometry. The cause was not reproduced in this round, so a specific attribute conflict is not asserted.
+
+Future designs should distinguish **instance identity, part identity, and material classification**, checking for collisions before merging. Prefer stable identifiers, named groups, and upstream parameters over temporary point numbers. Likewise, the earlier advice to use fewer Transform nodes means reducing overlapping accumulated adjustments, not prohibiting ordinary Transform nodes.
+
+![IMG005 | Desk/chair array and attribute table in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png)
+
+**IMG005｜Desk/chair array and attribute table in Houdini**
+
+<a id="curves"></a>
+
+## 4. Surfaces and orientation: UE surface support was not the problem
+
+Some chair faces displayed incorrectly in UE. I initially suspected the program or surface compatibility, then found that the relevant faces were reversed. **Surfaces modeled in Houdini can be used in UE; this incident required checking the source geometry.**
+
+My experience of the modeling methods was mixed: repeated subdivision of a square mesh made density and structure harder to manage; my Curve workflow made precise length control awkward; and Bevel did not produce the industrial form I wanted. Compared with Blender/Rhino, I found this direct editing less convenient at that time, while Houdini offered continued parametric adjustment. These are personal production observations, not universal limitations of those tools. I ultimately produced an acceptable surface with room for improvement.
+
+**Reverse changes polygon winding; Pack packages geometry.** Reverse faces at a stage where the internal polygons are accessible, and check normals and transforms. Pack does not automatically fix normals or remove triangles.
+
+![IMG006 | Low-angle chair and desk-leg inspection in UE](../../../../../records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png)
+
+**IMG006｜Low-angle chair and desk-leg inspection in UE**
+
+<a id="boolean"></a>
+
+## 5. Wall blockouts: Boolean openings need a plan for doors and windows
+
+My process starts with a blockout to establish lighting and opening positions. I first connected Boolean nodes manually, then asked Codex to generate code and node connections based on those experiments. Red/blue wall segments visualize that stage.
+
+After cutting an opening, a new question emerged: should a door/window be placed manually or driven by the opening? I would retain this blockout approach, but define opening data and attachment interfaces earlier, allowing doors, frames, and placeholder blocks to share positions and dimensions instead of maintaining two separate placement systems.
+
+![IMG010 | Color-coded wall segments](../../../../../records/project/2026-12-14-word-process-images/images/img010-f4d12a073dde.png)
+
+**IMG010｜Color-coded wall segments**
+![IMG012 | Door element and separated wall segments](../../../../../records/project/2026-12-14-word-process-images/images/img012-b8dfb64bd1e0.png)
+
+**IMG012｜Door element and separated wall segments**
+![IMG015 | Window openings and parameter-editing interface](../../../../../records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png)
+
+**IMG015｜Window openings and parameter-editing interface**
+
+In my account, the dark-blue wall and white placeholder displayed successfully in UE at the geometry level. The blocks were used for door/window placement experiments; a single screenshot does not establish every element's final purpose. **UV correctness after Pack had not been checked at that stage.**
+
+I also saw multiple division lines or triangulation across walls. After adding Reverse and Pack, the pink-room example appeared visually improved. Because multiple changes happened together, this does not show that Pack removed triangles. Hidden division lines are not proof of quad topology. Geometry, normals, import triangulation, and viewport display need separate inspection.
+
+![IMG014 | Wall and desk/chair scene preview in UE](../../../../../records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png)
+
+**IMG014｜Wall and desk/chair scene preview in UE**
+![IMG017 | Room asset and parameter panel in UE](../../../../../records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png)
+
+**IMG017｜Room asset and parameter panel in UE**
+
+<a id="preview"></a>
+
+## 6. Preview strategy: adjust motion mainly in Houdini
+
+I tried or considered real-time Houdini–UE preview, but simultaneous evaluation was costly and produced severe stalls. For this environment-animation workflow, I chose to **adjust and review motion mainly in Houdini, then export and verify in UE**, rather than require continuous synchronization. I also favor updates when needed over constant synchronization with applications such as Painter.
+
+For comparison, match camera position, orientation, focal length, aspect ratio, and scene scale as closely as possible. This helps evaluate motion composition, but does not replace engine-side material, lighting, or performance checks. No bandwidth, CPU, GPU, or memory measurements were taken in this round, so a specific hidden bug is not established as the cause of the stalls.
+
+![IMG004 | UE scene alongside the Houdini desk/chair window](../../../../../records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png)
+
+**IMG004｜UE scene alongside the Houdini desk/chair window**
+
+<a id="animation"></a>
+
+## 7. Random flying motion: define timing and control responsibilities
+
+For later flying/deconstruction experiments, Codex assisted with Attribute Wrangle/motion-calculation code, and I adjusted and evaluated the visual result. I described it as motion based on physical rules; without solver records, it should not be equated with a validated rigid-body physics system.
+
+I also tried adjustable controls, such as making desks fly higher or chairs travel farther. Mixed manual and automatic adjustments produced an apparent timing/frame-rate mismatch. That observation does not prove the approaches are incompatible. Future work should establish scene FPS, time steps, motion drivers, cache sampling, and playback rate, avoiding duplicate control of the same motion.
+
+My priority is **procedural control for large-scale environment motion, with a few explicit controls for important objects**. Once reviewed, save parameters and a version, then cache the result to reduce repeated downstream point edits. This does not mean procedural motion can never be revised or that every object must be fully automatic.
+
+![IMG024 | Desk/chair and room deformation preview in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+
+**IMG024｜Desk/chair and room deformation preview in Houdini**
+![IMG023 | Deconstructed classroom under warm lighting](../../../../../records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png)
+
+**IMG023｜Deconstructed classroom under warm lighting**
+![IMG027 | Floating elements and classroom view in warm light](../../../../../records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png)
+
+**IMG027｜Floating elements and classroom view in warm light**
+
+### Cache import does not complete gameplay integration
+
+I imported through the Geometry Cache route, checked fixed sampling/playback timing, and controlled the geometry animation through **Sequencer**. Import options depend on format and version; one checkbox is not a universal requirement for every format.
+
+For the cache workflow described here, **complete Gameplay Blueprint, collision, and physics-interaction integration remains unfinished**. Geometry playback does not demonstrate those systems. Existing UI or dream-manager work does not automatically prove that this cache is connected to it.
+
+### Updating files: stable names plus the correct update route
+
+I retain the base name `space4` to maintain correspondence with the existing asset, particularly in UE. If the folder changes, explicitly update the source path or select a new import source; the same name alone does not guarantee replacement.
+
+Substance Painter allows selecting a replacement mesh through project mesh-update settings, but material sets, UVs, and existing paint still need checking. UE reimport, Geometry Cache updates, and Houdini Engine Recook/Bake are distinct operations. Confirm which route is being used. See the [earlier desk/chair lessons](../2026-12-12-deskchair-production-lessons/README.md).
+
+<a id="uv"></a>
+
+## 8. Wall bending, subdivision, and UVs: design the deformation structure early
+
+I experimented with curve/deformation controls to bend walls. Insufficient segmentation produced broken-looking or discontinuous deformation, so I added subdivision. Broad subdivision also increased density in parts that did not need it, raising evaluation, cache, and export costs.
+
+I reported chair animation files of about **2 GB** and room animation files of about **4 GB**. These are recollections of different historical outputs, not new measurements or figures to add together as the current release size. Aggressive reduction damaged silhouettes and components, making chairs look broken. A satisfactory overall balance between size and visual quality has not yet been demonstrated.
+
+![IMG025 | Room-structure bending preview in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+
+**IMG025｜Room-structure bending preview in Houdini**
+
+An early chain repeatedly unwrapped UVs during animation, adding substantial computation and complicating reference relationships. **Later records describe the improved rest-reference UV-to-animation method**; see the [historical UV/animation record](../../../Houdini.md#room-uv-animation-20261125). Repeated unwrapping should not be described as the only method still in use, nor does that improvement establish success for every later topology change.
+
+My main lesson is: **do not append Subdivide indiscriminately to a finished asset without a topology, UV, and data budget.** For this visual experiment, I accepted achieving the intended image; for future work, I do not want to rely on dense whole-room geometry caches. Planned deformation segments, selective density, low-density references, and alternative representations such as instance transforms, skeletal motion, or vertex animation are candidates for future comparison, not replacements already implemented here.
+
+A method suitable for a short visual test is not automatically suitable for a real-time game or VR. VR still requires device, frame-time, and interaction validation.
+
+<a id="props"></a>
+
+## 9. Extensions: lighting, books, paper, and motion relationships
+
+After importing the room and desks/chairs into UE, I added lighting and used code to expand book/paper systems and some book animation. The later node views show branches organizing assets and the environment-motion experiments.
+
+![IMG003 | Daylit classroom and desk/chair material preview in UE](../../../../../records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png)
+
+**IMG003｜Daylit classroom and desk/chair material preview in UE**
+![IMG028 | Desktop props, desk/chair layout, and node organization](../../../../../records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png)
+
+**IMG028｜Desktop props, desk/chair layout, and node organization**
+![IMG029 | Classroom assets and organized node network](../../../../../records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png)
+
+**IMG029｜Classroom assets and organized node network**
+
+Further details belong in prop generation, attachment/motion, and UV/material topics. The existing [dual-Stash rigid-follow](../2026-12-09-rigid-follow-stash/README.md) and [desktop book-stack randomization](../2026-12-09-desktop-books-random/README.md) records contain scoped results. They do not establish success for the later desk/chair Boolean UV or 120 imported-prop repairs, which retain their unfinished/stopped status.
+
+<a id="next-time"></a>
+
+## 10. Sequence for the next production
+
+| Stage | Establish first | Repeated problem to avoid |
+| --- | --- | --- |
+| Blockout | Wall form, lighting, openings, attachment interfaces | A separate manual placement system after cutting openings |
+| Prototype | Upper/lower responsibilities, units, dimensions, surfaces, orientation | Downstream patches hiding source-model problems |
+| Identity | Separate stable instance, part, and material identifiers | Identifier collisions and displaced Edit selections after merging |
+| Topology/UV | Deformation segments, subdivision scope, UV reference and transfer | Indiscriminate global subdivision and per-frame unwrapping |
+| Motion | Timing source, parameters, limited key-object controls | Automatic drivers and manual corrections overwriting each other |
+| Engine integration | Versions, session, output type, update route | Treating connection, playback, Bake, and Gameplay as equivalent |
+| Delivery | Representative frames, data size, visual and interaction results | Rewriting whole Python Shell installers or claiming full acceptance prematurely |
+
+**Current scope:** production retrospective, matched images, and trilingual documentation. No model was rerun and no nodes, UVs, animation, or UE project were modified. Complete this topic before expanding the other Houdini chapters.

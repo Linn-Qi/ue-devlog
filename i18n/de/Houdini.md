@@ -8,7 +8,32 @@
 
 <a id="houdini-development-log"></a>
 
-# Houdini-Entwicklungsprotokoll
+# Houdini: Entwicklung und Produktion
+
+Nach Produktionsthemen lesen; datierte Einträge bleiben als historische Belege erhalten. Zunächst werden Modellierung und erste Bewegung geordnet. Weitere Schilderungen ergänzen die passenden Bereiche.
+
+## Kapitel 1 | Modellierung und erste Bewegungsabläufe
+
+[Bebilderte Übersicht öffnen](records/houdini/modeling-and-initial-motion/README.md)
+
+HDA-Namen und Sessions, prozedurale Möbel, Boolean-Öffnungen, Flächenausrichtung, Zufallsbewegung, Geometry Cache sowie die Kosten von Subdivision und UV-Verarbeitung. Grundlage ist die Schilderung vom 2026-12-14 mit 21 vorhandenen Originalbildern. Geometriedarstellung, UV-Prüfung, Animationswiedergabe und Gameplay-Anbindung werden getrennt behandelt.
+
+## Nach Themen weiterlesen
+
+| Thema | Einstieg |
+| --- | --- |
+| Grundlagen von Modellierung und Bewegung | [Vollständiges erstes Kapitel](records/houdini/modeling-and-initial-motion/README.md) |
+| UV- und Materialabläufe | [Papier- und Bücherregalablauf](records/houdini/2026-12-05-paper-bookcase/README.md), [abgegrenzte Lampen-UV-Reparatur](records/houdini/2026-12-06-classroom-lights-uv/README.md) |
+| Requisitengenerierung und Mitführung | [Starre Mitführung mit zwei Stash-Referenzen](records/houdini/2026-12-09-rigid-follow-stash/README.md), [zufällige Bücherstapelanordnung](records/houdini/2026-12-09-desktop-books-random/README.md) |
+| HDA- und UE-Ablauf | [Parameter und Sessions](records/houdini/modeling-and-initial-motion/README.md#asset-packaging), [Stand der Pavillon-Verpackung](records/houdini/2026-12-11-pavilion-hda/README.md) |
+
+[Aktueller technischer Status](RECENT_WORK.md) · [29 Word-Originalbilder](records/project/2026-12-14-word-process-images/README.md)
+
+Die späteren Boolean-UV-Reparaturen der Möbel und Requisiten im Projekt 120 bleiben unvollständig beziehungsweise gestoppt. Dieses Update dokumentiert die Arbeit; Installer werden nicht wieder aufgenommen und das Projekt wird nicht geändert.
+
+<details>
+<summary>Historische Entwicklungseinträge (aufklappen; Originaltexte und Bilder bleiben erhalten)</summary>
+
 
 <a id="2026-12-12近期补记与当前任务边界"></a>
 
@@ -1556,3 +1581,5 @@ Wenn Wände pro Frame Boolean, Schnitte oder neue Flächen erhalten, zuerst stab
 
 
 
+
+</details>

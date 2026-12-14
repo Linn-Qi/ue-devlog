@@ -8,7 +8,32 @@
 
 <a id="houdini-development-log"></a>
 
-# Houdini Development Log
+# Houdini: Development and Production
+
+Read by production topic; dated records remain available as historical evidence. The first topic is modeling and initial motion, with later accounts added to the appropriate area.
+
+## Chapter 1 | Modeling and Initial Motion
+
+[Open the illustrated overview](records/houdini/modeling-and-initial-motion/README.md)
+
+HDA naming and sessions, procedural furniture, Boolean openings, face orientation, random motion, Geometry Cache, and the costs of subdivision and UV processing. Based on the account recorded on 2026-12-14, with 21 existing original images. Geometry display, UV checking, animation playback, and Gameplay integration remain distinct.
+
+## Continue by topic
+
+| Topic | Entry |
+| --- | --- |
+| Modeling and motion foundations | [Full first chapter](records/houdini/modeling-and-initial-motion/README.md) |
+| UV and material workflows | [Paper and bookcase workflow](records/houdini/2026-12-05-paper-bookcase/README.md), [scoped lamp-UV repair](records/houdini/2026-12-06-classroom-lights-uv/README.md) |
+| Prop generation and following | [Dual-Stash rigid follow](records/houdini/2026-12-09-rigid-follow-stash/README.md), [desktop book-stack randomization](records/houdini/2026-12-09-desktop-books-random/README.md) |
+| HDA and UE workflow | [Parameters and sessions](records/houdini/modeling-and-initial-motion/README.md#asset-packaging), [pavilion packaging status](records/houdini/2026-12-11-pavilion-hda/README.md) |
+
+[Current technical status](RECENT_WORK.md) · [29 original Word images](records/project/2026-12-14-word-process-images/README.md)
+
+The later desk/chair Boolean UV and 120 imported-prop repairs retain their unfinished/stopped status. This update documents the work; it does not resume installers or modify the project.
+
+<details>
+<summary>Historical development records (expand; original text and images preserved)</summary>
+
 
 <a id="2026-12-12近期补记与当前任务边界"></a>
 
@@ -1556,3 +1581,5 @@ If walls undergo per-frame Booleans, cutting, or new-face generation, first desi
 
 
 
+
+</details>

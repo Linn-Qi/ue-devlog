@@ -8,7 +8,32 @@
 
 <a id="houdini-development-log"></a>
 
-# Houdini 开发日志
+# Houdini：开发与制作
+
+按制作主题阅读，日期记录作为历史依据保留。当前先整理模型与初步运动，后续口述继续补入对应主题。
+
+## 第一章｜模型制作与初步运动
+
+[打开图文总览](records/houdini/modeling-and-initial-motion/README.md)
+
+从 HDA 命名与 Session，到程序化桌椅、Boolean 门窗、面朝向、随机飞散、Geometry Cache，以及细分与 UV 的代价。根据 2026-12-14 口述整理，嵌入 21 张已有原图；明确区分模型显示、UV 检查、动画播放和 Gameplay 接入。
+
+## 按主题继续阅读
+
+| 主题 | 入口 |
+| --- | --- |
+| 模型与运动基础 | [第一章完整过程](records/houdini/modeling-and-initial-motion/README.md) |
+| UV 与材质联动 | [墙纸与书柜流程](records/houdini/2026-12-05-paper-bookcase/README.md)、[灯具 UV 的限定范围修复](records/houdini/2026-12-06-classroom-lights-uv/README.md) |
+| 物件生成与跟随 | [双 Stash 刚体跟随](records/houdini/2026-12-09-rigid-follow-stash/README.md)、[桌面叠书随机摆放](records/houdini/2026-12-09-desktop-books-random/README.md) |
+| HDA 与 UE 工作流 | [参数与 Session](records/houdini/modeling-and-initial-motion/README.md#asset-packaging)、[凉亭封装的当前边界](records/houdini/2026-12-11-pavilion-hda/README.md) |
+
+[当前技术状态](RECENT_WORK.md) · [29 张 Word 原图索引](records/project/2026-12-14-word-process-images/README.md)
+
+较晚的桌椅 Boolean UV 与 120 新道具修复仍保留未完成／停止状态；本次只整理文档，不恢复安装脚本或修改工程。
+
+<details>
+<summary>历史研发记录（按日期展开，保留原文与图片）</summary>
+
 
 <a id="2026-12-12近期补记与当前任务边界"></a>
 
@@ -1556,3 +1581,5 @@ UV 岛旋转不等于模型变歪，也不必然意味着拉伸，但影响二�
 
 
 
+
+</details>
