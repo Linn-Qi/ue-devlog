@@ -195,3 +195,7 @@ Dieser Hintergrund prägt den Schwerpunkt des Projekts auf Atmosphäre, Erzähle
 ## Neue Produktionserfahrungen (2026-12-12)
 
 [Tisch- und Stuhlproduktion sowie UE-Updates: Flächenausrichtung, Transform und Dateinamen](records/houdini/2026-12-12-deskchair-production-lessons/README.md). Drei rückblickende Erfahrungen unterscheiden Pack/Reverse, Transform-Aufgaben und Reimport/Bake; drei originale Prozessbilder sind eingebunden.
+
+## Früheres Projekt | Audiovisuelle Echtzeitinstallation 2024
+
+[TouchDesigner × Rhino × Unreal Engine × DMX / MagicQ: Raumprojektion und virtuelle Bühnenbeleuchtung (2024)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md). Eigenständige historische Fallstudie mit Nachweisen, Produktionsüberblick, klaren Verifikationsgrenzen sowie chinesischer, englischer und deutscher Fassung; nicht Teil von *Ein Leben Mehr*.
