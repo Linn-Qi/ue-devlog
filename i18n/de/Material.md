@@ -6,21 +6,17 @@
 </p>
 <!-- language-switch:end -->
 
-<a id="focal-detail-dec09-11"></a>
+# Texturen und Materialien
 
-## Fokus-Assets, Warm-Kalt-Gestaltung und finale Bilder
+Zuerst bereite ich bemalbare Oberflächen vor und wähle dann einen effizienten Weg zur gewünschten Wirkung.
 
-[Ablauf und 22 Screenshots](records/environment/focal-detail-and-color-finishing/README.md) — Tür-/Stuhldetails nach Kamera und Licht, UE-Farbmischung, angegebene kommerzielle Erlaubnis wiederverwendeter Modelle, Buchlogik, gescheiterte UV-Änderungen, Resolve-Lächeln, rote Tasche und impressionistische Texturrichtung. Finale Bildauswahl überschreibt keine offenen technischen Probleme.
+[← Portfolio](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
+- [UVs und Animation: den Ablauf nach wiederholter Nacharbeit ändern](records/houdini/uv-and-material-workflow/README.md)
+- [Texturen und Materialien: einen passenden Ablauf wählen](records/environment/texturing-and-look-development/README.md)
+- [Details dort setzen, wo der Blick hinfällt](records/environment/focal-detail-and-color-finishing/README.md)
 
-<a id="lookdev-nov23-28"></a>
-
-## Umgebungsgestaltung im November: Texturen und Materialien
-
-[Ablauf und 15 historische Screenshots](records/environment/texturing-and-look-development/README.md) — Painter-Collage, UV-/Materialprüfung, Sampler-Abwägung und UE-Lichtintegration. Das Bodenflimmern bleibt offen; spätere begrenzte Abnahmen und Stoppentscheidungen bleiben gültig.
-
-
-
+---
 
 <a id="overview"></a>
 

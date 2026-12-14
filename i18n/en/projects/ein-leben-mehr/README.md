@@ -42,6 +42,6 @@ Spatial composition, lighting and surface colour; asset production and cross-app
 | Packaging and deployment | [Full record](../../Packaging.md) |
 | Current technical status | [Results, failures and pending checks](../../RECENT_WORK.md) |
 
-Each technical chapter retains its version and validation scope; selected images do not replace complete runtime tests.
+Start with the area that interests you; each case includes process images, methods and problems encountered.
 
 [← Back to portfolio](../../README.md)

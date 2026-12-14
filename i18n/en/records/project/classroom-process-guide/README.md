@@ -4,31 +4,29 @@
   <a href="../../../../../records/project/classroom-process-guide/README.md"><kbd>中文</kbd></a>
 </p>
 
-# Classroom project · Process overview
+# Making the classroom: composition to implementation
 
-Start with the images, then explore the relevant process. This guide connects the seven recent records; all content and images remain available.
+This reading path works back from the images: how I developed composition, built assets, addressed UVs and brought motion and materials into UE.
 
-| Normal classroom · selected image | Transformed classroom · Resolve stage |
+[← Project](../../../projects/ein-leben-mehr/README.md)
+
+| Normal | Transformed |
 | --- | --- |
-| [![Normal classroom](../../../../../records/project/2026-12-14-focal-detail-finishing/images/21-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/21-original.png) | [![Transformed classroom](../../../../../records/project/2026-12-14-focal-detail-finishing/images/22-preview.webp)](../../../../../records/project/2026-12-14-focal-detail-finishing/images/22-original.png) |
+| [![Normal classroom](../../../../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![Transformed classroom](../../../../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
 
-Click an image for its original.
+## Art production
 
-## Art workflow
+1. [Find the focal point before refining the scene](../../environment/composition-and-value-development/README.md)
+2. [Texturing and materials: choosing a practical workflow](../../environment/texturing-and-look-development/README.md)
+3. [Build the world outside the window, then refine the interior](../../environment/exterior-depth-and-detail/README.md)
+4. [Put detail where the viewer will look](../../environment/focal-detail-and-color-finishing/README.md)
 
-1. [Composition, colour and focal point](../../environment/composition-and-value-development/README.md)
-2. [Texturing, materials and scene integration](../../environment/texturing-and-look-development/README.md)
-3. [Background depth, spatial reuse and lighting](../../environment/exterior-depth-and-detail/README.md)
-4. [Focal refinement and final images](../../environment/focal-detail-and-color-finishing/README.md)
+## Technical implementation
 
-## Houdini technical records
+1. [A procedural classroom: modeling and motion](../../houdini/modeling-and-initial-motion/README.md)
+2. [UVs and animation: rebuilding the workflow after repeated rework](../../houdini/uv-and-material-workflow/README.md)
+3. [Code-assisted assets: from a single result to adjustable tools](../../houdini/code-assisted-prop-production/README.md)
 
-1. [Modeling and initial motion](../../houdini/modeling-and-initial-motion/README.md)
-2. [UV and material troubleshooting](../../houdini/uv-and-material-workflow/README.md)
-3. [Code-assisted asset production](../../houdini/code-assisted-prop-production/README.md)
+[Blueprint interaction](../../../UI_System.md) · [Dream System](../../../Dream_System.md)
 
-## How to read
-
-Use the contents to jump to a topic. Each section keeps its first figure visible; further figures expand under “More process images.” All text, captions and original-image links are retained.
-
-[Houdini](../../../Houdini.md) · [Existing environment entry](../../../Environment.md) · [Dream System](../../../Dream_System.md)
+[Original process index](SOURCE_NOTES.md)

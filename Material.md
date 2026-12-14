@@ -6,21 +6,17 @@
 </p>
 <!-- language-switch:end -->
 
-<a id="focal-detail-dec09-11"></a>
+# 贴图与材质
 
-## 重点资产精修、冷暖组织与最终画面
+先准备好可绘制的表面，再决定怎样最快地做出需要的质感。
 
-[完整过程与 22 张截图](records/environment/focal-detail-and-color-finishing/README.md) — 按镜头与受光区域细化门椅、UE 混色、商业授权模型的来源说明、书本逻辑复用、失败 UV 修改、达芬奇笑脸、红书包冷暖调整及印象派贴图方向。定稿指本轮选定画面，未覆盖其他未解决技术问题。
+[← 个人作品集](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
+- [UV 与动画：一次反复返工后的流程调整](records/houdini/uv-and-material-workflow/README.md)
+- [贴图与材质：选择适合这个项目的制作方式](records/environment/texturing-and-look-development/README.md)
+- [把细节放在观众会看的地方](records/environment/focal-detail-and-color-finishing/README.md)
 
-<a id="lookdev-nov23-28"></a>
-
-## 11 月环境美术：贴图与材质整合
-
-[完整过程与 15 张历史截图](records/environment/texturing-and-look-development/README.md) — Painter 拼贴、UV／材质槽检查、Sampler 取舍与 UE 光照整合；地板闪烁仍未解决。本记录不覆盖后来限定范围的成功或停止决定。
-
-
-
+---
 
 <a id="overview"></a>
 

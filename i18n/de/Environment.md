@@ -6,39 +6,18 @@
 </p>
 <!-- language-switch:end -->
 
-<a id="focal-detail-dec09-11"></a>
+# Environment Art: von der Komposition zum fertigen Bild
 
-## Fokus-Assets, Warm-Kalt-Gestaltung und finale Bilder
+Ich beginne mit Raum und Licht und entwickle dann Assets und Oberflächendetails. Vier Kapitel führen durch die Klassenraumproduktion.
 
-[Ablauf und 22 Screenshots](records/environment/focal-detail-and-color-finishing/README.md) — Tür-/Stuhldetails nach Kamera und Licht, UE-Farbmischung, angegebene kommerzielle Erlaubnis wiederverwendeter Modelle, Buchlogik, gescheiterte UV-Änderungen, Resolve-Lächeln, rote Tasche und impressionistische Texturrichtung. Finale Bildauswahl überschreibt keine offenen technischen Probleme.
+[← Portfolio](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-[![FIN21 | 2026-12-11 214003 — Vom Autor ausgewähltes finales normales Klassenraumbild](../../records/project/2026-12-14-focal-detail-finishing/images/21-preview.webp)](../../records/project/2026-12-14-focal-detail-finishing/images/21-original.png)
+- [Zuerst den Blickpunkt finden, dann die Szene verfeinern](records/environment/composition-and-value-development/README.md)
+- [Texturen und Materialien: einen passenden Ablauf wählen](records/environment/texturing-and-look-development/README.md)
+- [Die Welt vor dem Fenster ergänzen und den Innenraum verfeinern](records/environment/exterior-depth-and-detail/README.md)
+- [Details dort setzen, wo der Blick hinfällt](records/environment/focal-detail-and-color-finishing/README.md)
 
-**FIN21 | 2026-12-11 214003 — Vom Autor ausgewähltes finales normales Klassenraumbild**
-
-
-
-<a id="exterior-depth-nov29-dec03"></a>
-
-## Hintergrundtiefe und Detailarbeit
-
-[Hintergrundtiefe und Detailarbeit](records/environment/exterior-depth-and-detail/README.md) — 29. Nov.–3. Dez. 2026: Gebäude, Baumkulisse, näherer SpeedTree, Sportplatzbild, Vordergrundrahmung und Wandanschläge; 14 historische Screenshots und eine neu erzeugte Knetmassen-Methodenillustration.
-
-
-<a id="lookdev-nov23-28"></a>
-
-## Umgebungsgestaltung im November: Texturen und Materialien
-
-[Ablauf und 15 historische Screenshots](records/environment/texturing-and-look-development/README.md) — Painter-Collage, UV-/Materialprüfung, Sampler-Abwägung und UE-Lichtintegration. Das Bodenflimmern bleibt offen; spätere begrenzte Abnahmen und Stoppentscheidungen bleiben gültig.
-
-
-<a id="environment-art-pipeline"></a>
-
-# Produktionsablauf für Environment Art
-
-## Thema | Von Bewegung zu Komposition und Blickführung
-
-[Gemalte Studien, Tonwertvergleich und Traumklassenraum-Komposition](records/environment/composition-and-value-development/README.md): zuerst das Blickziel bestimmen, danach Licht und Materialien vertiefen. Sechs Bilder trennen eigene Entscheidungen und Bildanalyse.
+---
 
 <a id="overview"></a>
 

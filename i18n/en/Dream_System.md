@@ -6,34 +6,16 @@
 </p>
 <!-- language-switch:end -->
 
-<a id="focal-detail-dec09-11"></a>
+# Dream transformation: connecting environment, art and Blueprints
 
-## Focal-asset refinement, warm/cool colour and final images
+The normal and transformed states involve motion, materials, lighting and visual focus as well as colour. Start with their visual development, then explore the original Blueprint explanation.
 
-[Full process and 22 screenshots](records/environment/focal-detail-and-color-finishing/README.md) — Camera- and lighting-based door/chair detail, UE colour mixing, reported commercial authorization of reused models, book-logic reuse, failed UV edits, a Resolve smile, red-bag colour contrast and Impressionist texture direction. Final selections do not override other unresolved technical issues.
+[← Portfolio](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-[![FIN14 | 2026-12-10 212843 — Smile motif integrated into the transformed space](../../records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](../../records/project/2026-12-14-focal-detail-finishing/images/14-original.png)
+- [Find the focal point before refining the scene](records/environment/composition-and-value-development/README.md)
+- [Put detail where the viewer will look](records/environment/focal-detail-and-color-finishing/README.md)
 
-**FIN14 | 2026-12-10 212843 — Smile motif integrated into the transformed space**
-
-[![FIN22 | 2026-12-11 220359 — Transformed classroom and finishing in DaVinci Resolve](../../records/project/2026-12-14-focal-detail-finishing/images/22-preview.webp)](../../records/project/2026-12-14-focal-detail-finishing/images/22-original.png)
-
-**FIN22 | 2026-12-11 220359 — Transformed classroom and finishing in DaVinci Resolve**
-
-
-
-<a id="lookdev-nov23-28"></a>
-
-## November environment art: texturing and materials
-
-[Full process and 15 historical screenshots](records/environment/texturing-and-look-development/README.md) — Painter collage, UV/material-slot checks, Sampler trade-offs and UE lighting integration. Floor flickering remains unresolved; later scoped acceptances and stop decisions remain unchanged.
-
-[![LOOK13 | Art stage of the deformed dream space](../../records/project/2026-12-14-environment-lookdev/images/13-preview.webp)](../../records/project/2026-12-14-environment-lookdev/images/13-original.png)
-
-Reused 26 November classroom image: visual-stage evidence, not Blueprint or plugin runtime acceptance.
-
-
-
+---
 
 <a id="overview"></a>
 

@@ -6,34 +6,16 @@
 </p>
 <!-- language-switch:end -->
 
-<a id="focal-detail-dec09-11"></a>
+# 梦境转换：把环境、美术与蓝图连起来
 
-## 重点资产精修、冷暖组织与最终画面
+常态与异变不仅是两套颜色，也涉及运动、材质、光照与视觉焦点的变化。这里先看画面如何发展，再进入原有蓝图说明。
 
-[完整过程与 22 张截图](records/environment/focal-detail-and-color-finishing/README.md) — 按镜头与受光区域细化门椅、UE 混色、商业授权模型的来源说明、书本逻辑复用、失败 UV 修改、达芬奇笑脸、红书包冷暖调整及印象派贴图方向。定稿指本轮选定画面，未覆盖其他未解决技术问题。
+[← 个人作品集](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-[![FIN14 | 2026-12-10 212843 — 笑脸进入异变空间后的画面](records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](records/project/2026-12-14-focal-detail-finishing/images/14-original.png)
+- [先找视觉焦点，再细化场景](records/environment/composition-and-value-development/README.md)
+- [把细节放在观众会看的地方](records/environment/focal-detail-and-color-finishing/README.md)
 
-**FIN14 | 2026-12-10 212843 — 笑脸进入异变空间后的画面**
-
-[![FIN22 | 2026-12-11 220359 — DaVinci Resolve 中的异变教室与后期](records/project/2026-12-14-focal-detail-finishing/images/22-preview.webp)](records/project/2026-12-14-focal-detail-finishing/images/22-original.png)
-
-**FIN22 | 2026-12-11 220359 — DaVinci Resolve 中的异变教室与后期**
-
-
-
-<a id="lookdev-nov23-28"></a>
-
-## 11 月环境美术：贴图与材质整合
-
-[完整过程与 15 张历史截图](records/environment/texturing-and-look-development/README.md) — Painter 拼贴、UV／材质槽检查、Sampler 取舍与 UE 光照整合；地板闪烁仍未解决。本记录不覆盖后来限定范围的成功或停止决定。
-
-[![LOOK13 | 梦境变形空间的美术阶段](records/project/2026-12-14-environment-lookdev/images/13-preview.webp)](records/project/2026-12-14-environment-lookdev/images/13-original.png)
-
-复用 11 月 26 日的变形教室画面，只作视觉阶段证据，不代表蓝图或插件运行验收。
-
-
-
+---
 
 <a id="overview"></a>
 

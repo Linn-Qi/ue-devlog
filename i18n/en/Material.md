@@ -6,21 +6,17 @@
 </p>
 <!-- language-switch:end -->
 
-<a id="focal-detail-dec09-11"></a>
+# Textures and materials
 
-## Focal-asset refinement, warm/cool colour and final images
+I prepare paintable surfaces first, then choose an efficient way to create the required look.
 
-[Full process and 22 screenshots](records/environment/focal-detail-and-color-finishing/README.md) — Camera- and lighting-based door/chair detail, UE colour mixing, reported commercial authorization of reused models, book-logic reuse, failed UV edits, a Resolve smile, red-bag colour contrast and Impressionist texture direction. Final selections do not override other unresolved technical issues.
+[← Portfolio](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
+- [UVs and animation: rebuilding the workflow after repeated rework](records/houdini/uv-and-material-workflow/README.md)
+- [Texturing and materials: choosing a practical workflow](records/environment/texturing-and-look-development/README.md)
+- [Put detail where the viewer will look](records/environment/focal-detail-and-color-finishing/README.md)
 
-<a id="lookdev-nov23-28"></a>
-
-## November environment art: texturing and materials
-
-[Full process and 15 historical screenshots](records/environment/texturing-and-look-development/README.md) — Painter collage, UV/material-slot checks, Sampler trade-offs and UE lighting integration. Floor flickering remains unresolved; later scoped acceptances and stop decisions remain unchanged.
-
-
-
+---
 
 <a id="overview"></a>
 

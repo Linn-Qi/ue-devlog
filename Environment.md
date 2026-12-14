@@ -6,39 +6,18 @@
 </p>
 <!-- language-switch:end -->
 
-<a id="focal-detail-dec09-11"></a>
+# 环境美术：从构图到最终画面
 
-## 重点资产精修、冷暖组织与最终画面
+我从空间和光色开始，再补资产与表面细节。下面四个专题串起教室的制作过程。
 
-[完整过程与 22 张截图](records/environment/focal-detail-and-color-finishing/README.md) — 按镜头与受光区域细化门椅、UE 混色、商业授权模型的来源说明、书本逻辑复用、失败 UV 修改、达芬奇笑脸、红书包冷暖调整及印象派贴图方向。定稿指本轮选定画面，未覆盖其他未解决技术问题。
+[← 个人作品集](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-[![FIN21 | 2026-12-11 214003 — 作者选定的常态教室定稿画面](records/project/2026-12-14-focal-detail-finishing/images/21-preview.webp)](records/project/2026-12-14-focal-detail-finishing/images/21-original.png)
+- [先找视觉焦点，再细化场景](records/environment/composition-and-value-development/README.md)
+- [贴图与材质：选择适合这个项目的制作方式](records/environment/texturing-and-look-development/README.md)
+- [补齐窗外世界，再回到室内构图](records/environment/exterior-depth-and-detail/README.md)
+- [把细节放在观众会看的地方](records/environment/focal-detail-and-color-finishing/README.md)
 
-**FIN21 | 2026-12-11 214003 — 作者选定的常态教室定稿画面**
-
-
-
-<a id="exterior-depth-nov29-dec03"></a>
-
-## 远景补全与细节深化
-
-[远景补全与细节深化](records/environment/exterior-depth-and-detail/README.md) — 2026-11-29 至 12-03：楼群、树带、近景 SpeedTree、操场贴图、前景框景与墙报；14 张历史截图和 1 张新生成的橡皮泥方法示意。
-
-
-<a id="lookdev-nov23-28"></a>
-
-## 11 月环境美术：贴图与材质整合
-
-[完整过程与 15 张历史截图](records/environment/texturing-and-look-development/README.md) — Painter 拼贴、UV／材质槽检查、Sampler 取舍与 UE 光照整合；地板闪烁仍未解决。本记录不覆盖后来限定范围的成功或停止决定。
-
-
-<a id="environment-art-pipeline"></a>
-
-# 环境美术制作流程
-
-## 专题｜从动态到构图与视觉焦点
-
-[手绘色稿、黑白对照与梦境教室的构图演变](records/environment/composition-and-value-development/README.md)：先确定画面的注意力落点，再深化灯光与材质。附本批 6 张画面记录，区分本人决策和读图分析。
+---
 
 <a id="overview"></a>
 

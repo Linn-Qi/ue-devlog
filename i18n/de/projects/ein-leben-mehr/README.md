@@ -42,6 +42,6 @@ Raumkomposition, Licht und Oberflächenfarbe; Assetproduktion und softwareüberg
 | Paketierung und Bereitstellung | [Vollständiger Bericht](../../Packaging.md) |
 | Aktueller technischer Stand | [Ergebnisse, Fehler und offene Prüfungen](../../RECENT_WORK.md) |
 
-Jedes Technikkapitel behält Version und Prüfumfang; ausgewählte Bilder ersetzen keine vollständigen Laufzeittests.
+Mit dem interessanten Bereich beginnen: Die Fälle enthalten Prozessbilder, Methoden und aufgetretene Probleme.
 
 [← Zurück zum Portfolio](../../README.md)

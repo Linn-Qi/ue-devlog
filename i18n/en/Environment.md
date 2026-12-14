@@ -6,39 +6,18 @@
 </p>
 <!-- language-switch:end -->
 
-<a id="focal-detail-dec09-11"></a>
+# Environment art: composition to final image
 
-## Focal-asset refinement, warm/cool colour and final images
+I start with space and lighting, then develop assets and surface detail. These four chapters follow the classroom's production.
 
-[Full process and 22 screenshots](records/environment/focal-detail-and-color-finishing/README.md) — Camera- and lighting-based door/chair detail, UE colour mixing, reported commercial authorization of reused models, book-logic reuse, failed UV edits, a Resolve smile, red-bag colour contrast and Impressionist texture direction. Final selections do not override other unresolved technical issues.
+[← Portfolio](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-[![FIN21 | 2026-12-11 214003 — Author-selected final normal-classroom image](../../records/project/2026-12-14-focal-detail-finishing/images/21-preview.webp)](../../records/project/2026-12-14-focal-detail-finishing/images/21-original.png)
+- [Find the focal point before refining the scene](records/environment/composition-and-value-development/README.md)
+- [Texturing and materials: choosing a practical workflow](records/environment/texturing-and-look-development/README.md)
+- [Build the world outside the window, then refine the interior](records/environment/exterior-depth-and-detail/README.md)
+- [Put detail where the viewer will look](records/environment/focal-detail-and-color-finishing/README.md)
 
-**FIN21 | 2026-12-11 214003 — Author-selected final normal-classroom image**
-
-
-
-<a id="exterior-depth-nov29-dec03"></a>
-
-## Background depth and detail refinement
-
-[Background depth and detail refinement](records/environment/exterior-depth-and-detail/README.md) — 29 Nov–3 Dec 2026: buildings, tree bands, a nearer SpeedTree, sports-ground imagery, foreground framing and wall notices; 14 historical screenshots and one newly generated clay-method illustration.
-
-
-<a id="lookdev-nov23-28"></a>
-
-## November environment art: texturing and materials
-
-[Full process and 15 historical screenshots](records/environment/texturing-and-look-development/README.md) — Painter collage, UV/material-slot checks, Sampler trade-offs and UE lighting integration. Floor flickering remains unresolved; later scoped acceptances and stop decisions remain unchanged.
-
-
-<a id="environment-art-pipeline"></a>
-
-# Environment Art Pipeline
-
-## Topic | From motion to composition and visual focus
-
-[Painted studies, value comparison, and dream-classroom composition](records/environment/composition-and-value-development/README.md): establish an attention destination before lighting/material refinement. Six images distinguish my decisions from visual analysis.
+---
 
 <a id="overview"></a>
 
