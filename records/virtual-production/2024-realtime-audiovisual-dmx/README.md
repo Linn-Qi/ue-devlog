@@ -1,5 +1,5 @@
 <!-- language-switch:start -->
-<p align="right"><a href="../../../../i18n/en/records/virtual-production/2024-realtime-audiovisual-dmx/README.md">English</a> · <a href="../../../../i18n/de/records/virtual-production/2024-realtime-audiovisual-dmx/README.md">Deutsch</a> · 中文 ✓</p>
+<p align="right"><a href="https://github.com/Linn-Qi/ue-devlog/blob/main/i18n/en/records/virtual-production/2024-realtime-audiovisual-dmx/README.md">English</a> · <a href="https://github.com/Linn-Qi/ue-devlog/blob/main/i18n/de/records/virtual-production/2024-realtime-audiovisual-dmx/README.md">Deutsch</a> · 中文 ✓</p>
 <!-- language-switch:end -->
 
 # 2024｜实时虚拟展演：生成视觉、空间投影与 DMX 灯光
