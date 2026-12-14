@@ -1,8 +1,8 @@
 <!-- language-switch:start -->
 <p align="right">
-  <a href="UI_System.md"><kbd>中文 ✓</kbd></a> ·
   <a href="i18n/en/UI_System.md"><kbd>English</kbd></a> ·
-  <a href="i18n/de/UI_System.md"><kbd>Deutsch</kbd></a>
+  <a href="i18n/de/UI_System.md"><kbd>Deutsch</kbd></a> ·
+  <a href="UI_System.md"><kbd>中文 ✓</kbd></a>
 </p>
 <!-- language-switch:end -->
 

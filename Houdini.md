@@ -1,8 +1,8 @@
 <!-- language-switch:start -->
 <p align="right">
-  <a href="Houdini.md"><kbd>中文 ✓</kbd></a> ·
   <a href="i18n/en/Houdini.md"><kbd>English</kbd></a> ·
-  <a href="i18n/de/Houdini.md"><kbd>Deutsch</kbd></a>
+  <a href="i18n/de/Houdini.md"><kbd>Deutsch</kbd></a> ·
+  <a href="Houdini.md"><kbd>中文 ✓</kbd></a>
 </p>
 <!-- language-switch:end -->
 

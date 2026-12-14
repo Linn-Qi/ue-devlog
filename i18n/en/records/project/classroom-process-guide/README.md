@@ -1,4 +1,8 @@
-<p align="right"><a href="../../../../../records/project/classroom-process-guide/README.md"><kbd>中文</kbd></a> · <a href="README.md"><kbd>English ✓</kbd></a> · <a href="../../../../de/records/project/classroom-process-guide/README.md"><kbd>Deutsch</kbd></a></p>
+<p align="right">
+  <a href="README.md"><kbd>English ✓</kbd></a> ·
+  <a href="../../../../de/records/project/classroom-process-guide/README.md"><kbd>Deutsch</kbd></a> ·
+  <a href="../../../../../records/project/classroom-process-guide/README.md"><kbd>中文</kbd></a>
+</p>
 
 # Classroom project · Process overview
 

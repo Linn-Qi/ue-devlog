@@ -1,8 +1,8 @@
 <!-- language-switch:start -->
 <p align="right">
-  <a href="Substance_Painter_AI_Codec.md"><kbd>中文 ✓</kbd></a> ·
   <a href="i18n/en/Substance_Painter_AI_Codec.md"><kbd>English</kbd></a> ·
-  <a href="i18n/de/Substance_Painter_AI_Codec.md"><kbd>Deutsch</kbd></a>
+  <a href="i18n/de/Substance_Painter_AI_Codec.md"><kbd>Deutsch</kbd></a> ·
+  <a href="Substance_Painter_AI_Codec.md"><kbd>中文 ✓</kbd></a>
 </p>
 <!-- language-switch:end -->
 

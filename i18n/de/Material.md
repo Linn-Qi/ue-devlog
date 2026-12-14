@@ -1,8 +1,8 @@
 <!-- language-switch:start -->
 <p align="right">
-  <a href="../../Material.md"><kbd>中文</kbd></a> ·
   <a href="../en/Material.md"><kbd>English</kbd></a> ·
-  <a href="Material.md"><kbd>Deutsch ✓</kbd></a>
+  <a href="Material.md"><kbd>Deutsch ✓</kbd></a> ·
+  <a href="../../Material.md"><kbd>中文</kbd></a>
 </p>
 <!-- language-switch:end -->
 

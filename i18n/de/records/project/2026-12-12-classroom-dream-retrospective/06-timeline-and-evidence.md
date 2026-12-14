@@ -1,8 +1,8 @@
 <!-- language-switch:start -->
 <p align="right">
-  <a href="../../../../../records/project/2026-12-12-classroom-dream-retrospective/06-timeline-and-evidence.md"><kbd>中文</kbd></a> ·
   <a href="../../../../en/records/project/2026-12-12-classroom-dream-retrospective/06-timeline-and-evidence.md"><kbd>English</kbd></a> ·
-  <a href="06-timeline-and-evidence.md"><kbd>Deutsch ✓</kbd></a>
+  <a href="06-timeline-and-evidence.md"><kbd>Deutsch ✓</kbd></a> ·
+  <a href="../../../../../records/project/2026-12-12-classroom-dream-retrospective/06-timeline-and-evidence.md"><kbd>中文</kbd></a>
 </p>
 <!-- language-switch:end -->
 

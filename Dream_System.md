@@ -1,8 +1,8 @@
 <!-- language-switch:start -->
 <p align="right">
-  <a href="Dream_System.md"><kbd>中文 ✓</kbd></a> ·
   <a href="i18n/en/Dream_System.md"><kbd>English</kbd></a> ·
-  <a href="i18n/de/Dream_System.md"><kbd>Deutsch</kbd></a>
+  <a href="i18n/de/Dream_System.md"><kbd>Deutsch</kbd></a> ·
+  <a href="Dream_System.md"><kbd>中文 ✓</kbd></a>
 </p>
 <!-- language-switch:end -->
 

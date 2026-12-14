@@ -1,8 +1,8 @@
 <!-- language-switch:start -->
 <p align="right">
-  <a href="../../Packaging.md"><kbd>中文</kbd></a> ·
   <a href="Packaging.md"><kbd>English ✓</kbd></a> ·
-  <a href="../de/Packaging.md"><kbd>Deutsch</kbd></a>
+  <a href="../de/Packaging.md"><kbd>Deutsch</kbd></a> ·
+  <a href="../../Packaging.md"><kbd>中文</kbd></a>
 </p>
 <!-- language-switch:end -->
 

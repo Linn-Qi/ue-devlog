@@ -1,8 +1,8 @@
 <!-- language-switch:start -->
 <p align="right">
-  <a href="../../../../../records/project/2026-12-14-word-process-images/README.md"><kbd>中文</kbd></a> ·
   <a href="README.md"><kbd>English ✓</kbd></a> ·
-  <a href="../../../../de/records/project/2026-12-14-word-process-images/README.md"><kbd>Deutsch</kbd></a>
+  <a href="../../../../de/records/project/2026-12-14-word-process-images/README.md"><kbd>Deutsch</kbd></a> ·
+  <a href="../../../../../records/project/2026-12-14-word-process-images/README.md"><kbd>中文</kbd></a>
 </p>
 <!-- language-switch:end -->
 

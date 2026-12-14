@@ -1,4 +1,8 @@
-<p align="right"><a href="README.md"><kbd>中文 ✓</kbd></a> · <a href="../../../i18n/en/records/project/classroom-process-guide/README.md"><kbd>English</kbd></a> · <a href="../../../i18n/de/records/project/classroom-process-guide/README.md"><kbd>Deutsch</kbd></a></p>
+<p align="right">
+  <a href="../../../i18n/en/records/project/classroom-process-guide/README.md"><kbd>English</kbd></a> ·
+  <a href="../../../i18n/de/records/project/classroom-process-guide/README.md"><kbd>Deutsch</kbd></a> ·
+  <a href="README.md"><kbd>中文 ✓</kbd></a>
+</p>
 
 # 教室项目 · 过程总览
 

@@ -1,8 +1,8 @@
 <!-- language-switch:start -->
 <p align="right">
-  <a href="../../RECENT_WORK.md"><kbd>中文</kbd></a> ·
   <a href="../en/RECENT_WORK.md"><kbd>English</kbd></a> ·
-  <a href="RECENT_WORK.md"><kbd>Deutsch ✓</kbd></a>
+  <a href="RECENT_WORK.md"><kbd>Deutsch ✓</kbd></a> ·
+  <a href="../../RECENT_WORK.md"><kbd>中文</kbd></a>
 </p>
 <!-- language-switch:end -->
 

@@ -1,8 +1,8 @@
 <!-- language-switch:start -->
 <p align="right">
-  <a href="04-worldlook-scenecue.md"><kbd>中文 ✓</kbd></a> ·
   <a href="../../../i18n/en/records/project/2026-12-12-classroom-dream-retrospective/04-worldlook-scenecue.md"><kbd>English</kbd></a> ·
-  <a href="../../../i18n/de/records/project/2026-12-12-classroom-dream-retrospective/04-worldlook-scenecue.md"><kbd>Deutsch</kbd></a>
+  <a href="../../../i18n/de/records/project/2026-12-12-classroom-dream-retrospective/04-worldlook-scenecue.md"><kbd>Deutsch</kbd></a> ·
+  <a href="04-worldlook-scenecue.md"><kbd>中文 ✓</kbd></a>
 </p>
 <!-- language-switch:end -->
 

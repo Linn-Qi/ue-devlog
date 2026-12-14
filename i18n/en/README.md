@@ -1,8 +1,8 @@
 <!-- language-switch:start -->
 <p align="right">
-  <a href="../../README.md"><kbd>中文</kbd></a> ·
   <a href="README.md"><kbd>English ✓</kbd></a> ·
-  <a href="../de/README.md"><kbd>Deutsch</kbd></a>
+  <a href="../de/README.md"><kbd>Deutsch</kbd></a> ·
+  <a href="../../README.md"><kbd>中文</kbd></a>
 </p>
 <!-- language-switch:end -->
 
