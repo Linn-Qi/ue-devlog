@@ -6,7 +6,7 @@
 </p>
 <!-- language-switch:end -->
 
-# Linn-Qi
+# Silin Qi
 
 **Technical Environment Artist | Environment · Lighting · Procedural Systems**
 
