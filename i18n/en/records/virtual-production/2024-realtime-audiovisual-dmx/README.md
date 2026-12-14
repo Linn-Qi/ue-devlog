@@ -10,9 +10,9 @@
 
 > Historical graduation project · optional further reading
 
-[![AV12 | 2024-05-03 142213 — Gold light, ramp and figure silhouette](../../../../../records/project/2026-12-14-graduation-audiovisual/images/12-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/12-original.png)
+[![Author-selected golden-space cover](../../../../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/04-original.png)
 
-**AV12 | 2024-05-03 142213 — Gold light, ramp and figure silhouette**
+**Selected cover | Golden space, figure silhouette and polygonal structure**
 
 
 [Capabilities](../../../CAPABILITIES.md)

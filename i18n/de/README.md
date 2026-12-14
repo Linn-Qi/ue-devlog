@@ -31,7 +31,15 @@ Mein Hintergrund in Licht- und Raumgestaltung fließt in Spiele und Echtzeit-3D 
 
 **Hauptprojekt | Narrative Umgebungen und Echtzeit-Technical-Art**
 
-[![Ein Leben Mehr](../../records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](projects/ein-leben-mehr/README.md)
+[![Ein Leben Mehr — Demo](../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](projects/ein-leben-mehr/README.md)
+
+| Normaler Klassenraum | Veränderter Klassenraum |
+| --- | --- |
+| [![Normaler Klassenraum](../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](projects/ein-leben-mehr/README.md) | [![Veränderter Klassenraum](../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](projects/ein-leben-mehr/README.md) |
+
+**Environment Art · Ruinenraum**
+
+[![Ruinenumgebung](../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](Environment.md)
 
 Normaler Klassenraum und veränderter Traumraum: Komposition, Licht, Materialien, prozedurale Assets, Interaktion und Transformation. Ich verantworte Gestaltung, Produktion und technische Integration; KI/Codex unterstützt spätere Code- und Node-Entwicklung.
 
@@ -43,13 +51,18 @@ Normaler Klassenraum und veränderter Traumraum: Komposition, Licht, Materialien
 
 **Abschlussarbeit 2024 | Historische Fallstudie**
 
-[![Audiovisueller Lichtraum](../../records/project/2026-12-14-graduation-audiovisual/images/12-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+[![Goldener audiovisueller Raum](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
 Frühe selbstständige Forschung mit Rhino-/Grasshopper-Formen, TouchDesigner-Partikelvisuals, UE-Raumprojektion und MagicQ-/DMX-Leuchtenorganisation. Mit 27 originalen Prozessbildern.
 
 [**Arbeit und Umsetzung ansehen →**](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
 <a id="selected-metahuman"></a>
+
+<details>
+<summary>Weitere Forschung: MetaHuman-Porträt und Gesichtssteuerung</summary>
+
+
 
 ### 03 · MetaHuman-Porträt und Gesichtssteuerung
 
@@ -60,6 +73,9 @@ Frühe selbstständige Forschung mit Rhino-/Grasshopper-Formen, TouchDesigner-Pa
 Vom Blender-Gesichtsmesh zur MetaHuman-Gestaltung und zu Live-Link-Face-Versuchen. Enthält Figurendarstellung, Prozessbilder und die Entscheidung gegen eine Fortsetzung wegen Ressourcenbedarf und Steuerungsergebnis.
 
 [**Forschung und Ergebnis ansehen →**](records/digital-humans/2024-metahuman-self-portrait/README.md)
+
+
+</details>
 
 ---
 

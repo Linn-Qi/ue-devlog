@@ -10,9 +10,9 @@
 
 > Historische Abschlussarbeit · optionale Vertiefung
 
-[![AV12 | 2024-05-03 142213 — Goldenes Licht, Rampe und Figurensilhouette](../../../../../records/project/2026-12-14-graduation-audiovisual/images/12-preview.webp)](../../../../../records/project/2026-12-14-graduation-audiovisual/images/12-original.png)
+[![Ausgewähltes Titelbild des goldenen Raums](../../../../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/04-original.png)
 
-**AV12 | 2024-05-03 142213 — Goldenes Licht, Rampe und Figurensilhouette**
+**Ausgewähltes Titelbild | Goldener Raum, Figurensilhouette und Polygonstruktur**
 
 
 [Kompetenzen](../../../CAPABILITIES.md)

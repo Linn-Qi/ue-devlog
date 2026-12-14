@@ -12,11 +12,19 @@
 
 [← Back to portfolio](../../README.md) · [Capabilities](../../CAPABILITIES.md)
 
+[![Ein Leben Mehr — Demo](../../../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/01-original.png)
+
 I develop a normal classroom and its transformed space in UE5, connecting environment art, lighting, materials, Houdini procedural assets and Blueprint interaction. Start with the two visual states, then explore production and technical records.
 
 | Normal classroom | Transformed space |
 | --- | --- |
-| [![Normal](../../../../records/project/2026-12-14-focal-detail-finishing/images/21-preview.webp)](../../../../records/project/2026-12-14-focal-detail-finishing/images/21-original.png) | [![Dream](../../../../records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](../../../../records/project/2026-12-14-focal-detail-finishing/images/14-original.png) |
+| [![Normal classroom](../../../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![Transformed classroom](../../../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
+
+### Environment-art showcase
+
+[![Ruined interior](../../../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](../../Environment.md)
+
+[Explore environment production →](../../Environment.md)
 
 ## My contribution
 

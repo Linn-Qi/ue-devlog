@@ -31,7 +31,15 @@ I bring a background in lighting and spatial design to games and real-time 3D, c
 
 **Main project | Narrative environments and real-time Technical Art**
 
-[![Ein Leben Mehr](../../records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](projects/ein-leben-mehr/README.md)
+[![Ein Leben Mehr — Demo](../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](projects/ein-leben-mehr/README.md)
+
+| Normal classroom | Transformed classroom |
+| --- | --- |
+| [![Normal classroom](../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](projects/ein-leben-mehr/README.md) | [![Transformed classroom](../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](projects/ein-leben-mehr/README.md) |
+
+**Environment art · Ruined interior**
+
+[![Ruined environment](../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](Environment.md)
 
 A normal classroom and transformed dream space: composition, lighting, materials, procedural assets, interaction and environment transformation. I direct the visuals, production and technical integration, with AI/Codex assisting later code and node R&D.
 
@@ -43,13 +51,18 @@ A normal classroom and transformed dream space: composition, lighting, materials
 
 **2024 graduation project | Earlier case study**
 
-[![Audiovisual lighting space](../../records/project/2026-12-14-graduation-audiovisual/images/12-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+[![Golden audiovisual space](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
 Independent early research combining Rhino/Grasshopper forms, TouchDesigner particle visuals and UE spatial projection with MagicQ/DMX fixture organization. Includes 27 original process images.
 
 [**View the work and process →**](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
 <a id="selected-metahuman"></a>
+
+<details>
+<summary>Further research: MetaHuman portrait and facial control</summary>
+
+
 
 ### 03 · MetaHuman portrait and facial control
 
@@ -60,6 +73,9 @@ Independent early research combining Rhino/Grasshopper forms, TouchDesigner part
 From a Blender facial mesh to MetaHuman appearance and Live Link Face experiments. Includes character presentation, process images and the decision not to continue because of resource demands and control results.
 
 [**View the study and outcome →**](records/digital-humans/2024-metahuman-self-portrait/README.md)
+
+
+</details>
 
 ---
 

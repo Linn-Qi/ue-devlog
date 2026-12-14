@@ -31,7 +31,15 @@
 
 **主项目｜叙事环境与实时技术美术**
 
-[![Ein Leben Mehr](records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](projects/ein-leben-mehr/README.md)
+[![Ein Leben Mehr — Demo](records/project/2026-12-14-selected-covers/images/01-preview.webp)](projects/ein-leben-mehr/README.md)
+
+| 常态教室 | 异变教室 |
+| --- | --- |
+| [![常态教室](records/project/2026-12-14-selected-covers/images/03-preview.webp)](projects/ein-leben-mehr/README.md) | [![异变教室](records/project/2026-12-14-selected-covers/images/02-preview.webp)](projects/ein-leben-mehr/README.md) |
+
+**环境美术 · 废墟空间**
+
+[![废墟环境](records/project/2026-12-14-selected-covers/images/05-preview.webp)](Environment.md)
 
 常态教室与异变空间：从构图、灯光和材质，到程序化资产、交互系统及梦境转换。我负责视觉方向、制作与技术整合，并在后期研发中使用 AI／Codex 辅助代码与节点工作。
 
@@ -43,13 +51,18 @@
 
 **2024 毕业作品｜历史补充案例**
 
-[![视听与灯光空间](records/project/2026-12-14-graduation-audiovisual/images/12-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+[![金色视听空间](records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
 Rhino／Grasshopper 形体、TouchDesigner 粒子视觉和 UE 空间投影，结合 MagicQ／DMX 灯具组织的早期独立研究。内含 27 张原始过程图。
 
 [**查看作品与实现过程 →**](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
 <a id="selected-metahuman"></a>
+
+<details>
+<summary>更多研究：MetaHuman 肖像与面部控制</summary>
+
+
 
 ### 03 · MetaHuman 肖像与面部控制
 
@@ -60,6 +73,9 @@ Rhino／Grasshopper 形体、TouchDesigner 粒子视觉和 UE 空间投影，结
 从 Blender 脸部模型到 MetaHuman 外观与 Live Link Face 尝试。保留角色呈现、过程截图及因资源负担和控制效果而未继续采用的决定。
 
 [**查看研究过程与结果 →**](records/digital-humans/2024-metahuman-self-portrait/README.md)
+
+
+</details>
 
 ---
 

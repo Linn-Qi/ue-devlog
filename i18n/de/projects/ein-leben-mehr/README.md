@@ -12,11 +12,19 @@
 
 [← Zurück zum Portfolio](../../README.md) · [Kompetenzen](../../CAPABILITIES.md)
 
+[![Ein Leben Mehr — Demo](../../../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/01-original.png)
+
 Ich entwickle einen normalen Klassenraum und seinen veränderten Zustand in UE5 und verbinde Environment Art, Licht, Materialien, prozedurale Houdini-Assets und Blueprint-Interaktion. Zuerst die beiden Bildzustände, danach Produktion und Technik nach Interesse.
 
 | Normaler Klassenraum | Veränderter Raum |
 | --- | --- |
-| [![Normal](../../../../records/project/2026-12-14-focal-detail-finishing/images/21-preview.webp)](../../../../records/project/2026-12-14-focal-detail-finishing/images/21-original.png) | [![Dream](../../../../records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](../../../../records/project/2026-12-14-focal-detail-finishing/images/14-original.png) |
+| [![Normaler Klassenraum](../../../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![Veränderter Klassenraum](../../../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
+
+### Environment-Art-Präsentation
+
+[![Ruinenraum](../../../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](../../Environment.md)
+
+[Zur Umgebungsproduktion →](../../Environment.md)
 
 ## Mein Beitrag
 

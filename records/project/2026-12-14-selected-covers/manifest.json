@@ -1,0 +1,133 @@
+{
+  "source_archive": "姐们儿的王炸图.zip",
+  "recorded": "2026-12-14",
+  "selection": "Five images explicitly selected by the user for portfolio presentation.",
+  "policy": "Original PNG bytes preserved; only downscaled WebP previews generated. No cropping, recoloring or retouching. Previous images retained in their existing archives.",
+  "images": [
+    {
+      "id": 1,
+      "name": "下载 (1).png",
+      "width": 2571,
+      "height": 1620,
+      "bytes": 1682924,
+      "sha256": "faaa3a7c4fefbacfc0d08801d995232e1c4bcf24f1d03da617ff06fee8aaa2b0",
+      "role": "Demo menu cover",
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-selected-covers/images/01-original.png",
+          "bytes": 1682924,
+          "sha256": "faaa3a7c4fefbacfc0d08801d995232e1c4bcf24f1d03da617ff06fee8aaa2b0",
+          "git_sha": "dba4bb257a73fe13a1eb68d0277cdc70712660f4"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-selected-covers/images/01-preview.webp",
+          "bytes": 92862,
+          "sha256": "52a278e13ee97435fdceb311a737c92b538ad7d93b213e4b17978d020922fe5d",
+          "git_sha": "8b512dcae0d9a57d8cf9025de4ee38e60c1a1625"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "下载 (2).png",
+      "width": 1879,
+      "height": 1039,
+      "bytes": 3300662,
+      "sha256": "b950f64fcfceded925a8b08457ec04fcb91c2a617d228ad94fe6123432c8426a",
+      "role": "Transformed classroom",
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-selected-covers/images/02-original.png",
+          "bytes": 3300662,
+          "sha256": "b950f64fcfceded925a8b08457ec04fcb91c2a617d228ad94fe6123432c8426a",
+          "git_sha": "73e2ced01d75db085ea25dec0383dd74e5ce2665"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-selected-covers/images/02-preview.webp",
+          "bytes": 305298,
+          "sha256": "4d618c6b4f7decb267cd94cb9dfd5a1b5cae0486bd7e5c338e754b1dc42a3025",
+          "git_sha": "a69421a4fb2d17684cf571674fcd4ca453132f52"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "下载 (3).png",
+      "width": 2836,
+      "height": 1585,
+      "bytes": 4603913,
+      "sha256": "b8c785a7672b043b054a380586906eb3093b1fad9644b781898fe952c9f07486",
+      "role": "Normal classroom",
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-selected-covers/images/03-original.png",
+          "bytes": 4603913,
+          "sha256": "b8c785a7672b043b054a380586906eb3093b1fad9644b781898fe952c9f07486",
+          "git_sha": "382e74dbbc3fa05686a522edb8b4bbdc1b85f3ee"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-selected-covers/images/03-preview.webp",
+          "bytes": 212298,
+          "sha256": "9534c78f14de65520b2ecdd25917b7d9a88fd71ca5ecf02d8d6c3e7c842b3b0d",
+          "git_sha": "6b3b83225ab2ba87a970926cd0e425a1d5c7509d"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "下载 (6).png",
+      "width": 1756,
+      "height": 892,
+      "bytes": 1669715,
+      "sha256": "8b74c0066cdf758d87cf65871f1c4428b0a94c72bcce8c1816e6970187901ce2",
+      "role": "Graduation audiovisual cover",
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-selected-covers/images/04-original.png",
+          "bytes": 1669715,
+          "sha256": "8b74c0066cdf758d87cf65871f1c4428b0a94c72bcce8c1816e6970187901ce2",
+          "git_sha": "0242e3a827ccf4ab78b90fe0401e14b30357c6f3"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-selected-covers/images/04-preview.webp",
+          "bytes": 196384,
+          "sha256": "31008cf99a36048aeef8dfa0ac0e9d300335a0c0245b0de5b0dff1a50d2e1685",
+          "git_sha": "ff0ecd04254b926fd784f12f40d073fc1d4c4d94"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "下载.png",
+      "width": 1794,
+      "height": 1015,
+      "bytes": 2459392,
+      "sha256": "a0f41ae509372eaece4b05210b3051a54f6f82af83241fcc908cddd201139c7d",
+      "role": "Ruined interior environment showcase",
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-selected-covers/images/05-original.png",
+          "bytes": 2459392,
+          "sha256": "a0f41ae509372eaece4b05210b3051a54f6f82af83241fcc908cddd201139c7d",
+          "git_sha": "2afa229c8708fbb76805d560d14e54f57dbe1539"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-selected-covers/images/05-preview.webp",
+          "bytes": 306880,
+          "sha256": "229b5c149dc79fe0e339d80da4a802cc0ee6c7a5da88b9905c4ebb1103793d96",
+          "git_sha": "6cd30fbcdbe1b0c4291e62418a8b975900231654"
+        }
+      ]
+    }
+  ]
+}

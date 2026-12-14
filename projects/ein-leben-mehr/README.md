@@ -12,11 +12,19 @@
 
 [← 返回个人作品集](../../README.md) · [能力总览](../../CAPABILITIES.md)
 
+[![Ein Leben Mehr — Demo](../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](../../records/project/2026-12-14-selected-covers/images/01-original.png)
+
 我在 UE5 中制作常态教室与异变空间，贯通环境美术、灯光、材质、Houdini 程序化资产和蓝图交互。下面先看两种空间状态，再按兴趣进入制作与技术记录。
 
 | 常态教室 | 异变空间 |
 | --- | --- |
-| [![Normal](../../records/project/2026-12-14-focal-detail-finishing/images/21-preview.webp)](../../records/project/2026-12-14-focal-detail-finishing/images/21-original.png) | [![Dream](../../records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](../../records/project/2026-12-14-focal-detail-finishing/images/14-original.png) |
+| [![常态教室](../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![异变教室](../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../records/project/2026-12-14-selected-covers/images/02-original.png) |
+
+### 环境美术展示
+
+[![废墟空间](../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](../../Environment.md)
+
+[查看环境制作记录 →](../../Environment.md)
 
 ## 我的工作
 

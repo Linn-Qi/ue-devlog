@@ -10,9 +10,9 @@
 
 > 历史毕业作品 · 可选补充阅读
 
-[![AV12 | 2024-05-03 142213 — 暖金灯光、坡道与人物剪影](../../project/2026-12-14-graduation-audiovisual/images/12-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/12-original.png)
+[![作者选定的金色空间封面](../../project/2026-12-14-selected-covers/images/04-preview.webp)](../../project/2026-12-14-selected-covers/images/04-original.png)
 
-**AV12 | 2024-05-03 142213 — 暖金灯光、坡道与人物剪影**
+**作者选定封面｜金色空间、人物剪影与多边形结构**
 
 
 [能力总览](../../../CAPABILITIES.md)
