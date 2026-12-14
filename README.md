@@ -195,3 +195,7 @@ Visual Studio 工具链排错
 ## 新增制作经验（2026-12-12）
 
 [桌椅制作与 UE 资产更新：面朝向、Transform 与文件命名](records/houdini/2026-12-12-deskchair-production-lessons/README.md)。根据本人口述记录三点经验，区分 Pack／Reverse、Transform 职责和重新导入／Bake，并附三张已入库的过程原图。
+
+## 历史项目｜2024 实时虚拟展演与灯光系统
+
+[TouchDesigner × Rhino × Unreal Engine × DMX / MagicQ：生成视觉、空间投影与虚拟舞台灯光（2024）](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)。独立于《Ein Leben Mehr》的早期跨软件视觉系统实践，提供原始截图证据索引、组件职责、验证边界，以及中英德三语技术案例。
