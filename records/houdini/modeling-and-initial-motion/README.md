@@ -212,11 +212,18 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 ## 补充实验｜程序化气团与连线形态：两天探索后停止
 
+本批共 9 个来源文件、8 张不同图片，均已保留对应关系，未作质量删选。正文使用轻量预览，点击图片可查看完整原图。
+
 在早期基础探索中，我尝试用 Houdini 节点制作梦境空间中的程序化特效形态，希望得到包围教室、流动或交织的视觉元素。研究持续约两天，形成了若干造型和场景测试，但没有进入最终采用的方案。
 
 ### 从本人底稿出发，而不是由 AI 决定方向
 
 我提供的第一张图，是这次构图探索中本人亲自绘制的第一张正式底稿。它用倾斜的桌椅、大块冷暖色和明亮区域组织梦境教室的构图。画面右上角还放有一张外部绘画参考，其来源需另行注明，不能把该参考也计为本人原创。
+
+[![FX05 | 本人绘制的第一张正式构图底稿；右上角包含外部绘画参考。](../../../records/houdini/modeling-and-initial-motion/images/effects/05-preview.webp)](../../../records/houdini/modeling-and-initial-motion/images/effects/05-original.png)
+
+**FX05｜本人绘制的第一张正式构图底稿；右上角包含外部绘画参考。**
+
 
 当时我希望用粒子云／气团来实现这种构图，没有选用 Niagara：在我当时接触和尝试的方式下，颗粒尺度、分散方式和运动观感没有满足目标；我也认为当时考虑的蓝图方案不适合自己的迭代需求。这是项目阶段中的个人取舍，不表示 Niagara 无法制作大型云团，或蓝图天然低效。
 
@@ -228,16 +235,49 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 可复用的过程为：**本人底稿／目标 → 文字描述与分析 → AI 生成参考 → 本人比较取舍 → Houdini／UE 实验 → 依据视觉与性能结果决定继续或停止。**
 
+
+[![FX04 | AI 生成的视觉参考拼图；不是本人手绘或 UE 实现结果。下载 (4).png 与下载 (8).png 内容完全相同。](../../../records/houdini/modeling-and-initial-motion/images/effects/04-preview.webp)](../../../records/houdini/modeling-and-initial-motion/images/effects/04-original.png)
+
+**FX04｜AI 生成的视觉参考拼图；不是本人手绘或 UE 实现结果。下载 (4).png 与下载 (8).png 内容完全相同。**
+
 本次补充确认了此前多视图气团拼图是 AI 生成参考，因此应明确标注为 AI 参考图，不当作本人手绘、UE 最终渲染或已经实现的动态效果。它展示的是期望的空间分布、色彩和形态。新的 UE 截图还展示材质测试以及代理网格转换为静态网格的处理界面；界面进度显示 100% 也不能单独证明后续编辑器恢复、动画或性能检查完成。
+[![FX06 | UE 中有机造型的材质与场景测试。](../../../records/houdini/modeling-and-initial-motion/images/effects/06-preview.webp)](../../../records/houdini/modeling-and-initial-motion/images/effects/06-original.png)
+
+**FX06｜UE 中有机造型的材质与场景测试。**
+
+[![FX07 | Houdini Engine 代理网格转换为静态网格的处理界面；进度 100% 不等于完整测试通过。](../../../records/houdini/modeling-and-initial-motion/images/effects/07-preview.webp)](../../../records/houdini/modeling-and-initial-motion/images/effects/07-original.png)
+
+**FX07｜Houdini Engine 代理网格转换为静态网格的处理界面；进度 100% 不等于完整测试通过。**
+
 
 ### 方法与可见结果
 
 这次提供的截图展示了几条实验分支，而不是一条已经验证完整的连续管线：
 
 - 球体复制到点后，经 VDB 转换、形态调整、平滑和转回多边形，形成团块；网络中还能看到随机选择和最短路径节点。
+
+[![FX09 | 球体复制、VDB 团块和随机选择的早期节点实验。](../../../records/houdini/modeling-and-initial-motion/images/effects/09-preview.webp)](../../../records/houdini/modeling-and-initial-motion/images/effects/09-original.png)
+
+**FX09｜球体复制、VDB 团块和随机选择的早期节点实验。**
+
 - 另一分支包含 Voronoi、Remesh、噪声与 VDB，形成带色彩变化的有机形态。
+
+[![FX01 | Houdini 有机气团造型与 VDB 节点实验。](../../../records/houdini/modeling-and-initial-motion/images/effects/01-preview.webp)](../../../records/houdini/modeling-and-initial-motion/images/effects/01-original.png)
+
+**FX01｜Houdini 有机气团造型与 VDB 节点实验。**
+
 - 连线形态实验使用相邻连接、PolyWire 与 VDB 等节点，尝试网状或分支结构。
+
+[![FX03 | Houdini 连线、PolyWire 与 VDB 形态实验。](../../../records/houdini/modeling-and-initial-motion/images/effects/03-preview.webp)](../../../records/houdini/modeling-and-initial-motion/images/effects/03-original.png)
+
+**FX03｜Houdini 连线、PolyWire 与 VDB 形态实验。**
+
 - UE 场景截图展示了形态与教室的组合测试；其中一张 Sequencer 画面可见名为 `air1` 的 Geometry Cache 轨道。这只说明有测试记录，不证明完整动画、性能或 Gameplay 已通过。
+
+[![FX02 | UE 中的教室与气团组合测试；不是最终效果。](../../../records/houdini/modeling-and-initial-motion/images/effects/02-preview.webp)](../../../records/houdini/modeling-and-initial-motion/images/effects/02-original.png)
+
+**FX02｜UE 中的教室与气团组合测试；不是最终效果。**
+
 - 最后一张多视图气团拼图是 AI 生成参考，用于表达两侧包围、中央留通道和高度层次，不计作本人手绘或已实现效果。
 
 ### 为什么停止

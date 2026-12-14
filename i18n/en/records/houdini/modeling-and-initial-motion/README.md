@@ -212,11 +212,18 @@ Further details belong in prop generation, attachment/motion, and UV/material to
 
 ## Supplementary experiment | Procedural cloud-like and connected forms: stopped after two days
 
+This batch contains 9 source files and 8 distinct images. All source mappings are retained without quality-based selection. Lightweight previews link to full-resolution originals.
+
 During early exploration, I used Houdini nodes to investigate procedural effects for the dream environment: surrounding, flowing, or interwoven forms within the classroom. About two days produced several shape studies and scene tests, but the approach was not used in the final selected solution.
 
 ### Starting from my painted composition, not an AI-defined direction
 
 The first image I supplied is my first formal painted composition study for this exploration. Tilted furniture, large warm/cool color areas, and a bright region organize the dream-classroom image. An external painting reference is visible at the upper right; its source still needs attribution and it is not part of my original authorship.
+
+[![FX05 | My first formal painted composition study; an external painting reference appears at the upper right.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/05-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/05-original.png)
+
+**FX05｜My first formal painted composition study; an external painting reference appears at the upper right.**
+
 
 I wanted particle/cloud-like forms to realize that composition. I did not choose Niagara because the particle scale, distribution, and motion in the approaches I encountered or tried did not meet my intent. I also considered the Blueprint approach available to me unsuitable for my iteration needs. These were personal project decisions, not evidence that Niagara cannot make large cloud forms or that Blueprints are inherently inefficient.
 
@@ -228,16 +235,49 @@ I establish my own composition and intent first, then describe the effect and us
 
 The reusable sequence is **my study/goal → description and analysis → AI-generated references → my evaluation and choices → Houdini/UE experiments → continue or stop based on visual and practical results**.
 
+
+[![FX04 | AI-generated visual reference collage, not my painting or a UE implementation. 下载 (4).png and 下载 (8).png are identical.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/04-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/04-original.png)
+
+**FX04｜AI-generated visual reference collage, not my painting or a UE implementation. 下载 (4).png and 下载 (8).png are identical.**
+
 This update confirms that the earlier multi-view cloud collage was AI-generated. It must be labeled as an AI reference, not my painting, a final UE render, or an implemented animated effect. It illustrates intended spatial distribution, color, and form. The newer UE screenshots also show material tests and a proxy-to-static-mesh processing dialog. A displayed 100% progress value alone does not establish editor recovery or completed animation/performance checks.
+[![FX06 | Material and scene test of organic forms in UE.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/06-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/06-original.png)
+
+**FX06｜Material and scene test of organic forms in UE.**
+
+[![FX07 | Houdini Engine proxy-to-static-mesh processing dialog; 100% progress does not certify complete validation.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/07-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/07-original.png)
+
+**FX07｜Houdini Engine proxy-to-static-mesh processing dialog; 100% progress does not certify complete validation.**
+
 
 ### Methods and visible results
 
 The supplied screenshots show several experimental branches, not a single fully validated pipeline:
 
 - Spheres copied to points, followed by VDB conversion, reshaping, smoothing, and conversion back to polygons produced clustered forms. Random selection and shortest-path nodes are also visible.
+
+[![FX09 | Early sphere-copying, VDB-cluster, and random-selection node experiment.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/09-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/09-original.png)
+
+**FX09｜Early sphere-copying, VDB-cluster, and random-selection node experiment.**
+
 - Another branch includes Voronoi, Remesh, noise, and VDB operations, producing colored organic forms.
+
+[![FX01 | Organic cloud-form and VDB node experiment in Houdini.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/01-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/01-original.png)
+
+**FX01｜Organic cloud-form and VDB node experiment in Houdini.**
+
 - A connected-form experiment uses adjacency connections, PolyWire, and VDB nodes to explore net-like or branching structures.
+
+[![FX03 | Connection, PolyWire, and VDB form experiment in Houdini.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/03-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/03-original.png)
+
+**FX03｜Connection, PolyWire, and VDB form experiment in Houdini.**
+
 - UE screenshots show classroom integration tests. One Sequencer view contains a Geometry Cache track named `air1`. This records a test, not validated complete animation, performance, or Gameplay.
+
+[![FX02 | Classroom/cloud-form test in UE; not the final effect.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/02-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/02-original.png)
+
+**FX02｜Classroom/cloud-form test in UE; not the final effect.**
+
 - The final multi-view cloud collage is an AI-generated reference for side forms, a central route, and height layers, not my painting or an implemented result.
 
 ### Why I stopped

@@ -1,0 +1,150 @@
+{
+  "source_archives": [
+    "特效尝试.7z.001",
+    "特效尝试.7z.002"
+  ],
+  "recorded": "2026-12-14",
+  "source_files": [
+    {
+      "filename": "下载 (1).png",
+      "width": 2226,
+      "height": 1660,
+      "sha256": "dcb54e0dbe996bb42db1d8bf24e75680f182c43d6700306ecc55822ce85c7fc9",
+      "duplicate_of": null,
+      "original": "records/houdini/modeling-and-initial-motion/images/effects/01-original.png",
+      "preview": "records/houdini/modeling-and-initial-motion/images/effects/01-preview.webp",
+      "role": "production experiment screenshot",
+      "captions": [
+        "Houdini 有机气团造型与 VDB 节点实验。",
+        "Organic cloud-form and VDB node experiment in Houdini.",
+        "Organische Wolkenform und VDB-Node-Experiment in Houdini."
+      ]
+    },
+    {
+      "filename": "下载 (2).png",
+      "width": 3222,
+      "height": 1755,
+      "sha256": "4ab8526541db03ce18d5baac14bd89030fa54b1ebd54cedf95aa4c5f147678f9",
+      "duplicate_of": null,
+      "original": "records/houdini/modeling-and-initial-motion/images/effects/02-original.png",
+      "preview": "records/houdini/modeling-and-initial-motion/images/effects/02-preview.webp",
+      "role": "production experiment screenshot",
+      "captions": [
+        "UE 中的教室与气团组合测试；不是最终效果。",
+        "Classroom/cloud-form test in UE; not the final effect.",
+        "Klassenraum-/Wolkenformtest in UE; kein finales Ergebnis."
+      ]
+    },
+    {
+      "filename": "下载 (3).png",
+      "width": 3562,
+      "height": 1939,
+      "sha256": "332155e62f993fb6c7b9802a5f09f20bf1e13452e2e63160b78c1f6b8de2d5b3",
+      "duplicate_of": null,
+      "original": "records/houdini/modeling-and-initial-motion/images/effects/03-original.png",
+      "preview": "records/houdini/modeling-and-initial-motion/images/effects/03-preview.webp",
+      "role": "production experiment screenshot",
+      "captions": [
+        "Houdini 连线、PolyWire 与 VDB 形态实验。",
+        "Connection, PolyWire, and VDB form experiment in Houdini.",
+        "Verbindungs-, PolyWire- und VDB-Formexperiment in Houdini."
+      ]
+    },
+    {
+      "filename": "下载 (4).png",
+      "width": 1560,
+      "height": 1027,
+      "sha256": "1352c90933da11186212257855c530c81e9ba59d2c2a20bdb9436d6f296adc11",
+      "duplicate_of": null,
+      "original": "records/houdini/modeling-and-initial-motion/images/effects/04-original.png",
+      "preview": "records/houdini/modeling-and-initial-motion/images/effects/04-preview.webp",
+      "role": "AI-generated reference",
+      "captions": [
+        "AI 生成的视觉参考拼图；不是本人手绘或 UE 实现结果。下载 (4).png 与下载 (8).png 内容完全相同。",
+        "AI-generated visual reference collage, not my painting or a UE implementation. 下载 (4).png and 下载 (8).png are identical.",
+        "KI-generierte visuelle Referenzcollage, keine eigene Handmalerei oder UE-Umsetzung. 下载 (4).png und 下载 (8).png sind identisch."
+      ]
+    },
+    {
+      "filename": "下载 (5).png",
+      "width": 1477,
+      "height": 903,
+      "sha256": "7d958fa4a9d51f175bceb6308e05bbea59a590fe7912fc58b3b067bd4a130c56",
+      "duplicate_of": null,
+      "original": "records/houdini/modeling-and-initial-motion/images/effects/05-original.png",
+      "preview": "records/houdini/modeling-and-initial-motion/images/effects/05-preview.webp",
+      "role": "artist-painted composition with embedded external reference",
+      "captions": [
+        "本人绘制的第一张正式构图底稿；右上角包含外部绘画参考。",
+        "My first formal painted composition study; an external painting reference appears at the upper right.",
+        "Meine erste formale gemalte Kompositionsstudie; rechts oben ist eine externe Gemäldereferenz sichtbar."
+      ]
+    },
+    {
+      "filename": "下载 (6).png",
+      "width": 3732,
+      "height": 2106,
+      "sha256": "5814fb63c66437cabd4971abb0ab02e11b1678dae0b3ebcc14a6fd475987952b",
+      "duplicate_of": null,
+      "original": "records/houdini/modeling-and-initial-motion/images/effects/06-original.png",
+      "preview": "records/houdini/modeling-and-initial-motion/images/effects/06-preview.webp",
+      "role": "production experiment screenshot",
+      "captions": [
+        "UE 中有机造型的材质与场景测试。",
+        "Material and scene test of organic forms in UE.",
+        "Material- und Szenentest organischer Formen in UE."
+      ]
+    },
+    {
+      "filename": "下载 (7).png",
+      "width": 3763,
+      "height": 1927,
+      "sha256": "75ecedcf0bca7989f1de0a4c4e26b209df222321a7216a992a79e7d4f80623a4",
+      "duplicate_of": null,
+      "original": "records/houdini/modeling-and-initial-motion/images/effects/07-original.png",
+      "preview": "records/houdini/modeling-and-initial-motion/images/effects/07-preview.webp",
+      "role": "production experiment screenshot",
+      "captions": [
+        "Houdini Engine 代理网格转换为静态网格的处理界面；进度 100% 不等于完整测试通过。",
+        "Houdini Engine proxy-to-static-mesh processing dialog; 100% progress does not certify complete validation.",
+        "Houdini-Engine-Dialog zur Umwandlung von Proxy- zu Static-Meshes; 100% Fortschritt ist keine vollständige Abnahme."
+      ]
+    },
+    {
+      "filename": "下载 (8).png",
+      "width": 1560,
+      "height": 1027,
+      "sha256": "1352c90933da11186212257855c530c81e9ba59d2c2a20bdb9436d6f296adc11",
+      "duplicate_of": 4,
+      "original": "records/houdini/modeling-and-initial-motion/images/effects/04-original.png",
+      "preview": "records/houdini/modeling-and-initial-motion/images/effects/04-preview.webp",
+      "role": "AI-generated reference",
+      "captions": [
+        "AI 生成的视觉参考拼图；不是本人手绘或 UE 实现结果。下载 (4).png 与下载 (8).png 内容完全相同。",
+        "AI-generated visual reference collage, not my painting or a UE implementation. 下载 (4).png and 下载 (8).png are identical.",
+        "KI-generierte visuelle Referenzcollage, keine eigene Handmalerei oder UE-Umsetzung. 下载 (4).png und 下载 (8).png sind identisch."
+      ]
+    },
+    {
+      "filename": "下载.png",
+      "width": 3298,
+      "height": 2062,
+      "sha256": "501bfe60c4b6c6031beb270143d989f744dfee9fa8024e930fdac0c5d63016ff",
+      "duplicate_of": null,
+      "original": "records/houdini/modeling-and-initial-motion/images/effects/09-original.png",
+      "preview": "records/houdini/modeling-and-initial-motion/images/effects/09-preview.webp",
+      "role": "production experiment screenshot",
+      "captions": [
+        "球体复制、VDB 团块和随机选择的早期节点实验。",
+        "Early sphere-copying, VDB-cluster, and random-selection node experiment.",
+        "Frühes Node-Experiment mit Kugelkopien, VDB-Gruppen und Zufallsauswahl."
+      ]
+    }
+  ],
+  "image_policy": {
+    "originals": "unchanged PNG bytes",
+    "previews": "WebP quality 90; node screenshots quality 93; max width/height 1280 or 1600",
+    "selection": "all sources retained; identical bytes share one asset",
+    "current_scope": "complete current-year records first; curate later; earlier MetaHuman and lighting workflows deferred"
+  }
+}

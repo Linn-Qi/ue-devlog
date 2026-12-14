@@ -212,11 +212,18 @@ Details werden später unter Requisitengenerierung, Anbindung/Bewegung und UV/Ma
 
 ## Ergänzendes Experiment | Prozedurale Wolken- und Verbindungsformen: nach zwei Tagen gestoppt
 
+Dieser Stapel enthält 9 Quelldateien und 8 unterschiedliche Bilder. Alle Quellenzuordnungen bleiben ohne Qualitätsauswahl erhalten. Leichte Vorschaubilder verlinken die Originale in voller Auflösung.
+
 In einer frühen Untersuchung versuchte ich, mit Houdini-Nodes prozedurale Effekte für die Traumumgebung zu gestalten: umgebende, fließende oder verflochtene Formen im Klassenraum. Nach etwa zwei Tagen lagen mehrere Formstudien und Szenentests vor. Der Ansatz wurde jedoch nicht in die endgültig gewählte Lösung übernommen.
 
 ### Ausgangspunkt ist mein eigener Entwurf, keine von KI festgelegte Richtung
 
 Das erste bereitgestellte Bild ist meine erste formale gemalte Kompositionsstudie für diese Untersuchung. Geneigte Möbel, große warme und kühle Farbflächen sowie ein heller Bereich strukturieren den Traumklassenraum. Rechts oben ist zusätzlich eine externe Gemäldereferenz sichtbar. Deren Quelle ist noch anzugeben; sie gehört nicht zu meiner eigenen Urheberschaft.
+
+[![FX05 | Meine erste formale gemalte Kompositionsstudie; rechts oben ist eine externe Gemäldereferenz sichtbar.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/05-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/05-original.png)
+
+**FX05｜Meine erste formale gemalte Kompositionsstudie; rechts oben ist eine externe Gemäldereferenz sichtbar.**
+
 
 Diese Komposition wollte ich mit partikel-/wolkenartigen Formen umsetzen. Ich wählte Niagara damals nicht, weil Partikelgröße, Verteilung und Bewegung der von mir betrachteten oder erprobten Ansätze nicht meinem Ziel entsprachen. Auch den damals erwogenen Blueprint-Ansatz hielt ich für meine Iteration nicht für passend. Das sind persönliche Projektentscheidungen, kein Nachweis, dass Niagara keine großen Wolkenformen erzeugen kann oder Blueprints grundsätzlich ineffizient sind.
 
@@ -228,16 +235,49 @@ Zuerst bestimme ich meine Komposition und Absicht. Danach beschreibe ich die gew
 
 Der wiederverwendbare Ablauf lautet: **eigener Entwurf/Ziel → Beschreibung und Analyse → KI-Referenzen → eigene Bewertung und Auswahl → Houdini-/UE-Versuche → anhand visueller und praktischer Ergebnisse fortsetzen oder stoppen**.
 
+
+[![FX04 | KI-generierte visuelle Referenzcollage, keine eigene Handmalerei oder UE-Umsetzung. 下载 (4).png und 下载 (8).png sind identisch.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/04-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/04-original.png)
+
+**FX04｜KI-generierte visuelle Referenzcollage, keine eigene Handmalerei oder UE-Umsetzung. 下载 (4).png und 下载 (8).png sind identisch.**
+
 Mit dieser Ergänzung ist bestätigt, dass die frühere Wolkencollage mit mehreren Ansichten KI-generiert war. Sie wird als KI-Referenz eingeordnet, nicht als meine Handmalerei, finales UE-Rendering oder implementierter Animationseffekt. Sie beschreibt gewünschte Raumverteilung, Farbe und Form. Die neuen UE-Bilder zeigen außerdem Materialtests und eine Verarbeitung von Proxy- zu Static-Meshes. Eine Fortschrittsanzeige von 100% allein bestätigt weder die anschließende Bedienbarkeit des Editors noch abgeschlossene Animations- oder Leistungstests.
+[![FX06 | Material- und Szenentest organischer Formen in UE.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/06-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/06-original.png)
+
+**FX06｜Material- und Szenentest organischer Formen in UE.**
+
+[![FX07 | Houdini-Engine-Dialog zur Umwandlung von Proxy- zu Static-Meshes; 100% Fortschritt ist keine vollständige Abnahme.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/07-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/07-original.png)
+
+**FX07｜Houdini-Engine-Dialog zur Umwandlung von Proxy- zu Static-Meshes; 100% Fortschritt ist keine vollständige Abnahme.**
+
 
 ### Methoden und sichtbare Ergebnisse
 
 Die bereitgestellten Bilder zeigen mehrere Versuchszweige, keine vollständig geprüfte zusammenhängende Pipeline:
 
 - Auf Punkte kopierte Kugeln wurden über VDB-Umwandlung, Formänderung, Glättung und Rückwandlung in Polygone zu Gruppenformen verarbeitet. Zufallsauswahl und Shortest-Path-Nodes sind ebenfalls sichtbar.
+
+[![FX09 | Frühes Node-Experiment mit Kugelkopien, VDB-Gruppen und Zufallsauswahl.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/09-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/09-original.png)
+
+**FX09｜Frühes Node-Experiment mit Kugelkopien, VDB-Gruppen und Zufallsauswahl.**
+
 - Ein weiterer Zweig enthält Voronoi, Remesh, Noise und VDB und zeigt farbige organische Formen.
+
+[![FX01 | Organische Wolkenform und VDB-Node-Experiment in Houdini.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/01-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/01-original.png)
+
+**FX01｜Organische Wolkenform und VDB-Node-Experiment in Houdini.**
+
 - Ein Verbindungsversuch nutzt Nachbarschaftsverbindungen, PolyWire und VDB für netzartige oder verzweigte Strukturen.
+
+[![FX03 | Verbindungs-, PolyWire- und VDB-Formexperiment in Houdini.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/03-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/03-original.png)
+
+**FX03｜Verbindungs-, PolyWire- und VDB-Formexperiment in Houdini.**
+
 - UE-Bilder zeigen Tests mit dem Klassenraum. In einer Sequencer-Ansicht ist eine Geometry-Cache-Spur namens `air1` zu sehen. Das dokumentiert einen Test, nicht die Abnahme vollständiger Animation, Leistung oder Gameplay-Anbindung.
+
+[![FX02 | Klassenraum-/Wolkenformtest in UE; kein finales Ergebnis.](../../../../../records/houdini/modeling-and-initial-motion/images/effects/02-preview.webp)](../../../../../records/houdini/modeling-and-initial-motion/images/effects/02-original.png)
+
+**FX02｜Klassenraum-/Wolkenformtest in UE; kein finales Ergebnis.**
+
 - Die letzte Wolkencollage ist eine KI-generierte Referenz für seitliche Formen, Mittelweg und Höhenstaffelung, keine eigene Handmalerei oder umgesetzte Wirkung.
 
 ### Warum ich aufhörte
