@@ -195,3 +195,7 @@ This background strongly influences the project's focus on atmosphere, storytell
 ## New Production Lessons (2026-12-12)
 
 [Desk/chair production and UE updates: face orientation, Transform nodes, and file naming](records/houdini/2026-12-12-deskchair-production-lessons/README.md). Three retrospective lessons distinguish Pack/Reverse, transform responsibilities, and reimport/Bake, with three original process screenshots embedded.
+
+## Earlier project | 2024 real-time audiovisual installation
+
+[TouchDesigner × Rhino × Unreal Engine × DMX / MagicQ: spatial projection and virtual stage lighting (2024)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md). Independent historical case study with an evidence ledger, pipeline overview, verification boundaries and Chinese / English / German versions; not part of *Ein Leben Mehr*.
