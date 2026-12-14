@@ -22,7 +22,7 @@ HDA-Namen und Sessions, prozedurale Möbel, Boolean-Öffnungen, Flächenausricht
 
 [Bebilderten Produktions- und Fehlerbericht öffnen](records/houdini/uv-and-material-workflow/README.md)
 
-Manuell modellierte Möbel, Farbkategorien, ein Master-Material-Versuch, fragmentierte Inseln in Painter, über zwei Wochen Mehrarbeit und eine frühe Fehleinschätzung der Time-Shift-Referenz. Acht historische Screenshots trennen Beobachtungen, technische Einordnung und später bestätigte Ergebnisse.
+Manuell modellierte Möbel, Farbkategorien, ein Master-Material-Versuch, fragmentierte Inseln in Painter und über zwei Wochen Mehrarbeit. Siebzehn historische Screenshots ergänzen die statischen Verbesserungen, verbleibenden Animationsfehler und den Wechsel zur codegesteuerten Modellierung am 8.–9. November. Beobachtungen, technische Einordnung und später bestätigte Ergebnisse bleiben getrennt.
 
 ## Nach Themen weiterlesen
 

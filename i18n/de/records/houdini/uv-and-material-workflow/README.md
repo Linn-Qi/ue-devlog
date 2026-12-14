@@ -8,7 +8,7 @@
 
 # UVs und Materialien: Vom ersten Unwrap zur animierten Zuordnung
 
-Stand: 2026-12-14. Grundlage sind meine Schilderung und acht historische Screenshots. Dateinamen ergeben eine Zeitleiste von 2026-10-30 bis 11-08, keine exakten Arbeitszeiträume. Zunächst wird vollständig archiviert, später kuratiert. Modelle oder Reparaturen werden hier nicht neu ausgeführt.
+Stand: 2026-12-14. Grundlage sind meine Schilderung und siebzehn historische Screenshots. Dateinamen ergeben eine Zeitleiste von 2026-10-30 bis 11-09, keine exakten Arbeitszeiträume. Zunächst wird vollständig archiviert, später kuratiert. Modelle oder Reparaturen werden hier nicht neu ausgeführt.
 
 [Zurück zu Houdini](../../../Houdini.md) · [Kapitel 1: Modellierung und erste Bewegung](../modeling-and-initial-motion/README.md)
 
@@ -108,7 +108,91 @@ Damals verstand ich das Problem als „UVs bleiben im ersten Frame statt der Ani
 
 Die historische Aussage lautet: **Das animierte UV-Ergebnis dieses frühen Ansatzes wurde nicht als korrekt bestätigt; die genaue Ursache ist aus dem Standbild nicht unabhängig belegt.** Dies ist kein neuer Reparaturerfolg.
 
-## 7. Spätere Einträge und Prüfablauf
+<a id="nov08-09-continuation"></a>
+
+## 7. Mittag des 8. November: wiederholtes Unwrap, beschädigte Darstellung und Importfehler
+
+Weitere Versuche mit KI und Tutorials folgten. Ich lernte, deren Zielbereich zu prüfen: Statische prozedurale Modellierung, visuelle Effekte und Echtzeit-Spielassets stellen unterschiedliche Anforderungen an Topologie, Animation und Leistung. Ein Tutorial, das meine Aufgabe nicht löst, ist deshalb nicht zwingend in seinem ursprünglichen Kontext falsch.
+
+### 124510, 124821, 125941: Unwrap sichtbar, Ausgabe dennoch problematisch
+
+124510 zeigt einen weiteren Unwrap-/Exportversuch; 124821 weiterhin eine Ruhereferenz mit Unwrap, Layout und Attributkopie. In 125941 erscheinen Bauteile in Painter getrennt, fehlend oder beschädigt. Ich erinnere mich außerdem an verschwundene UVs und nicht importierbare Dateien. Deshalb wagte ich kaum, die von KI bestimmt empfohlene Einstellung auf Frame eins zu ändern.
+
+[![UVB01 | 124510: weiterer UV-Unwrap-/Exportaufbau.](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/01-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/01-original.png)
+
+**UVB01｜124510: weiterer UV-Unwrap-/Exportaufbau.**
+[![UVB02 | 124821: UV-Ruhereferenzkopie vor PolyReduce; Warnungsdetails fehlen.](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/02-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/02-original.png)
+
+**UVB02｜124821: UV-Ruhereferenzkopie vor PolyReduce; Warnungsdetails fehlen.**
+[![UVB03 | 125941: getrennte, fehlende oder beschädigt wirkende Teile in Painter.](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/03-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/03-original.png)
+
+**UVB03｜125941: getrennte, fehlende oder beschädigt wirkende Teile in Painter.**
+
+**Getrennte Geometrie, Normalen-/Darstellungsprobleme, fehlende UV-Attribute und Importfehler** sind verschiedene Symptome. Die Bilder belegen weder eine gemeinsame Ursache noch, dass Unwrap selbst zwangsläufig Geometrie zerstört.
+
+124821 zeigt den Live-Weg `divide1 → attribcopy1 → polyreduce1 → rop_alembic1` und den Referenzzweig `timeshift1 → uvunwrap1 → uvlayout1` ab Divide. PolyReduce zeigt etwa 44.50% verbleibende Geometrie; Merge und Export tragen Warnmarkierungen. Parameter und Warntexte fehlen. Folgendes sind Prüfrichtungen, keine gesicherten Ursachen:
+
+| Symptom | Zu prüfen |
+| --- | --- |
+| Fehlende/beschädigt wirkende Teile | Gruppen, Löschungen, tatsächliche Exportobjekte, Geometrieoperationen und Reduktion kleiner Teile, Normalen, Transformationen, Animation |
+| Fehlende UVs | Existenz und Attributklasse von `uv`, Kopier-/Bereinigungsoperationen, Exportinhalt und Importauswertung |
+| Painter verweigert Import | Exakte Meldung, Format, gültige Geometrie, abgeschlossener Export und lesbare Datei; fehlende UVs sind nicht die einzige Möglichkeit |
+| Texturfehler in Bewegung | Live-Geometrie, Referenz-/Live-Eckzuordnung, frameweise Topologieänderung durch Reduktion und tatsächlich kopierte Attribute |
+
+Eine Ursachendiagnose benötigt die passende HIP-Version, die exportierte Datei und Logs. Alte Installer werden hier nicht wieder aufgenommen.
+
+## 8. 191548, 192735, 120908: statische Verbesserung ist keine Animationsabnahme
+
+191548 vom Abend des 8. November zeigt ein geordneteres UV-Layout. Laut meiner Erinnerung ergaben wiederholte Importprüfungen schließlich eine gleichmäßigere Holztextur im statischen Zustand. 120908 vom 9. November dokumentiert die Möbel-/Materialvorschau in UE.
+
+[![UVB04 | 191548: geordneteres statisches UV-Layout, keine Animationsabnahme.](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/04-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/04-original.png)
+
+**UVB04｜191548: geordneteres statisches UV-Layout, keine Animationsabnahme.**
+[![UVB06 | 120908: UE-Möbel-/Holzmaterialvorschau vom 9. November, kein Nachweis anderer Frames.](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/06-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/06-original.png)
+
+**UVB06｜120908: UE-Möbel-/Holzmaterialvorschau vom 9. November, kein Nachweis anderer Frames.**
+
+Die Holzmaserung blieb unterschiedlich ausgerichtet: auf manchen Teilen horizontal, auf anderen vertikal. Das erschwerte weitere Arbeit. **Texturdichte, Inselausrichtung, Nähte und animierte Zuordnung sind getrennte Prüfpunkte.** Gleichmäßige Maserung bestätigt weder die Richtung noch spätere Frames.
+
+Die 2D-Ansicht von 192735 enthält auffällige dreieckige beziehungsweise diagonale Flächenmuster:
+
+[![UVB05 | 192735: dreieckige/diagonale Muster in der 2D-Ansicht; Ursache unbestätigt.](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/05-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/05-original.png)
+
+**UVB05｜192735: dreieckige/diagonale Muster in der 2D-Ansicht; Ursache unbestätigt.**
+
+Das passt zur geschilderten Bildstörung, unterscheidet aber nicht sicher zwischen Triangulierung, UV-Verzerrung, Materialrichtung und Normalen. Dreiecke sind nicht grundsätzlich fehlerhaft; ein bestimmter neu hinzugefügter Node ist ebenfalls nicht belegt.
+
+Für diese Phase am 9. November hielt ich Frame eins beziehungsweise die statische Darstellung für brauchbar, während **weitere Animationsframes weiterhin Texturfehler zeigten**. Das ist keine Abnahme aller Frames, Assets oder Exporte. Die bestimmte KI-Anweisung zu Frame eins hatte ich als unveränderliche Regel behandelt und einen Einzelframe mit einer funktionierenden Pipeline verwechselt. Diese Kommunikationslektion bleibt erhalten. Eine Time-Shift-Referenz kann dennoch richtig sein; welcher Zuordnungs-/Ausgabefehler konkret vorlag, bleibt hier ungeklärt.
+
+Die zuvor genannten über zwei Wochen und diese Versuche beschreiben dieselbe fortlaufende Belastung, keine zusätzlich zu addierenden Zeiträume. Spätere UV-Änderungen betrafen auch Modelle, Stückzahlen, Topologie, Maserungsdichte und -richtung. Sie sind nicht sämtlich einem Time Shift zuzuordnen. Weitere Materialien ergänzen den jeweiligen Versionsstand.
+
+## 9. 9. November: Versuch und Ablehnung eines direkt generierten Klimagerät-Meshs
+
+Die Möbelarbeit dauerte bereits über einen Monat, bei fortgesetzter UV-Nacharbeit. Ich fragte mich, ob derselbe Aufwand für ein Klimagerät und weitere Assets tragbar wäre, und testete eine Online-Bild-/KI-zu-3D-Route.
+
+[![UVB07 | 121917: Prüfung des generierten Klimagerät-Samples in UE.](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/07-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/07-original.png)
+
+**UVB07｜121917: Prüfung des generierten Klimagerät-Samples in UE.**
+[![UVB08 | 122051: Generierungsseite mit Trellis 3D und angezeigten Statistiken.](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/08-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/08-original.png)
+
+**UVB08｜122051: Generierungsseite mit Trellis 3D und angezeigten Statistiken.**
+[![UVB09 | 122651: Dreiecks-Drahtgitterprüfung des Klimagerät-Samples.](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/09-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/09-original.png)
+
+**UVB09｜122651: Dreiecks-Drahtgitterprüfung des Klimagerät-Samples.**
+
+Zu sehen sind ein UE-Sample, die Generierungsseite und eine Drahtgitterprüfung. Die Seite nennt **Model: Trellis 3D**, 13.639 Vertices und 22.040 Dreiecke. Das sind angezeigte Angaben, kein unabhängiges Mesh-Audit. Domain des Dienstes, Gratislimits und Modellversion sind nicht belegt. Das UE-Drahtgitter zeigt unregelmäßige Triangulierung, aber nicht, dass jedes Dreieck abgetrennt ist. Die Form erreichte mein Hard-Surface-Ziel nicht.
+
+Mit meiner damaligen Zeit, Erfahrung und Werkzeugauswahl fand ich das Sample nicht praktikabel nach Bauteilen bearbeitbar, abwickelbar und texturierbar und übernahm es nicht. Diese praktische Einschätzung beweist keine technische Unmöglichkeit einer Reparatur.
+
+Ich verglich dies mit einer unbefriedigenden RealityCapture-Erfahrung ungefähr zwei Jahre zuvor. Photogrammetrie und generative Modellierung sind verschiedene Methoden; persönliche Samples beweisen kein identisches Verhalten aller kostenlosen Produkte. Entscheidend war **fehlende bequeme Strukturkontrolle, ohne Garantie, durch weiteren Credit-Verbrauch ein wartbares Asset zu erhalten**.
+
+## 10. Richtungswechsel: codegesteuerte Generierung statt einmaligem Mesh
+
+Ich entschied mich für die Untersuchung von Codex-/KI-unterstützter prozeduraler Modellentwicklung anstelle direkter Fertigmesh-Generierung als Hauptablauf. Beim Klimagerät wollte ich Maße, Bauteilstruktur und Bevels ausdrücklich steuern und Topologie, UVs und Materialbeziehungen weiter prüfen können.
+
+Das war eine neue Produktions- und Forschungsrichtung, **kein damals bereits fertiger parametrischer Klimagerät-Generator**. Code allein garantiert keine Korrektheit. Parameter, Bauteilaufgaben, stabile Identität, UV-Planung und Prüfungen müssen entworfen werden. Die weitere Forschung wird gesondert dokumentiert.
+
+## 11. Spätere Einträge und Prüfablauf
 
 Der spätere [Eintrag zur UV-Ruhereferenz und Animation](../../../Houdini.md#room-uv-animation-20261125) bewahrt den Erfolg für eine konkrete Version. Er bestätigt nicht jede Kombination aus Time Shift und Attribute Copy und löst weder die spätere unvollständige/gestoppte [Boolean-Möbelreparatur](../2026-12-10-desk-boolean-uv/README.md) noch die [UV-Arbeit an Requisiten im Projekt 120](../2026-12-10-new-props-uv/README.md). Diese Aufgaben werden hier nicht wieder aufgenommen.
 

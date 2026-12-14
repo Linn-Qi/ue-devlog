@@ -1,0 +1,132 @@
+{
+  "source": "UV大bug2.7z.001",
+  "recorded": "2026-12-14",
+  "previous_archive": "The reuploaded UV大bug.7z.001 is byte-identical to the previous first volume; previously archived content is reused.",
+  "validation": "Screenshots and author recollection; no native model, export, UV or import tests rerun.",
+  "images": [
+    {
+      "filename": "屏幕截图 2026-11-08 124510.png",
+      "width": 3064,
+      "height": 1825,
+      "sha256": "0fa87ba35c22a1babb2586917c526cebf7c3e9e71cedbc870cbac6596adbbd14",
+      "original": "records/houdini/uv-and-material-workflow/images/nov08-09/01-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/nov08-09/01-preview.webp",
+      "captions": [
+        "124510：另一份 UV 展开与导出设置尝试。",
+        "124510: another UV unwrap/export setup.",
+        "124510: weiterer UV-Unwrap-/Exportaufbau."
+      ]
+    },
+    {
+      "filename": "屏幕截图 2026-11-08 124821.png",
+      "width": 3268,
+      "height": 1656,
+      "sha256": "91b0e4c70e8278009d38324091b98fbe0c358b6dd9724ce3813c2d37e51b2be8",
+      "original": "records/houdini/uv-and-material-workflow/images/nov08-09/02-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/nov08-09/02-preview.webp",
+      "captions": [
+        "124821：静止参考 UV 复制后接 PolyReduce；存在警告标记，详情未知。",
+        "124821: rest UV copy followed by PolyReduce; warning details are not shown.",
+        "124821: UV-Ruhereferenzkopie vor PolyReduce; Warnungsdetails fehlen."
+      ]
+    },
+    {
+      "filename": "屏幕截图 2026-11-08 125941.png",
+      "width": 3681,
+      "height": 2088,
+      "sha256": "cb095e985eb99b7684219c6822460b8857451ddf80dc9bea2905337e2611625f",
+      "original": "records/houdini/uv-and-material-workflow/images/nov08-09/03-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/nov08-09/03-preview.webp",
+      "captions": [
+        "125941：Painter 中零件分离、缺失或破碎般的外观。",
+        "125941: separated, missing, or broken-looking parts in Painter.",
+        "125941: getrennte, fehlende oder beschädigt wirkende Teile in Painter."
+      ]
+    },
+    {
+      "filename": "屏幕截图 2026-11-08 191548.png",
+      "width": 3366,
+      "height": 1942,
+      "sha256": "e86b1f5b45ccf6dc1cf0ab91efaaa25bee9ccef8a2f0dae4b76fa99cf652beb9",
+      "original": "records/houdini/uv-and-material-workflow/images/nov08-09/04-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/nov08-09/04-preview.webp",
+      "captions": [
+        "191548：更规整的静态 UV 布局；不是动画验收。",
+        "191548: more organized static UV layout, not animation acceptance.",
+        "191548: geordneteres statisches UV-Layout, keine Animationsabnahme."
+      ]
+    },
+    {
+      "filename": "屏幕截图 2026-11-08 192735.png",
+      "width": 3718,
+      "height": 2100,
+      "sha256": "9545db6a31b43ab6b45ce4c45e1eebcf0a5b241ad7a1babf83652c2b40a36399",
+      "original": "records/houdini/uv-and-material-workflow/images/nov08-09/05-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/nov08-09/05-preview.webp",
+      "captions": [
+        "192735：二维视图中的三角形／斜向块状表现，成因未确认。",
+        "192735: triangular/diagonal patterns in the 2D view; cause unconfirmed.",
+        "192735: dreieckige/diagonale Muster in der 2D-Ansicht; Ursache unbestätigt."
+      ]
+    },
+    {
+      "filename": "屏幕截图 2026-11-09 120908.png",
+      "width": 3727,
+      "height": 1927,
+      "sha256": "b742a3275db9ebce8405020624f1d6ff727fbffc13fbeaf0402f7edb74c8e547",
+      "original": "records/houdini/uv-and-material-workflow/images/nov08-09/06-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/nov08-09/06-preview.webp",
+      "captions": [
+        "120908：11 月 9 日 UE 桌椅与木质材质预览，不能代表其他帧。",
+        "120908: November 9 UE furniture/wood-material preview; other frames not established.",
+        "120908: UE-Möbel-/Holzmaterialvorschau vom 9. November, kein Nachweis anderer Frames."
+      ]
+    },
+    {
+      "filename": "屏幕截图 2026-11-09 121917.png",
+      "width": 2014,
+      "height": 1476,
+      "sha256": "4586731e960da07d86a73e430919b5b1168af77054cdd4cac93e2aecd720a78a",
+      "original": "records/houdini/uv-and-material-workflow/images/nov08-09/07-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/nov08-09/07-preview.webp",
+      "captions": [
+        "121917：生成空调样本在 UE 中的外观检查。",
+        "121917: generated air-conditioner sample inspected in UE.",
+        "121917: Prüfung des generierten Klimagerät-Samples in UE."
+      ]
+    },
+    {
+      "filename": "屏幕截图 2026-11-09 122051.png",
+      "width": 1873,
+      "height": 1096,
+      "sha256": "d814ed6db6613ae92928e05bac80a6dce574dc50305a5cce1a3e7617436e5457",
+      "original": "records/houdini/uv-and-material-workflow/images/nov08-09/08-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/nov08-09/08-preview.webp",
+      "captions": [
+        "122051：生成页面显示 Trellis 3D 及网页统计值。",
+        "122051: generation page showing Trellis 3D and displayed statistics.",
+        "122051: Generierungsseite mit Trellis 3D und angezeigten Statistiken."
+      ]
+    },
+    {
+      "filename": "屏幕截图 2026-11-09 122651.png",
+      "width": 1261,
+      "height": 937,
+      "sha256": "661924b0f96601742788cd756ce8cc09e1792462c17551bb5c5ef0daf7df55c9",
+      "original": "records/houdini/uv-and-material-workflow/images/nov08-09/09-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/nov08-09/09-preview.webp",
+      "captions": [
+        "122651：空调样本的三角网格线框检查。",
+        "122651: triangular wireframe inspection of the air-conditioner sample.",
+        "122651: Dreiecks-Drahtgitterprüfung des Klimagerät-Samples."
+      ]
+    }
+  ],
+  "model_page": {
+    "displayed_model": "Trellis 3D",
+    "displayed_vertices": 13639,
+    "displayed_triangles": 22040,
+    "service_domain_and_plan": "not established"
+  },
+  "image_policy": "All originals preserved unchanged. WebP previews max 1600px, quality 93. No quality-based deletion."
+}
