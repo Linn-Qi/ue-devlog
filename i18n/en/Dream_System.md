@@ -6,6 +6,22 @@
 </p>
 <!-- language-switch:end -->
 
+<a id="focal-detail-dec09-11"></a>
+
+## Focal-asset refinement, warm/cool colour and final images
+
+[Full process and 22 screenshots](records/environment/focal-detail-and-color-finishing/README.md) — Camera- and lighting-based door/chair detail, UE colour mixing, reported commercial authorization of reused models, book-logic reuse, failed UV edits, a Resolve smile, red-bag colour contrast and Impressionist texture direction. Final selections do not override other unresolved technical issues.
+
+[![FIN14 | 2026-12-10 212843 — Smile motif integrated into the transformed space](../../records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](../../records/project/2026-12-14-focal-detail-finishing/images/14-original.png)
+
+**FIN14 | 2026-12-10 212843 — Smile motif integrated into the transformed space**
+
+[![FIN22 | 2026-12-11 220359 — Transformed classroom and finishing in DaVinci Resolve](../../records/project/2026-12-14-focal-detail-finishing/images/22-preview.webp)](../../records/project/2026-12-14-focal-detail-finishing/images/22-original.png)
+
+**FIN22 | 2026-12-11 220359 — Transformed classroom and finishing in DaVinci Resolve**
+
+
+
 <a id="lookdev-nov23-28"></a>
 
 ## November environment art: texturing and materials

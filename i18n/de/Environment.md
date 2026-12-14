@@ -6,6 +6,18 @@
 </p>
 <!-- language-switch:end -->
 
+<a id="focal-detail-dec09-11"></a>
+
+## Fokus-Assets, Warm-Kalt-Gestaltung und finale Bilder
+
+[Ablauf und 22 Screenshots](records/environment/focal-detail-and-color-finishing/README.md) — Tür-/Stuhldetails nach Kamera und Licht, UE-Farbmischung, angegebene kommerzielle Erlaubnis wiederverwendeter Modelle, Buchlogik, gescheiterte UV-Änderungen, Resolve-Lächeln, rote Tasche und impressionistische Texturrichtung. Finale Bildauswahl überschreibt keine offenen technischen Probleme.
+
+[![FIN21 | 2026-12-11 214003 — Vom Autor ausgewähltes finales normales Klassenraumbild](../../records/project/2026-12-14-focal-detail-finishing/images/21-preview.webp)](../../records/project/2026-12-14-focal-detail-finishing/images/21-original.png)
+
+**FIN21 | 2026-12-11 214003 — Vom Autor ausgewähltes finales normales Klassenraumbild**
+
+
+
 <a id="exterior-depth-nov29-dec03"></a>
 
 ## Hintergrundtiefe und Detailarbeit

@@ -195,3 +195,8 @@
 **PS11 | 2026-12-08 230903 — 异变教室的整体视觉阶段**
 
 [本批原图与校验索引](../../project/2026-12-14-photoshop-reuse-lighting/manifest.json)
+
+
+## 后续：重点表面与最终画面
+
+[重点资产精修、冷暖组织与最终画面](../focal-detail-and-color-finishing/README.md) — 继续记录 12 月 9–11 日门椅精修、笑脸、冷暖分区与达芬奇后期。

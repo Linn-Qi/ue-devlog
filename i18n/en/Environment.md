@@ -6,6 +6,18 @@
 </p>
 <!-- language-switch:end -->
 
+<a id="focal-detail-dec09-11"></a>
+
+## Focal-asset refinement, warm/cool colour and final images
+
+[Full process and 22 screenshots](records/environment/focal-detail-and-color-finishing/README.md) — Camera- and lighting-based door/chair detail, UE colour mixing, reported commercial authorization of reused models, book-logic reuse, failed UV edits, a Resolve smile, red-bag colour contrast and Impressionist texture direction. Final selections do not override other unresolved technical issues.
+
+[![FIN21 | 2026-12-11 214003 — Author-selected final normal-classroom image](../../records/project/2026-12-14-focal-detail-finishing/images/21-preview.webp)](../../records/project/2026-12-14-focal-detail-finishing/images/21-original.png)
+
+**FIN21 | 2026-12-11 214003 — Author-selected final normal-classroom image**
+
+
+
 <a id="exterior-depth-nov29-dec03"></a>
 
 ## Background depth and detail refinement

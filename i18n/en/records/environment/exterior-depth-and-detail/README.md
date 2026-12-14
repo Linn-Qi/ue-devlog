@@ -195,3 +195,8 @@ The next question is **fine surface traces and local refinement** on top of the 
 **PS11 | 2026-12-08 230903 — Overall visual stage of the transformed classroom**
 
 [Source images and checksums for this batch](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/manifest.json)
+
+
+## Next: focal surfaces and final images
+
+[Focal-asset refinement, warm/cool colour and final images](../focal-detail-and-color-finishing/README.md) — Continues the 9–11 December door/chair detail, smile, warm/cool relationships and Resolve finishing.

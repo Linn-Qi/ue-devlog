@@ -1,0 +1,650 @@
+{
+  "recorded": "2026-12-14",
+  "source_archives": [
+    "吊着一口气也要成为AAA.7z.001",
+    "吊着一口气也要成为AAA.7z.002",
+    "吊着一口气也要成为AAA.7z.003",
+    "吊着一口气也要成为AAA.7z.004"
+  ],
+  "policy": "All 22 original screenshots retained byte-for-byte with shared WebP previews. Artist's final image selections and self-reported commercial authorization documented; no native project repair or new runtime validation.",
+  "images": [
+    {
+      "id": 1,
+      "name": "屏幕截图 2026-12-09 115842.png",
+      "width": 2851,
+      "height": 1840,
+      "bytes": 7702894,
+      "sha256": "00a200f79e4f9186d09c36c9e1ee362ac767c50a5b50562b3ea610b4ac7ae131",
+      "caption": [
+        "前景门与受光桌椅的精修前状态",
+        "Door and lit furniture before further refinement",
+        "Tür und beleuchtete Möbel vor weiterer Verfeinerung"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/01-original.png",
+          "bytes": 7702894,
+          "sha256": "00a200f79e4f9186d09c36c9e1ee362ac767c50a5b50562b3ea610b4ac7ae131",
+          "git_sha": "6f3893ba14f98762f126cb498e29f0a80f80b6a0"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/01-preview.webp",
+          "bytes": 295634,
+          "sha256": "e9d1990c68691f81c94606e9b176a010aa486da8653841fe01abaaa14f2293ab",
+          "git_sha": "bc8a2158aea40e3bdb7c0f26f468a36bb49f7652"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "屏幕截图 2026-12-09 120943.png",
+      "width": 2496,
+      "height": 2019,
+      "bytes": 2985469,
+      "sha256": "b4de344c214c778a37a0a202579f750554cda7d0e2aec85b16f7feed74e3b49b",
+      "caption": [
+        "Painter 门表面与二维布局",
+        "Door surface and 2D layout in Painter",
+        "Türoberfläche und 2D-Layout in Painter"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/02-original.png",
+          "bytes": 2985469,
+          "sha256": "b4de344c214c778a37a0a202579f750554cda7d0e2aec85b16f7feed74e3b49b",
+          "git_sha": "3f34efe1d76e56d04c80ae179239be7b37c5e336"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/02-preview.webp",
+          "bytes": 208312,
+          "sha256": "771ab6d85271913036f825730c10b7cce2a65b53c2c166b2592c24bffde1a977",
+          "git_sha": "c1dd2707f1c3ae13e7dd5f4f6dbe73288fd3e7d1"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "屏幕截图 2026-12-09 123251.png",
+      "width": 3620,
+      "height": 1849,
+      "bytes": 7263739,
+      "sha256": "b9b479956bdb1771218d4f2dfe08c2ce11e7e8ec6d0e8b75d248a6ee471c555e",
+      "caption": [
+        "UE 场景与颜色混合材质图",
+        "UE scene and colour-blending material graph",
+        "UE-Szene und Farbmischungs-Materialgraph"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/03-original.png",
+          "bytes": 7263739,
+          "sha256": "b9b479956bdb1771218d4f2dfe08c2ce11e7e8ec6d0e8b75d248a6ee471c555e",
+          "git_sha": "33027322d232f21cbbc30350387728be3b4e6d1d"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/03-preview.webp",
+          "bytes": 214360,
+          "sha256": "056ca161b6d4bdd33737a0cf3dcd4b8c790face467e629f53b35caecdb9ff9ab",
+          "git_sha": "ae1a01aad64eeaf22a6650ed60fc0daf65857d42"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "屏幕截图 2026-12-09 125050.png",
+      "width": 2838,
+      "height": 1784,
+      "bytes": 7879346,
+      "sha256": "032b716ce64de9705bde04e085dde670ab71cb204bae1a8c3f5ac0066d67426e",
+      "caption": [
+        "门与教室回到 UE 后的画面",
+        "Door and classroom back in UE",
+        "Tür und Klassenraum zurück in UE"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/04-original.png",
+          "bytes": 7879346,
+          "sha256": "032b716ce64de9705bde04e085dde670ab71cb204bae1a8c3f5ac0066d67426e",
+          "git_sha": "caa0cc0af67d7488930a1df33ae1837a0ef6c9f3"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/04-preview.webp",
+          "bytes": 305898,
+          "sha256": "232d5edefea28239513d18841c89d671133625cac4f46301ac13139f6e45d022",
+          "git_sha": "77de17069a685e12a3a0b9a2d2bbb18843b26fd2"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "屏幕截图 2026-12-09 151715.png",
+      "width": 3702,
+      "height": 2039,
+      "bytes": 3764148,
+      "sha256": "adce93f3dc4d44cece0832d31c8d3b013db12eab680dda126e2cbe8a0b39ad07",
+      "caption": [
+        "Painter 桌椅重点区域精修",
+        "Focal furniture refinement in Painter",
+        "Verfeinerung wichtiger Möbelbereiche in Painter"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/05-original.png",
+          "bytes": 3764148,
+          "sha256": "adce93f3dc4d44cece0832d31c8d3b013db12eab680dda126e2cbe8a0b39ad07",
+          "git_sha": "25969b594d8c1cd2830fe635bc26110d4d4b1e9e"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/05-preview.webp",
+          "bytes": 176778,
+          "sha256": "cf4ec10a9c7730312ab9edf4ad289a941cbbe66b9223053827c7ed508971fde9",
+          "git_sha": "58c334bbcade06137fb88742d37d1ecfe48cf180"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "屏幕截图 2026-12-09 162719.png",
+      "width": 2543,
+      "height": 1445,
+      "bytes": 4713993,
+      "sha256": "170e420502c4f23c11ac081d7db4d85ab2ec6d954657cfa63b208baa2d986fb4",
+      "caption": [
+        "异变教室的阶段效果",
+        "Transformed classroom stage",
+        "Zwischenstand des veränderten Klassenraums"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/06-original.png",
+          "bytes": 4713993,
+          "sha256": "170e420502c4f23c11ac081d7db4d85ab2ec6d954657cfa63b208baa2d986fb4",
+          "git_sha": "e0ce6dc4a9f881ae365c0899e7e52525297611f7"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/06-preview.webp",
+          "bytes": 172496,
+          "sha256": "ae6dfbe4b1605d02329bbf390cb93e4efe2a674ee89d5b370d0a58c6c4523b88",
+          "git_sha": "d95d9964e8f776ddaad7f39cf829273f44ec00b7"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "屏幕截图 2026-12-09 175449.png",
+      "width": 2817,
+      "height": 1402,
+      "bytes": 6028678,
+      "sha256": "a3f1fabc74bfc83b1a9f0b9954a06f9a9464b16bb4840710e890b02434e6f24b",
+      "caption": [
+        "复用第三方模型后的场景；授权据作者说明",
+        "Scene after third-party asset reuse; authorization reported by the author",
+        "Szene nach Fremdasset-Nutzung; Erlaubnis laut Autor"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/07-original.png",
+          "bytes": 6028678,
+          "sha256": "a3f1fabc74bfc83b1a9f0b9954a06f9a9464b16bb4840710e890b02434e6f24b",
+          "git_sha": "610bc1567ccb99721fd8176a69166b55f60a3663"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/07-preview.webp",
+          "bytes": 253448,
+          "sha256": "5185b2099ac3ae0bec36d2c8797f4c79a6579a746fdda3d30de799e39751d2b1",
+          "git_sha": "803a6b62b8966b99be168449a58175753d5e4a0c"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "屏幕截图 2026-12-09 195848.png",
+      "width": 3385,
+      "height": 2069,
+      "bytes": 4060174,
+      "sha256": "1411340e7e5aac6f7f173da8dc84e6d196b838f95a329fa3e20ce2953fadf275",
+      "caption": [
+        "Houdini 书本棋盘格与节点",
+        "Book checkers and nodes in Houdini",
+        "Buch-Checker und Nodes in Houdini"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/08-original.png",
+          "bytes": 4060174,
+          "sha256": "1411340e7e5aac6f7f173da8dc84e6d196b838f95a329fa3e20ce2953fadf275",
+          "git_sha": "72000242fc5ace6bf7d35b61095231430e67b009"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/08-preview.webp",
+          "bytes": 169182,
+          "sha256": "f0f14ff1e441263460fa203432acb8b68418d82f0731818bf26638e9d47aacb7",
+          "git_sha": "87185b7ab24aeed345012775770707a75d6ec0cd"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "屏幕截图 2026-12-10 112133.png",
+      "width": 1560,
+      "height": 1227,
+      "bytes": 2903479,
+      "sha256": "0d6718bb27770c0ef9b378ae47c1240364d09282ec5a6c693eae1c1595525cc1",
+      "caption": [
+        "桌椅与书本的棋盘格检查",
+        "Furniture and book checker inspection",
+        "Checker-Prüfung an Möbeln und Büchern"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/09-original.png",
+          "bytes": 2903479,
+          "sha256": "0d6718bb27770c0ef9b378ae47c1240364d09282ec5a6c693eae1c1595525cc1",
+          "git_sha": "c7715943913cd88b99638e9c7fa48236ab3198c7"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/09-preview.webp",
+          "bytes": 438440,
+          "sha256": "3e63e1fea6e48f1b96c6ce1687bad07c93764abfc1a5ab223f9641f20c908191",
+          "git_sha": "cdaa5e0aa908f1496026e0584f6eb36e8fce6f23"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "屏幕截图 2026-12-10 174317.png",
+      "width": 2863,
+      "height": 1164,
+      "bytes": 4736631,
+      "sha256": "eb64d20b4b2ea85d9c095eb103927785a4a7f3915102f6fbee52678fcc2f7c3d",
+      "caption": [
+        "加入书本后的常态教室",
+        "Normal classroom after adding books",
+        "Normaler Klassenraum nach Ergänzung der Bücher"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/10-original.png",
+          "bytes": 4736631,
+          "sha256": "eb64d20b4b2ea85d9c095eb103927785a4a7f3915102f6fbee52678fcc2f7c3d",
+          "git_sha": "36b70b8bb69ed442a77a924ca45d4dc7de39025d"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/10-preview.webp",
+          "bytes": 196390,
+          "sha256": "1c347a8b16ec7795d69581028acd8b6abaaa4a136c3b2268692bad2d7acc4ae3",
+          "git_sha": "ac095f35405d4fec79b9629aeeb57e40f035018b"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "屏幕截图 2026-12-10 174428.png",
+      "width": 1506,
+      "height": 769,
+      "bytes": 1340097,
+      "sha256": "e9abde19f4eeddbfa03bb130eb753c4aad0d74ee298fb54e6eea4b329dd612c9",
+      "caption": [
+        "加入书本后的异变教室",
+        "Transformed classroom after adding books",
+        "Veränderter Klassenraum nach Ergänzung der Bücher"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/11-original.png",
+          "bytes": 1340097,
+          "sha256": "e9abde19f4eeddbfa03bb130eb753c4aad0d74ee298fb54e6eea4b329dd612c9",
+          "git_sha": "7a887fa3470d46ca1cffae794d6832baeb672c4f"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/11-preview.webp",
+          "bytes": 156950,
+          "sha256": "207b211623d2b51aefc0d08b2abcd7f96beb28dc425f065c53c2efbd4dec57b9",
+          "git_sha": "3c8533e5f0bd716f69feb35c1140c57561f3c64a"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "屏幕截图 2026-12-10 195436.png",
+      "width": 3540,
+      "height": 2158,
+      "bytes": 1197155,
+      "sha256": "4dfdd94fd71ff8a1fa55263d39e4787fbe2eaabc07ab11d19de0532ba84b7f81",
+      "caption": [
+        "DaVinci Resolve 笑脸制作",
+        "Smile creation in DaVinci Resolve",
+        "Erstellung des Lächelns in DaVinci Resolve"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/12-original.png",
+          "bytes": 1197155,
+          "sha256": "4dfdd94fd71ff8a1fa55263d39e4787fbe2eaabc07ab11d19de0532ba84b7f81",
+          "git_sha": "1d23fe815209dda38c1028f74c4b0a0ba0bd5988"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/12-preview.webp",
+          "bytes": 115648,
+          "sha256": "ff8a71b3915ea33113a6b32164559962f3218eb1f42d867fe17e1b92e16f6dd7",
+          "git_sha": "1bf097e7f1f127eef88df3c2e00daeed7c5ee18d"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "屏幕截图 2026-12-10 200854.png",
+      "width": 3747,
+      "height": 1594,
+      "bytes": 1623124,
+      "sha256": "ac9d72432e65096357cdf2124ff20c032fabf5897f942a4ce9111c164c0a8709",
+      "caption": [
+        "UE 中的笑脸资源与预览",
+        "Smile resources and preview in UE",
+        "Lächeln-Ressourcen und Vorschau in UE"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/13-original.png",
+          "bytes": 1623124,
+          "sha256": "ac9d72432e65096357cdf2124ff20c032fabf5897f942a4ce9111c164c0a8709",
+          "git_sha": "582728b00c7f87a96a8bb722afc3359e01b81627"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/13-preview.webp",
+          "bytes": 148566,
+          "sha256": "9e626ce96981efd0cb7ac81f60cf76f3b60d84c5bfae946b461b567d126ff818",
+          "git_sha": "b4439545c35b465110642425db4c8d30ae84ef27"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "屏幕截图 2026-12-10 212843.png",
+      "width": 1723,
+      "height": 970,
+      "bytes": 2542347,
+      "sha256": "8ad0a03ebdc5c591de277c900f8b812be7eaf3670176828df308bd07f270db8b",
+      "caption": [
+        "笑脸进入异变空间后的画面",
+        "Smile motif integrated into the transformed space",
+        "Lächeln-Motiv im veränderten Raum"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/14-original.png",
+          "bytes": 2542347,
+          "sha256": "8ad0a03ebdc5c591de277c900f8b812be7eaf3670176828df308bd07f270db8b",
+          "git_sha": "71b0465d88d24cf8bac9de9e62b3f0c0b69669a8"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp",
+          "bytes": 197454,
+          "sha256": "69f43be4aa5cd272067bef154ebac33505748c5dd26709275441c7d45e9b5ca4",
+          "git_sha": "d78b01f42848724c765e5b48ae14c74a92e32db5"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "屏幕截图 2026-12-10 234543.png",
+      "width": 2875,
+      "height": 1305,
+      "bytes": 3953038,
+      "sha256": "f398b42d65323e8a43d5e663b8bbda5a7d7f7426c0b0e1195f3b8adbc1761af2",
+      "caption": [
+        "红书包的 Painter 调整",
+        "Red-bag adjustment in Painter",
+        "Rote Taschenanpassung in Painter"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/15-original.png",
+          "bytes": 3953038,
+          "sha256": "f398b42d65323e8a43d5e663b8bbda5a7d7f7426c0b0e1195f3b8adbc1761af2",
+          "git_sha": "206c715f9a990a4e3d96c02c907b45c1c188e018"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/15-preview.webp",
+          "bytes": 208052,
+          "sha256": "c9f9da2984fd11f8f8b6f652a43ab26c5814a7f5606f56ddae7a1a3e094104e7",
+          "git_sha": "6856f9d16954647f6eba6b6d2dae6aa35714de71"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "name": "屏幕截图 2026-12-11 002152.png",
+      "width": 2824,
+      "height": 1669,
+      "bytes": 6791194,
+      "sha256": "01cbd071296c1d5684145f7d706f864a13c1c3287f436a9f204e4a0cf832fe81",
+      "caption": [
+        "红书包加入后的常态画面",
+        "Normal scene with the red bag",
+        "Normales Bild mit roter Tasche"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/16-original.png",
+          "bytes": 6791194,
+          "sha256": "01cbd071296c1d5684145f7d706f864a13c1c3287f436a9f204e4a0cf832fe81",
+          "git_sha": "5a59b15e95b8dd223f0d19c7ba3b731d42f6ca7f"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/16-preview.webp",
+          "bytes": 257080,
+          "sha256": "7d6a643bc0362892d580c80541c9975f949662e482c6bac087b6d6a3a5a55695",
+          "git_sha": "4cc1f0f5e472032ca363ff318dd254d8b38d3795"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "name": "屏幕截图 2026-12-11 011554.png",
+      "width": 3060,
+      "height": 2013,
+      "bytes": 3861291,
+      "sha256": "d8928e8fbff72531bfb60f46ed87a8720e1e18e05d744d8c1f2415330dbfcfcb",
+      "caption": [
+        "异变画面、材质图与时间线",
+        "Transformed image, material graph and timeline",
+        "Verändertes Bild, Materialgraph und Timeline"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/17-original.png",
+          "bytes": 3861291,
+          "sha256": "d8928e8fbff72531bfb60f46ed87a8720e1e18e05d744d8c1f2415330dbfcfcb",
+          "git_sha": "c3a87bdef8bbbe0ef0bf0b4fa4af1c45260828a4"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/17-preview.webp",
+          "bytes": 189152,
+          "sha256": "6e6b7ed27f20e2cc9b001a1017c558b34d7ccf5738b15b90d4e247ed377a46f4",
+          "git_sha": "54f2184b1fa1f1b8676e29418ea4ccc895c55089"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "name": "屏幕截图 2026-12-11 100506.png",
+      "width": 2341,
+      "height": 1381,
+      "bytes": 4123682,
+      "sha256": "68666c2ad39f5e340dac6535511436647ee403657b29d26a2585cf702bf51ab1",
+      "caption": [
+        "Photoshop 印象派方向的画面推敲",
+        "Photoshop image study toward an Impressionist direction",
+        "Photoshop-Bildstudie in impressionistischer Richtung"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/18-original.png",
+          "bytes": 4123682,
+          "sha256": "68666c2ad39f5e340dac6535511436647ee403657b29d26a2585cf702bf51ab1",
+          "git_sha": "50f16c2b222f8b2939fae37613dcb6ce3bbeb8dc"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/18-preview.webp",
+          "bytes": 184092,
+          "sha256": "9899739770f7403ac5e4d059df579e2906e763f777bef88126140e59eaf25a4d",
+          "git_sha": "3fa74a6ad5f396d0f16ff50c01bfa179da6970dc"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "屏幕截图 2026-12-11 111511.png",
+      "width": 3123,
+      "height": 1903,
+      "bytes": 4098017,
+      "sha256": "6880b8bca9dd1eb0cda612e176ad54f81229bb7166890b268a8741bc71fd8fa5",
+      "caption": [
+        "Painter 表面与条块状二维布局",
+        "Painter surface and strip/block-like 2D layout",
+        "Painter-Oberfläche und streifen-/blockartiges 2D-Layout"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/19-original.png",
+          "bytes": 4098017,
+          "sha256": "6880b8bca9dd1eb0cda612e176ad54f81229bb7166890b268a8741bc71fd8fa5",
+          "git_sha": "7a7967553580b6f6ba360ceba8d1b56eee1c857a"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/19-preview.webp",
+          "bytes": 168886,
+          "sha256": "b232da198657d7c52496ab7635d184271bfa00fb4a547763af0b07ff389105f7",
+          "git_sha": "f5e81de5fd93de85066fb6d39fcbef4410c9485e"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "name": "屏幕截图 2026-12-11 183854.png",
+      "width": 2316,
+      "height": 1279,
+      "bytes": 2949312,
+      "sha256": "cbfd74e0881a549e1775057113a292c6d51dd1e2e6d0c1b59f1f086e78ad7011",
+      "caption": [
+        "更丰富的光色与表面阶段",
+        "Richer lighting, colour and surface stage",
+        "Stand mit reicherem Licht, Farbe und Oberflächen"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/20-original.png",
+          "bytes": 2949312,
+          "sha256": "cbfd74e0881a549e1775057113a292c6d51dd1e2e6d0c1b59f1f086e78ad7011",
+          "git_sha": "ce8524de945cdb2c8fd6136fcca9987936c07a01"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/20-preview.webp",
+          "bytes": 217628,
+          "sha256": "c5d867edf28e4661e0d227c4801357f0ec1bb872eb99e9c2c2de41c260d704ba",
+          "git_sha": "c60ac51233b613e9e40acbd1dccf739fadd80fc2"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "name": "屏幕截图 2026-12-11 214003.png",
+      "width": 2416,
+      "height": 1366,
+      "bytes": 3970829,
+      "sha256": "8de145f2e202129e106d486fe3cc82e400e3ee8e6439606b90e12d4b90feb52f",
+      "caption": [
+        "作者选定的常态教室定稿画面",
+        "Author-selected final normal-classroom image",
+        "Vom Autor ausgewähltes finales normales Klassenraumbild"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/21-original.png",
+          "bytes": 3970829,
+          "sha256": "8de145f2e202129e106d486fe3cc82e400e3ee8e6439606b90e12d4b90feb52f",
+          "git_sha": "e9ab59d5b333268060c65a6aa938616bd570c7a0"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/21-preview.webp",
+          "bytes": 209432,
+          "sha256": "70f58d1d2c499d9887c8396a07becf3956b1a4c6fd8e02db08cb9d738484d8b7",
+          "git_sha": "79fd6f2c8904f23db67fb2eb523ba37846b885bb"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "name": "屏幕截图 2026-12-11 220359.png",
+      "width": 2977,
+      "height": 1936,
+      "bytes": 3824821,
+      "sha256": "a62ce4b70f6f9ab45e0f5f9b08c1c6733f7241f526664fb2c5e07d3c33607ef4",
+      "caption": [
+        "DaVinci Resolve 中的异变教室与后期",
+        "Transformed classroom and finishing in DaVinci Resolve",
+        "Veränderter Klassenraum und Nachbearbeitung in DaVinci Resolve"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/22-original.png",
+          "bytes": 3824821,
+          "sha256": "a62ce4b70f6f9ab45e0f5f9b08c1c6733f7241f526664fb2c5e07d3c33607ef4",
+          "git_sha": "6049b01edd885435682a87499197883cab89d260"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-focal-detail-finishing/images/22-preview.webp",
+          "bytes": 244708,
+          "sha256": "c38a8c9b9bd0bd27a2526df57c370da3adb950b4d9e4cd52d387ea553ef1f804",
+          "git_sha": "9ed8bddbb5bf1aeba6c4907fffd4d7af41295fb7"
+        }
+      ]
+    }
+  ]
+}

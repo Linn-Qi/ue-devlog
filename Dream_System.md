@@ -6,6 +6,22 @@
 </p>
 <!-- language-switch:end -->
 
+<a id="focal-detail-dec09-11"></a>
+
+## 重点资产精修、冷暖组织与最终画面
+
+[完整过程与 22 张截图](records/environment/focal-detail-and-color-finishing/README.md) — 按镜头与受光区域细化门椅、UE 混色、商业授权模型的来源说明、书本逻辑复用、失败 UV 修改、达芬奇笑脸、红书包冷暖调整及印象派贴图方向。定稿指本轮选定画面，未覆盖其他未解决技术问题。
+
+[![FIN14 | 2026-12-10 212843 — 笑脸进入异变空间后的画面](records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](records/project/2026-12-14-focal-detail-finishing/images/14-original.png)
+
+**FIN14 | 2026-12-10 212843 — 笑脸进入异变空间后的画面**
+
+[![FIN22 | 2026-12-11 220359 — DaVinci Resolve 中的异变教室与后期](records/project/2026-12-14-focal-detail-finishing/images/22-preview.webp)](records/project/2026-12-14-focal-detail-finishing/images/22-original.png)
+
+**FIN22 | 2026-12-11 220359 — DaVinci Resolve 中的异变教室与后期**
+
+
+
 <a id="lookdev-nov23-28"></a>
 
 ## 11 月环境美术：贴图与材质整合

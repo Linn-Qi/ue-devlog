@@ -195,3 +195,8 @@ Die nächste Frage betrifft **feine Oberflächenspuren und lokale Ausarbeitung**
 **PS11 | 2026-12-08 230903 — Visueller Gesamtstand des veränderten Klassenraums**
 
 [Originalbilder und Prüfsummen dieser Serie](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/manifest.json)
+
+
+## Danach: Fokusoberflächen und finale Bilder
+
+[Fokus-Assets, Warm-Kalt-Gestaltung und finale Bilder](../focal-detail-and-color-finishing/README.md) — Fortsetzung vom 9.–11. Dezember zu Tür-/Stuhldetails, Lächeln, Warm-Kalt-Beziehungen und Resolve-Nachbearbeitung.

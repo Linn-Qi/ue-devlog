@@ -6,6 +6,13 @@
 </p>
 <!-- language-switch:end -->
 
+<a id="focal-detail-dec09-11"></a>
+
+## Fokus-Assets, Warm-Kalt-Gestaltung und finale Bilder
+
+[Ablauf und 22 Screenshots](records/environment/focal-detail-and-color-finishing/README.md) — Tür-/Stuhldetails nach Kamera und Licht, UE-Farbmischung, angegebene kommerzielle Erlaubnis wiederverwendeter Modelle, Buchlogik, gescheiterte UV-Änderungen, Resolve-Lächeln, rote Tasche und impressionistische Texturrichtung. Finale Bildauswahl überschreibt keine offenen technischen Probleme.
+
+
 <a id="lookdev-nov23-28"></a>
 
 ## Umgebungsgestaltung im November: Texturen und Materialien

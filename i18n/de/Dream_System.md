@@ -6,6 +6,22 @@
 </p>
 <!-- language-switch:end -->
 
+<a id="focal-detail-dec09-11"></a>
+
+## Fokus-Assets, Warm-Kalt-Gestaltung und finale Bilder
+
+[Ablauf und 22 Screenshots](records/environment/focal-detail-and-color-finishing/README.md) — Tür-/Stuhldetails nach Kamera und Licht, UE-Farbmischung, angegebene kommerzielle Erlaubnis wiederverwendeter Modelle, Buchlogik, gescheiterte UV-Änderungen, Resolve-Lächeln, rote Tasche und impressionistische Texturrichtung. Finale Bildauswahl überschreibt keine offenen technischen Probleme.
+
+[![FIN14 | 2026-12-10 212843 — Lächeln-Motiv im veränderten Raum](../../records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](../../records/project/2026-12-14-focal-detail-finishing/images/14-original.png)
+
+**FIN14 | 2026-12-10 212843 — Lächeln-Motiv im veränderten Raum**
+
+[![FIN22 | 2026-12-11 220359 — Veränderter Klassenraum und Nachbearbeitung in DaVinci Resolve](../../records/project/2026-12-14-focal-detail-finishing/images/22-preview.webp)](../../records/project/2026-12-14-focal-detail-finishing/images/22-original.png)
+
+**FIN22 | 2026-12-11 220359 — Veränderter Klassenraum und Nachbearbeitung in DaVinci Resolve**
+
+
+
 <a id="lookdev-nov23-28"></a>
 
 ## Umgebungsgestaltung im November: Texturen und Materialien

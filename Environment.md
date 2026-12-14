@@ -6,6 +6,18 @@
 </p>
 <!-- language-switch:end -->
 
+<a id="focal-detail-dec09-11"></a>
+
+## 重点资产精修、冷暖组织与最终画面
+
+[完整过程与 22 张截图](records/environment/focal-detail-and-color-finishing/README.md) — 按镜头与受光区域细化门椅、UE 混色、商业授权模型的来源说明、书本逻辑复用、失败 UV 修改、达芬奇笑脸、红书包冷暖调整及印象派贴图方向。定稿指本轮选定画面，未覆盖其他未解决技术问题。
+
+[![FIN21 | 2026-12-11 214003 — 作者选定的常态教室定稿画面](records/project/2026-12-14-focal-detail-finishing/images/21-preview.webp)](records/project/2026-12-14-focal-detail-finishing/images/21-original.png)
+
+**FIN21 | 2026-12-11 214003 — 作者选定的常态教室定稿画面**
+
+
+
 <a id="exterior-depth-nov29-dec03"></a>
 
 ## 远景补全与细节深化
