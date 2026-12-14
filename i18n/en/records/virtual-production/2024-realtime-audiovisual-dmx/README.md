@@ -1,6 +1,6 @@
 # 2024 | Real-Time Audiovisual Installation, Spatial Projection & DMX Lighting
 
-[中文原文](../../../../records/virtual-production/2024-realtime-audiovisual-dmx/README.md) · [Deutsch](../../../../i18n/de/records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+[中文原文](https://github.com/Linn-Qi/ue-devlog/blob/main/records/virtual-production/2024-realtime-audiovisual-dmx/README.md) · [Deutsch](https://github.com/Linn-Qi/ue-devlog/blob/main/i18n/de/records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
 **Period:** April–May 2024 (dated project screenshots). **Category:** independent historical virtual-showcase / spatial lighting case study; separate from the 2026 *Ein Leben Mehr* project and **not** presented as AI-generated art.
 
