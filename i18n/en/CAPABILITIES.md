@@ -71,3 +71,7 @@ I have mentioned earlier VR research; devices, interaction methods, runtime demo
 - **XR roles:** relevant visual and technical cases plus separate evidence of interaction and device execution.
 
 Each case will develop the sequence “goal → my contribution → method → result → evidence and limitations.” Completed work, failed attempts, proposals, and unvalidated items remain distinct. Existing results are governed by their individual records; this update adds documentation only, with no new model, plugin, or engine tests.
+
+### Earlier case study: audiovisual staging and DMX (2024)
+
+[Read the 2024 TouchDesigner × Rhino × Unreal Engine × DMX / MagicQ case study](records/virtual-production/2024-realtime-audiovisual-dmx/README.md). Documents procedural visual work, Rhino/Datasmith, UE media and DMX fixture setup, plus the author's description of MagicQ involvement. Exact protocols, time synchronization and physical fixture operation remain unverified. An independent historical project, not a 2026 AI workflow.
