@@ -6,6 +6,13 @@
 </p>
 <!-- language-switch:end -->
 
+<a id="lookdev-nov23-28"></a>
+
+## Umgebungsgestaltung im November: Texturen und Materialien
+
+[Ablauf und 15 historische Screenshots](records/environment/texturing-and-look-development/README.md) — Painter-Collage, UV-/Materialprüfung, Sampler-Abwägung und UE-Lichtintegration. Das Bodenflimmern bleibt offen; spätere begrenzte Abnahmen und Stoppentscheidungen bleiben gültig.
+
+
 <a id="houdini-development-log"></a>
 
 # Houdini: Entwicklung und Produktion

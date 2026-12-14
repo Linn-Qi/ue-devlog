@@ -6,6 +6,17 @@
 </p>
 <!-- language-switch:end -->
 
+<a id="lookdev-nov23-28"></a>
+
+## November environment art: texturing and materials
+
+[Full process and 15 historical screenshots](records/environment/texturing-and-look-development/README.md) — Painter collage, UV/material-slot checks, Sampler trade-offs and UE lighting integration. Floor flickering remains unresolved; later scoped acceptances and stop decisions remain unchanged.
+
+[![LOOK13 | Art stage of the deformed dream space](../../records/project/2026-12-14-environment-lookdev/images/13-preview.webp)](../../records/project/2026-12-14-environment-lookdev/images/13-original.png)
+
+Reused 26 November classroom image: visual-stage evidence, not Blueprint or plugin runtime acceptance.
+
+
 
 
 <a id="overview"></a>

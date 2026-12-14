@@ -6,6 +6,13 @@
 </p>
 <!-- language-switch:end -->
 
+<a id="lookdev-nov23-28"></a>
+
+## 11 月环境美术：贴图与材质整合
+
+[完整过程与 15 张历史截图](records/environment/texturing-and-look-development/README.md) — Painter 拼贴、UV／材质槽检查、Sampler 取舍与 UE 光照整合；地板闪烁仍未解决。本记录不覆盖后来限定范围的成功或停止决定。
+
+
 <a id="houdini-development-log"></a>
 
 # Houdini：开发与制作

@@ -1,0 +1,445 @@
+{
+  "source_archives": [
+    "环境美术终于上线.7z.001",
+    "环境美术终于上线.7z.002"
+  ],
+  "recorded": "2026-12-14",
+  "policy": "All 15 originals retained byte-for-byte. Shared lightweight WebP previews; no native project repair or animation validation.",
+  "images": [
+    {
+      "id": 1,
+      "name": "屏幕截图 2026-11-23 225208.png",
+      "width": 1566,
+      "height": 888,
+      "bytes": 2377721,
+      "sha256": "341f070e95d22a4a4fbd513cf200ffc9c037fbb975d2d7538896f99fcc10f877",
+      "caption": [
+        "变形教室的阶段画面",
+        "Deformed classroom study",
+        "Studie des verformten Klassenzimmers"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-environment-lookdev/images/01-original.png",
+          "bytes": 2377721,
+          "sha256": "341f070e95d22a4a4fbd513cf200ffc9c037fbb975d2d7538896f99fcc10f877",
+          "git_sha": "f45217ccc45b0fed399ff2d0df64571d3988f511"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-environment-lookdev/images/01-preview.webp",
+          "bytes": 379102,
+          "sha256": "2c9609615d21f97518e065df3a7d14ba273e7f0abe4942a23a34c2d59b22ade4",
+          "git_sha": "f407b09ba8a986132468f126e65c3550c836c560"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "屏幕截图 2026-11-23 233650.png",
+      "width": 3114,
+      "height": 1986,
+      "bytes": 3850884,
+      "sha256": "58e7d6e7415382d7ee16166a335ad5ed51f42ce3046d240204db14161f8eb430",
+      "caption": [
+        "Houdini 房间与编号棋盘格检查",
+        "Houdini room and numbered checker inspection",
+        "Houdini-Raum und nummerierte Schachbrettprüfung"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-environment-lookdev/images/02-original.png",
+          "bytes": 3850884,
+          "sha256": "58e7d6e7415382d7ee16166a335ad5ed51f42ce3046d240204db14161f8eb430",
+          "git_sha": "35cb01c9bafd966071eff55575c38480a8bf4b94"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-environment-lookdev/images/02-preview.webp",
+          "bytes": 179654,
+          "sha256": "5771b95cef56ecf385382e82059bb0286a8373e1d84f547ecd1330828c2cd304",
+          "git_sha": "2c0001ed41e8db0bfd6ddc0a34eaee44a857431c"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "屏幕截图 2026-11-24 190259.png",
+      "width": 3691,
+      "height": 2031,
+      "bytes": 1140238,
+      "sha256": "24faf9a2678ad44ed7edfb9d943342b04e31ecae4bc3ddab8453aa250555ab21",
+      "caption": [
+        "Painter 中的异常外观与二维布局",
+        "Abnormal Painter appearance and 2D layout",
+        "Auffällige Painter-Darstellung und 2D-Layout"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-environment-lookdev/images/03-original.png",
+          "bytes": 1140238,
+          "sha256": "24faf9a2678ad44ed7edfb9d943342b04e31ecae4bc3ddab8453aa250555ab21",
+          "git_sha": "f9b151e84baae66a4ce921b7c582bcb146cc299c"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-environment-lookdev/images/03-preview.webp",
+          "bytes": 96574,
+          "sha256": "85770d13f0694fb088c0d7a54cf20e6d4b95efbb474b41ec9c4101cdd497498b",
+          "git_sha": "e5656648a6f347e0d1a978b92fd8d82d60d7efed"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "屏幕截图 2026-11-25 004520.png",
+      "width": 3550,
+      "height": 2014,
+      "bytes": 2991930,
+      "sha256": "0a6f7bc771e0f93eef708430998b52498d7b7c9a10e641d5e9c7f731a5026814",
+      "caption": [
+        "Houdini UV 视图中的密集线条",
+        "Dense lines in the Houdini UV view",
+        "Dichte Linien in der Houdini-UV-Ansicht"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-environment-lookdev/images/04-original.png",
+          "bytes": 2991930,
+          "sha256": "0a6f7bc771e0f93eef708430998b52498d7b7c9a10e641d5e9c7f731a5026814",
+          "git_sha": "f649584930944716868bd4aa5ec0bbda4d9ec308"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-environment-lookdev/images/04-preview.webp",
+          "bytes": 209206,
+          "sha256": "fffd31892a3fa2fbebfdbd86dcf598e66b55b81a4ba5f3ad276ddf3b882e5a64",
+          "git_sha": "d6fad1c76f3c103a3664df3e31e5381228e5e023"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "屏幕截图 2026-11-25 142623.png",
+      "width": 3394,
+      "height": 2107,
+      "bytes": 1137961,
+      "sha256": "3e4eed3ef21ac501383475ff5901a4b87116b641b4c37682e16d0365d685314b",
+      "caption": [
+        "Painter 中的房间与二维 UV 布局",
+        "Room and 2D UV layout in Painter",
+        "Raum und 2D-UV-Layout in Painter"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-environment-lookdev/images/05-original.png",
+          "bytes": 1137961,
+          "sha256": "3e4eed3ef21ac501383475ff5901a4b87116b641b4c37682e16d0365d685314b",
+          "git_sha": "23be6381aa5116478ef29295ee1d418f7309f6ed"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-environment-lookdev/images/05-preview.webp",
+          "bytes": 111630,
+          "sha256": "ed695dd93aaf7dcb2a200eb460b59d1c704618f69f73ba26e8c4bce10c73e6fe",
+          "git_sha": "c8c914186a03b3babd14fb6768480dfd905dfef4"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "屏幕截图 2026-11-25 151314.png",
+      "width": 3763,
+      "height": 2052,
+      "bytes": 1029943,
+      "sha256": "43d484c3366fb0dc808dd49a2834f04bd4cab156c61e6a6dbefbd47cb2610ca3",
+      "caption": [
+        "Painter 底色与 Python 控制台试验",
+        "Painter base-colour and Python console test",
+        "Painter-Grundfarbe und Python-Konsolentest"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-environment-lookdev/images/06-original.png",
+          "bytes": 1029943,
+          "sha256": "43d484c3366fb0dc808dd49a2834f04bd4cab156c61e6a6dbefbd47cb2610ca3",
+          "git_sha": "4df56712d7a36c122aaae9c7c70ce81dac79e141"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-environment-lookdev/images/06-preview.webp",
+          "bytes": 77286,
+          "sha256": "bec1a34879545d773f6a0d805ad73e831cae3f4fae46fd0a842e70657f4fe71d",
+          "git_sha": "04534d2f8a934c0c6e88adc88e9fff8dcd71f58e"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "屏幕截图 2026-11-25 180208.png",
+      "width": 2025,
+      "height": 1693,
+      "bytes": 562649,
+      "sha256": "e49ad8f8386e7c3cf8da8c35fbd7127a4ad1a31467aa7bb80bc5d0e006105739",
+      "caption": [
+        "细节制作试验与控制台错误",
+        "Detail experiment and console errors",
+        "Detailversuch und Konsolenfehler"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-environment-lookdev/images/07-original.png",
+          "bytes": 562649,
+          "sha256": "e49ad8f8386e7c3cf8da8c35fbd7127a4ad1a31467aa7bb80bc5d0e006105739",
+          "git_sha": "2509ff47aa147fa1bdbf7aa5603bbd12364635fe"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-environment-lookdev/images/07-preview.webp",
+          "bytes": 131736,
+          "sha256": "8e50b754203aff1afd4c0b27ef9731823fea9039ac0cfd15c14895da6a72b99d",
+          "git_sha": "a1f0c355bb31023616d35e733faaac41dfbe1530"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "屏幕截图 2026-11-26 143352.png",
+      "width": 2002,
+      "height": 1879,
+      "bytes": 3230221,
+      "sha256": "a3d462c0ab0e381e604b346c76398be0fcaf29e3767682870d373b48b8bf7274",
+      "caption": [
+        "桌椅和房间的棋盘格检查",
+        "Furniture and room checker inspection",
+        "Schachbrettprüfung an Möbeln und Raum"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-environment-lookdev/images/08-original.png",
+          "bytes": 3230221,
+          "sha256": "a3d462c0ab0e381e604b346c76398be0fcaf29e3767682870d373b48b8bf7274",
+          "git_sha": "dc343572f9646977b64d45b4eac7bc5c1359556f"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-environment-lookdev/images/08-preview.webp",
+          "bytes": 285566,
+          "sha256": "9aa3e84ae6193beb3c4d3083a565a67e16f67e3a4187a4f0d4e838f8e2f78a57",
+          "git_sha": "e47aed28ba5c5efb50d753118d4eac487026ff98"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "屏幕截图 2026-11-26 212115.png",
+      "width": 3718,
+      "height": 2049,
+      "bytes": 4765385,
+      "sha256": "9864398e370f3d885f24a0a2500bd928945e524f3ebcd542e4f6d41c26c8de3c",
+      "caption": [
+        "Sampler 材质转换与球体预览",
+        "Sampler conversion and sphere preview",
+        "Sampler-Konvertierung und Kugelvorschau"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-environment-lookdev/images/09-original.png",
+          "bytes": 4765385,
+          "sha256": "9864398e370f3d885f24a0a2500bd928945e524f3ebcd542e4f6d41c26c8de3c",
+          "git_sha": "1c627571292a4d96b6ab0e0e3f2ad5c1d13e9799"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-environment-lookdev/images/09-preview.webp",
+          "bytes": 168624,
+          "sha256": "9255d5ff32802f960663ae983c9a7711e372cc7460f492263500097217bdb574",
+          "git_sha": "e295f721073d7fdd5aa489ec7107d6f7e5396b25"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "屏幕截图 2026-11-26 213840.png",
+      "width": 3802,
+      "height": 2091,
+      "bytes": 4286590,
+      "sha256": "a585c05d6c5aaf1e0b593b534a23cd95dbf47d0caf64c7d6fef9071a6e941b38",
+      "caption": [
+        "Painter 表面制作与二维布局",
+        "Painter surface work and 2D layout",
+        "Oberflächenbearbeitung und 2D-Layout in Painter"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-environment-lookdev/images/10-original.png",
+          "bytes": 4286590,
+          "sha256": "a585c05d6c5aaf1e0b593b534a23cd95dbf47d0caf64c7d6fef9071a6e941b38",
+          "git_sha": "bce6fc8ced3cc6a91ba43de0102fca72e57c5480"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-environment-lookdev/images/10-preview.webp",
+          "bytes": 174692,
+          "sha256": "5bb9c7ecac3112fb0cbb66b73754843773485baaedfe097d7f86c048e891eb29",
+          "git_sha": "4f4a4ffafc92f82fee3ad949ac4858081717ae90"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "屏幕截图 2026-11-26 215526.png",
+      "width": 1926,
+      "height": 1770,
+      "bytes": 1094707,
+      "sha256": "63cdb544abaa32f921deb988af2b9855f31b2406d38ed509e4b8e0728766f05b",
+      "caption": [
+        "UE 材质图与预览",
+        "UE material graph and preview",
+        "UE-Materialgraph und Vorschau"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-environment-lookdev/images/11-original.png",
+          "bytes": 1094707,
+          "sha256": "63cdb544abaa32f921deb988af2b9855f31b2406d38ed509e4b8e0728766f05b",
+          "git_sha": "e48b826d5d949b00fb34de568f6acf37c3843fbd"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-environment-lookdev/images/11-preview.webp",
+          "bytes": 147186,
+          "sha256": "5d817c0f24d885840ad46030d5ce3ed199b42a190b601864032efed6fc377656",
+          "git_sha": "bc9c9eac01b86cc01c9f534edf41face2cc756bf"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "屏幕截图 2026-11-26 215957.png",
+      "width": 2691,
+      "height": 1999,
+      "bytes": 6876720,
+      "sha256": "1799e0acc68fe9f43105e16a38817008e655cd3a38f21470628f6e8f7db53dce",
+      "caption": [
+        "UE 墙面材质与光照整合",
+        "UE wall material and lighting integration",
+        "Wandmaterial und Lichtintegration in UE"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-environment-lookdev/images/12-original.png",
+          "bytes": 6876720,
+          "sha256": "1799e0acc68fe9f43105e16a38817008e655cd3a38f21470628f6e8f7db53dce",
+          "git_sha": "093d093234c6a87259f8bd1252cc62799a445b92"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-environment-lookdev/images/12-preview.webp",
+          "bytes": 185058,
+          "sha256": "39e4b7fc11619fdeedb2c5663b0055c543c808037f8a45511fc5687dbd99742d",
+          "git_sha": "9fbd8fb5dc5b81ebaf899fecc6dbc70e03c2f437"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "屏幕截图 2026-11-26 224813.png",
+      "width": 2196,
+      "height": 1270,
+      "bytes": 3886264,
+      "sha256": "6a930e09d52291ee125862844121814f3ff335f8f77bdaa3cce933f470518e94",
+      "caption": [
+        "梦境变形空间的美术阶段",
+        "Art stage of the deformed dream space",
+        "Gestaltungsstand des verformten Traumraums"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-environment-lookdev/images/13-original.png",
+          "bytes": 3886264,
+          "sha256": "6a930e09d52291ee125862844121814f3ff335f8f77bdaa3cce933f470518e94",
+          "git_sha": "09d4bcf7b50cb7f7b731348fbef0af34de46e234"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-environment-lookdev/images/13-preview.webp",
+          "bytes": 264516,
+          "sha256": "d8ee7078b6ba954705a9e26f73c7978e9621e18540713df77ad37ba330f19db8",
+          "git_sha": "b64ab13fd8f4147fcfa32d622ba204d43331a190"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "屏幕截图 2026-11-27 223603.png",
+      "width": 1749,
+      "height": 972,
+      "bytes": 2125014,
+      "sha256": "85babb4d1fd96063e71354aaed3f546f3684eb999766186e72dc289ec979c013",
+      "caption": [
+        "变形场景与书本／桌椅棋盘格",
+        "Deformed scene and book/furniture checkers",
+        "Verformte Szene und Schachbrett an Büchern/Möbeln"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-environment-lookdev/images/14-original.png",
+          "bytes": 2125014,
+          "sha256": "85babb4d1fd96063e71354aaed3f546f3684eb999766186e72dc289ec979c013",
+          "git_sha": "94ec5e17a5e77fcfd6821f0933efe7aba76f3bab"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-environment-lookdev/images/14-preview.webp",
+          "bytes": 230386,
+          "sha256": "5ffafed00be3dd3d148e2623925732ac4f8b9bbf43f05f0bbd306ee69c300147",
+          "git_sha": "fc396e0657662944e6d0fbe68389daffb5328de8"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "屏幕截图 2026-11-28 173224.png",
+      "width": 3663,
+      "height": 1771,
+      "bytes": 4688784,
+      "sha256": "567817aa0642c1fd8de5d26eb0eb8c0a1d0407b73621689f324704f9da4d3467",
+      "caption": [
+        "地板材质检查；闪烁尚未解决",
+        "Floor material inspection; flickering unresolved",
+        "Bodenmaterialprüfung; Flimmern ungelöst"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-environment-lookdev/images/15-original.png",
+          "bytes": 4688784,
+          "sha256": "567817aa0642c1fd8de5d26eb0eb8c0a1d0407b73621689f324704f9da4d3467",
+          "git_sha": "40200b836ffcd65b0af98c93a5f3903a14de1278"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-environment-lookdev/images/15-preview.webp",
+          "bytes": 172680,
+          "sha256": "97c5fae68920b3155cc6dec2d6afb1418ff1289d662aac47eff5f72e24120db5",
+          "git_sha": "67fd9fe2505a4a41cd419a9c0a0dc9362dd5a0bd"
+        }
+      ]
+    }
+  ]
+}

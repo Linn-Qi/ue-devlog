@@ -6,6 +6,17 @@
 </p>
 <!-- language-switch:end -->
 
+<a id="lookdev-nov23-28"></a>
+
+## Umgebungsgestaltung im November: Texturen und Materialien
+
+[Ablauf und 15 historische Screenshots](records/environment/texturing-and-look-development/README.md) — Painter-Collage, UV-/Materialprüfung, Sampler-Abwägung und UE-Lichtintegration. Das Bodenflimmern bleibt offen; spätere begrenzte Abnahmen und Stoppentscheidungen bleiben gültig.
+
+[![LOOK13 | Gestaltungsstand des verformten Traumraums](../../records/project/2026-12-14-environment-lookdev/images/13-preview.webp)](../../records/project/2026-12-14-environment-lookdev/images/13-original.png)
+
+Wiederverwendetes Klassenzimmerbild vom 26. November: visueller Stand, keine Laufzeitabnahme von Blueprint oder Plugin.
+
+
 
 
 <a id="overview"></a>

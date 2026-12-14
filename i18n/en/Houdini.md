@@ -6,6 +6,13 @@
 </p>
 <!-- language-switch:end -->
 
+<a id="lookdev-nov23-28"></a>
+
+## November environment art: texturing and materials
+
+[Full process and 15 historical screenshots](records/environment/texturing-and-look-development/README.md) — Painter collage, UV/material-slot checks, Sampler trade-offs and UE lighting integration. Floor flickering remains unresolved; later scoped acceptances and stop decisions remain unchanged.
+
+
 <a id="houdini-development-log"></a>
 
 # Houdini: Development and Production
