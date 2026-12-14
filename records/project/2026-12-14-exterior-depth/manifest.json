@@ -1,0 +1,444 @@
+{
+  "recorded": "2026-12-14",
+  "source_archives": [
+    "3A美术师是如何炼成的.7z.001",
+    "3A美术师是如何炼成的.7z.002",
+    "3A美术师是如何炼成的.7z.003"
+  ],
+  "policy": "14 original screenshots retained byte-for-byte, plus 1 newly AI-generated method illustration clearly distinguished from project evidence. Shared WebP previews; no native project modification.",
+  "images": [
+    {
+      "id": 1,
+      "name": "屏幕截图 2026-11-29 105307.png",
+      "width": 3382,
+      "height": 2152,
+      "bytes": 4601628,
+      "sha256": "7baba312b32ced4a04ec347a146cdc50aa0d39ad72f1001150a46f1220aa01a2",
+      "caption": [
+        "单体楼与参数化制作",
+        "Single-building procedural study",
+        "Prozedurale Studie eines Einzelgebäudes"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-exterior-depth/images/01-original.png",
+          "bytes": 4601628,
+          "sha256": "7baba312b32ced4a04ec347a146cdc50aa0d39ad72f1001150a46f1220aa01a2",
+          "git_sha": "cd90ba822aa173b39cb735936f7c858253410b73"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-exterior-depth/images/01-preview.webp",
+          "bytes": 211734,
+          "sha256": "6c14a63f6ab5fc6a16f6f8d3d50bd03cc4ab0e25309662e0ab88b2a80776c371",
+          "git_sha": "62305bc59212102255a108cdfa29ad4e0a59a33a"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "屏幕截图 2026-11-29 113236.png",
+      "width": 3574,
+      "height": 1800,
+      "bytes": 3336119,
+      "sha256": "d21d1d893f5790b1029c46d6cce6f4a8435e6d2f8ae3eaffa74be2807e643fa1",
+      "caption": [
+        "Houdini 楼群排列与节点",
+        "Building arrangement and nodes in Houdini",
+        "Gebäudeanordnung und Nodes in Houdini"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-exterior-depth/images/02-original.png",
+          "bytes": 3336119,
+          "sha256": "d21d1d893f5790b1029c46d6cce6f4a8435e6d2f8ae3eaffa74be2807e643fa1",
+          "git_sha": "003a31b2527228f5371c417c936e841d4cbc6009"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-exterior-depth/images/02-preview.webp",
+          "bytes": 128212,
+          "sha256": "38afcd536567a42addec16a9d1cf54a029b57ec4cde6b68b72255347b66c21b4",
+          "git_sha": "7ca84d01c2c417312f6cbde003a5cb276dd78a79"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "屏幕截图 2026-11-29 115306.png",
+      "width": 3703,
+      "height": 1864,
+      "bytes": 7144013,
+      "sha256": "af1f0396c0e5133922a85f1bbe13ea07dde1be53a37bf52d7eadac6497ca32d6",
+      "caption": [
+        "UE 中的室外楼群",
+        "Exterior buildings in UE",
+        "Außengebäude in UE"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-exterior-depth/images/03-original.png",
+          "bytes": 7144013,
+          "sha256": "af1f0396c0e5133922a85f1bbe13ea07dde1be53a37bf52d7eadac6497ca32d6",
+          "git_sha": "5a90bd0e880b2879267a8e8a4de29055cae81f6f"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-exterior-depth/images/03-preview.webp",
+          "bytes": 125510,
+          "sha256": "11e221c206770a1fd5ad27ddf937530d4a4a70434a4dedbe79818ec7e50787fc",
+          "git_sha": "6b4613e64ac9625acfd8c3bb7ce983e667ff1c41"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "屏幕截图 2026-11-29 134647.png",
+      "width": 2077,
+      "height": 1786,
+      "bytes": 5047172,
+      "sha256": "7e0fd2660025608510dd0a0628b5388f1fe3d8e75a80e0ada3d3d85832b8f683",
+      "caption": [
+        "室内机位与窗外楼体",
+        "Interior camera and buildings beyond the windows",
+        "Innenraumkamera und Gebäude vor den Fenstern"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-exterior-depth/images/04-original.png",
+          "bytes": 5047172,
+          "sha256": "7e0fd2660025608510dd0a0628b5388f1fe3d8e75a80e0ada3d3d85832b8f683",
+          "git_sha": "a1c03e6292ec1192987bbc7d1a20df99f44feae6"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-exterior-depth/images/04-preview.webp",
+          "bytes": 261782,
+          "sha256": "e6e5afcca7b23aa3f435d341c589d52dce73cd059bf9ec63ca674268dda58a14",
+          "git_sha": "64dc324a7d81be45e3cf7df65ab44710d33160cd"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "屏幕截图 2026-11-29 135800.png",
+      "width": 3763,
+      "height": 2104,
+      "bytes": 6000414,
+      "sha256": "348bb34af23ecf1f0e2c10ba238824af0017a183c6f00de45ad3674d0f091857",
+      "caption": [
+        "Pinterest 树木图像参考",
+        "Tree-image references on Pinterest",
+        "Baumbildreferenzen auf Pinterest"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-exterior-depth/images/05-original.png",
+          "bytes": 6000414,
+          "sha256": "348bb34af23ecf1f0e2c10ba238824af0017a183c6f00de45ad3674d0f091857",
+          "git_sha": "a0aff8a7e0da22a5a487a2d9344ec713697ae25a"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-exterior-depth/images/05-preview.webp",
+          "bytes": 267440,
+          "sha256": "e28233a6b6e41190bd14872e13a1f1d93ecc5ee6af25d9e94083c4305d001aa8",
+          "git_sha": "942971c1327e1ab076e698e2d32cef0e6bc094c7"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "屏幕截图 2026-11-29 145357.png",
+      "width": 1441,
+      "height": 1155,
+      "bytes": 1995550,
+      "sha256": "714a7d519af4dd2b690208b258c50a7618d2c893f796d2d7204f450b56ee448d",
+      "caption": [
+        "Houdini 远景树带",
+        "Distant tree band in Houdini",
+        "Entfernte Baumkulisse in Houdini"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-exterior-depth/images/06-original.png",
+          "bytes": 1995550,
+          "sha256": "714a7d519af4dd2b690208b258c50a7618d2c893f796d2d7204f450b56ee448d",
+          "git_sha": "227bd943c51df55182e3d108462b0d0d2a4b39e2"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-exterior-depth/images/06-preview.webp",
+          "bytes": 187370,
+          "sha256": "eebdc26ac8d90efbe0ef31e6e4dace8fb3db87c33254484f2730d74176d29198",
+          "git_sha": "d074424c424dea7c4a132037496ae640ceee78d8"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "屏幕截图 2026-11-29 154518.png",
+      "width": 2602,
+      "height": 1222,
+      "bytes": 4562834,
+      "sha256": "6f0428355b915d7f308b3fbd145f8731fcd753186af77250860b1814f00a572a",
+      "caption": [
+        "补充窗外远景后的教室",
+        "Classroom with the exterior background added",
+        "Klassenzimmer mit ergänztem Außenhintergrund"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-exterior-depth/images/07-original.png",
+          "bytes": 4562834,
+          "sha256": "6f0428355b915d7f308b3fbd145f8731fcd753186af77250860b1814f00a572a",
+          "git_sha": "c2f69b74432efab2ab85f0828c70dc564863243e"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-exterior-depth/images/07-preview.webp",
+          "bytes": 180230,
+          "sha256": "0ed45394ab6d30efb0fa4c05a0adb14a8f3261b17fd483b6c298e039319f2323",
+          "git_sha": "cf7335a487ebb2f06158fd01bd8e557c484cab8c"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "屏幕截图 2026-11-29 173111.png",
+      "width": 3046,
+      "height": 1792,
+      "bytes": 6745254,
+      "sha256": "794f3fc51fe232e05798ce25cc3b39c681b8bdd7f27bb8dbb23c2c018c55fd3e",
+      "caption": [
+        "门框与门扇形成前景层次",
+        "Door and frame establish foreground depth",
+        "Tür und Rahmen schaffen Vordergrundtiefe"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-exterior-depth/images/08-original.png",
+          "bytes": 6745254,
+          "sha256": "794f3fc51fe232e05798ce25cc3b39c681b8bdd7f27bb8dbb23c2c018c55fd3e",
+          "git_sha": "23dd4f8f3517489bba82f720c4266792ea8d98a2"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-exterior-depth/images/08-preview.webp",
+          "bytes": 171920,
+          "sha256": "0a362cfc07e2ed36923a4ba8f1603711b397060fdf511784650b4582a3f2d713",
+          "git_sha": "e93104bfa6b6bb24f34bd64b0b1c80adb3edd7e4"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "屏幕截图 2026-11-29 173411.png",
+      "width": 2593,
+      "height": 1753,
+      "bytes": 6230836,
+      "sha256": "224a46100495dbd8b7e9edf7ddea019ad188c957cdf1e95f7f163142a5345621",
+      "caption": [
+        "另一侧机位的室内构图",
+        "Interior composition from the opposite side",
+        "Innenraumkomposition von der anderen Seite"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-exterior-depth/images/09-original.png",
+          "bytes": 6230836,
+          "sha256": "224a46100495dbd8b7e9edf7ddea019ad188c957cdf1e95f7f163142a5345621",
+          "git_sha": "71a6cfa760f734dbb11ba469d9d4ac66c9fd5a99"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-exterior-depth/images/09-preview.webp",
+          "bytes": 209334,
+          "sha256": "5f562f519e3cd9cd717fa85e0dddd678fab1911f3b6da8f030d54a681c7914a9",
+          "git_sha": "e5f7327406cb3dc7f607cfb53ea1156eb6eb65aa"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "屏幕截图 2026-11-29 185541.png",
+      "width": 3558,
+      "height": 2028,
+      "bytes": 4119919,
+      "sha256": "a06abfcc7f624dd4e3d3c52e69ab16116f7f64c3c4644c8bc4ee235c9c306152",
+      "caption": [
+        "Painter 桌椅表面与纹理细节",
+        "Furniture surfaces and texture details in Painter",
+        "Möbeloberflächen und Texturdetails in Painter"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-exterior-depth/images/10-original.png",
+          "bytes": 4119919,
+          "sha256": "a06abfcc7f624dd4e3d3c52e69ab16116f7f64c3c4644c8bc4ee235c9c306152",
+          "git_sha": "f5edba13583051b63002e54a78fd61b29af31b40"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-exterior-depth/images/10-preview.webp",
+          "bytes": 198776,
+          "sha256": "f0cb777bdc25c8e3b539045172410d5ba05872ac31fa7eaf347c919c134941b5",
+          "git_sha": "6b1a7c76892272caa37aef44aef7ff6df5fa3ab7"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "屏幕截图 2026-11-29 224141.png",
+      "width": 3216,
+      "height": 1951,
+      "bytes": 3392851,
+      "sha256": "ab288e417630c479abd0faec9c19f176d23343e5e7c4528afdd55b2422d9aa7b",
+      "caption": [
+        "Painter 墙报与二维布局",
+        "Wall notices and 2D layout in Painter",
+        "Wandanschläge und 2D-Layout in Painter"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-exterior-depth/images/11-original.png",
+          "bytes": 3392851,
+          "sha256": "ab288e417630c479abd0faec9c19f176d23343e5e7c4528afdd55b2422d9aa7b",
+          "git_sha": "271fde186ab46006677c090556fa0f3e14e25305"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-exterior-depth/images/11-preview.webp",
+          "bytes": 146080,
+          "sha256": "2ecad9d16790aa72f6412793eb39877362759e87b4057dd1735ed8ac364f72e5",
+          "git_sha": "9c0843ca8ca11ca6479c37aab2622e816836ed82"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "屏幕截图 2026-12-03 200921.png",
+      "width": 3726,
+      "height": 2029,
+      "bytes": 3255874,
+      "sha256": "0dec8664f8561c0b525c47b00713c787a401b12c74bef4f14b0aad17fc9dbbc9",
+      "caption": [
+        "SpeedTree 树模型预览",
+        "Tree-model preview in SpeedTree",
+        "Baummodellvorschau in SpeedTree"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-exterior-depth/images/12-original.png",
+          "bytes": 3255874,
+          "sha256": "0dec8664f8561c0b525c47b00713c787a401b12c74bef4f14b0aad17fc9dbbc9",
+          "git_sha": "4efb5b73af2412e26654e654636aebfbdac49aa3"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-exterior-depth/images/12-preview.webp",
+          "bytes": 210428,
+          "sha256": "6db3d79decb35abb156697db0ce32a212e50db43484bcc587a618e71f6b7e8df",
+          "git_sha": "ed1a58154c917928ff65fbcb7cca5dd51d8db726"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "屏幕截图 2026-12-03 213730.png",
+      "width": 3589,
+      "height": 1915,
+      "bytes": 6453693,
+      "sha256": "569f69568830c687519c40eecbb4638b85f280ca0824c2f92bb0b2552f45d69d",
+      "caption": [
+        "操场图像与 UE 材质整合",
+        "Sports-ground imagery and UE material integration",
+        "Sportplatzbild und UE-Materialintegration"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-exterior-depth/images/13-original.png",
+          "bytes": 6453693,
+          "sha256": "569f69568830c687519c40eecbb4638b85f280ca0824c2f92bb0b2552f45d69d",
+          "git_sha": "edca03bf3b4833f63db985ab7fe1620fee07755e"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-exterior-depth/images/13-preview.webp",
+          "bytes": 227292,
+          "sha256": "aa5c22dbd5cec4c759bb417b9851959ee9b9e33d67236df8fa278f33874172d4",
+          "git_sha": "1871218e8eb229df09870f2f4c95650e9ccdbd46"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "屏幕截图 2026-12-03 230818.png",
+      "width": 1873,
+      "height": 1218,
+      "bytes": 3537370,
+      "sha256": "9e0156ca6229c97aa0091d75c009a52d365838b630ed349f5b985b3efc28bbfe",
+      "caption": [
+        "墙报完成贴图后的室内近景",
+        "Interior close view of the textured display boards",
+        "Innenraumnahansicht der texturierten Wandtafeln"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-exterior-depth/images/14-original.png",
+          "bytes": 3537370,
+          "sha256": "9e0156ca6229c97aa0091d75c009a52d365838b630ed349f5b985b3efc28bbfe",
+          "git_sha": "c94a70a9a6ca8a4059c38fbfc7e942e49ea28ee4"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-exterior-depth/images/14-preview.webp",
+          "bytes": 155680,
+          "sha256": "098095c65294b9baccdf88d6ee7d3fbc0b3d61c84f8b4e72690c6eb284235bda",
+          "git_sha": "03c8a9b7d7124fe0d976cc8ee121d04bb6993638"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Clay-assisted communication illustration",
+      "source": "AI-generated for this documentation on 2026-12-14",
+      "not_project_evidence": true,
+      "caption": [
+        "AI 方法示意：橡皮泥—拍照标注—参数化草模—人工对照",
+        "AI method illustration: clay, annotated views, parametric blockout, human comparison",
+        "KI-Methodenbild: Knetmasse, markierte Ansichten, parametrischer Blockout, menschlicher Vergleich"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-exterior-depth/images/15-original.png",
+          "bytes": 1802130,
+          "sha256": "1e78b8320e9bff3e11cbe69eda01d547699435bcd08f1dadd02fe1528d16b9da",
+          "git_sha": "69877cb888e336a58eebc294b9c332365cb1560f"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-exterior-depth/images/15-preview.webp",
+          "bytes": 142172,
+          "sha256": "b1504db4ac3722f1308ff23f45118034e2d05092ec8afd53a10aadb122a2cf18",
+          "git_sha": "eb2217f4cff9dbda433dcc13daed871e03009de1"
+        }
+      ]
+    }
+  ]
+}

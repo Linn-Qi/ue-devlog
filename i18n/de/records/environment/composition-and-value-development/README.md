@@ -120,3 +120,8 @@ Anhand früherer Materialien lassen sich der normale Klassenraum, der violett-wa
 
 **Die Geschwindigkeit einer Collage entsteht aus gestalterischer Erfahrung und zügiger Auswahl, nicht aus möglichst viel Material.** Große Beziehungen zuerst prüfen, dann eine eigene Szene entwickeln. Parallel liefen technische Versuche weiter: [codegestützte Kleinasset-Produktion](../../houdini/code-assisted-prop-production/README.md) und [weitere Checker-UV-Prüfungen](../../houdini/uv-and-material-workflow/README.md#checker-tests-nov19-20).
 
+
+
+## Danach: Hintergrundtiefe und Kompositionsverfeinerung
+
+[Hintergrundtiefe und Detailarbeit](../exterior-depth-and-detail/README.md) — Gebäude, entfernte Baumkulisse, ein näherer Baum und ein Sportplatzbild ergänzen die Szene. Eine Tür rahmt den Vordergrund; Papier- und Oberflächendetails folgen. Originale bleiben erhalten, Licht wird weiter iteriert.

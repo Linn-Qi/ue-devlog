@@ -117,3 +117,12 @@
 **LOOK15 | 2026-11-28 173224 — 地板材质检查；闪烁尚未解决**
 
 [原图来源与校验清单](../../project/2026-12-14-environment-lookdev/manifest.json)
+
+
+## 后续：远景补全与构图细化
+
+[远景补全与细节深化](../exterior-depth-and-detail/README.md) — 继续补充楼群、远景树带、近景树和操场，以门框建立前景层次，再补墙报与表面细节。原图均保留，灯光持续迭代。
+
+[![DEPTH14 | 墙报完成贴图后的室内近景](../../project/2026-12-14-exterior-depth/images/14-preview.webp)](../../project/2026-12-14-exterior-depth/images/14-original.png)
+
+230818（2026-12-03）：补在纸张／墙报制作之后的已贴图画面。

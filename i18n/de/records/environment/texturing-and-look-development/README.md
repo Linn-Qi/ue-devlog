@@ -117,3 +117,12 @@ Damit endet vorerst der Kunstrückblick; anschließend folgt die technische Entw
 **LOOK15 | 2026-11-28 173224 — Bodenmaterialprüfung; Flimmern ungelöst**
 
 [Originalbilder und Prüfsummen](../../../../../records/project/2026-12-14-environment-lookdev/manifest.json)
+
+
+## Danach: Hintergrundtiefe und Kompositionsverfeinerung
+
+[Hintergrundtiefe und Detailarbeit](../exterior-depth-and-detail/README.md) — Gebäude, entfernte Baumkulisse, ein näherer Baum und ein Sportplatzbild ergänzen die Szene. Eine Tür rahmt den Vordergrund; Papier- und Oberflächendetails folgen. Originale bleiben erhalten, Licht wird weiter iteriert.
+
+[![DEPTH14 | Innenraumnahansicht der texturierten Wandtafeln](../../../../../records/project/2026-12-14-exterior-depth/images/14-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/14-original.png)
+
+230818 (03.12.2026): texturierter Stand nach der Papier-/Wandtafelarbeit.

@@ -1,0 +1,112 @@
+<!-- language-switch:start -->
+<p align="right">
+  <a href="../../../../../records/environment/exterior-depth-and-detail/README.md"><kbd>中文</kbd></a> ·
+  <a href="../../../../../i18n/en/records/environment/exterior-depth-and-detail/README.md"><kbd>English</kbd></a> ·
+  <a href="README.md"><kbd>Deutsch ✓</kbd></a>
+</p>
+<!-- language-switch:end -->
+
+# Hintergrundtiefe, Vordergrundrahmung und Detailarbeit
+
+Aktualisiert: 2026-12-14
+
+[Umgebung](../../../Environment.md) · [Vorherige Phase: Texturen und Materialien](../texturing-and-look-development/README.md) · [Kompositionsentwicklung](../composition-and-value-development/README.md) · [Früherer Technikbericht zu Stadt und Hintergrundvegetation](../../../Houdini.md#city-forest-20261129)
+
+## 1. Vom Innenraum zur räumlichen Tiefe
+
+Tische bilden den Vordergrund, der Klassenraum den Mittelgrund; Fenster und Licht schaffen bereits Raum. Es fehlte ein überzeugender Hintergrund. Statt nur weitere Innenraumobjekte hinzuzufügen, ergänzte ich Gebäude, Vegetation und Boden, um Innen und Außen aus dem vorgesehenen Kamerablick zu verbinden. Die 14 erhaltenen Screenshots stammen vom 29. November und 3. Dezember 2026. Der AAA-Titel des Archivs ist ein Quelldateiname, keine Qualitätszertifizierung.
+
+
+## 2. Houdini-Gebäude: steuerbare Module beschreiben
+
+105307 zeigt ein Einzelgebäude, 113236 die Gebäudeanordnung mit Nodes, 115306 die Gebäude in UE und 134647 ihre Einbindung durch die Klassenraumfenster. Houdini erzeugt die prozeduralen Gebäude; UE integriert sie. Damit wird meine mündliche Korrektur zur Zuständigkeit der Programme berücksichtigt.
+
+Mein Vergleich ist ein Roboter, der Lego zusammensetzt: Volumen, Abmessungen, Öffnungen, wiederholte Module und unabhängige Regler müssen beschrieben werden. KI erzeugt leicht unnötige Funktionen. Deshalb zuerst die für die aktuelle Kamera nötigen Regler festlegen und gezielt erweitern. Sichtbare Regler und Nodes belegen eine Oberfläche, keine Prüfung aller Funktionen, des gesamten Netzwerks oder eines HDA-Pakets. Hier werden weder neue HDA-Dateien noch Quellskripte geliefert; ältere Belege zum Stadtgenerator behalten ihren eigenen Umfang.
+
+[![DEPTH01 | 2026-11-29 105307 — Prozedurale Studie eines Einzelgebäudes](../../../../../records/project/2026-12-14-exterior-depth/images/01-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/01-original.png)
+
+**DEPTH01 | 2026-11-29 105307 — Prozedurale Studie eines Einzelgebäudes**
+
+[![DEPTH02 | 2026-11-29 113236 — Gebäudeanordnung und Nodes in Houdini](../../../../../records/project/2026-12-14-exterior-depth/images/02-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/02-original.png)
+
+**DEPTH02 | 2026-11-29 113236 — Gebäudeanordnung und Nodes in Houdini**
+
+[![DEPTH03 | 2026-11-29 115306 — Außengebäude in UE](../../../../../records/project/2026-12-14-exterior-depth/images/03-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/03-original.png)
+
+**DEPTH03 | 2026-11-29 115306 — Außengebäude in UE**
+
+[![DEPTH04 | 2026-11-29 134647 — Innenraumkamera und Gebäude vor den Fenstern](../../../../../records/project/2026-12-14-exterior-depth/images/04-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/04-original.png)
+
+**DEPTH04 | 2026-11-29 134647 — Innenraumkamera und Gebäude vor den Fenstern**
+
+## 3. Räumliche Absicht mit Knetmasse vermitteln
+
+Mein vorgeschlagenes Hilfsmittel: ein Volumen aus Knetmasse formen oder skizzieren, Vorder- und Seitenansicht aufnehmen und Abmessungen, Öffnungen sowie wichtige Beziehungen markieren. Die KI soll die Referenz analysieren und Modellierungsanforderungen formulieren. Zuerst einen einfachen Blockout manuell vergleichen, dann Nodes und Parameter erweitern.
+
+Die folgende Abbildung ist eine neu erzeugte **KI-Methodenillustration**, kein Foto meines realen Modells, kein Software-Screenshot und kein geprüfter automatischer Rekonstruktionsablauf. Bilder verringern Mehrdeutigkeit, bestimmen aber weder exakte Maße noch verdeckte Geometrie oder Produktionstopologie. Textliche Vorgaben und menschliche Kontrolle bleiben nötig.
+
+[![DEPTH15 | Für diesen Eintrag erzeugt — KI-Methodenbild: Knetmasse, markierte Ansichten, parametrischer Blockout, menschlicher Vergleich](../../../../../records/project/2026-12-14-exterior-depth/images/15-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/15-original.png)
+
+**DEPTH15 | Für diesen Eintrag erzeugt — KI-Methodenbild: Knetmasse, markierte Ansichten, parametrischer Blockout, menschlicher Vergleich**
+
+## 4. Baumkulisse und nahe Bäume getrennt lösen
+
+135800 dokumentiert die Suche nach Baumbildreferenzen auf Pinterest. Nach dem Vorbild der Architekturdarstellung brachte ich Baumbilder beziehungsweise transparente Karten nach Houdini und ordnete eine entfernte Baumkulisse an. 145357 zeigt die Anordnung, 154518 den Blick von innen. Die Referenzen belegen keinen Download vollständiger 3D-Baummodelle. Anfangs wirkten die Farben zu dunkel; Vegetation und Gebäude mussten aus der Kamera verglichen werden.
+
+Ein näherer Baum benötigte einen anderen Detailgrad. In 200921 ist **SpeedTree Modeler 10.0.0** lesbar; damit lässt sich der mündliche Name „spring tree“ zuordnen. Ich brauchte ein verwendbares Baummodell und untersuchte nicht den gesamten Generierungs-, Wind- oder Optimierungsablauf. Das Bild zeigt eine Vorschau in der Anwendung, keine spätere UE-, LOD-, Wind- oder Performanceabnahme. Zu 2200748 gibt es keine separate Datei; verwendet wird das eindeutig vorhandene 200921.
+
+[![DEPTH05 | 2026-11-29 135800 — Baumbildreferenzen auf Pinterest](../../../../../records/project/2026-12-14-exterior-depth/images/05-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/05-original.png)
+
+**DEPTH05 | 2026-11-29 135800 — Baumbildreferenzen auf Pinterest**
+
+[![DEPTH06 | 2026-11-29 145357 — Entfernte Baumkulisse in Houdini](../../../../../records/project/2026-12-14-exterior-depth/images/06-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/06-original.png)
+
+**DEPTH06 | 2026-11-29 145357 — Entfernte Baumkulisse in Houdini**
+
+[![DEPTH07 | 2026-11-29 154518 — Klassenzimmer mit ergänztem Außenhintergrund](../../../../../records/project/2026-12-14-exterior-depth/images/07-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/07-original.png)
+
+**DEPTH07 | 2026-11-29 154518 — Klassenzimmer mit ergänztem Außenhintergrund**
+
+[![DEPTH12 | 2026-12-03 200921 — Baummodellvorschau in SpeedTree](../../../../../records/project/2026-12-14-exterior-depth/images/12-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/12-original.png)
+
+**DEPTH12 | 2026-12-03 200921 — Baummodellvorschau in SpeedTree**
+
+## 5. Sportplatztextur: Aufwand nach Kamerabedarf
+
+213730 zeigt den Sportplatz zwischen den Gebäuden und seinen UE-Materialgraphen. Ich nutzte den Collageansatz aus Architekturbildern: Ein Sportplatzbild trägt die Bodeninformation, ergänzt durch Farb- und Materialanpassungen, statt jedes Bahnendetail zu modellieren. Das dient diesem Hintergrundblick, nicht einem vollständig bespielbaren Sportplatz; ein Performancegewinn wurde nicht gemessen. Nähere Kameras, stärkere Parallaxe oder Interaktion erfordern eine neue Entscheidung über echte Geometrie.
+
+[![DEPTH13 | 2026-12-03 213730 — Sportplatzbild und UE-Materialintegration](../../../../../records/project/2026-12-14-exterior-depth/images/13-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/13-original.png)
+
+**DEPTH13 | 2026-12-03 213730 — Sportplatzbild und UE-Materialintegration**
+
+## 6. Vordergrundrahmung, Oberflächendetails und Lichtiteration
+
+In 173111 erzeugen die nahe Tür und ihr Rahmen eine Vordergrundüberlagerung. Helle Fenster, wiederholte Tische und die entfernte Tafel schaffen Tiefe. 173411 wechselt die Seite und rahmt den helleren Raum mit den Wandtafeln durch eine Öffnung. Das näherte sich meiner gewünschten Komposition. Mehr Details sind nicht automatisch besser: Vordergrundobjekte sollen den Blick führen, ohne das Motiv unbeabsichtigt zu verdecken. Dies ist eine Bildanalyse, kein Nachweis dokumentierter Parameter jeder Kameraänderung.
+
+Danach verfeinerte ich Stuhl- und andere Oberflächen und ergänzte Wandanschläge. 185541 zeigt Möbeloberflächen in Painter, 224141 Papierbilder und das 2D-Layout. 230818 ist die texturierte Nahansicht der Wandtafeln vom 3. Dezember und folgt wie gewünscht auf die Papierherstellung.
+
+Ich begann, mit Height die wahrgenommene Tiefe von Oberflächendetails zu steuern. Height sind Höhendaten für mögliche Bump-/Normalenerzeugung oder Displacement, keine automatische zusätzliche Geometrie. Das Ergebnis hängt von Anwendung, Kanälen und Materialeinstellungen ab; die Bilder belegen keine vollständige Konvertierungsimplementierung.
+
+Die Beleuchtung blieb ein iterativer Prozess: Nach Gebäuden, Baumkulisse oder Oberflächendetails mussten Helligkeitswerte, Farben und Motiv aus der finalen Kamera neu beurteilt werden. Bildschirmhelligkeit, Farbeinstellungen und Betrachtungsumgebung können die Wirkung verändern; ohne Kalibrierungsmessung ist die Ursache hier nicht bestimmt. Damit endet diese Gestaltungsphase vor dem nächsten Technikbericht. Die historischen Bilder erklären nicht sämtliche UV-, Glas- oder Flimmerprobleme für gelöst.
+
+[![DEPTH08 | 2026-11-29 173111 — Tür und Rahmen schaffen Vordergrundtiefe](../../../../../records/project/2026-12-14-exterior-depth/images/08-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/08-original.png)
+
+**DEPTH08 | 2026-11-29 173111 — Tür und Rahmen schaffen Vordergrundtiefe**
+
+[![DEPTH09 | 2026-11-29 173411 — Innenraumkomposition von der anderen Seite](../../../../../records/project/2026-12-14-exterior-depth/images/09-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/09-original.png)
+
+**DEPTH09 | 2026-11-29 173411 — Innenraumkomposition von der anderen Seite**
+
+[![DEPTH10 | 2026-11-29 185541 — Möbeloberflächen und Texturdetails in Painter](../../../../../records/project/2026-12-14-exterior-depth/images/10-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/10-original.png)
+
+**DEPTH10 | 2026-11-29 185541 — Möbeloberflächen und Texturdetails in Painter**
+
+[![DEPTH11 | 2026-11-29 224141 — Wandanschläge und 2D-Layout in Painter](../../../../../records/project/2026-12-14-exterior-depth/images/11-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/11-original.png)
+
+**DEPTH11 | 2026-11-29 224141 — Wandanschläge und 2D-Layout in Painter**
+
+[![DEPTH14 | 2026-12-03 230818 — Innenraumnahansicht der texturierten Wandtafeln](../../../../../records/project/2026-12-14-exterior-depth/images/14-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/14-original.png)
+
+**DEPTH14 | 2026-12-03 230818 — Innenraumnahansicht der texturierten Wandtafeln**
+
+[Originalbildverzeichnis](../../../../../records/project/2026-12-14-exterior-depth/manifest.json)

@@ -117,3 +117,12 @@ This closes the art recap for now; technical development continues next. These h
 **LOOK15 | 2026-11-28 173224 — Floor material inspection; flickering unresolved**
 
 [Source images and checksums](../../../../../records/project/2026-12-14-environment-lookdev/manifest.json)
+
+
+## Next: background depth and composition refinement
+
+[Background depth and detail refinement](../exterior-depth-and-detail/README.md) — Buildings, distant tree bands, a nearer tree and sports-ground imagery extend the scene; a door frames the foreground, followed by paper and surface details. Originals retained; lighting remains iterative.
+
+[![DEPTH14 | Interior close view of the textured display boards](../../../../../records/project/2026-12-14-exterior-depth/images/14-preview.webp)](../../../../../records/project/2026-12-14-exterior-depth/images/14-original.png)
+
+230818 (2026-12-03): textured result following the paper/display-board work.

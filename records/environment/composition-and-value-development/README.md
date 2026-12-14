@@ -175,3 +175,8 @@
 - Clive Bell, *Art* (1914)，尤其是“Significant Form”相关论述：[Project Gutenberg 全文](https://www.gutenberg.org/files/16917/16917-h/16917-h.htm)。
 - John Dewey, *Art as Experience* (1934)：[Stanford Encyclopedia of Philosophy — Dewey’s Aesthetics](https://plato.stanford.edu/entries/dewey-aesthetics/)。
 - Immanuel Kant, *Critique of the Power of Judgment* (1790)：[Stanford Encyclopedia of Philosophy — Kant’s Aesthetics and Teleology](https://plato.stanford.edu/entries/kant-aesthetics/)。
+
+
+## 后续：远景补全与构图细化
+
+[远景补全与细节深化](../exterior-depth-and-detail/README.md) — 继续补充楼群、远景树带、近景树和操场，以门框建立前景层次，再补墙报与表面细节。原图均保留，灯光持续迭代。

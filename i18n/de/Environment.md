@@ -6,6 +6,13 @@
 </p>
 <!-- language-switch:end -->
 
+<a id="exterior-depth-nov29-dec03"></a>
+
+## Hintergrundtiefe und Detailarbeit
+
+[Hintergrundtiefe und Detailarbeit](records/environment/exterior-depth-and-detail/README.md) — 29. Nov.–3. Dez. 2026: Gebäude, Baumkulisse, näherer SpeedTree, Sportplatzbild, Vordergrundrahmung und Wandanschläge; 14 historische Screenshots und eine neu erzeugte Knetmassen-Methodenillustration.
+
+
 <a id="lookdev-nov23-28"></a>
 
 ## Umgebungsgestaltung im November: Texturen und Materialien

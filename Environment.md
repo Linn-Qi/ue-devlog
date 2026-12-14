@@ -6,6 +6,13 @@
 </p>
 <!-- language-switch:end -->
 
+<a id="exterior-depth-nov29-dec03"></a>
+
+## 远景补全与细节深化
+
+[远景补全与细节深化](records/environment/exterior-depth-and-detail/README.md) — 2026-11-29 至 12-03：楼群、树带、近景 SpeedTree、操场贴图、前景框景与墙报；14 张历史截图和 1 张新生成的橡皮泥方法示意。
+
+
 <a id="lookdev-nov23-28"></a>
 
 ## 11 月环境美术：贴图与材质整合

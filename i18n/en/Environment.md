@@ -6,6 +6,13 @@
 </p>
 <!-- language-switch:end -->
 
+<a id="exterior-depth-nov29-dec03"></a>
+
+## Background depth and detail refinement
+
+[Background depth and detail refinement](records/environment/exterior-depth-and-detail/README.md) — 29 Nov–3 Dec 2026: buildings, tree bands, a nearer SpeedTree, sports-ground imagery, foreground framing and wall notices; 14 historical screenshots and one newly generated clay-method illustration.
+
+
 <a id="lookdev-nov23-28"></a>
 
 ## November environment art: texturing and materials

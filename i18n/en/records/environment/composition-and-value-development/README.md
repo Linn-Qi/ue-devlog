@@ -120,3 +120,8 @@ Content shared with earlier material identifies the normal classroom, the purple
 
 **Collage efficiency comes from accumulated visual judgment and quick selection, not simply more source material.** Start with broad relationships, then develop an individual scene. Technical research continued alongside it: [code-assisted small-prop production](../../houdini/code-assisted-prop-production/README.md) and [later checker-UV tests](../../houdini/uv-and-material-workflow/README.md#checker-tests-nov19-20).
 
+
+
+## Next: background depth and composition refinement
+
+[Background depth and detail refinement](../exterior-depth-and-detail/README.md) — Buildings, distant tree bands, a nearer tree and sports-ground imagery extend the scene; a door frames the foreground, followed by paper and surface details. Originals retained; lighting remains iterative.
