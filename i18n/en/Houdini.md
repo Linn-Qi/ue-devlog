@@ -298,6 +298,56 @@ The actual workaround used that day: create SOPs directly in the existing editab
 ---
 
 
+<a id="word-20261214-walls"></a>
+
+## Word process images: walls, openings, and parameter interfaces
+
+These images were extracted directly from my uploaded Word document on 2026-12-14 to illustrate related production stages. The document contains no individual captions; grouping follows visible content. Production dates and versions are unconfirmed, so these screenshots do not certify a particular version discussed below. Original pixels and file bytes are preserved; small-text clarity is limited by the embedded source images.
+
+[All 29 images and source index](records/project/2026-12-14-word-process-images/README.md)
+
+![IMG001 | HDA creation dialog and asset node](../../records/project/2026-12-14-word-process-images/images/img001-3fa0a2d7d7e8.png)
+
+**IMG001｜HDA creation dialog and asset node** · 564 × 495 px
+
+![IMG010 | Color-coded wall segments](../../records/project/2026-12-14-word-process-images/images/img010-f4d12a073dde.png)
+
+**IMG010｜Color-coded wall segments** · 665 × 339 px
+
+![IMG011 | Room enclosure and doorway geometry](../../records/project/2026-12-14-word-process-images/images/img011-de1660787a8a.png)
+
+**IMG011｜Room enclosure and doorway geometry** · 586 × 310 px
+
+![IMG012 | Door element and separated wall segments](../../records/project/2026-12-14-word-process-images/images/img012-b8dfb64bd1e0.png)
+
+**IMG012｜Door element and separated wall segments** · 468 × 260 px
+
+![IMG013 | Doorway wall and node network](../../records/project/2026-12-14-word-process-images/images/img013-27cad6f93ba1.png)
+
+**IMG013｜Doorway wall and node network** · 655 × 329 px
+
+![IMG015 | Window openings and parameter-editing interface](../../records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png)
+
+**IMG015｜Window openings and parameter-editing interface** · 677 × 386 px
+
+![IMG016 | Window-wall code editor and geometry preview](../../records/project/2026-12-14-word-process-images/images/img016-514ab6b9eabd.png)
+
+**IMG016｜Window-wall code editor and geometry preview** · 541 × 382 px
+
+![IMG018 | Window walls and room structure preview](../../records/project/2026-12-14-word-process-images/images/img018-5850b59089aa.png)
+
+**IMG018｜Window walls and room structure preview** · 458 × 237 px
+
+![IMG008 | Interface editing for Houdini door-control parameters](../../records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png)
+
+**IMG008｜Interface editing for Houdini door-control parameters** · 520 × 436 px
+
+![IMG009 | Room-wall and doorway modeling preview in Houdini](../../records/project/2026-12-14-word-process-images/images/img009-897215cb40e8.png)
+
+**IMG009｜Room-wall and doorway modeling preview in Houdini** · 578 × 414 px
+
+---
+
 <a id="project-overview"></a>
 
 ## Project Overview
@@ -1158,6 +1208,36 @@ The version reread this time contains two subdivision nodes with different group
 
 ---
 
+<a id="word-20261214-desks"></a>
+
+## Word process images: desk/chair generation, scattering, and nodes
+
+These images were extracted directly from my uploaded Word document on 2026-12-14 to illustrate related production stages. The document contains no individual captions; grouping follows visible content. Production dates and versions are unconfirmed, so these screenshots do not certify a particular version discussed below. Original pixels and file bytes are preserved; small-text clarity is limited by the embedded source images.
+
+[All 29 images and source index](records/project/2026-12-14-word-process-images/README.md)
+
+![IMG019 | Desk/chair distribution and generation network in Houdini](../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
+
+**IMG019｜Desk/chair distribution and generation network in Houdini** · 626 × 342 px
+
+![IMG022 | Desk/chair scatter with parameters and nodes](../../records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png)
+
+**IMG022｜Desk/chair scatter with parameters and nodes** · 569 × 273 px
+
+![IMG028 | Desktop props, desk/chair layout, and node organization](../../records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png)
+
+**IMG028｜Desktop props, desk/chair layout, and node organization** · 1268 × 808 px
+
+![IMG029 | Classroom assets and organized node network](../../records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png)
+
+**IMG029｜Classroom assets and organized node network** · 1267 × 817 px
+
+![IMG005 | Desk/chair array and attribute table in Houdini](../../records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png)
+
+**IMG005｜Desk/chair array and attribute table in Houdini** · 706 × 363 px
+
+---
+
 <a id="procedural-workflow"></a>
 
 ## Procedural Workflow
@@ -1355,6 +1435,46 @@ Any UV update should synchronize Painter's input mesh and the corresponding UE s
 - Remove a `hou.Node` from lists before deleting it; equality comparisons involving deleted nodes may raise `ObjectWasDeleted`.
 - Back up first and Save As with a short filename; restore original connections when checks fail.
 - “Script finished” does not mean “final image and full-sequence animation passed.”
+
+<a id="word-20261214-engine"></a>
+
+## Word process images: Houdini–UE integration and inspection
+
+These images were extracted directly from my uploaded Word document on 2026-12-14 to illustrate related production stages. The document contains no individual captions; grouping follows visible content. Production dates and versions are unconfirmed, so these screenshots do not certify a particular version discussed below. Original pixels and file bytes are preserved; small-text clarity is limited by the embedded source images.
+
+[All 29 images and source index](records/project/2026-12-14-word-process-images/README.md)
+
+![IMG002 | Houdini asset and basic geometry in UE](../../records/project/2026-12-14-word-process-images/images/img002-6143351455d8.png)
+
+**IMG002｜Houdini asset and basic geometry in UE** · 583 × 344 px
+
+![IMG020 | Desk/chair array and display colors in UE](../../records/project/2026-12-14-word-process-images/images/img020-a4e23a6121e6.png)
+
+**IMG020｜Desk/chair array and display colors in UE** · 577 × 310 px
+
+![IMG004 | UE scene alongside the Houdini desk/chair window](../../records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png)
+
+**IMG004｜UE scene alongside the Houdini desk/chair window** · 645 × 327 px
+
+![IMG006 | Low-angle chair and desk-leg inspection in UE](../../records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png)
+
+**IMG006｜Low-angle chair and desk-leg inspection in UE** · 427 × 410 px
+
+![IMG017 | Room asset and parameter panel in UE](../../records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png)
+
+**IMG017｜Room asset and parameter panel in UE** · 469 × 212 px
+
+![IMG007 | Houdini-related entries in the UE plugin list](../../records/project/2026-12-14-word-process-images/images/img007-94f58b8570a1.png)
+
+**IMG007｜Houdini-related entries in the UE plugin list** · 611 × 365 px
+
+![IMG021 | UE Message Log: diagnostic interface](../../records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png)
+
+**IMG021｜UE Message Log: diagnostic interface** · 594 × 346 px
+
+The plugin list and Message Log record configuration and diagnostic views only; they do not validate every plugin feature or packaging workflow.
+
+---
 
 <a id="unreal-engine-integration"></a>
 

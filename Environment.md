@@ -63,6 +63,24 @@
 
 ---
 
+<a id="word-20261214-lighting"></a>
+
+## Word 过程图：教室场景与灯光预览
+
+本组图片于 2026-12-14 从本人上传的 Word 文档中直接提取，用于展示相关制作阶段。原文没有逐图说明，分组依据画面内容；具体制作日期与版本尚未确认，不将这些截图视为下文某个特定版本的验收。保留原始像素与文件字节；小字清晰度受 Word 内嵌原图限制。
+
+[全部 29 张图片与来源索引](records/project/2026-12-14-word-process-images/README.md)
+
+![IMG014 | UE 中的墙体与桌椅场景预览](records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png)
+
+**IMG014｜UE 中的墙体与桌椅场景预览** · 534 × 351 px
+
+![IMG003 | UE 中的日光教室与桌椅材质预览](records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png)
+
+**IMG003｜UE 中的日光教室与桌椅材质预览** · 620 × 306 px
+
+---
+
 <a id="phase-2--lighting-exploration"></a>
 
 ## 阶段 2——灯光探索

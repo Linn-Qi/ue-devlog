@@ -63,6 +63,24 @@ Eine spielbare Umgebungsstruktur stand bereits vor Beginn der Asset-Produktion f
 
 ---
 
+<a id="word-20261214-lighting"></a>
+
+## Word-Prozessbilder: Klassenraum- und Lichtvorschauen
+
+Diese Bilder wurden am 2026-12-14 direkt aus meinem hochgeladenen Word-Dokument extrahiert und zeigen zugehörige Produktionsphasen. Das Dokument enthält keine einzelnen Bildunterschriften; die Zuordnung folgt dem sichtbaren Inhalt. Produktionsdatum und Version sind unbestätigt, daher belegen die Bilder keine bestimmte Abnahme der unten beschriebenen Versionen. Originalpixel und Dateibytes bleiben erhalten; die Lesbarkeit kleiner Schrift ist durch die eingebetteten Originale begrenzt.
+
+[Alle 29 Bilder und Quellenverzeichnis](records/project/2026-12-14-word-process-images/README.md)
+
+![IMG014 | Wand- und Tisch/Stuhl-Vorschau in UE](../../records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png)
+
+**IMG014｜Wand- und Tisch/Stuhl-Vorschau in UE** · 534 × 351 px
+
+![IMG003 | Klassenraum bei Tageslicht und Tisch/Stuhl-Materialvorschau in UE](../../records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png)
+
+**IMG003｜Klassenraum bei Tageslicht und Tisch/Stuhl-Materialvorschau in UE** · 620 × 306 px
+
+---
+
 <a id="phase-2--lighting-exploration"></a>
 
 ## Phase 2 – Erkundung der Beleuchtung

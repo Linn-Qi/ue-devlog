@@ -298,6 +298,56 @@ for m in hou.node("/mat").children():
 ---
 
 
+<a id="word-20261214-walls"></a>
+
+## Word 过程图：墙体、门窗与参数化界面
+
+本组图片于 2026-12-14 从本人上传的 Word 文档中直接提取，用于展示相关制作阶段。原文没有逐图说明，分组依据画面内容；具体制作日期与版本尚未确认，不将这些截图视为下文某个特定版本的验收。保留原始像素与文件字节；小字清晰度受 Word 内嵌原图限制。
+
+[全部 29 张图片与来源索引](records/project/2026-12-14-word-process-images/README.md)
+
+![IMG001 | HDA 创建对话框与资产节点](records/project/2026-12-14-word-process-images/images/img001-3fa0a2d7d7e8.png)
+
+**IMG001｜HDA 创建对话框与资产节点** · 564 × 495 px
+
+![IMG010 | 分段墙体的颜色区分预览](records/project/2026-12-14-word-process-images/images/img010-f4d12a073dde.png)
+
+**IMG010｜分段墙体的颜色区分预览** · 665 × 339 px
+
+![IMG011 | 房间围合与门洞模型](records/project/2026-12-14-word-process-images/images/img011-de1660787a8a.png)
+
+**IMG011｜房间围合与门洞模型** · 586 × 310 px
+
+![IMG012 | 门体与两侧墙段的拆分预览](records/project/2026-12-14-word-process-images/images/img012-b8dfb64bd1e0.png)
+
+**IMG012｜门体与两侧墙段的拆分预览** · 468 × 260 px
+
+![IMG013 | 门洞墙体与节点网络](records/project/2026-12-14-word-process-images/images/img013-27cad6f93ba1.png)
+
+**IMG013｜门洞墙体与节点网络** · 655 × 329 px
+
+![IMG015 | 窗洞墙体与参数编辑界面](records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png)
+
+**IMG015｜窗洞墙体与参数编辑界面** · 677 × 386 px
+
+![IMG016 | 窗洞墙体的代码编辑与几何预览](records/project/2026-12-14-word-process-images/images/img016-514ab6b9eabd.png)
+
+**IMG016｜窗洞墙体的代码编辑与几何预览** · 541 × 382 px
+
+![IMG018 | 带窗墙体与房间结构预览](records/project/2026-12-14-word-process-images/images/img018-5850b59089aa.png)
+
+**IMG018｜带窗墙体与房间结构预览** · 458 × 237 px
+
+![IMG008 | Houdini 门体控制参数的界面编辑](records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png)
+
+**IMG008｜Houdini 门体控制参数的界面编辑** · 520 × 436 px
+
+![IMG009 | Houdini 房间墙体与门洞的建模预览](records/project/2026-12-14-word-process-images/images/img009-897215cb40e8.png)
+
+**IMG009｜Houdini 房间墙体与门洞的建模预览** · 578 × 414 px
+
+---
+
 <a id="project-overview"></a>
 
 ## 项目概述
@@ -1158,6 +1208,36 @@ merge1（当前书本／纸笔＋被标记的原桌椅）
 
 ---
 
+<a id="word-20261214-desks"></a>
+
+## Word 过程图：桌椅生成、散布与节点组织
+
+本组图片于 2026-12-14 从本人上传的 Word 文档中直接提取，用于展示相关制作阶段。原文没有逐图说明，分组依据画面内容；具体制作日期与版本尚未确认，不将这些截图视为下文某个特定版本的验收。保留原始像素与文件字节；小字清晰度受 Word 内嵌原图限制。
+
+[全部 29 张图片与来源索引](records/project/2026-12-14-word-process-images/README.md)
+
+![IMG019 | Houdini 桌椅分布与生成网络](records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
+
+**IMG019｜Houdini 桌椅分布与生成网络** · 626 × 342 px
+
+![IMG022 | 桌椅散布结果与参数／节点界面](records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png)
+
+**IMG022｜桌椅散布结果与参数／节点界面** · 569 × 273 px
+
+![IMG028 | 桌面物件、桌椅布局与节点组织](records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png)
+
+**IMG028｜桌面物件、桌椅布局与节点组织** · 1268 × 808 px
+
+![IMG029 | 教室资产与分类节点网络](records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png)
+
+**IMG029｜教室资产与分类节点网络** · 1267 × 817 px
+
+![IMG005 | Houdini 中的桌椅阵列与属性表](records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png)
+
+**IMG005｜Houdini 中的桌椅阵列与属性表** · 706 × 363 px
+
+---
+
 <a id="procedural-workflow"></a>
 
 ## 程序化工作流程
@@ -1355,6 +1435,46 @@ UV 岛旋转不等于模型变歪，也不必然意味着拉伸，但影响二�
 - 删除 `hou.Node` 前先从列表移除；已删除节点参与相等比较可能触发 `ObjectWasDeleted`。
 - 先备份、另存短文件名；检查失败恢复原连接。
 - “脚本结束”不等于“最终画面与全段动画通过”。
+
+<a id="word-20261214-engine"></a>
+
+## Word 过程图：Houdini 与 UE 接入和检查
+
+本组图片于 2026-12-14 从本人上传的 Word 文档中直接提取，用于展示相关制作阶段。原文没有逐图说明，分组依据画面内容；具体制作日期与版本尚未确认，不将这些截图视为下文某个特定版本的验收。保留原始像素与文件字节；小字清晰度受 Word 内嵌原图限制。
+
+[全部 29 张图片与来源索引](records/project/2026-12-14-word-process-images/README.md)
+
+![IMG002 | UE 中的 Houdini 资产与基础几何](records/project/2026-12-14-word-process-images/images/img002-6143351455d8.png)
+
+**IMG002｜UE 中的 Houdini 资产与基础几何** · 583 × 344 px
+
+![IMG020 | UE 中的桌椅阵列与显示颜色](records/project/2026-12-14-word-process-images/images/img020-a4e23a6121e6.png)
+
+**IMG020｜UE 中的桌椅阵列与显示颜色** · 577 × 310 px
+
+![IMG004 | UE 场景与 Houdini 桌椅窗口对照](records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png)
+
+**IMG004｜UE 场景与 Houdini 桌椅窗口对照** · 645 × 327 px
+
+![IMG006 | UE 中椅子与桌腿的低视角检查](records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png)
+
+**IMG006｜UE 中椅子与桌腿的低视角检查** · 427 × 410 px
+
+![IMG017 | UE 中的房间资产与参数面板](records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png)
+
+**IMG017｜UE 中的房间资产与参数面板** · 469 × 212 px
+
+![IMG007 | UE 插件列表中的 Houdini 相关插件](records/project/2026-12-14-word-process-images/images/img007-94f58b8570a1.png)
+
+**IMG007｜UE 插件列表中的 Houdini 相关插件** · 611 × 365 px
+
+![IMG021 | UE Message Log：诊断过程界面](records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png)
+
+**IMG021｜UE Message Log：诊断过程界面** · 594 × 346 px
+
+插件列表与 Message Log 仅记录当时的配置和诊断界面，不代表所有插件功能或打包流程已验证。
+
+---
 
 <a id="unreal-engine-integration"></a>
 

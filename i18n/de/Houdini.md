@@ -298,6 +298,56 @@ Tatsächlich verwendete Umgehung an diesem Tag: SOPs direkt im vorhandenen editi
 ---
 
 
+<a id="word-20261214-walls"></a>
+
+## Word-Prozessbilder: Wände, Öffnungen und Parameteroberflächen
+
+Diese Bilder wurden am 2026-12-14 direkt aus meinem hochgeladenen Word-Dokument extrahiert und zeigen zugehörige Produktionsphasen. Das Dokument enthält keine einzelnen Bildunterschriften; die Zuordnung folgt dem sichtbaren Inhalt. Produktionsdatum und Version sind unbestätigt, daher belegen die Bilder keine bestimmte Abnahme der unten beschriebenen Versionen. Originalpixel und Dateibytes bleiben erhalten; die Lesbarkeit kleiner Schrift ist durch die eingebetteten Originale begrenzt.
+
+[Alle 29 Bilder und Quellenverzeichnis](records/project/2026-12-14-word-process-images/README.md)
+
+![IMG001 | Dialog zur HDA-Erstellung und Asset-Node](../../records/project/2026-12-14-word-process-images/images/img001-3fa0a2d7d7e8.png)
+
+**IMG001｜Dialog zur HDA-Erstellung und Asset-Node** · 564 × 495 px
+
+![IMG010 | Farbcodierte Wandsegmente](../../records/project/2026-12-14-word-process-images/images/img010-f4d12a073dde.png)
+
+**IMG010｜Farbcodierte Wandsegmente** · 665 × 339 px
+
+![IMG011 | Raumhülle und Türöffnung](../../records/project/2026-12-14-word-process-images/images/img011-de1660787a8a.png)
+
+**IMG011｜Raumhülle und Türöffnung** · 586 × 310 px
+
+![IMG012 | Türelement und getrennte Wandsegmente](../../records/project/2026-12-14-word-process-images/images/img012-b8dfb64bd1e0.png)
+
+**IMG012｜Türelement und getrennte Wandsegmente** · 468 × 260 px
+
+![IMG013 | Türwand und Node-Netzwerk](../../records/project/2026-12-14-word-process-images/images/img013-27cad6f93ba1.png)
+
+**IMG013｜Türwand und Node-Netzwerk** · 655 × 329 px
+
+![IMG015 | Fensteröffnungen und Parameterbearbeitung](../../records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png)
+
+**IMG015｜Fensteröffnungen und Parameterbearbeitung** · 677 × 386 px
+
+![IMG016 | Code-Editor und Geometrievorschau der Fensterwand](../../records/project/2026-12-14-word-process-images/images/img016-514ab6b9eabd.png)
+
+**IMG016｜Code-Editor und Geometrievorschau der Fensterwand** · 541 × 382 px
+
+![IMG018 | Vorschau der Fensterwände und Raumstruktur](../../records/project/2026-12-14-word-process-images/images/img018-5850b59089aa.png)
+
+**IMG018｜Vorschau der Fensterwände und Raumstruktur** · 458 × 237 px
+
+![IMG008 | Oberflächenbearbeitung für Houdini-Türparameter](../../records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png)
+
+**IMG008｜Oberflächenbearbeitung für Houdini-Türparameter** · 520 × 436 px
+
+![IMG009 | Modellierungsvorschau der Raumwand und Türöffnung in Houdini](../../records/project/2026-12-14-word-process-images/images/img009-897215cb40e8.png)
+
+**IMG009｜Modellierungsvorschau der Raumwand und Türöffnung in Houdini** · 578 × 414 px
+
+---
+
 <a id="project-overview"></a>
 
 ## Projektübersicht
@@ -1158,6 +1208,36 @@ Die erneut gelesene Version enthält zwei nach Gruppen aufgeteilte Subdivide-Kno
 
 ---
 
+<a id="word-20261214-desks"></a>
+
+## Word-Prozessbilder: Tisch/Stuhl-Generierung, Streuung und Nodes
+
+Diese Bilder wurden am 2026-12-14 direkt aus meinem hochgeladenen Word-Dokument extrahiert und zeigen zugehörige Produktionsphasen. Das Dokument enthält keine einzelnen Bildunterschriften; die Zuordnung folgt dem sichtbaren Inhalt. Produktionsdatum und Version sind unbestätigt, daher belegen die Bilder keine bestimmte Abnahme der unten beschriebenen Versionen. Originalpixel und Dateibytes bleiben erhalten; die Lesbarkeit kleiner Schrift ist durch die eingebetteten Originale begrenzt.
+
+[Alle 29 Bilder und Quellenverzeichnis](records/project/2026-12-14-word-process-images/README.md)
+
+![IMG019 | Tisch/Stuhl-Verteilung und Generierungsnetzwerk in Houdini](../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
+
+**IMG019｜Tisch/Stuhl-Verteilung und Generierungsnetzwerk in Houdini** · 626 × 342 px
+
+![IMG022 | Tisch/Stuhl-Streuung mit Parametern und Nodes](../../records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png)
+
+**IMG022｜Tisch/Stuhl-Streuung mit Parametern und Nodes** · 569 × 273 px
+
+![IMG028 | Tischobjekte, Tisch/Stuhl-Anordnung und Node-Struktur](../../records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png)
+
+**IMG028｜Tischobjekte, Tisch/Stuhl-Anordnung und Node-Struktur** · 1268 × 808 px
+
+![IMG029 | Klassenraum-Assets und gegliedertes Node-Netzwerk](../../records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png)
+
+**IMG029｜Klassenraum-Assets und gegliedertes Node-Netzwerk** · 1267 × 817 px
+
+![IMG005 | Tisch/Stuhl-Anordnung und Attributtabelle in Houdini](../../records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png)
+
+**IMG005｜Tisch/Stuhl-Anordnung und Attributtabelle in Houdini** · 706 × 363 px
+
+---
+
 <a id="procedural-workflow"></a>
 
 ## Prozeduraler Workflow
@@ -1355,6 +1435,46 @@ Bei jeder UV-Aktualisierung müssen das Painter-Eingabemesh und die zugehörigen
 - `hou.Node` vor dem Löschen zuerst aus Listen entfernen; Gleichheitsvergleiche mit bereits gelöschten Knoten können `ObjectWasDeleted` auslösen.
 - Zuerst sichern und unter kurzem Dateinamen speichern; bei fehlgeschlagenen Prüfungen Originalverbindungen wiederherstellen.
 - „Skript beendet“ bedeutet nicht „finales Bild und vollständiger Animationsabschnitt abgenommen“.
+
+<a id="word-20261214-engine"></a>
+
+## Word-Prozessbilder: Houdini–UE-Integration und Prüfung
+
+Diese Bilder wurden am 2026-12-14 direkt aus meinem hochgeladenen Word-Dokument extrahiert und zeigen zugehörige Produktionsphasen. Das Dokument enthält keine einzelnen Bildunterschriften; die Zuordnung folgt dem sichtbaren Inhalt. Produktionsdatum und Version sind unbestätigt, daher belegen die Bilder keine bestimmte Abnahme der unten beschriebenen Versionen. Originalpixel und Dateibytes bleiben erhalten; die Lesbarkeit kleiner Schrift ist durch die eingebetteten Originale begrenzt.
+
+[Alle 29 Bilder und Quellenverzeichnis](records/project/2026-12-14-word-process-images/README.md)
+
+![IMG002 | Houdini-Asset und Grundgeometrie in UE](../../records/project/2026-12-14-word-process-images/images/img002-6143351455d8.png)
+
+**IMG002｜Houdini-Asset und Grundgeometrie in UE** · 583 × 344 px
+
+![IMG020 | Tisch/Stuhl-Anordnung und Anzeigefarben in UE](../../records/project/2026-12-14-word-process-images/images/img020-a4e23a6121e6.png)
+
+**IMG020｜Tisch/Stuhl-Anordnung und Anzeigefarben in UE** · 577 × 310 px
+
+![IMG004 | UE-Szene neben dem Houdini-Fenster für Tische/Stühle](../../records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png)
+
+**IMG004｜UE-Szene neben dem Houdini-Fenster für Tische/Stühle** · 645 × 327 px
+
+![IMG006 | Prüfung von Stuhl und Tischbeinen aus niedriger Perspektive in UE](../../records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png)
+
+**IMG006｜Prüfung von Stuhl und Tischbeinen aus niedriger Perspektive in UE** · 427 × 410 px
+
+![IMG017 | Raum-Asset und Parameteransicht in UE](../../records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png)
+
+**IMG017｜Raum-Asset und Parameteransicht in UE** · 469 × 212 px
+
+![IMG007 | Houdini-Einträge in der UE-Plugin-Liste](../../records/project/2026-12-14-word-process-images/images/img007-94f58b8570a1.png)
+
+**IMG007｜Houdini-Einträge in der UE-Plugin-Liste** · 611 × 365 px
+
+![IMG021 | UE Message Log: Diagnoseansicht](../../records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png)
+
+**IMG021｜UE Message Log: Diagnoseansicht** · 594 × 346 px
+
+Plugin-Liste und Message Log dokumentieren nur Konfigurations- und Diagnoseansichten; sie bestätigen nicht sämtliche Plugin-Funktionen oder den Paketierungsablauf.
+
+---
 
 <a id="unreal-engine-integration"></a>
 

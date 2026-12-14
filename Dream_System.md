@@ -31,6 +31,38 @@
 
 ---
 
+<a id="word-20261214-dream"></a>
+
+## Word 过程图：梦境空间的几何与画面
+
+本组图片于 2026-12-14 从本人上传的 Word 文档中直接提取，用于展示相关制作阶段。原文没有逐图说明，分组依据画面内容；具体制作日期与版本尚未确认，不将这些截图视为下文某个特定版本的验收。保留原始像素与文件字节；小字清晰度受 Word 内嵌原图限制。
+
+[全部 29 张图片与来源索引](records/project/2026-12-14-word-process-images/README.md)
+
+![IMG024 | Houdini 中的桌椅与房间变形预览](records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+
+**IMG024｜Houdini 中的桌椅与房间变形预览** · 559 × 421 px
+
+![IMG025 | Houdini 房间结构弯曲预览](records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+
+**IMG025｜Houdini 房间结构弯曲预览** · 927 × 475 px
+
+![IMG026 | UE 摄影机中的解构空间构图](records/project/2026-12-14-word-process-images/images/img026-838e20c902e5.png)
+
+**IMG026｜UE 摄影机中的解构空间构图** · 780 × 452 px
+
+![IMG023 | 暖色灯光下的解构教室预览](records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png)
+
+**IMG023｜暖色灯光下的解构教室预览** · 512 × 281 px
+
+![IMG027 | 暖光下的悬浮构件与教室画面](records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png)
+
+**IMG027｜暖光下的悬浮构件与教室画面** · 602 × 277 px
+
+这些图展示几何与视觉状态，不单独证明 BP_DreamTransformManager、SceneCue 或其他控制器的实际接线。
+
+---
+
 <a id="design-goal"></a>
 
 ## 设计目标

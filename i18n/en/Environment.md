@@ -63,6 +63,24 @@ A playable environment structure was established before asset production began.
 
 ---
 
+<a id="word-20261214-lighting"></a>
+
+## Word process images: classroom and lighting previews
+
+These images were extracted directly from my uploaded Word document on 2026-12-14 to illustrate related production stages. The document contains no individual captions; grouping follows visible content. Production dates and versions are unconfirmed, so these screenshots do not certify a particular version discussed below. Original pixels and file bytes are preserved; small-text clarity is limited by the embedded source images.
+
+[All 29 images and source index](records/project/2026-12-14-word-process-images/README.md)
+
+![IMG014 | Wall and desk/chair scene preview in UE](../../records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png)
+
+**IMG014｜Wall and desk/chair scene preview in UE** · 534 × 351 px
+
+![IMG003 | Daylit classroom and desk/chair material preview in UE](../../records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png)
+
+**IMG003｜Daylit classroom and desk/chair material preview in UE** · 620 × 306 px
+
+---
+
 <a id="phase-2--lighting-exploration"></a>
 
 ## Phase 2 — Lighting Exploration

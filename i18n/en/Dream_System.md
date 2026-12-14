@@ -31,6 +31,38 @@ through a centralized manager architecture.
 
 ---
 
+<a id="word-20261214-dream"></a>
+
+## Word process images: dream-space geometry and visuals
+
+These images were extracted directly from my uploaded Word document on 2026-12-14 to illustrate related production stages. The document contains no individual captions; grouping follows visible content. Production dates and versions are unconfirmed, so these screenshots do not certify a particular version discussed below. Original pixels and file bytes are preserved; small-text clarity is limited by the embedded source images.
+
+[All 29 images and source index](records/project/2026-12-14-word-process-images/README.md)
+
+![IMG024 | Desk/chair and room deformation preview in Houdini](../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+
+**IMG024｜Desk/chair and room deformation preview in Houdini** · 559 × 421 px
+
+![IMG025 | Room-structure bending preview in Houdini](../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+
+**IMG025｜Room-structure bending preview in Houdini** · 927 × 475 px
+
+![IMG026 | Deconstructed-space composition in the UE camera](../../records/project/2026-12-14-word-process-images/images/img026-838e20c902e5.png)
+
+**IMG026｜Deconstructed-space composition in the UE camera** · 780 × 452 px
+
+![IMG023 | Deconstructed classroom under warm lighting](../../records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png)
+
+**IMG023｜Deconstructed classroom under warm lighting** · 512 × 281 px
+
+![IMG027 | Floating elements and classroom view in warm light](../../records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png)
+
+**IMG027｜Floating elements and classroom view in warm light** · 602 × 277 px
+
+These images show geometry and visual states, not the actual wiring of BP_DreamTransformManager, SceneCue, or another controller.
+
+---
+
 <a id="design-goal"></a>
 
 ## Design Goal

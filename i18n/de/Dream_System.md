@@ -31,6 +31,38 @@ Das System steuert:
 
 ---
 
+<a id="word-20261214-dream"></a>
+
+## Word-Prozessbilder: Geometrie und Bildgestaltung des Traumraums
+
+Diese Bilder wurden am 2026-12-14 direkt aus meinem hochgeladenen Word-Dokument extrahiert und zeigen zugehörige Produktionsphasen. Das Dokument enthält keine einzelnen Bildunterschriften; die Zuordnung folgt dem sichtbaren Inhalt. Produktionsdatum und Version sind unbestätigt, daher belegen die Bilder keine bestimmte Abnahme der unten beschriebenen Versionen. Originalpixel und Dateibytes bleiben erhalten; die Lesbarkeit kleiner Schrift ist durch die eingebetteten Originale begrenzt.
+
+[Alle 29 Bilder und Quellenverzeichnis](records/project/2026-12-14-word-process-images/README.md)
+
+![IMG024 | Verformungsvorschau von Tischen/Stühlen und Raum in Houdini](../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+
+**IMG024｜Verformungsvorschau von Tischen/Stühlen und Raum in Houdini** · 559 × 421 px
+
+![IMG025 | Biegevorschau der Raumstruktur in Houdini](../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+
+**IMG025｜Biegevorschau der Raumstruktur in Houdini** · 927 × 475 px
+
+![IMG026 | Bildkomposition des dekonstruierten Raums in der UE-Kamera](../../records/project/2026-12-14-word-process-images/images/img026-838e20c902e5.png)
+
+**IMG026｜Bildkomposition des dekonstruierten Raums in der UE-Kamera** · 780 × 452 px
+
+![IMG023 | Dekonstruierter Klassenraum bei warmem Licht](../../records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png)
+
+**IMG023｜Dekonstruierter Klassenraum bei warmem Licht** · 512 × 281 px
+
+![IMG027 | Schwebende Bauteile und Klassenraum bei warmem Licht](../../records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png)
+
+**IMG027｜Schwebende Bauteile und Klassenraum bei warmem Licht** · 602 × 277 px
+
+Die Bilder zeigen Geometrie und visuelle Zustände, nicht die tatsächliche Verschaltung von BP_DreamTransformManager, SceneCue oder anderen Steuerungen.
+
+---
+
 <a id="design-goal"></a>
 
 ## Entwurfsziel

@@ -1,0 +1,620 @@
+{
+  "extracted_date": "2026-12-14",
+  "source_name": "新建 Microsoft Word 文档 (4).docx",
+  "source_sha256": "431760c2e3b8847e29857b7f545a68dddb2dbd09d5f31d7b21de4c5e56952f4b",
+  "count": 29,
+  "source_has_individual_captions": false,
+  "production_date_and_version": "unconfirmed",
+  "image_processing": "none; exact embedded PNG bytes",
+  "images": [
+    {
+      "id": "IMG001",
+      "source": "word/media/image1.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img001-3fa0a2d7d7e8.png",
+      "width": 564,
+      "height": 495,
+      "bytes": 102552,
+      "sha256": "3fa0a2d7d7e8b703a0dc6c6f5a1531b0886b86d746542dfd21e619e0813ad89c",
+      "git_blob_sha": "5db9de22fbd5ad532267b9c505e43d1890307b65",
+      "captions": {
+        "zh": "HDA 创建对话框与资产节点",
+        "en": "HDA creation dialog and asset node",
+        "de": "Dialog zur HDA-Erstellung und Asset-Node"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-walls"
+        }
+      ]
+    },
+    {
+      "id": "IMG010",
+      "source": "word/media/image10.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img010-f4d12a073dde.png",
+      "width": 665,
+      "height": 339,
+      "bytes": 104830,
+      "sha256": "f4d12a073dde22dafe27824011a6b92e50e80fefacdec65297ffd64fcbed446a",
+      "git_blob_sha": "cde01b5aea62c8f9566725e5699b44c8529e40e2",
+      "captions": {
+        "zh": "分段墙体的颜色区分预览",
+        "en": "Color-coded wall segments",
+        "de": "Farbcodierte Wandsegmente"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-walls"
+        }
+      ]
+    },
+    {
+      "id": "IMG011",
+      "source": "word/media/image11.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img011-de1660787a8a.png",
+      "width": 586,
+      "height": 310,
+      "bytes": 95494,
+      "sha256": "de1660787a8a77d8fb8a29acaad09802868e395bb645960a8b911be5862562a1",
+      "git_blob_sha": "c38414a747218113b12720180c9211eee3744322",
+      "captions": {
+        "zh": "房间围合与门洞模型",
+        "en": "Room enclosure and doorway geometry",
+        "de": "Raumhülle und Türöffnung"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-walls"
+        }
+      ]
+    },
+    {
+      "id": "IMG012",
+      "source": "word/media/image12.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img012-b8dfb64bd1e0.png",
+      "width": 468,
+      "height": 260,
+      "bytes": 71094,
+      "sha256": "b8dfb64bd1e0679aa5f5171d6954ec8629fb46df848f74ce32fa5cce2c4d7d5d",
+      "git_blob_sha": "d339be3892669c7df839b9737ddf471516e9c017",
+      "captions": {
+        "zh": "门体与两侧墙段的拆分预览",
+        "en": "Door element and separated wall segments",
+        "de": "Türelement und getrennte Wandsegmente"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-walls"
+        }
+      ]
+    },
+    {
+      "id": "IMG013",
+      "source": "word/media/image13.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img013-27cad6f93ba1.png",
+      "width": 655,
+      "height": 329,
+      "bytes": 102072,
+      "sha256": "27cad6f93ba12968069a18a20bfc639fad06ceed9057d2328c5c2ff9e050c359",
+      "git_blob_sha": "e18d189b2c709a9cb48a77151bece5402f91a261",
+      "captions": {
+        "zh": "门洞墙体与节点网络",
+        "en": "Doorway wall and node network",
+        "de": "Türwand und Node-Netzwerk"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-walls"
+        }
+      ]
+    },
+    {
+      "id": "IMG014",
+      "source": "word/media/image14.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png",
+      "width": 534,
+      "height": 351,
+      "bytes": 264968,
+      "sha256": "acc6c828b42b60d9e10c00744afc9608c0925a1b7f92542b0924342826b302df",
+      "git_blob_sha": "f6a2efb33d64074928ad56661020f3e225969079",
+      "captions": {
+        "zh": "UE 中的墙体与桌椅场景预览",
+        "en": "Wall and desk/chair scene preview in UE",
+        "de": "Wand- und Tisch/Stuhl-Vorschau in UE"
+      },
+      "placement": [
+        {
+          "document": "Environment.md",
+          "anchor": "word-20261214-lighting"
+        }
+      ]
+    },
+    {
+      "id": "IMG015",
+      "source": "word/media/image15.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png",
+      "width": 677,
+      "height": 386,
+      "bytes": 122750,
+      "sha256": "555e6f960da415842667bb67e966ac443244b962464e45139f49a486445d5799",
+      "git_blob_sha": "a9a5db86f84126e56cf7c8c643b3c1a074c6beef",
+      "captions": {
+        "zh": "窗洞墙体与参数编辑界面",
+        "en": "Window openings and parameter-editing interface",
+        "de": "Fensteröffnungen und Parameterbearbeitung"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-walls"
+        }
+      ]
+    },
+    {
+      "id": "IMG016",
+      "source": "word/media/image16.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img016-514ab6b9eabd.png",
+      "width": 541,
+      "height": 382,
+      "bytes": 119538,
+      "sha256": "514ab6b9eabd6be7743bcc0d9f74a0b20c1870bc43e403b307eb3c564be2192b",
+      "git_blob_sha": "7ef77d5541033156c8bfec291ecd81990189afa9",
+      "captions": {
+        "zh": "窗洞墙体的代码编辑与几何预览",
+        "en": "Window-wall code editor and geometry preview",
+        "de": "Code-Editor und Geometrievorschau der Fensterwand"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-walls"
+        }
+      ]
+    },
+    {
+      "id": "IMG017",
+      "source": "word/media/image17.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png",
+      "width": 469,
+      "height": 212,
+      "bytes": 113208,
+      "sha256": "a851ea47f4019f52a3357b39512d52e3b455abb2417e1d4c12d6a3d3268568fe",
+      "git_blob_sha": "1c1366265db0c83814cd598e1849b483102e9b49",
+      "captions": {
+        "zh": "UE 中的房间资产与参数面板",
+        "en": "Room asset and parameter panel in UE",
+        "de": "Raum-Asset und Parameteransicht in UE"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-engine"
+        }
+      ]
+    },
+    {
+      "id": "IMG018",
+      "source": "word/media/image18.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img018-5850b59089aa.png",
+      "width": 458,
+      "height": 237,
+      "bytes": 69180,
+      "sha256": "5850b59089aa4b855c676398b67ef196d1b5b70098d927f0301712c20865adf0",
+      "git_blob_sha": "3b98bc157bb8235b7c147e00be6204441ee70a2d",
+      "captions": {
+        "zh": "带窗墙体与房间结构预览",
+        "en": "Window walls and room structure preview",
+        "de": "Vorschau der Fensterwände und Raumstruktur"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-walls"
+        }
+      ]
+    },
+    {
+      "id": "IMG019",
+      "source": "word/media/image19.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png",
+      "width": 626,
+      "height": 342,
+      "bytes": 129185,
+      "sha256": "bac0e5877f925f2f6fbff91f2a673c85f549c1b7daa9b432210a0ae75e6b56af",
+      "git_blob_sha": "79679fbb1c1f3af003f61e3bea5723a9f43ff7dd",
+      "captions": {
+        "zh": "Houdini 桌椅分布与生成网络",
+        "en": "Desk/chair distribution and generation network in Houdini",
+        "de": "Tisch/Stuhl-Verteilung und Generierungsnetzwerk in Houdini"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-desks"
+        }
+      ]
+    },
+    {
+      "id": "IMG002",
+      "source": "word/media/image2.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img002-6143351455d8.png",
+      "width": 583,
+      "height": 344,
+      "bytes": 164868,
+      "sha256": "6143351455d8eea7d44e01e8156852b07ad7a85ffb7b067671ca6d755691cb4b",
+      "git_blob_sha": "3e1b2de8ff33801117ea919e29de1198674e55b0",
+      "captions": {
+        "zh": "UE 中的 Houdini 资产与基础几何",
+        "en": "Houdini asset and basic geometry in UE",
+        "de": "Houdini-Asset und Grundgeometrie in UE"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-engine"
+        }
+      ]
+    },
+    {
+      "id": "IMG020",
+      "source": "word/media/image20.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img020-a4e23a6121e6.png",
+      "width": 577,
+      "height": 310,
+      "bytes": 228090,
+      "sha256": "a4e23a6121e6c68c495a13262ae44df484d62d6877475e6d037e26d8c3fa6477",
+      "git_blob_sha": "bfa008cf1e4af152452c15ec14581ca272685ad5",
+      "captions": {
+        "zh": "UE 中的桌椅阵列与显示颜色",
+        "en": "Desk/chair array and display colors in UE",
+        "de": "Tisch/Stuhl-Anordnung und Anzeigefarben in UE"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-engine"
+        }
+      ]
+    },
+    {
+      "id": "IMG021",
+      "source": "word/media/image21.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png",
+      "width": 594,
+      "height": 346,
+      "bytes": 146445,
+      "sha256": "0c3d95b593e4f3bdcae8547c4a7bf70577f8ee314901d4e019c0a18cd63ebd49",
+      "git_blob_sha": "96b01c5229d5670e7d8330a5de5e26cdffce3c86",
+      "captions": {
+        "zh": "UE Message Log：诊断过程界面",
+        "en": "UE Message Log: diagnostic interface",
+        "de": "UE Message Log: Diagnoseansicht"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-engine"
+        }
+      ]
+    },
+    {
+      "id": "IMG022",
+      "source": "word/media/image22.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png",
+      "width": 569,
+      "height": 273,
+      "bytes": 120036,
+      "sha256": "a13485d2e858bb4887a228044c8529e4f62dfa75a2e13140d97842213139a5da",
+      "git_blob_sha": "02d6abd56846a01d5a62621a131b9411b9f6caec",
+      "captions": {
+        "zh": "桌椅散布结果与参数／节点界面",
+        "en": "Desk/chair scatter with parameters and nodes",
+        "de": "Tisch/Stuhl-Streuung mit Parametern und Nodes"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-desks"
+        }
+      ]
+    },
+    {
+      "id": "IMG023",
+      "source": "word/media/image23.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png",
+      "width": 512,
+      "height": 281,
+      "bytes": 173866,
+      "sha256": "08437cd11245f3ec0bf2cf5ffaaf9a062636dc31aa4ca7cb899015ea4f7286c4",
+      "git_blob_sha": "8b7eb7cf2e480a4158ff82b96c6d9f9f2278a26a",
+      "captions": {
+        "zh": "暖色灯光下的解构教室预览",
+        "en": "Deconstructed classroom under warm lighting",
+        "de": "Dekonstruierter Klassenraum bei warmem Licht"
+      },
+      "placement": [
+        {
+          "document": "Dream_System.md",
+          "anchor": "word-20261214-dream"
+        }
+      ]
+    },
+    {
+      "id": "IMG024",
+      "source": "word/media/image24.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png",
+      "width": 559,
+      "height": 421,
+      "bytes": 172902,
+      "sha256": "daf247766cf7293579bfd5e5916c75304d3d7d3f7f876cb71cc099f9a11cd6c6",
+      "git_blob_sha": "bf8ee8b1d863844835e43585d03aedffda0637eb",
+      "captions": {
+        "zh": "Houdini 中的桌椅与房间变形预览",
+        "en": "Desk/chair and room deformation preview in Houdini",
+        "de": "Verformungsvorschau von Tischen/Stühlen und Raum in Houdini"
+      },
+      "placement": [
+        {
+          "document": "Dream_System.md",
+          "anchor": "word-20261214-dream"
+        }
+      ]
+    },
+    {
+      "id": "IMG025",
+      "source": "word/media/image25.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png",
+      "width": 927,
+      "height": 475,
+      "bytes": 223208,
+      "sha256": "e470871bcb81deb02066c614e707542ad936bfa4b00b1b4928a6859c096092f3",
+      "git_blob_sha": "e365b51d0a9e1e298ad63f3402c9a439f68a9cd9",
+      "captions": {
+        "zh": "Houdini 房间结构弯曲预览",
+        "en": "Room-structure bending preview in Houdini",
+        "de": "Biegevorschau der Raumstruktur in Houdini"
+      },
+      "placement": [
+        {
+          "document": "Dream_System.md",
+          "anchor": "word-20261214-dream"
+        }
+      ]
+    },
+    {
+      "id": "IMG026",
+      "source": "word/media/image26.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img026-838e20c902e5.png",
+      "width": 780,
+      "height": 452,
+      "bytes": 573472,
+      "sha256": "838e20c902e594d3d79bf14e3512e929c517dc6e1922a33647347e0d37be0eb0",
+      "git_blob_sha": "0b6d2abf2e3ed1760b5595a3b86ae18e4c61f046",
+      "captions": {
+        "zh": "UE 摄影机中的解构空间构图",
+        "en": "Deconstructed-space composition in the UE camera",
+        "de": "Bildkomposition des dekonstruierten Raums in der UE-Kamera"
+      },
+      "placement": [
+        {
+          "document": "Dream_System.md",
+          "anchor": "word-20261214-dream"
+        }
+      ]
+    },
+    {
+      "id": "IMG027",
+      "source": "word/media/image27.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png",
+      "width": 602,
+      "height": 277,
+      "bytes": 300953,
+      "sha256": "3bda865cbdc77d81a11d4b1fac30c17460ca4ecfa3e9b9f776a1a3ae8698dd2f",
+      "git_blob_sha": "83e516c3e6e1732f2e4c65f16a4018b728ac7739",
+      "captions": {
+        "zh": "暖光下的悬浮构件与教室画面",
+        "en": "Floating elements and classroom view in warm light",
+        "de": "Schwebende Bauteile und Klassenraum bei warmem Licht"
+      },
+      "placement": [
+        {
+          "document": "Dream_System.md",
+          "anchor": "word-20261214-dream"
+        }
+      ]
+    },
+    {
+      "id": "IMG028",
+      "source": "word/media/image28.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png",
+      "width": 1268,
+      "height": 808,
+      "bytes": 885500,
+      "sha256": "0fd89ffece639b0c7b7098a571e14fb7f44f6199dacbf7e626682cd92e86c561",
+      "git_blob_sha": "7d68d6ec048221ba19487a94eb6e963ba0ef3ad7",
+      "captions": {
+        "zh": "桌面物件、桌椅布局与节点组织",
+        "en": "Desktop props, desk/chair layout, and node organization",
+        "de": "Tischobjekte, Tisch/Stuhl-Anordnung und Node-Struktur"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-desks"
+        }
+      ]
+    },
+    {
+      "id": "IMG029",
+      "source": "word/media/image29.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png",
+      "width": 1267,
+      "height": 817,
+      "bytes": 621698,
+      "sha256": "60c3849a49d3ae7aa33514be4c42fda9f60061086588e4dc46cf887083d544ce",
+      "git_blob_sha": "430a16365e3898cd374b96c5843ffd056cbb86bc",
+      "captions": {
+        "zh": "教室资产与分类节点网络",
+        "en": "Classroom assets and organized node network",
+        "de": "Klassenraum-Assets und gegliedertes Node-Netzwerk"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-desks"
+        }
+      ]
+    },
+    {
+      "id": "IMG003",
+      "source": "word/media/image3.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png",
+      "width": 620,
+      "height": 306,
+      "bytes": 300675,
+      "sha256": "a917a2521207be3f4ab6130ea4f71cad2cd84b2d324b1590652c1545dadc8ddf",
+      "git_blob_sha": "80d6e9bd136ba3d5eec7dd9c7fc434ee637777c5",
+      "captions": {
+        "zh": "UE 中的日光教室与桌椅材质预览",
+        "en": "Daylit classroom and desk/chair material preview in UE",
+        "de": "Klassenraum bei Tageslicht und Tisch/Stuhl-Materialvorschau in UE"
+      },
+      "placement": [
+        {
+          "document": "Environment.md",
+          "anchor": "word-20261214-lighting"
+        }
+      ]
+    },
+    {
+      "id": "IMG004",
+      "source": "word/media/image4.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png",
+      "width": 645,
+      "height": 327,
+      "bytes": 191238,
+      "sha256": "804682c2252b5e4c0711b9b052ba95b426143ffad59296ff37db8cd7790b9102",
+      "git_blob_sha": "5d04c95018c21c11bbe2536ca0949eacfb86ac07",
+      "captions": {
+        "zh": "UE 场景与 Houdini 桌椅窗口对照",
+        "en": "UE scene alongside the Houdini desk/chair window",
+        "de": "UE-Szene neben dem Houdini-Fenster für Tische/Stühle"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-engine"
+        }
+      ]
+    },
+    {
+      "id": "IMG005",
+      "source": "word/media/image5.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png",
+      "width": 706,
+      "height": 363,
+      "bytes": 246657,
+      "sha256": "63b63d50dc67ae66810a8866aa9ce20fdfb4fd4c3d40fa2cf71f5c9b3fc7bbe6",
+      "git_blob_sha": "8ac64a7a1590c87896086755a64d0a835b06bbb1",
+      "captions": {
+        "zh": "Houdini 中的桌椅阵列与属性表",
+        "en": "Desk/chair array and attribute table in Houdini",
+        "de": "Tisch/Stuhl-Anordnung und Attributtabelle in Houdini"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-desks"
+        }
+      ]
+    },
+    {
+      "id": "IMG006",
+      "source": "word/media/image6.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png",
+      "width": 427,
+      "height": 410,
+      "bytes": 239193,
+      "sha256": "925643f653b350ecc5bb62bfa793a56ccc2a8279480df397dcb40e2992598678",
+      "git_blob_sha": "75b16af9f75a01be2e05a71f07e349f69e23c051",
+      "captions": {
+        "zh": "UE 中椅子与桌腿的低视角检查",
+        "en": "Low-angle chair and desk-leg inspection in UE",
+        "de": "Prüfung von Stuhl und Tischbeinen aus niedriger Perspektive in UE"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-engine"
+        }
+      ]
+    },
+    {
+      "id": "IMG007",
+      "source": "word/media/image7.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img007-94f58b8570a1.png",
+      "width": 611,
+      "height": 365,
+      "bytes": 19120,
+      "sha256": "94f58b8570a174268d0a51f4359d9619823005980404a2eb3e3fc3a24b30740a",
+      "git_blob_sha": "fb734dfdd15c4f0bec4cfb6146614fedc534e235",
+      "captions": {
+        "zh": "UE 插件列表中的 Houdini 相关插件",
+        "en": "Houdini-related entries in the UE plugin list",
+        "de": "Houdini-Einträge in der UE-Plugin-Liste"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-engine"
+        }
+      ]
+    },
+    {
+      "id": "IMG008",
+      "source": "word/media/image8.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png",
+      "width": 520,
+      "height": 436,
+      "bytes": 33449,
+      "sha256": "afd872934cfb31ddaf2b5e8cec2aadc3c5f6889e941ee3d83205b525b0629304",
+      "git_blob_sha": "febe084f15e96f8c2ded3a7fdad2666c2960bfed",
+      "captions": {
+        "zh": "Houdini 门体控制参数的界面编辑",
+        "en": "Interface editing for Houdini door-control parameters",
+        "de": "Oberflächenbearbeitung für Houdini-Türparameter"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-walls"
+        }
+      ]
+    },
+    {
+      "id": "IMG009",
+      "source": "word/media/image9.png",
+      "path": "records/project/2026-12-14-word-process-images/images/img009-897215cb40e8.png",
+      "width": 578,
+      "height": 414,
+      "bytes": 117228,
+      "sha256": "897215cb40e8af2797cfb72313edf5e86beab7e152eec3b9173b3f74defcf691",
+      "git_blob_sha": "ba611116959327b6cf0b5f23994eb38eca493521",
+      "captions": {
+        "zh": "Houdini 房间墙体与门洞的建模预览",
+        "en": "Room-wall and doorway modeling preview in Houdini",
+        "de": "Modellierungsvorschau der Raumwand und Türöffnung in Houdini"
+      },
+      "placement": [
+        {
+          "document": "Houdini.md",
+          "anchor": "word-20261214-walls"
+        }
+      ]
+    }
+  ]
+}
