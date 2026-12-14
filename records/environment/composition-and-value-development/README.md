@@ -16,6 +16,14 @@
 
 [色彩草图与视觉层级](#read-1) · [明度结构与焦点布局](#read-2) · [参考分析与场景迭代](#read-3)
 
+## 色稿、场景迭代与最终画面
+
+| 本人手绘色稿 | UE 制作阶段 | 选定最终画面 |
+| --- | --- | --- |
+| [![本人手绘色稿](../../project/2026-12-14-uv3-composition/images/01-preview.webp)](../../project/2026-12-14-uv3-composition/images/01-original.png) | [![UE 制作阶段](../../project/2026-12-14-uv3-composition/images/05-preview.webp)](../../project/2026-12-14-uv3-composition/images/05-original.png) | [![选定最终画面](../../project/2026-12-14-selected-covers/images/02-preview.webp)](../../project/2026-12-14-selected-covers/images/02-original.png) |
+
+这组图片展示视觉方向如何落到场景：前景遮挡、倾斜空间和冷暖分区逐步形成层次。机位与布局随制作调整，不是同一帧的严格前后对比。
+
 <a id="read-1"></a>
 
 ## 色彩草图与视觉层级

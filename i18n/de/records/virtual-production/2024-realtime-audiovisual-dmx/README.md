@@ -12,7 +12,7 @@ Die Abschlussarbeit verband Architekturform, dynamische Medien und virtuelles Li
 
 **Technischer Schwerpunkt:** Grasshopper-Geometrie · TD-Visuals · UE Media Player · Fixture Patch
 
-[← Portfolio](../../../README.md) · [Prozessübersicht](../../project/classroom-process-guide/README.md)
+[← Portfolio](../../../README.md) · [Prozessübersicht](SOURCE_NOTES.md)
 
 [![Abschlussarbeit: Raum, generative Visuals und Licht](../../../../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/04-original.png)
 

@@ -6,83 +6,54 @@
 </p>
 <!-- language-switch:end -->
 
-# Capabilities | Procedural Environments, Real-Time Technical Art, and Cinematic Production
+# Capabilities
 
-Updated: 2026-12-13. This overview develops from my account and existing project records.
+**Technical Environment Artist / Procedural Environment & Real-Time Visual Systems**
 
-## Career direction and production background
+My background in lighting and spatial design informs workflows connecting environment art, procedural assets, animation, materials and engine integration. **Ein Leben Mehr** is the main project; the 2024 graduation work and MetaHuman experiment document earlier independent research.
 
-My primary career direction is **Technical Environment Artist — Houdini & Unreal Engine 5**. My work focuses on environment production, procedural assets, and engine implementation, with related interests in technical art, XR, and real-time 3D visualization.
+[← Portfolio](README.md) · [Main project and technical outcomes](projects/ein-leben-mehr/README.md)
 
-Earlier, my research focused on Cinematic production: lighting-system integration, the MetaHuman production workflow, cinematic lighting, cameras, and storytelling. I subsequently shifted toward game and engine development, bringing spatial, lighting, and camera experience into interactive environments.
+## Procedural environments and asset pipelines
 
-There are two production domains: **game and real-time engine development**, and **Cinematic production**. The four capability sections below provide navigation; they do not imply equally developed or validated case studies in every area.
+**Production problem:** Keeping object organization, animation, UVs and export consistent when asset parameters change.
 
-## 1. Game and engine development
+I build furniture, classroom shells and props through Houdini component structures, control points, HDA parameters and Python/node rules. I investigate face-corner correspondence between reference UVs and live geometry and bring animation into UE through Geometry Cache. The records include the practical costs of cache size, topology changes and material-slot regressions.
 
-The current main project, **Ein Leben Mehr**, covers UE environment production, Blueprint interaction, materials and dream transitions, alongside Houdini procedural assets and cross-application workflows.
+[Parametric assets and animation export](records/houdini/modeling-and-initial-motion/README.md) · [Animated UV pipeline](records/houdini/uv-and-material-workflow/README.md) · [Code-assisted props](records/houdini/code-assisted-prop-production/README.md)
 
-Available case studies:
+## Environment art and visual development
 
-- [Environment production](Environment.md): spatial organization, asset placement, and scene workflow.
-- [Blueprint interaction system](UI_System.md): interaction and UI implementation.
-- [Dream transformation system](Dream_System.md): materials, environment states, and Sequencer coordination.
-- [Houdini development records](Houdini.md): procedural assets, UVs, and material workflows.
-- [Desk/chair production and UE updates](records/houdini/2026-12-12-deskchair-production-lessons/README.md): face orientation, Transform responsibilities, and stable update naming, with three original process screenshots.
-- [Technical status ledger](RECENT_WORK.md): confirmed results, failed attempts, stopped tasks, and work awaiting validation.
+**Production problem:** Organizing space, lighting, colour and focal assets into a readable image within limited production time.
 
-The focus is to explain how a production requirement becomes an asset that can be generated, integrated, checked, and updated. Each case identifies my contribution, methods, results, and limitations.
+Painted colour studies, grayscale checks and architectural collage establish the viewing order. I develop surface textures in Painter and tune lighting and warm/cool relationships in UE. Finishing targets the foreground and focal light areas; distant assets and scenic backdrops are chosen for the shot.
 
-## 2. Lighting and visual systems
+[Paint study, UE iteration and final comparison](records/environment/composition-and-value-development/README.md) · [Environment production](Environment.md)
 
-This section connects earlier Cinematic research with current real-time scene production.
+## UE Blueprints and real-time scene systems
 
-My stated research includes **integration involving TouchDesigner and lighting software such as MagicQ**, as well as lighting, spatial composition, and atmosphere. Specific cases will document the integration method, my responsibilities, and actual outputs; unconfirmed protocols and devices are not assumed.
+**Production problem:** Organizing scene states, interaction UI, material transitions and shot playback into reusable systems.
 
-Available context: [lighting and atmosphere in environment production](Environment.md).
+The project includes a PlayerController interaction architecture, Blueprint Interface communication, UI state management and Dream System environment transitions. Geometry Cache handles cached animation playback. Implementation and current status are documented in the corresponding technical records.
 
-Material to add: earlier lighting projects, integration workflows, control interfaces, result videos, and individual contributions.
+[Handwritten UI and interaction records](UI_System.md) · [Dream System](Dream_System.md) · [Packaging and deployment](Packaging.md) · [Recent validation results](RECENT_WORK.md)
 
-## 3. Characters and digital humans
+## Cross-application visuals and lighting | 2024 graduation project
 
-[2024 additional case: MetaHuman self-portrait and Live Link Face experiment](records/digital-humans/2024-metahuman-self-portrait/README.md) — Blender face preparation, character generation and facial-control exploration, with four originals. Not adopted further because of resource demands and control results; not a currently deployed complete character pipeline.
+**Production problem:** Combining parametric space, generative visuals and lighting in one real-time performance environment.
 
+Rhino/Grasshopper provided spatial forms, TouchDesigner particle visuals, and UE model integration, media projection and DMX Fixture Patch, alongside experiments with MagicQ lighting control. The case contains **27 original process images**. The original project is lost; recordings and screenshots document the historical result. The exact control protocol and real-time synchronization cannot be rerun from the surviving material.
 
-My earlier research included the **full MetaHuman production workflow**. This area remains distinct so that future cases can show how character production connects with lighting, cameras, and engine presentation.
+[Graduation work and implementation](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
-Material to add: specific work, stages actually completed, inputs and outputs, my responsibilities, and result comparisons. Rigging and animation-system skills will be documented through actual cases rather than inferred from MetaHuman research alone.
+## Digital-human research | MetaHuman self-portrait
 
-## 4. Film storytelling and Cinematic production
+I developed a MetaHuman appearance from a Blender facial model and tested Live Link Face facial driving. The case contains **4 original images**. Resource demands and control quality led me to discontinue this character workflow.
 
-This area covers research in **cinematic lighting, film-oriented production, camera methods, and storytelling**.
+[Character experiment and production decision](records/digital-humans/2024-metahuman-self-portrait/README.md)
 
-Future cases will describe shot intent, composition, lighting, camera movement, and final sequences. Software, completed production stages, and individual responsibilities will be added with the source material.
+## Responsibilities and collaboration
 
-Related current work: [dream transitions and Sequencer](Dream_System.md). Records from the game project do not replace earlier standalone Cinematic work; those projects will be archived separately.
+I own visual direction, composition, lighting, asset selection, result inspection and workflow decisions. Earlier audiovisual and digital-human experiments were independent learning; later code and node development partly used AI/Codex assistance. Each case states its actual completion scope.
 
-## XR/VR as a cross-disciplinary application
-
-XR/VR is indexed as an application of these capabilities. Lighting, film storytelling, and games each have a wider scope and are therefore not all placed under XR/VR.
-
-I have mentioned earlier VR research; devices, interaction methods, runtime demonstrations, and project responsibilities remain to be documented. Specific cases will connect spatial and visual design with real-time interaction. Cinematic or UE environment work alone does not establish validated XR deployment experience.
-
-## Reading paths
-
-- **Environment and procedural roles:** environment results, generation rules, parameterized assets, and engine integration.
-- **Technical art and real-time 3D roles:** tools, cross-application pipelines, reusable systems, validation, and debugging.
-- **Cinematic and design visualization roles:** cameras, lighting, materials, and visual storytelling.
-- **XR roles:** relevant visual and technical cases plus separate evidence of interaction and device execution.
-
-Each case will develop the sequence “goal → my contribution → method → result → evidence and limitations.” Completed work, failed attempts, proposals, and unvalidated items remain distinct. Existing results are governed by their individual records; this update adds documentation only, with no new model, plugin, or engine tests.
-
-### Earlier case study: audiovisual staging and DMX (2024)
-
-[Read the 2024 TouchDesigner × Rhino × Unreal Engine × DMX / MagicQ case study](records/virtual-production/2024-realtime-audiovisual-dmx/README.md). Documents procedural visual work, Rhino/Datasmith, UE media and DMX fixture setup, plus the author's description of MagicQ involvement. Exact protocols, time synchronization and physical fixture operation remain unverified. An independent historical project, not a 2026 AI workflow.
-
-
-### Early independent research · further reading
-
-- [2024 graduation work: space, generative visuals and lighting (27 originals)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
-- [2024 MetaHuman character experiment (four originals)](records/digital-humans/2024-metahuman-self-portrait/README.md)
-
-These preserve my reported independent learning before AI assistance; later AI/Codex code and workflow research is documented separately.
+[Archived capabilities and background](CAPABILITIES_ARCHIVE.md)

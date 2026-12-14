@@ -12,7 +12,7 @@ This early study connected Blender face preparation, MetaHuman appearance constr
 
 **Technical focus:** Blender face preparation · MetaHuman appearance · Live Link Face
 
-[← Portfolio](../../../README.md) · [Process overview](../../project/classroom-process-guide/README.md)
+[← Portfolio](../../../README.md) · [Process overview](SOURCE_NOTES.md)
 
 [Facial mesh and character construction](#read-1) · [Facial driving and presentation tests](#read-2) · [Resource cost and workflow decision](#read-3)
 

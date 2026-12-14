@@ -12,7 +12,7 @@ My graduation project combined architectural form, dynamic media and virtual lig
 
 **Technical focus:** Grasshopper geometry · TD visuals · UE Media Player · Fixture Patch
 
-[← Portfolio](../../../README.md) · [Process overview](../../project/classroom-process-guide/README.md)
+[← Portfolio](../../../README.md) · [Process overview](SOURCE_NOTES.md)
 
 [![Graduation project: space, generative visuals and lighting](../../../../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/04-original.png)
 

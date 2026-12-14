@@ -12,7 +12,7 @@
 
 **技术重点**：Blender 脸部准备 · MetaHuman 外观调整 · Live Link Face
 
-[← 个人作品集](../../../README.md) · [制作过程总览](../../project/classroom-process-guide/README.md)
+[← 个人作品集](../../../README.md) · [制作过程总览](SOURCE_NOTES.md)
 
 [脸部模型与角色外观构建](#read-1) · [面部驱动与表现测试](#read-2) · [资源负担与流程取舍](#read-3)
 

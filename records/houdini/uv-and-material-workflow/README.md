@@ -16,6 +16,16 @@
 
 <a id="pro-1"></a>
 
+
+## UV 展开的阶段对照
+
+| 早期碎岛 | 静态展开改善 |
+| --- | --- |
+| [![早期碎岛](images/07-preview.webp)](images/07-original.png) | [![静态展开改善](images/nov08-09/04-preview.webp)](images/nov08-09/04-original.png) |
+
+此对照说明静态 UV 布局的改善。动画中的贴图连续性还取决于动态几何与参考的面角对应，需另行验证。
+
+
 ## 问题定位
 
 | 阶段 | 现象 | 对应检查 |

@@ -6,83 +6,54 @@
 </p>
 <!-- language-switch:end -->
 
-# Kompetenzübersicht | Prozedurale Umgebungen, Echtzeit-Technical-Art und Cinematic-Produktion
+# Kompetenzen
 
-Stand: 2026-12-13. Diese Übersicht wird anhand meiner Schilderungen und vorhandener Projektdokumentation weiterentwickelt.
+**Technical Environment Artist / Procedural Environment & Real-Time Visual Systems**
 
-## Berufliche Ausrichtung und Hintergrund
+Mein Hintergrund in Licht- und Raumgestaltung prägt Abläufe zwischen Environment Art, prozeduralen Assets, Animation, Materialien und Engine-Integration. **Ein Leben Mehr** ist das Hauptprojekt; die Abschlussarbeit von 2024 und das MetaHuman-Experiment dokumentieren frühere eigenständige Forschung.
 
-Meine berufliche Hauptausrichtung ist **Technical Environment Artist — Houdini & Unreal Engine 5**. Im Mittelpunkt stehen Environment-Produktion, prozedurale Assets und die Umsetzung in der Engine, ergänzt durch Technical Art, XR und Echtzeit-3D-Visualisierung.
+[← Portfolio](README.md) · [Hauptprojekt und technische Ergebnisse](projects/ein-leben-mehr/README.md)
 
-In einer früheren Phase beschäftigte ich mich vor allem mit Cinematic-Produktion: der Verknüpfung von Lichtsystemen, dem MetaHuman-Produktionsablauf sowie filmischer Beleuchtung, Kameraarbeit und Erzählung. Danach verlagerte ich meinen Schwerpunkt auf Spiele- und Engine-Entwicklung und übertrug Erfahrungen mit Raum, Licht und Kamera auf interaktive Umgebungen.
+## Prozedurale Umgebungen und Asset-Pipelines
 
-Die Arbeit umfasst zwei Produktionsbereiche: **Spiele- und Echtzeit-Engine-Entwicklung** sowie **Cinematic-Produktion**. Die folgenden vier Kompetenzbereiche dienen der Orientierung. Sie bedeuten nicht, dass für alle Bereiche bereits gleich ausführliche oder geprüfte Fallstudien vorliegen.
+**Produktionsproblem:** Objektorganisation, Animation, UVs und Export bei geänderten Asset-Parametern konsistent halten.
 
-## 1. Spiele- und Engine-Entwicklung
+Möbel, Raumhüllen und Requisiten entstehen aus Houdini-Komponenten, Kontrollpunkten, HDA-Parametern und Python-/Node-Regeln. Ich untersuche die Zuordnung von Flächenecken zwischen UV-Referenz und dynamischer Geometrie und übernehme Animationen per Geometry Cache in UE. Die Aufzeichnungen enthalten auch die praktischen Kosten großer Caches, Topologieänderungen und Rückfälle bei Materialslots.
 
-Das aktuelle Hauptprojekt **Ein Leben Mehr** umfasst UE-Environment-Produktion, Blueprint-Interaktion, Materialien und Traumübergänge sowie prozedurale Houdini-Assets und softwareübergreifende Abläufe.
+[Parametrische Assets und Animationsexport](records/houdini/modeling-and-initial-motion/README.md) · [Animierte UV-Pipeline](records/houdini/uv-and-material-workflow/README.md) · [Codegestützte Requisiten](records/houdini/code-assisted-prop-production/README.md)
 
-Verfügbare Fallstudien:
+## Environment Art und visuelle Entwicklung
 
-- [Environment-Produktion](Environment.md): räumliche Organisation, Asset-Platzierung und Szenenaufbau.
-- [Blueprint-Interaktionssystem](UI_System.md): Umsetzung von Interaktion und UI.
-- [Traumtransformationssystem](Dream_System.md): Koordination von Materialien, Umgebungszuständen und Sequencer.
-- [Houdini-Entwicklungsprotokoll](Houdini.md): prozedurale Assets, UVs und Materialabläufe.
-- [Tisch- und Stuhlproduktion sowie UE-Updates](records/houdini/2026-12-12-deskchair-production-lessons/README.md): Flächenausrichtung, Transform-Aufgaben und stabile Ausgabenamen, mit drei originalen Prozess-Screenshots.
-- [Technischer Status](RECENT_WORK.md): bestätigte Ergebnisse, gescheiterte Versuche, gestoppte Aufgaben und noch zu prüfende Arbeiten.
+**Produktionsproblem:** Raum, Licht, Farbe und wichtige Assets in begrenzter Produktionszeit zu einem lesbaren Bild organisieren.
 
-Im Mittelpunkt steht der Weg von einer Produktionsanforderung zu einem Asset, das erzeugt, integriert, geprüft und aktualisiert werden kann. Jede Fallstudie beschreibt meinen Beitrag, Methoden, Ergebnisse und Grenzen.
+Gemalte Farbstudien, Graustufenprüfungen und architektonische Collagen legen die Blickführung fest. Oberflächentexturen entstehen in Painter; Licht und Warm-Kalt-Verhältnisse werden in UE abgestimmt. Die Ausarbeitung konzentriert sich auf Vordergrund und Hauptlichtbereiche; entfernte Assets und Kulissen richten sich nach dem Kamerabild.
 
-## 2. Lichtgestaltung und visuelle Systeme
+[Farbstudie, UE-Iteration und finales Bild](records/environment/composition-and-value-development/README.md) · [Umgebungsproduktion](Environment.md)
 
-Dieser Bereich verbindet frühere Cinematic-Forschung mit der aktuellen Echtzeit-Szenenproduktion.
+## UE-Blueprints und Echtzeit-Szenensysteme
 
-Zu meinen genannten Forschungsthemen gehört die **Verknüpfung von TouchDesigner mit Lichtsoftware wie MagicQ**, ebenso die Gestaltung von Licht, Raum und Atmosphäre. Konkrete Fälle werden die Verbindungsmethode, meine Aufgaben und tatsächliche Ergebnisse dokumentieren. Noch unbestätigte Protokolle oder Geräte werden nicht vorausgesetzt.
+**Produktionsproblem:** Szenenzustände, Interaktions-UI, Materialübergänge und Kamerawiedergabe als wiederverwendbare Systeme organisieren.
 
-Vorhandener Kontext: [Licht und Atmosphäre in der Environment-Produktion](Environment.md).
+Das Projekt umfasst eine PlayerController-Interaktionsarchitektur, Kommunikation über Blueprint Interfaces, UI-Zustandsverwaltung und Umgebungsübergänge mit Dream System. Geometry Cache übernimmt die Wiedergabe gecachter Animationen. Implementierung und aktueller Stand stehen in den jeweiligen technischen Aufzeichnungen.
 
-Noch zu ergänzen: frühere Lichtprojekte, Verknüpfungsabläufe, Bedienoberflächen, Ergebnisvideos und der persönliche Beitrag.
+[Handgeschriebene UI- und Interaktionsdokumentation](UI_System.md) · [Dream System](Dream_System.md) · [Paketierung und Bereitstellung](Packaging.md) · [Aktuelle Prüfergebnisse](RECENT_WORK.md)
 
-## 3. Figuren und digitale Menschen
+## Softwareübergreifende Visuals und Licht | Abschlussarbeit 2024
 
-[Ergänzender Fall 2024: MetaHuman-Porträt und Live-Link-Face-Versuch](records/digital-humans/2024-metahuman-self-portrait/README.md) — Blender-Gesichtsvorbereitung, Figurenerzeugung und Gesichtssteuerung mit vier Originalen. Wegen Ressourcenbedarf und Steuerungsergebnis nicht weiter übernommen; keine aktuell eingesetzte vollständige Figurenpipeline.
+**Produktionsproblem:** Parametrischen Raum, generative Visuals und Licht in einer Echtzeit-Ausstellungsumgebung zusammenführen.
 
+Rhino/Grasshopper lieferte Raumformen, TouchDesigner die Partikelvisuals und UE die Modellintegration, Medienprojektion sowie DMX Fixture Patch. Hinzu kamen Versuche mit MagicQ-Lichtsteuerung. Der Fall enthält **27 originale Prozessbilder**. Das Originalprojekt ist verloren; Aufzeichnungen und Screenshots dokumentieren das historische Ergebnis. Das genaue Steuerprotokoll und die Echtzeitsynchronisation lassen sich mit dem erhaltenen Material nicht erneut ausführen.
 
-Meine frühere Forschung umfasste den **vollständigen MetaHuman-Produktionsablauf**. Dieser Bereich bleibt eigenständig, um später das Zusammenspiel von Figurenproduktion, Licht, Kamera und Engine-Darstellung zu zeigen.
+[Abschlussarbeit und Umsetzung](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
-Noch zu ergänzen: konkrete Arbeiten, tatsächlich abgeschlossene Produktionsschritte, Ein- und Ausgaben, meine Aufgaben und Ergebnisvergleiche. Kompetenzen in Rigging und Animationssystemen werden anhand tatsächlicher Fälle dokumentiert und nicht allein aus MetaHuman-Forschung abgeleitet.
+## Digital-Human-Forschung | MetaHuman-Selbstporträt
 
-## 4. Filmische Erzählung und Cinematic-Produktion
+Aus einem Blender-Gesichtsmodell entwickelte ich ein MetaHuman-Erscheinungsbild und erprobte Live Link Face zur Gesichtssteuerung. Der Fall enthält **4 Originalbilder**. Ressourcenbedarf und Steuerqualität führten dazu, diesen Charakter-Workflow nicht weiterzuverfolgen.
 
-Dieser Bereich bündelt die Forschung zu **Cinematic Lighting, filmischer Produktion, Kameramethoden und visueller Erzählung**.
+[Figurenexperiment und Produktionsentscheidung](records/digital-humans/2024-metahuman-self-portrait/README.md)
 
-Künftige Fallstudien beschreiben Bildabsicht, Komposition, Beleuchtung, Kamerabewegung und fertige Sequenzen. Verwendete Software, abgeschlossene Produktionsphasen und persönliche Aufgaben werden mit den jeweiligen Materialien ergänzt.
+## Verantwortung und Zusammenarbeit
 
-Aktueller Bezug: [Traumübergänge und Sequencer](Dream_System.md). Dokumente zum Spieleprojekt ersetzen keine früheren eigenständigen Cinematic-Arbeiten; diese werden gesondert archiviert.
+Visuelle Richtung, Komposition, Licht, Asset-Auswahl, Ergebniskontrolle und Workflow-Entscheidungen liegen bei mir. Frühere audiovisuelle und Digital-Human-Experimente entstanden im eigenständigen Lernen; spätere Code- und Node-Entwicklung nutzte teilweise AI/Codex-Unterstützung. Der tatsächliche Fertigstellungsumfang ist je Fall angegeben.
 
-## XR/VR als bereichsübergreifende Anwendung
-
-XR/VR wird als Anwendung dieser Kompetenzen eingeordnet. Lichtgestaltung, filmische Erzählung und Spiele haben jeweils einen größeren Anwendungsbereich und werden deshalb nicht vollständig XR/VR untergeordnet.
-
-Ich habe frühere VR-Forschung erwähnt. Geräte, Interaktionsmethoden, Laufzeitdemonstrationen und Projektaufgaben sind noch zu dokumentieren. Konkrete Fälle sollen räumliche und visuelle Gestaltung mit Echtzeitinteraktion verbinden. Cinematic- oder UE-Environment-Arbeiten allein belegen keinen geprüften XR-Einsatz auf einem Gerät.
-
-## Lesewege
-
-- **Environment- und prozedurale Rollen:** visuelle Ergebnisse, Generierungsregeln, parametrisierte Assets und Engine-Integration.
-- **Technical Art und Echtzeit-3D:** Werkzeuge, softwareübergreifende Pipelines, wiederverwendbare Systeme, Prüfungen und Fehlersuche.
-- **Cinematic und Designvisualisierung:** Kamera, Licht, Materialien und visuelle Erzählung.
-- **XR-Rollen:** relevante gestalterische und technische Fälle sowie gesonderte Nachweise für Interaktion und Geräteausführung.
-
-Jede Fallstudie wird nach „Ziel → mein Beitrag → Methode → Ergebnis → Belege und Grenzen“ ergänzt. Abgeschlossene Arbeiten, gescheiterte Versuche, Vorschläge und ungeprüfte Punkte bleiben getrennt. Für bestehende Ergebnisse gelten die jeweiligen Einträge; dieses Update ergänzt nur Dokumentation und enthält keine neuen Modell-, Plugin- oder Engine-Tests.
-
-### Frühere Fallstudie: Audiovisuelle Inszenierung und DMX (2024)
-
-[Fallstudie TouchDesigner × Rhino × Unreal Engine × DMX / MagicQ (2024)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md). Dokumentiert generative Visuals, Rhino/Datasmith, UE-Medien und DMX-Fixture-Konfiguration sowie die von der Autorin beschriebene MagicQ-Anbindung. Protokolle, Zeitsynchronisation und reale Leuchten sind nicht geprüft. Eigenständiges Projekt von 2024, keine KI-Pipeline von 2026.
-
-
-### Frühe selbstständige Forschung · Vertiefung
-
-- [Abschlussarbeit 2024: Raum, generative Visuals und Licht (27 Originale)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
-- [MetaHuman-Figurenversuch 2024 (vier Originale)](records/digital-humans/2024-metahuman-self-portrait/README.md)
-
-Diese Berichte bewahren mein beschriebenes selbstständiges Lernen vor KI-Hilfe; spätere KI-/Codex-Arbeit an Code und Abläufen wird getrennt dokumentiert.
+[Archivierte Kompetenzen und Hintergrund](CAPABILITIES_ARCHIVE.md)

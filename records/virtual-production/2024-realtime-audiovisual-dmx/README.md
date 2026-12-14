@@ -12,7 +12,7 @@
 
 **技术重点**：Grasshopper 几何网络 · TD 节点视觉 · UE Media Player · Fixture Patch
 
-[← 个人作品集](../../../README.md) · [制作过程总览](../../project/classroom-process-guide/README.md)
+[← 个人作品集](../../../README.md) · [制作过程总览](SOURCE_NOTES.md)
 
 [![毕业作品：空间、生成视觉与灯光联动](../../project/2026-12-14-selected-covers/images/04-preview.webp)](../../project/2026-12-14-selected-covers/images/04-original.png)
 

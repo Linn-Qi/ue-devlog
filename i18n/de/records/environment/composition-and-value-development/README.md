@@ -16,6 +16,14 @@ Für den veränderten Klassenraum entwickelte ich mit Farbstudien, Helligkeitsve
 
 [Farbstudien und visuelle Hierarchie](#read-1) · [Helligkeitsstruktur und Fokusplatzierung](#read-2) · [Referenzanalyse und Szeneniteration](#read-3)
 
+## Farbstudie, Szeneniteration und finales Bild
+
+| Eigene gemalte Farbstudie | UE-Produktionsstand | Ausgewähltes finales Bild |
+| --- | --- | --- |
+| [![Eigene gemalte Farbstudie](../../../../../records/project/2026-12-14-uv3-composition/images/01-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/01-original.png) | [![UE-Produktionsstand](../../../../../records/project/2026-12-14-uv3-composition/images/05-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/05-original.png) | [![Ausgewähltes finales Bild](../../../../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
+
+Die Stadien zeigen die Entwicklung von Vordergrundrahmung, geneigtem Raum und Warm-Kalt-Trennung. Kamera und Anordnung änderten sich während der Produktion; es handelt sich nicht um einen bildgleichen Vorher-Nachher-Vergleich.
+
 <a id="read-1"></a>
 
 ## Farbstudien und visuelle Hierarchie

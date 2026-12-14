@@ -16,6 +16,16 @@ Die Aufgabe verband Houdini, Substance Painter und UE: Bemalte Texturen sollten 
 
 <a id="pro-1"></a>
 
+
+## Vergleich der UV-Layout-Stadien
+
+| Frühe fragmentierte Inseln | Verbessertes statisches Layout |
+| --- | --- |
+| [![Frühe fragmentierte Inseln](../../../../../records/houdini/uv-and-material-workflow/images/07-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/07-original.png) | [![Verbessertes statisches Layout](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/04-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/04-original.png) |
+
+Der Vergleich zeigt die Verbesserung des statischen UV-Layouts. Texturkontinuität in der Animation erfordert zusätzlich eine geprüfte Zuordnung der Flächenecken zwischen dynamischer Geometrie und Referenz.
+
+
 ## Diagnose
 
 | Phase | Symptom | Prüfung |

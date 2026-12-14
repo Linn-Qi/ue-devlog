@@ -12,7 +12,7 @@ Diese frühe Studie verband Blender-Gesichtsvorbereitung, MetaHuman-Gestaltung u
 
 **Technischer Schwerpunkt:** Blender-Gesichtsvorbereitung · MetaHuman-Gestaltung · Live Link Face
 
-[← Portfolio](../../../README.md) · [Prozessübersicht](../../project/classroom-process-guide/README.md)
+[← Portfolio](../../../README.md) · [Prozessübersicht](SOURCE_NOTES.md)
 
 [Gesichtsmesh und Figurenaufbau](#read-1) · [Gesichtssteuerung und Darstellungstests](#read-2) · [Ressourcenaufwand und Ablaufentscheidung](#read-3)
 

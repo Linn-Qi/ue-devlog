@@ -30,6 +30,44 @@ Ich entwickle einen normalen Klassenraum und seinen veränderten Zustand in UE5 
 
 Raumkomposition, Licht und Oberflächenfarbe; Assetproduktion und softwareübergreifende Integration; prozedurale Erzeugung, UV-Fehlersuche und Blueprint-Entwicklung. KI/Codex unterstützt spätere Code-/Node-Aufgaben; Ziele, gestalterisches Urteil, Prüfungen und Ablaufentscheidungen liegen bei mir.
 
+## Ausgewählte technische Ergebnisse
+
+### 1. Parametrisches Klassenraum-Asset-System
+
+**Ziel** — Möbel und Raumhülle an Änderungen von Abmessungen, Stückzahlen und Raumaufteilung anpassen.
+
+**Methode** — Tischplatten, Stützen und Raumteile trennen, Position und Höhe über Kontrollpunkte organisieren und Maße sowie Öffnungen als HDA-Parameter zugänglich machen. Die Regeln der Raumhülle für einen Flur wiederverwenden.
+
+**Ergebnis und Prüfung** — Verstellbare Möbel und Raumhüllen wurden erstellt; Parameteroperationen mit Houdini Engine sind dokumentiert. Die Abbildung zeigt das Raum-Parameterpanel in UE.
+
+[![Parametrisches Klassenraum-Asset-System](../../../../records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png)](../../../../records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png)
+
+[Methode und Produktionsnachweise](../../records/houdini/modeling-and-initial-motion/README.md)
+
+### 2. Animierte UVs: Referenzabbildung und dynamische Geometrie trennen
+
+**Ziel** — Texturzuordnung bei Verformung erhalten und die Folgen von Topologieänderungen für vorhandene Materialien kontrollieren.
+
+**Methode** — UVs auf einem statischen Referenzzweig abwickeln und aktuelle Positionen im animierten Zweig erhalten. Vor der UV-Übertragung die Zuordnung je Fläche und lokaler Flächenecke prüfen; Ausrichtung, Dichte und Verzerrung mit einem Schachbrettmuster kontrollieren.
+
+**Ergebnis und Prüfung** — Eine historische Raumversion verband korrekte UVs wieder mit der Animation und exportierte 40 Frames. Eine spätere Reparatur der Lampenreferenz wurde lokal bei Frame 1 mit 0 UV-Ecken außerhalb des Bereichs ausgewertet. Eine erneute Änderung der vorgelagerten Lampenposition führte zu einem Rückfall; beliebige Topologieänderungen werden damit nicht abgedeckt.
+
+[![Animierte UVs: Referenzabbildung und dynamische Geometrie trennen](../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)](../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+
+[Methode und Produktionsnachweise](../../records/houdini/uv-and-material-workflow/README.md) · [Messwerte der Referenzreparatur und späterer Rückfall](../../records/houdini/2026-12-06-classroom-lights-uv/README.md)
+
+### 3. Geometry Cache und UE-Szenenintegration
+
+**Ziel** — Houdini-Bewegungen für Kamerainszenierung und normalen beziehungsweise veränderten Klassenraum in UE übernehmen.
+
+**Methode** — Alembic exportieren, als Geometry Cache importieren und über Sequencer abspielen. Bildrate und Abtastbereich abstimmen und die Szene mit Licht, Materialien und Dream System zusammenführen.
+
+**Ergebnis und Prüfung** — Engine-Import und Sequencer-Wiedergabe sind dokumentiert und wurden für den Klassenraum verwendet. Historische Stuhl- und Raum-Caches lagen bei etwa 2 GB und 4 GB und machten die Produktionskosten globaler Unterteilung und großer Caches sichtbar. Gameplay-Kollision für Cache-Animation muss separat behandelt werden.
+
+[![Geometry Cache und UE-Szenenintegration](../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)](../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+
+[Methode und Produktionsnachweise](../../Houdini_SOURCE_NOTES.md#word-20261214-engine)
+
 ## Produktion und technische Details
 
 | Bereich | Detaillierte Berichte |

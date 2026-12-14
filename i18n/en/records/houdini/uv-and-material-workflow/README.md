@@ -16,6 +16,16 @@ This work addressed a Houdini–Substance Painter–UE production problem: retai
 
 <a id="pro-1"></a>
 
+
+## UV layout stage comparison
+
+| Early fragmented islands | Improved static layout |
+| --- | --- |
+| [![Early fragmented islands](../../../../../records/houdini/uv-and-material-workflow/images/07-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/07-original.png) | [![Improved static layout](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/04-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/nov08-09/04-original.png) |
+
+This comparison shows improvement in the static UV layout. Texture continuity during animation additionally depends on face-corner correspondence between live geometry and the reference and requires separate validation.
+
+
 ## Diagnosis
 
 | Stage | Symptom | Checks |
