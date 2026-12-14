@@ -18,12 +18,18 @@
 
 从 HDA 命名与 Session，到程序化桌椅、Boolean 门窗、面朝向、随机飞散、Geometry Cache，以及细分与 UV 的代价。根据 2026-12-14 口述整理，嵌入 21 张已有原图；明确区分模型显示、UV 检查、动画播放和 Gameplay 接入。
 
+## 第二章｜UV 与材质联动
+
+[打开图文过程与排错记录](records/houdini/uv-and-material-workflow/README.md)
+
+从手工桌椅原型、颜色分类与母材质尝试，到 Painter 碎岛问题、两周以上返工和 Time Shift 静止参考的早期误判。附 8 张历史截图，区分当时观察、技术解释与后来确认的结果。
+
 ## 按主题继续阅读
 
 | 主题 | 入口 |
 | --- | --- |
 | 模型与运动基础 | [第一章完整过程](records/houdini/modeling-and-initial-motion/README.md) |
-| UV 与材质联动 | [墙纸与书柜流程](records/houdini/2026-12-05-paper-bookcase/README.md)、[灯具 UV 的限定范围修复](records/houdini/2026-12-06-classroom-lights-uv/README.md) |
+| UV 与材质联动 | [第二章完整过程](records/houdini/uv-and-material-workflow/README.md) · [墙纸与书柜流程](records/houdini/2026-12-05-paper-bookcase/README.md)、[灯具 UV 的限定范围修复](records/houdini/2026-12-06-classroom-lights-uv/README.md) |
 | 物件生成与跟随 | [双 Stash 刚体跟随](records/houdini/2026-12-09-rigid-follow-stash/README.md)、[桌面叠书随机摆放](records/houdini/2026-12-09-desktop-books-random/README.md) |
 | HDA 与 UE 工作流 | [参数与 Session](records/houdini/modeling-and-initial-motion/README.md#asset-packaging)、[凉亭封装的当前边界](records/houdini/2026-12-11-pavilion-hda/README.md) |
 

@@ -1,0 +1,120 @@
+{
+  "recorded": "2026-12-14",
+  "source_archives": [
+    "UV大bug.7z.001",
+    "UV大bug.7z.002"
+  ],
+  "images": [
+    {
+      "filename": "屏幕截图 2026-10-30 210940.png",
+      "width": 3550,
+      "height": 1824,
+      "sha256": "7689375c5388d65ba23d1931ec2c322973a2ebf7cbf5ce5ee65ef87af4dd75bc",
+      "original": "records/houdini/uv-and-material-workflow/images/01-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/01-preview.webp",
+      "captions": [
+        "210940：手工桌椅原型与飞散场景，是后续系统的重要起点。",
+        "210940: hand-modeled furniture prototype and flying scene, an important origin of later systems.",
+        "210940: manuell modellierter Möbelprototyp und Flugszene als Ausgangspunkt späterer Systeme."
+      ]
+    },
+    {
+      "filename": "屏幕截图 2026-11-02 160722.png",
+      "width": 3789,
+      "height": 2106,
+      "sha256": "c6c4095adcfd3333a06dc219660591b32a2fd687920bf64f0cf8cf8eaff9f0ca",
+      "original": "records/houdini/uv-and-material-workflow/images/02-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/02-preview.webp",
+      "captions": [
+        "160722：进一步完善的桌椅与节点组织。",
+        "160722: refined furniture and node organization.",
+        "160722: weiterentwickelte Möbel und Node-Struktur."
+      ]
+    },
+    {
+      "filename": "屏幕截图 2026-11-02 193146.png",
+      "width": 3697,
+      "height": 2073,
+      "sha256": "58baa024eb5d9e957c6a6134e1579c3e1c413f8b58cb7ab5e4e6980c05318372",
+      "original": "records/houdini/uv-and-material-workflow/images/03-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/03-preview.webp",
+      "captions": [
+        "193146：房间结构与桌椅整合的初步记录。",
+        "193146: early room-structure and furniture integration.",
+        "193146: frühe Integration von Raumstruktur und Möbeln."
+      ]
+    },
+    {
+      "filename": "屏幕截图 2026-11-04 210415.png",
+      "width": 3460,
+      "height": 1665,
+      "sha256": "4cd481d0af9037fa4282d25b7fc429c9b82a196637acab4dc0b48c1e9f045d6d",
+      "original": "records/houdini/uv-and-material-workflow/images/04-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/04-preview.webp",
+      "captions": [
+        "210415：UE 中用颜色区分类别；颜色本身不证明 UV 展开正确。",
+        "210415: color categories in UE; color does not validate unwrapping.",
+        "210415: Farbkategorien in UE; Farbe bestätigt kein korrektes Unwrap."
+      ]
+    },
+    {
+      "filename": "屏幕截图 2026-11-05 225637.png",
+      "width": 3613,
+      "height": 1927,
+      "sha256": "8d5e0dd2b743801a59548e54bd74e7cedc8839d599cde1175948d8cbf8043f9f",
+      "original": "records/houdini/uv-and-material-workflow/images/05-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/05-preview.webp",
+      "captions": [
+        "225637：Painter 中的桌椅材质预览，尚不是 UV 验收。",
+        "225637: furniture material preview in Painter, not UV acceptance.",
+        "225637: Möbelmaterial-Vorschau in Painter, keine UV-Abnahme."
+      ]
+    },
+    {
+      "filename": "屏幕截图 2026-11-06 104548.png",
+      "width": 3091,
+      "height": 1662,
+      "sha256": "d9eee4ac19cec7415ea596ab15965af5c6496e79fedcb28c9ea36981ea0783a0",
+      "original": "records/houdini/uv-and-material-workflow/images/06-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/06-preview.webp",
+      "captions": [
+        "104548：通用 Master Material 的图表与预览。",
+        "104548: universal Master Material graph and preview.",
+        "104548: Graph und Vorschau des universellen Master Materials."
+      ]
+    },
+    {
+      "filename": "屏幕截图 2026-11-08 081224.png",
+      "width": 3646,
+      "height": 2040,
+      "sha256": "c5b850c7cf408759ceed681b9a35e530db769a4de07c342bc5abbb152dcd2488",
+      "original": "records/houdini/uv-and-material-workflow/images/07-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/07-preview.webp",
+      "captions": [
+        "081224：Painter 中密集碎岛与贴图测试。",
+        "081224: dense fragmented islands and texturing tests in Painter.",
+        "081224: dicht fragmentierte Inseln und Texturtests in Painter."
+      ]
+    },
+    {
+      "filename": "屏幕截图 2026-11-08 115219.png",
+      "width": 3595,
+      "height": 1992,
+      "sha256": "cca33a0d575bb09ed114b11b3cd3b573a09984376ad0eac9343fc297fe1211d3",
+      "original": "records/houdini/uv-and-material-workflow/images/08-original.png",
+      "preview": "records/houdini/uv-and-material-workflow/images/08-preview.webp",
+      "captions": [
+        "115219：Time Shift、展开、布局与 Attribute Copy 的早期参考方案。",
+        "115219: early reference setup using Time Shift, unwrapping, layout, and Attribute Copy.",
+        "115219: früher Referenzaufbau mit Time Shift, Unwrap, Layout und Attribute Copy."
+      ]
+    }
+  ],
+  "preservation": "All 8 original PNG files retained unchanged; WebP previews are resized to at most 1600px, quality 93.",
+  "status": "Historical retrospective; no new native repair or UV/animation test.",
+  "unresolved_terms": [
+    "Spoken Quixel tool identity",
+    "SSR meaning in the master-material account"
+  ],
+  "timing_note": "Over two weeks is the author's recollection, not elapsed time inferred from screenshot dates."
+}

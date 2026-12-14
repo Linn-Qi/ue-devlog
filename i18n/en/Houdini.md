@@ -18,12 +18,18 @@ Read by production topic; dated records remain available as historical evidence.
 
 HDA naming and sessions, procedural furniture, Boolean openings, face orientation, random motion, Geometry Cache, and the costs of subdivision and UV processing. Based on the account recorded on 2026-12-14, with 21 existing original images. Geometry display, UV checking, animation playback, and Gameplay integration remain distinct.
 
+## Chapter 2 | UV and Material Workflows
+
+[Open the illustrated production and debugging record](records/houdini/uv-and-material-workflow/README.md)
+
+Hand-modeled furniture, color categories, a Master Material experiment, fragmented islands in Painter, over two weeks of rework, and an early misunderstanding of Time Shift references. Eight historical screenshots distinguish observations, technical interpretation, and later confirmed results.
+
 ## Continue by topic
 
 | Topic | Entry |
 | --- | --- |
 | Modeling and motion foundations | [Full first chapter](records/houdini/modeling-and-initial-motion/README.md) |
-| UV and material workflows | [Paper and bookcase workflow](records/houdini/2026-12-05-paper-bookcase/README.md), [scoped lamp-UV repair](records/houdini/2026-12-06-classroom-lights-uv/README.md) |
+| UV and material workflows | [Full second chapter](records/houdini/uv-and-material-workflow/README.md) · [Paper and bookcase workflow](records/houdini/2026-12-05-paper-bookcase/README.md), [scoped lamp-UV repair](records/houdini/2026-12-06-classroom-lights-uv/README.md) |
 | Prop generation and following | [Dual-Stash rigid follow](records/houdini/2026-12-09-rigid-follow-stash/README.md), [desktop book-stack randomization](records/houdini/2026-12-09-desktop-books-random/README.md) |
 | HDA and UE workflow | [Parameters and sessions](records/houdini/modeling-and-initial-motion/README.md#asset-packaging), [pavilion packaging status](records/houdini/2026-12-11-pavilion-hda/README.md) |
 

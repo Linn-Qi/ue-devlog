@@ -18,12 +18,18 @@ Nach Produktionsthemen lesen; datierte Einträge bleiben als historische Belege 
 
 HDA-Namen und Sessions, prozedurale Möbel, Boolean-Öffnungen, Flächenausrichtung, Zufallsbewegung, Geometry Cache sowie die Kosten von Subdivision und UV-Verarbeitung. Grundlage ist die Schilderung vom 2026-12-14 mit 21 vorhandenen Originalbildern. Geometriedarstellung, UV-Prüfung, Animationswiedergabe und Gameplay-Anbindung werden getrennt behandelt.
 
+## Kapitel 2 | UV- und Materialabläufe
+
+[Bebilderten Produktions- und Fehlerbericht öffnen](records/houdini/uv-and-material-workflow/README.md)
+
+Manuell modellierte Möbel, Farbkategorien, ein Master-Material-Versuch, fragmentierte Inseln in Painter, über zwei Wochen Mehrarbeit und eine frühe Fehleinschätzung der Time-Shift-Referenz. Acht historische Screenshots trennen Beobachtungen, technische Einordnung und später bestätigte Ergebnisse.
+
 ## Nach Themen weiterlesen
 
 | Thema | Einstieg |
 | --- | --- |
 | Grundlagen von Modellierung und Bewegung | [Vollständiges erstes Kapitel](records/houdini/modeling-and-initial-motion/README.md) |
-| UV- und Materialabläufe | [Papier- und Bücherregalablauf](records/houdini/2026-12-05-paper-bookcase/README.md), [abgegrenzte Lampen-UV-Reparatur](records/houdini/2026-12-06-classroom-lights-uv/README.md) |
+| UV- und Materialabläufe | [Vollständiges zweites Kapitel](records/houdini/uv-and-material-workflow/README.md) · [Papier- und Bücherregalablauf](records/houdini/2026-12-05-paper-bookcase/README.md), [abgegrenzte Lampen-UV-Reparatur](records/houdini/2026-12-06-classroom-lights-uv/README.md) |
 | Requisitengenerierung und Mitführung | [Starre Mitführung mit zwei Stash-Referenzen](records/houdini/2026-12-09-rigid-follow-stash/README.md), [zufällige Bücherstapelanordnung](records/houdini/2026-12-09-desktop-books-random/README.md) |
 | HDA- und UE-Ablauf | [Parameter und Sessions](records/houdini/modeling-and-initial-motion/README.md#asset-packaging), [Stand der Pavillon-Verpackung](records/houdini/2026-12-11-pavilion-hda/README.md) |
 
