@@ -71,3 +71,7 @@ XR／VR 作为上述能力的应用方向单独索引。灯光、电影叙事和
 - **XR 岗位**：在相关视觉与技术案例之外，单独提供实际交互与设备运行证据。
 
 每个案例逐步补齐“目标 → 本人职责 → 方法 → 结果 → 证据与限制”。已完成、尝试失败、提案与待验证事项分别标明。已有结果以具体记录为准；本轮只新增文档，没有重新运行模型、插件或引擎测试。
+
+### 2024 年独立案例：虚拟展演、程序化视觉与 DMX 灯光
+
+[查看完整案例：TouchDesigner × Rhino × UE × DMX / MagicQ（2024）](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)。本次补入了 2024 年 4–5 月的原始截图线索、TouchDesigner 粒子生成、Rhino/Datasmith 空间资产、UE Media Player 和 UE DMX Fixture Patch，以及作者描述的 MagicQ 参与控制。MagicQ 具体信号协议、实时同步和实体灯具测试仍待原工程验证；它是独立于 2026 年游戏项目的历史作品。
