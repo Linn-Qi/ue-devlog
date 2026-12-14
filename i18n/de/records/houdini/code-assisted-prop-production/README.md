@@ -6,48 +6,75 @@
 </p>
 <!-- language-switch:end -->
 
-# Codegestützte Assets: vom Einzelergebnis zum anpassbaren Werkzeug
+# Codegestützte prozedurale Assets: Regeln, Regler und Qualitätsprüfung
 
-Mit der wachsenden Requisitenliste brauchte ich schnellere Herstellung. Gemeinsam mit Codex arbeitete ich an Nodes und Python und zerlegte Regale, Bücher, Wandtafeln und Vorhänge in wiederholt anpassbare Strukturen.
+Für schnellere Requisiteniteration übersetzte ich Regale, Bücher, Wandtafeln und Vorhänge in Houdini-Nodes und Python-Erzeugungsregeln. Nach der ersten Generierung sollten Maße, Anzahl, Materialien und Bewegung weiter bearbeitbar bleiben.
 
-[← Portfolio](../../../README.md) · [Prozessübersicht](../../project/classroom-process-guide/README.md)
+[← Projektüberblick](../../../projects/ein-leben-mehr/README.md) · [Houdini](../../../Houdini.md)
 
-[Struktur statt nur Aussehen beschreiben](#read-1) · [Nicht jedes generierte Ergebnis blieb](#read-2) · [Nützliche Regler in der Arbeitsoberfläche behalten](#read-3) · [Wiederverwendbar ist die Methode](#read-4)
+[Module und Assetregeln](#pro-1) · [Regal und Bücher: identitätsbasierte Bewegung](#pro-2) · [Wandtafeln und Vorhänge: parametrisierte Änderungen](#pro-3) · [Qualitäts- und Performanceprobleme](#pro-4) · [Wiederverwendbare Methode](#pro-5)
 
-<a id="read-1"></a>
+<a id="pro-1"></a>
 
-## Struktur statt nur Aussehen beschreiben
+## Module und Assetregeln
 
-Ein Regal brauchte Böden, Bücher, Materialien und Maße statt nur einer passenden Silhouette. Auch Buchteile mussten gemeinsam bewegt werden. Ich definierte Anforderungen, Parameter und Bildprüfung; Codex half bei der Umsetzung in Code. So blieb das Ergebnis bearbeitbar.
+| Modul | Inhalt |
+| --- | --- |
+| Geometrie | Maße, Hierarchie, Wiederholung und Anordnung |
+| Semantische Gruppen | Regalkorpus, Buchumschläge/-seiten, Papier und Anbauteile |
+| Oberflächen | UVs, Materialsätze und Texturmaßstab |
+| Animation | Objektidentität, Startzeit, Versatz und Variation |
+| Ausgabe | Vorschau, Export und UE-Integration |
 
-[![Struktur statt nur Aussehen beschreiben](../../../../../records/project/2026-12-14-art-and-code-props/images/07-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/07-original.png)
+Anforderungen, Struktur, Parameter, Bildbeurteilung und Änderungsabnahme lagen bei mir. Codex unterstützte Python, Node-Verbindungen und wiederkehrende Operationen.
 
-<a id="read-2"></a>
+<a id="pro-2"></a>
 
-## Nicht jedes generierte Ergebnis blieb
+## Regal und Bücher: identitätsbasierte Bewegung
 
-Einen codegenerierten Baum verwarf ich, weil seine Form nicht zur Szene passte. Nach der Erzeugung bleiben Silhouette, Details, UVs, Materialien, Komplexität und Änderungsaufwand zu beurteilen. Statt wegen investierter Zeit weiterzureparieren, wechselte ich den Ansatz.
+Das Regal bestand aus Korpus, Böden und Büchern. Alle Teile eines Buchs mussten gemeinsam bewegt werden. Die Steuerung orientierte sich deshalb an der Buchidentität statt an unabhängiger Punktzufälligkeit.
 
-[![Nicht jedes generierte Ergebnis blieb](../../../../../records/project/2026-12-14-art-and-code-props/images/06-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/06-original.png)
+Der Prototyp leitete Zufalls-Seeds aus Objekt-IDs ab und bestimmte beteiligte Bücher, Startverzögerung und Bewegungsdistanz. `hou.frame()` lieferte die Zeit für die aktuelle Positionsberechnung. So entstanden Varianten innerhalb gemeinsamer Regeln und mit anpassbarem Timing.
 
-<a id="read-3"></a>
+Die Bindung an einen bereits animierten Elternkörper ist eine eigene Transformationsaufgabe. Spätere Arbeit nutzte dafür Dual-Stash-/Ruheposenreferenzen statt kopiertem Bewegungscode.
 
-## Nützliche Regler in der Arbeitsoberfläche behalten
+[![Regal und Bücher: identitätsbasierte Bewegung](../../../../../records/project/2026-12-14-art-and-code-props/images/07-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/07-original.png)
 
-Wandtafeln, Papier und Vorhänge eigneten sich für Größen-, Anzahl- und Abstandsregler. Sichtbare Parameter waren einfacher als die wiederholte Erklärung des ganzen Codes. Zu viel Geometrie, verwechselte Materialslots, koplanare Überlagerungen und unbrauchbare UVs mussten dennoch vor dem nächsten Programm geprüft werden.
+<a id="pro-3"></a>
 
-[![Nützliche Regler in der Arbeitsoberfläche behalten](../../../../../records/project/2026-12-14-art-and-code-props/images/08-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/08-original.png)
+## Wandtafeln und Vorhänge: parametrisierte Änderungen
 
-<a id="read-4"></a>
+Wandtafeln wurden in Rahmen, Papier und Anbauteile mit Maßen, Anzahl, Abständen und Zufallsverteilung gegliedert. Vorhänge konzentrierten sich auf Gesamtmaße, Bindung und Falten.
 
-## Wiederverwendbar ist die Methode
+Sichtbare Standardregler reduzierten wiederholte Codeänderungen. Gleichzeitig mussten Verantwortlichkeiten getrennt bleiben, damit nicht alle Einstellungen in einem schwer wartbaren Node landeten.
 
-Der Nutzen lag darin, ein Bildziel in Struktur, Parameter und Prüfungen zu übersetzen. Das verlangte klareres Urteil. Spätere Assets folgten dieser Richtung: eindeutige Eingaben, bearbeitbare Ergebnisse und verständliche Fehler.
+[![Wandtafeln und Vorhänge: parametrisierte Änderungen](../../../../../records/project/2026-12-14-art-and-code-props/images/08-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/08-original.png)
 
+<a id="pro-4"></a>
 
+## Qualitäts- und Performanceprobleme
+
+- **Geometrieumfang:** Unterteilung und Wiederholung vergrößerten Assets.
+- **Überlagerungen:** Koplanare oder überlappende Bauteile konnten in UE flimmern.
+- **Oberflächenorganisation:** Sichtbare Geometrie brauchte weiterhin brauchbare Materialslots, Texture Sets und UVs.
+- **Wartung:** Langer Code ohne klare Parameter blieb aufwendig zu verstehen und zu ändern.
+
+Ein codegenerierter Baum wurde wegen unpassender Silhouette verworfen. Maßstab wurde damit Bearbeitbarkeit, Texturierung, Ausgabe und dauerhafte Nutzung statt bloßer Generierung.
+
+[![Qualitäts- und Performanceprobleme](../../../../../records/project/2026-12-14-art-and-code-props/images/06-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/06-original.png)
+
+<a id="pro-5"></a>
+
+## Wiederverwendbare Methode
+
+Geometrieregeln definieren → Objekt-/Materialgruppen festlegen → UVs vorbereiten → Regler ergänzen → softwareübergreifend prüfen. Regal-, Buch- und Tafelversuche bildeten die Grundlage späterer Assetentwicklung. Versionen, Parameter und Bilder stehen in den Produktionsnotizen.
 
 ---
 
+<a id="read-1"></a>
+<a id="read-2"></a>
+<a id="read-3"></a>
+<a id="read-4"></a>
 <a id="layout-section-1"></a>
 <a id="layout-section-2"></a>
 <a id="layout-section-3"></a>
@@ -55,4 +82,4 @@ Der Nutzen lag darin, ein Bildziel in Struktur, Parameter und Prüfungen zu übe
 <a id="layout-section-5"></a>
 <a id="layout-section-6"></a>
 
-[Alle Prozessbilder und ursprünglichen Produktionsnotizen](SOURCE_NOTES.md)
+[Vollständige Node-Notizen und Prozessbilder](SOURCE_NOTES.md)

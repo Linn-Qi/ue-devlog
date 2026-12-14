@@ -6,29 +6,29 @@
 </p>
 <!-- language-switch:end -->
 
-# Houdini · Prozedurale Umgebungen und Assets
+# Houdini · Prozedurale Assets und Animationspipelines
 
-Mit Houdini baue ich anpassbare Möbel, Räume und Requisiten für UE. Zuerst Modellierung und Bewegung, danach UVs sowie codegestützte Produktion und Wiederverwendung.
+Fallstudien zu parametrischer Assetstruktur, animierten UVs, codegestützter Generierung und Cache-Ausgabe für UE-Umgebungen.
 
 [← Portfolio](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-## Ein prozeduraler Klassenraum: Modellierung und Bewegung
+## Prozedurale Klassenraum-Assets: parametrische Modellierung und Animationsausgabe
 
-Möbelstruktur, Parameter und Bewegung in UE.
+Bauteil-/Steuerpunktstruktur, HDA-Schnittstellen, Houdini-Engine-Sessions, prozedurale Bewegung und Geometry-Cache-Ausgabe.
 
-[Zum Arbeitsprozess →](records/houdini/modeling-and-initial-motion/README.md)
+[Zur technischen Fallstudie →](records/houdini/modeling-and-initial-motion/README.md)
 
-## UVs und Animation: den Ablauf nach wiederholter Nacharbeit ändern
+## UV-Pipeline für animierte Assets: Referenzabbildung und Topologiezuordnung
 
-Von zersplitterten Inseln und Texturversatz zu Ruhereferenz, Animation und UVs.
+UV-Attributebene, Time-Shift-Referenz, Flächeneckenzuordnung, Texeldichte und Texturkompatibilität nach Topologieänderungen.
 
-[Zum Arbeitsprozess →](records/houdini/uv-and-material-workflow/README.md)
+[Zur technischen Fallstudie →](records/houdini/uv-and-material-workflow/README.md)
 
-## Codegestützte Assets: vom Einzelergebnis zum anpassbaren Werkzeug
+## Codegestützte prozedurale Assets: Regeln, Regler und Qualitätsprüfung
 
-Regale, Bücher und Tafeln per Code erzeugen und bearbeitbar halten.
+Python-/Node-Erzeugungsregeln, Objekt-IDs und Zufalls-Seeds, framegesteuerte Bewegung, parametrisierte Änderungen und Assetprüfung.
 
-[Zum Arbeitsprozess →](records/houdini/code-assisted-prop-production/README.md)
+[Zur technischen Fallstudie →](records/houdini/code-assisted-prop-production/README.md)
 
 ## Konkrete Fragen vertiefen
 

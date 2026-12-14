@@ -6,17 +6,19 @@
 </p>
 <!-- language-switch:end -->
 
-# Zuerst den Blickpunkt finden, dann die Szene verfeinern
+# Visuelle Entwicklung: Komposition, Helligkeitsstruktur und Farbe
 
-Fliegende Möbel und gebogene Wände ergaben noch kein überzeugendes Bild. Statt weiterer Effekte fragte ich, wohin der Blick zuerst gehen soll.
+Für den veränderten Klassenraum entwickelte ich mit Farbstudien, Helligkeitsvergleichen und Szeneniteration Vordergrundrahmung, Mittelgrund und Hauptlichtbereich. Bewegung und Assetdetails wurden dieser visuellen Hierarchie zugeordnet.
+
+**Technischer Schwerpunkt:** Farbstudien · Helligkeitsvergleich · Warm-Kalt-Zonen · räumliche Staffelung
 
 [← Portfolio](../../../README.md) · [Prozessübersicht](../../project/classroom-process-guide/README.md)
 
-[Mit einer Farbstudie die großen Beziehungen klären](#read-1) · [In Schwarzweiß vergleichen](#read-2) · [Referenzen geben Richtung, Entscheidungen treffe ich](#read-3)
+[Farbstudien und visuelle Hierarchie](#read-1) · [Helligkeitsstruktur und Fokusplatzierung](#read-2) · [Referenzanalyse und Szeneniteration](#read-3)
 
 <a id="read-1"></a>
 
-## Mit einer Farbstudie die großen Beziehungen klären
+## Farbstudien und visuelle Hierarchie
 
 Ich fasste die vorhandene Raum- und Bewegungsrichtung malerisch in Blauviolett, warmem Rosa und dunklen Formen zusammen. So beurteilte ich Farbzonen, Hell-Dunkel-Flächen und Formrichtungen statt einzelner Materialien. Die Studie brauchte eine Richtung, nicht jeden Stuhl.
 
@@ -24,7 +26,7 @@ Ich fasste die vorhandene Raum- und Bewegungsrichtung malerisch in Blauviolett, 
 
 <a id="read-2"></a>
 
-## In Schwarzweiß vergleichen
+## Helligkeitsstruktur und Fokusplatzierung
 
 Der Schwarzweißvergleich zeigte, ob die helle Fläche gebündelt und Vordergrundsilhouetten lesbar waren. Den Hauptlichtbereich legte ich ungefähr am Goldenen Schnitt an; gebogene Wände, geneigte Möbel und Überlagerungen führten dorthin. Wichtiger als das exakte Verhältnis war die Blickfolge.
 
@@ -32,7 +34,7 @@ Der Schwarzweißvergleich zeigte, ob die helle Fläche gebündelt und Vordergrun
 
 <a id="read-3"></a>
 
-## Referenzen geben Richtung, Entscheidungen treffe ich
+## Referenzanalyse und Szeneniteration
 
 Später verglich ich KI-Bilder und Pinterest-Referenzen für Licht, Farbe und Atmosphäre und überarbeitete meine Szene. Die Collagepraxis aus Architekturpräsentationen beschleunigte Richtungsversuche, ohne Referenzobjekte vollständig zu kopieren. Jede Verfeinerung sollte den Blickpunkt stärken statt mit ihm zu konkurrieren.
 

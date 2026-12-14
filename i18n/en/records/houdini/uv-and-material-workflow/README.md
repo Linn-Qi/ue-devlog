@@ -6,48 +6,76 @@
 </p>
 <!-- language-switch:end -->
 
-# UVs and animation: rebuilding the workflow after repeated rework
+# UV pipeline for animated assets: reference mapping and topology correspondence
 
-Once the furniture moved, UVs became the production bottleneck. Models looked fine in the viewport but arrived in Painter with fragmented islands. After the static textures improved, animation exposed another problem. I had to rethink the order of modeling, UVs and painting.
+This work addressed a Houdini–Substance Painter–UE production problem: retaining painted textures as procedural furniture and a room deform. The challenge moved from unwrap quality to correspondence between animated geometry and reference UVs.
 
-[← Portfolio](../../../README.md) · [Process overview](../../project/classroom-process-guide/README.md)
+[← Project overview](../../../projects/ein-leben-mehr/README.md) · [Houdini](../../../Houdini.md)
 
-[Material categories were ready; the UVs were not](#read-1) · [Static textures worked; movement exposed misalignment](#read-2) · [Check with a grid before detailed painting](#read-3) · [Topology edits must account for existing painted textures](#read-4)
+[Diagnosis](#pro-1) · [Pipeline: reference UVs and live geometry](#pro-2) · [Validation and iteration](#pro-3) · [Production impact](#pro-4) · [Workflow result](#pro-5)
 
-<a id="read-1"></a>
+<a id="pro-1"></a>
 
-## Material categories were ready; the UVs were not
+## Diagnosis
 
-I initially separated wood, metal and components by colour and moved on to materials. In Painter the islands were fragmented, with unsuitable scale and wood-grain orientation. Painting around them with small brushes consumed time without fixing the source. Material categories help assignment; they do not replace seams, unwrap and layout.
+| Stage | Symptom | Checks |
+| --- | --- | --- |
+| Painter import | Fragmented islands and insufficient paintable area | Seams, island area, texel density and material assignment |
+| Wood surfaces | Inconsistent grain direction | Island orientation relative to components |
+| Animation | Static textures work, moving textures misalign | Live input, attribute ownership and topology correspondence |
+| Added holes/nuts | Existing textures cannot be retained reliably | Topology changes, UV transfer and reprojection |
 
-[![Material categories were ready; the UVs were not](../../../../../records/houdini/uv-and-material-workflow/images/07-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/07-original.png)
+Colour-coded wood, metal and component categories helped material selection but did not solve seams or layout. The cost of painting around fragmented islands exposed the upstream problem.
 
-<a id="read-2"></a>
+[![Diagnosis](../../../../../records/houdini/uv-and-material-workflow/images/07-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/07-original.png)
 
-## Static textures worked; movement exposed misalignment
+<a id="pro-2"></a>
 
-Time Shift was the confusing part. I thought the UVs had been left on frame one and tried to make them follow the animation. The useful distinction was that Time Shift can supply a rest reference. The live geometry must keep flowing, and reference UVs must reach the right face corners. With stable topology, unchanged UV values can move correctly with the surface.
+## Pipeline: reference UVs and live geometry
 
-[![Static textures worked; movement exposed misalignment](../../../../../records/houdini/uv-and-material-workflow/images/08-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/08-original.png)
+The early network used Time Shift, UV Unwrap, UV Layout and Attribute Copy to combine reference UVs with live geometry. Time Shift samples a fixed time; its presence alone is not the animation fault.
 
-<a id="read-3"></a>
+The important constraints are:
 
-## Check with a grid before detailed painting
+1. Keep live geometry as the final output.
+2. Define the ownership and copy scope of `uv` without overwriting motion attributes.
+3. Maintain reliable point, primitive and local-corner correspondence.
+4. Recheck that correspondence after reduction, Booleans or regenerated topology.
 
-Numbered checkers helped inspect stretch, density and orientation across animation states. Walls needed sufficiently continuous paintable areas; furniture also needed consistent grain direction and proportions. Repeating textures and unique atlases have different requirements. Filling every tile is not the goal. Painter work became more useful once these checks came first.
+Stable topology can retain unchanged UV values while the surface moves. Per-frame unwrapping is not required for attachment and can introduce layout changes and evaluation costs.
 
-[![Check with a grid before detailed painting](../../../../../records/project/2026-12-14-art-and-code-props/images/04-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/04-original.png)
+[![Pipeline: reference UVs and live geometry](../../../../../records/houdini/uv-and-material-workflow/images/08-preview.webp)](../../../../../records/houdini/uv-and-material-workflow/images/08-original.png)
 
-<a id="read-4"></a>
+<a id="pro-3"></a>
 
-## Topology edits must account for existing painted textures
+## Validation and iteration
 
-Later attempts to add nuts and holes did not reliably preserve the furniture's painted UVs, and I stopped that revision. I now put more effort into planning deformation, future edits and texture transfer before refinement. Earlier static improvements and the later failed modification are different outcomes.
+Numbered checkers revealed distortion, orientation and density across static and moving states. Walls needed continuous paintable regions; furniture also needed consistent relative scale and wood-grain direction.
 
+A `0–1` atlas, texture repetition and texel density solve different problems. Establishing their purpose before painting made island-area and padding decisions more useful than repeatedly repainting source errors.
 
+[![Validation and iteration](../../../../../records/project/2026-12-14-art-and-code-props/images/04-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/04-original.png)
+
+<a id="pro-4"></a>
+
+## Production impact
+
+The debugging changed my sequence: resolve structure and UVs before detailed texturing, and include animation and export checks early.
+
+A later furniture revision adding nuts/holes failed to retain the old painted mapping reliably and was stopped. Topology edits therefore need an explicit UV/texture-transfer plan. Static improvement, animated correspondence and compatibility after topology changes are separate tasks.
+
+<a id="pro-5"></a>
+
+## Workflow result
+
+The reusable diagnostic order became **input and attributes → topology correspondence → layout and texture appearance**. Detailed node states, revisions and later repairs remain in the full technical notes.
 
 ---
 
+<a id="read-1"></a>
+<a id="read-2"></a>
+<a id="read-3"></a>
+<a id="read-4"></a>
 <a id="layout-section-1"></a>
 <a id="layout-section-2"></a>
 <a id="layout-section-3"></a>
@@ -67,4 +95,4 @@ Later attempts to add nuts and holes did not reliably preserve the furniture's p
 <a id="layout-section-14"></a>
 <a id="layout-section-15"></a>
 
-[All process images and original production notes](SOURCE_NOTES.md)
+[Full node records and process images](SOURCE_NOTES.md)

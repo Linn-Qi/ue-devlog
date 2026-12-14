@@ -12,8 +12,8 @@ Normaler und veränderter Zustand betreffen Bewegung, Materialien, Licht und Bli
 
 [← Portfolio](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-- [Zuerst den Blickpunkt finden, dann die Szene verfeinern](records/environment/composition-and-value-development/README.md)
-- [Details dort setzen, wo der Blick hinfällt](records/environment/focal-detail-and-color-finishing/README.md)
+- [Visuelle Entwicklung: Komposition, Helligkeitsstruktur und Farbe](records/environment/composition-and-value-development/README.md)
+- [Fokus-Asset-Verfeinerung: Oberflächen, Farbkontrast und Integration](records/environment/focal-detail-and-color-finishing/README.md)
 
 ---
 

@@ -6,17 +6,19 @@
 </p>
 <!-- language-switch:end -->
 
-# Texturing and materials: choosing a practical workflow
+# Surface pipeline: UV preparation, Painter texturing and UE integration
 
-As the assets came together, I focused on how they worked as a whole. I addressed UVs, material assignments and texture scale before iterating between Painter and UE.
+I organized surface production into UV/material preparation, texture creation and engine integration. Painter handled painting and projection, Python assisted repetitive operations, and UE provided final material connections and lighting-based adjustment.
+
+**Technical focus:** Texture Sets · UV projection/scale · Python base colours · material parameters
 
 [← Portfolio](../../../README.md) · [Process overview](../../project/classroom-process-guide/README.md)
 
-[Make the surfaces paintable first](#read-1) · [Automate the base and spend time on judgment](#read-2) · [Check materials under the scene's UE lighting](#read-3) · [The floor flicker remains unresolved](#read-4)
+[UV and material-group preparation](#read-1) · [Texture production and automation](#read-2) · [UE material integration and rendering differences](#read-3) · [Floor flicker: unresolved issue](#read-4)
 
 <a id="read-1"></a>
 
-## Make the surfaces paintable first
+## UV and material-group preparation
 
 Material assignments, tiny islands and misaligned textures caused repeated problems. Before detailed painting, I checked each surface's material and the UV area, orientation and distortion. Large walls and small props needed deliberate scale decisions; atlas packing and repeating textures served different purposes.
 
@@ -24,7 +26,7 @@ Material assignments, tiny islands and misaligned textures caused repeated probl
 
 <a id="read-2"></a>
 
-## Automate the base and spend time on judgment
+## Texture production and automation
 
 I tried Painter Python and Sampler's image-to-material route. They helped with base colours and repeated operations, but the combined explanation, import and adjustment cost often exceeded direct collage in this project. I worked mainly with projection, scaling, layers and refinement in Painter, judging colour on the actual model.
 
@@ -32,7 +34,7 @@ I tried Painter Python and Sampler's image-to-material route. They helped with b
 
 <a id="read-3"></a>
 
-## Check materials under the scene's UE lighting
+## UE material integration and rendering differences
 
 UE master materials organized textures and required parameters. Shared logic did not automatically align pattern scale or placement across different UVs. Glass, reflection and transparency also needed adjustment in UE rather than relying on identical previews across applications.
 
@@ -40,7 +42,7 @@ UE master materials organized textures and required parameters. Shared logic did
 
 <a id="read-4"></a>
 
-## The floor flicker remains unresolved
+## Floor flicker: unresolved issue
 
 The floor sparkled in the scene. I suspected the green-looking normal map but did not establish a reliable cause. Texture channels, normal settings, roughness and overlapping surfaces need separate tests. I keep this issue open rather than turning a guess into a repair recipe.
 

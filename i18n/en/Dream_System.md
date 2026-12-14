@@ -12,8 +12,8 @@ The normal and transformed states involve motion, materials, lighting and visual
 
 [← Portfolio](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-- [Find the focal point before refining the scene](records/environment/composition-and-value-development/README.md)
-- [Put detail where the viewer will look](records/environment/focal-detail-and-color-finishing/README.md)
+- [Visual development: composition, value structure and colour](records/environment/composition-and-value-development/README.md)
+- [Focal-asset finishing: surface detail, colour contrast and visual integration](records/environment/focal-detail-and-color-finishing/README.md)
 
 ---
 

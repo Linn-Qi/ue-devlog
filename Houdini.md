@@ -6,29 +6,29 @@
 </p>
 <!-- language-switch:end -->
 
-# Houdini · 程序化环境与资产制作
+# Houdini · 程序化资产与动画管线
 
-我用 Houdini 制作可调整的桌椅、房间和小型道具，再把它们带入 UE。这里按制作问题组织：先看模型和运动，再看 UV，最后看代码辅助与复用。
+围绕 UE 环境制作，研究参数化资产结构、动画 UV、代码生成与缓存输出。以下按系统设计和生产问题组织案例。
 
-[← 个人作品集](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
+[← 作品集](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-## 程序化教室：从桌椅建模到空间运动
+## 程序化教室资产系统：参数化建模与动画输出
 
-桌椅怎样拆分、参数怎样暴露，以及随机运动怎样进入 UE。
+部件拆分与控制点、HDA 参数接口、Houdini Engine Session、程序化运动及 Geometry Cache 输出。
 
-[阅读制作过程 →](records/houdini/modeling-and-initial-motion/README.md)
+[查看技术案例 →](records/houdini/modeling-and-initial-motion/README.md)
 
-## UV 与动画：一次反复返工后的流程调整
+## 动画资产 UV 管线：参考映射、拓扑对应与贴图连续性
 
-从碎岛和贴图错位出发，理清静止参考、动画与 UV 的关系。
+UV 属性级别、Time Shift 参考分支、面角对应、纹素密度与拓扑修改后的贴图兼容性。
 
-[阅读制作过程 →](records/houdini/uv-and-material-workflow/README.md)
+[查看技术案例 →](records/houdini/uv-and-material-workflow/README.md)
 
-## 代码辅助资产制作：把一次结果变成可调整的工具
+## 代码辅助程序化资产：生成规则、控制接口与质量检查
 
-书柜、书本与展示板如何通过代码生成，同时保留修改入口。
+Python／节点生成规则、对象 ID 与随机种子、帧驱动运动、参数化修改和资产质量检查。
 
-[阅读制作过程 →](records/houdini/code-assisted-prop-production/README.md)
+[查看技术案例 →](records/houdini/code-assisted-prop-production/README.md)
 
 ## 按具体问题继续查找
 

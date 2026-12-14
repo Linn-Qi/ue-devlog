@@ -6,19 +6,21 @@
 </p>
 <!-- language-switch:end -->
 
-# Abschlussarbeit: Raum, generative Visuals und Licht
+# Audiovisueller Raum: parametrische Geometrie, generative Visuals und DMX-Licht
 
-Für meine Abschlussarbeit verband ich Architekturformen, Partikelvisuals und Lichtsteuerung in einem virtuellen Raum. Ich lernte die Werkzeuge selbstständig und erprobte gestalterisch, welche Kombinationen funktionierten.
+Die Abschlussarbeit verband Architekturform, dynamische Medien und virtuelles Licht. Rhino/Grasshopper entwickelte Raumstrukturen, TouchDesigner die Visuals und UE Szene und Medien gemeinsam mit MagicQ-/DMX-Leuchtenversuchen.
+
+**Technischer Schwerpunkt:** Grasshopper-Geometrie · TD-Visuals · UE Media Player · Fixture Patch
 
 [← Portfolio](../../../README.md) · [Prozessübersicht](../../project/classroom-process-guide/README.md)
 
 [![Abschlussarbeit: Raum, generative Visuals und Licht](../../../../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/04-original.png)
 
-[Raumformen in Rhino/Grasshopper aufbauen](#read-1) · [Visuals in TouchDesigner erstellen und in UE inszenieren](#read-2) · [Leuchtensteuerung, Blueprints und Lichtzustände](#read-3) · [Was ich daraus mitnahm](#read-4)
+[Parametrische Raumstruktur](#read-1) · [Generative Medien und Raumprojektion](#read-2) · [DMX-Konfiguration und erste Blueprint-Steuerung](#read-3) · [Ausgabe und übertragbare Methoden](#read-4)
 
 <a id="read-1"></a>
 
-## Raumformen in Rhino/Grasshopper aufbauen
+## Parametrische Raumstruktur
 
 Ich erprobte bereits parametrisches Arbeiten. Grasshopper verband Koordinaten, Radien, Anzahlen und Geometrieoperationen; die Formen gelangten anschließend nach UE. Polygonstrukturen, Bänder und Traversen bildeten das Raumgerüst. Der spätere Wechsel zu Houdini war eine Ablaufentscheidung, nicht mein erster prozeduraler Schritt.
 
@@ -26,7 +28,7 @@ Ich erprobte bereits parametrisches Arbeiten. Grasshopper verband Koordinaten, R
 
 <a id="read-2"></a>
 
-## Visuals in TouchDesigner erstellen und in UE inszenieren
+## Generative Medien und Raumprojektion
 
 Noise, Schwellenwerte, Mathematik und Punkttransformationen in TouchDesigner erzeugten Partikel- und Linienmuster. In UE erprobte ich diese Inhalte auf Wänden, Stützen und Boden. Das Bild wurde Teil der Raumkomposition statt nur Inhalt eines Bildschirms.
 
@@ -34,7 +36,7 @@ Noise, Schwellenwerte, Mathematik und Punkttransformationen in TouchDesigner erz
 
 <a id="read-3"></a>
 
-## Leuchtensteuerung, Blueprints und Lichtzustände
+## DMX-Konfiguration und erste Blueprint-Steuerung
 
 Mit MagicQ und UE DMX untersuchte ich Leuchtennummern, Adressen und Steuerungsbeziehungen sowie erste Blueprints. Spots, Strahlen, fragmentierte Bilder und Warm-Kalt-Zustände entwickelten den Raum weiter. Die vollständige Protokoll- und Synchronisationseinrichtung blieb nicht erhalten; dokumentiert sind Bilder und Arbeitsprozess.
 
@@ -42,7 +44,7 @@ Mit MagicQ und UE DMX untersuchte ich Leuchtennummern, Adressen und Steuerungsbe
 
 <a id="read-4"></a>
 
-## Was ich daraus mitnahm
+## Ausgabe und übertragbare Methoden
 
 Wegen Hardwaregrenzen bewahrte ich die Arbeit vor allem als Bildschirmaufnahmen; das Projekt finde ich heute nicht mehr. Geblieben ist die Gewohnheit, Geometrie, Visuals und Licht auf Werkzeuge aufzuteilen und gemeinsam im Raum zu beurteilen. Das wurde eine Grundlage späterer Environment- und Technical-Art-Arbeit.
 

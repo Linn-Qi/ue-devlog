@@ -6,17 +6,19 @@
 </p>
 <!-- language-switch:end -->
 
-# Texturen und Materialien: einen passenden Ablauf wählen
+# Oberflächenpipeline: UV-Vorbereitung, Painter-Texturen und UE-Integration
 
-Mit den vollständiger werdenden Assets rückte ihr Zusammenspiel in den Vordergrund. Zuerst ordnete ich UVs, Materialzuweisung und Texturmaßstab, danach iterierte ich zwischen Painter und UE.
+Die Oberflächenproduktion gliederte ich in UV-/Materialvorbereitung, Texturerstellung und Engine-Integration. Painter übernahm Bemalung und Projektion, Python wiederkehrende Operationen und UE Materialanschlüsse sowie Anpassung unter finalem Licht.
+
+**Technischer Schwerpunkt:** Texture Sets · UV-Projektion/Maßstab · Python-Grundfarben · Materialparameter
 
 [← Portfolio](../../../README.md) · [Prozessübersicht](../../project/classroom-process-guide/README.md)
 
-[Oberflächen zuerst bemalbar machen](#read-1) · [Grundlagen automatisieren, Zeit für Entscheidungen nutzen](#read-2) · [Materialien unter dem tatsächlichen UE-Licht prüfen](#read-3) · [Das Bodenflimmern ist noch offen](#read-4)
+[UV- und Materialgruppenvorbereitung](#read-1) · [Texturproduktion und Automatisierung](#read-2) · [UE-Materialintegration und Renderingunterschiede](#read-3) · [Bodenflimmern: offenes Problem](#read-4)
 
 <a id="read-1"></a>
 
-## Oberflächen zuerst bemalbar machen
+## UV- und Materialgruppenvorbereitung
 
 Verwechselte Materialzuweisungen, winzige Inseln und verrutschte Texturen verursachten Nacharbeit. Vor der Detailbemalung prüfte ich Material, UV-Fläche, Richtung und Verzerrung. Große Wände und kleine Requisiten brauchten bewusste Maßstäbe; Atlaspackung und Texturwiederholung hatten verschiedene Aufgaben.
 
@@ -24,7 +26,7 @@ Verwechselte Materialzuweisungen, winzige Inseln und verrutschte Texturen verurs
 
 <a id="read-2"></a>
 
-## Grundlagen automatisieren, Zeit für Entscheidungen nutzen
+## Texturproduktion und Automatisierung
 
 Ich testete Painter Python und Samplers Bild-zu-Material-Ablauf. Sie halfen bei Grundfarben und Wiederholungen, doch Erklärung, Import und Anpassung waren oft aufwendiger als direkte Collage. Deshalb nutzte ich vor allem Projektion, Skalierung, Ebenen und Verfeinerung in Painter und beurteilte Farben am tatsächlichen Modell.
 
@@ -32,7 +34,7 @@ Ich testete Painter Python und Samplers Bild-zu-Material-Ablauf. Sie halfen bei 
 
 <a id="read-3"></a>
 
-## Materialien unter dem tatsächlichen UE-Licht prüfen
+## UE-Materialintegration und Renderingunterschiede
 
 UE-Master-Materialien organisierten Texturen und nötige Parameter. Gemeinsame Logik richtete Muster auf unterschiedlichen UVs nicht automatisch aus. Glas, Reflexion und Transparenz mussten ebenfalls in UE angepasst werden, statt identische Vorschauen aller Programme zu erwarten.
 
@@ -40,7 +42,7 @@ UE-Master-Materialien organisierten Texturen und nötige Parameter. Gemeinsame L
 
 <a id="read-4"></a>
 
-## Das Bodenflimmern ist noch offen
+## Bodenflimmern: offenes Problem
 
 Der Boden funkelte in der Szene. Ich vermutete die grün wirkende Normal Map, fand aber keine verlässliche Ursache. Texturkanäle, Normaleneinstellungen, Rauheit und überlagerte Flächen müssen getrennt getestet werden. Das Problem bleibt offen statt als vermeintliche Reparatur weitergegeben zu werden.
 

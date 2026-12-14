@@ -12,10 +12,10 @@ I start with space and lighting, then develop assets and surface detail. These f
 
 [← Portfolio](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-- [Find the focal point before refining the scene](records/environment/composition-and-value-development/README.md)
-- [Texturing and materials: choosing a practical workflow](records/environment/texturing-and-look-development/README.md)
-- [Build the world outside the window, then refine the interior](records/environment/exterior-depth-and-detail/README.md)
-- [Put detail where the viewer will look](records/environment/focal-detail-and-color-finishing/README.md)
+- [Visual development: composition, value structure and colour](records/environment/composition-and-value-development/README.md)
+- [Surface pipeline: UV preparation, Painter texturing and UE integration](records/environment/texturing-and-look-development/README.md)
+- [Environment extension: background construction, modular reuse and integration](records/environment/exterior-depth-and-detail/README.md)
+- [Focal-asset finishing: surface detail, colour contrast and visual integration](records/environment/focal-detail-and-color-finishing/README.md)
 
 ---
 

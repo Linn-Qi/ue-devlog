@@ -6,29 +6,29 @@
 </p>
 <!-- language-switch:end -->
 
-# Houdini · Procedural environments and assets
+# Houdini · Procedural assets and animation pipelines
 
-I use Houdini to build adjustable furniture, rooms and props for UE. Start with modeling and motion, then UVs, followed by code-assisted production and reuse.
+Case studies in parametric asset structure, animated UVs, code-driven generation and cache delivery for UE environment production.
 
 [← Portfolio](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-## A procedural classroom: modeling and motion
+## Procedural classroom assets: parametric modeling and animation output
 
-Furniture structure, parameter controls and bringing motion into UE.
+Component/control-point structure, HDA interfaces, Houdini Engine sessions, procedural motion and Geometry Cache delivery.
 
-[Read the process →](records/houdini/modeling-and-initial-motion/README.md)
+[Read the technical case →](records/houdini/modeling-and-initial-motion/README.md)
 
-## UVs and animation: rebuilding the workflow after repeated rework
+## UV pipeline for animated assets: reference mapping and topology correspondence
 
-From fragmented islands and texture drift to rest references, animation and UVs.
+UV ownership, Time Shift references, face-corner correspondence, texel density and texture compatibility after topology edits.
 
-[Read the process →](records/houdini/uv-and-material-workflow/README.md)
+[Read the technical case →](records/houdini/uv-and-material-workflow/README.md)
 
-## Code-assisted assets: from a single result to adjustable tools
+## Code-assisted procedural assets: rules, controls and quality checks
 
-Generating bookcases, books and boards in code while keeping them editable.
+Python/node generation rules, object IDs and random seeds, frame-driven motion, parameterized revision and asset checks.
 
-[Read the process →](records/houdini/code-assisted-prop-production/README.md)
+[Read the technical case →](records/houdini/code-assisted-prop-production/README.md)
 
 ## Explore specific problems
 

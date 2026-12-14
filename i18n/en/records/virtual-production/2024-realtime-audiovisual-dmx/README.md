@@ -6,19 +6,21 @@
 </p>
 <!-- language-switch:end -->
 
-# Graduation project: space, generative visuals and lighting
+# Audiovisual space: parametric geometry, generative visuals and DMX lighting
 
-For my graduation project I combined architectural forms, particle visuals and lighting control in a virtual space. I learned the tools independently and used visual experiments to find combinations that worked.
+My graduation project combined architectural form, dynamic media and virtual lighting. Rhino/Grasshopper developed spatial structures, TouchDesigner produced visuals, and UE integrated scene and media alongside MagicQ/DMX fixture-control experiments.
+
+**Technical focus:** Grasshopper geometry · TD visuals · UE Media Player · Fixture Patch
 
 [← Portfolio](../../../README.md) · [Process overview](../../project/classroom-process-guide/README.md)
 
 [![Graduation project: space, generative visuals and lighting](../../../../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/04-original.png)
 
-[Build spatial forms in Rhino/Grasshopper](#read-1) · [Make visuals in TouchDesigner and stage them in UE](#read-2) · [Fixture control, Blueprints and lighting states](#read-3) · [What I carried forward](#read-4)
+[Parametric spatial structure](#read-1) · [Generative media and spatial projection](#read-2) · [DMX configuration and early Blueprint control](#read-3) · [Delivery and transferable methods](#read-4)
 
 <a id="read-1"></a>
 
-## Build spatial forms in Rhino/Grasshopper
+## Parametric spatial structure
 
 I was already exploring parametric construction. Grasshopper linked coordinates, radii, counts and geometry operations before I brought forms into UE. Polygon structures, ribbons and trusses established the spatial framework. My later move toward Houdini reflected a workflow preference, not the start of all my procedural work.
 
@@ -26,7 +28,7 @@ I was already exploring parametric construction. Grasshopper linked coordinates,
 
 <a id="read-2"></a>
 
-## Make visuals in TouchDesigner and stage them in UE
+## Generative media and spatial projection
 
 Noise, thresholds, math and point transforms in TouchDesigner produced particle and line patterns. I brought the content into UE and explored it across walls, columns and the floor, making imagery part of the spatial composition rather than a separate screen.
 
@@ -34,7 +36,7 @@ Noise, thresholds, math and point transforms in TouchDesigner produced particle 
 
 <a id="read-3"></a>
 
-## Fixture control, Blueprints and lighting states
+## DMX configuration and early Blueprint control
 
 I explored MagicQ with UE DMX for fixture IDs, addresses and control relationships, alongside early Blueprints. Spots, beams, fragmented imagery and warm/cool states developed the space further. I did not retain the full protocol and synchronization setup, so the surviving work is documented through its images and process.
 
@@ -42,7 +44,7 @@ I explored MagicQ with UE DMX for fixture IDs, addresses and control relationshi
 
 <a id="read-4"></a>
 
-## What I carried forward
+## Delivery and transferable methods
 
 Hardware limitations led me to preserve the work mainly through screen recordings; I can no longer locate the project. The lasting lesson was to divide geometry, visuals and lighting across tools and evaluate them together in one space. It became a foundation for later environment and Technical Art work.
 

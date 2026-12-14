@@ -12,9 +12,9 @@ I prepare paintable surfaces first, then choose an efficient way to create the r
 
 [← Portfolio](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-- [UVs and animation: rebuilding the workflow after repeated rework](records/houdini/uv-and-material-workflow/README.md)
-- [Texturing and materials: choosing a practical workflow](records/environment/texturing-and-look-development/README.md)
-- [Put detail where the viewer will look](records/environment/focal-detail-and-color-finishing/README.md)
+- [UV pipeline for animated assets: reference mapping and topology correspondence](records/houdini/uv-and-material-workflow/README.md)
+- [Surface pipeline: UV preparation, Painter texturing and UE integration](records/environment/texturing-and-look-development/README.md)
+- [Focal-asset finishing: surface detail, colour contrast and visual integration](records/environment/focal-detail-and-color-finishing/README.md)
 
 ---
 

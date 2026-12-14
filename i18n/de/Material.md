@@ -12,9 +12,9 @@ Zuerst bereite ich bemalbare Oberflächen vor und wähle dann einen effizienten 
 
 [← Portfolio](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-- [UVs und Animation: den Ablauf nach wiederholter Nacharbeit ändern](records/houdini/uv-and-material-workflow/README.md)
-- [Texturen und Materialien: einen passenden Ablauf wählen](records/environment/texturing-and-look-development/README.md)
-- [Details dort setzen, wo der Blick hinfällt](records/environment/focal-detail-and-color-finishing/README.md)
+- [UV-Pipeline für animierte Assets: Referenzabbildung und Topologiezuordnung](records/houdini/uv-and-material-workflow/README.md)
+- [Oberflächenpipeline: UV-Vorbereitung, Painter-Texturen und UE-Integration](records/environment/texturing-and-look-development/README.md)
+- [Fokus-Asset-Verfeinerung: Oberflächen, Farbkontrast und Integration](records/environment/focal-detail-and-color-finishing/README.md)
 
 ---
 

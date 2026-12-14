@@ -6,17 +6,19 @@
 </p>
 <!-- language-switch:end -->
 
-# MetaHuman: ein Porträt- und Gesichtssteuerungsversuch
+# Digital-Human-Studie: MetaHuman-Porträt und Gesichtssteuerung
 
-Ich wollte eine digitale Figur nach meinem Vorbild erstellen. Ausgehend von einem Gesichtsmesh in Blender untersuchte ich MetaHuman-Gestaltung und Live-Link-Face-Steuerung als eigenständigen frühen Versuch.
+Diese frühe Studie verband Blender-Gesichtsvorbereitung, MetaHuman-Gestaltung und Live-Link-Face-Steuerung. Ziel waren eine Porträtfigur sowie die Bewertung von Produktionsaufwand und Gesichtssteuerung.
+
+**Technischer Schwerpunkt:** Blender-Gesichtsvorbereitung · MetaHuman-Gestaltung · Live Link Face
 
 [← Portfolio](../../../README.md) · [Prozessübersicht](../../project/classroom-process-guide/README.md)
 
-[Vom Gesichtsmesh zur Figurengestaltung](#read-1) · [Gesichtssteuerung erproben](#read-2) · [Warum ich den Ansatz nicht weiterverfolgte](#read-3)
+[Gesichtsmesh und Figurenaufbau](#read-1) · [Gesichtssteuerung und Darstellungstests](#read-2) · [Ressourcenaufwand und Ablaufentscheidung](#read-3)
 
 <a id="read-1"></a>
 
-## Vom Gesichtsmesh zur Figurengestaltung
+## Gesichtsmesh und Figurenaufbau
 
 Ich gewann und bearbeitete das Gesichtsmodell in Blender, überführte es in den MetaHuman-Ablauf und passte Merkmale und Erscheinung an. Ziel war ein wiedererkennbares Porträt statt einer unveränderten Standardfigur.
 
@@ -24,7 +26,7 @@ Ich gewann und bearbeitete das Gesichtsmodell in Blender, überführte es in den
 
 <a id="read-2"></a>
 
-## Gesichtssteuerung erproben
+## Gesichtssteuerung und Darstellungstests
 
 Mit Live Link Face testete ich Gesichtsausdrücke und verglich Kamerabild und digitales Gesicht. Ich erprobte unterschiedliche Figurenstände und bewahrte Gesichtsprozess und Ganzkörperdarstellung.
 
@@ -32,7 +34,7 @@ Mit Live Link Face testete ich Gesichtsausdrücke und verglich Kamerabild und di
 
 <a id="read-3"></a>
 
-## Warum ich den Ansatz nicht weiterverfolgte
+## Ressourcenaufwand und Ablaufentscheidung
 
 Die Figurenressourcen waren für meinen Bedarf zu schwergewichtig, die Gesichtssteuerung entsprach nicht dem gewünschten Ergebnis. Deshalb verfolgte ich MetaHuman nicht weiter. Wertvoll blieb die Verbindung von Modellvorbereitung, Gestaltung und Darstellung sowie ein klareres Verständnis künftiger Prioritäten.
 

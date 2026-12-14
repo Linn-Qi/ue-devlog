@@ -6,48 +6,79 @@
 </p>
 <!-- language-switch:end -->
 
-# A procedural classroom: modeling and motion
+# Procedural classroom assets: parametric modeling and animation output
 
-I wanted a classroom that could feel orderly and then transform into a dream space. I started with furniture and the room shell, turning dimensions, placement, openings and motion into adjustable rules.
+For the normal classroom and transformed dream space, I developed furniture, a room shell and procedural motion in Houdini, connected to Unreal Engine through HDA controls and geometry caches. The central task was coordinating asset structure, parameters, UVs and animation data across production stages.
 
-[← Portfolio](../../../README.md) · [Process overview](../../project/classroom-process-guide/README.md)
+[← Project overview](../../../projects/ein-leben-mehr/README.md) · [Houdini](../../../Houdini.md)
 
-[Build furniture from controllable parts](#read-1) · [Room shell and parameter controls](#read-2) · [Resolve the motion in Houdini, then bring it to UE](#read-3) · [What this prototype taught me](#read-4)
+[Objectives and responsibilities](#pro-1) · [System design: structure, controls and motion](#pro-2) · [Parameter interface and Houdini Engine](#pro-3) · [Animation and cache delivery](#pro-4) · [Performance constraints and decisions](#pro-5) · [Outcome](#pro-6)
 
-<a id="read-1"></a>
+<a id="pro-1"></a>
 
-## Build furniture from controllable parts
+## Objectives and responsibilities
 
-I built the early furniture by connecting nodes manually. Separating the desktop from its supports let a control point vary each set's height and placement. Later edits showed why stable object identities matter: after deletion, reordering or merging, each part still needs to belong to the right desk.
+| Objective | Implementation |
+| --- | --- |
+| Furniture dimensions and placement | Component separation, control points and random attributes |
+| Room proportions and openings | Parametric shell, Boolean openings and HDA controls |
+| Environment motion | Attribute Wrangle / code-driven translation and rotation |
+| UE scene sequencing | Geometry Cache import and Sequencer |
 
-[![Build furniture from controllable parts](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
+I built the early geometry and networks manually. Codex later assisted with motion code and node connections; I defined structure, controls, parameters, visual direction and cross-application checks.
 
-<a id="read-2"></a>
+<a id="pro-2"></a>
 
-## Room shell and parameter controls
+## System design: structure, controls and motion
 
-I began with an adjustable room volume and used Booleans for openings. Their positions had to accommodate later windows, doors and incoming light. Exposing parameters in an HDA made them available in UE. Version compatibility and recreating a disconnected session were important parts of getting that connection working.
+Furniture tops and supporting structures were organized separately. Distribution points controlled placement and height, allowing variation without editing each object individually.
 
-[![Room shell and parameter controls](../../../../../records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png)](../../../../../records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png)
+Animation also needed to retain each component's association with its furniture set. Extensive Pack/Transform nesting and point-number dependencies increased maintenance cost. Stable object identity, clear transform hierarchy and explicit control responsibilities became priorities. Pack handles geometry representation; Subnet organizes the network.
 
-<a id="read-3"></a>
+[![System design: structure, controls and motion](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
 
-## Resolve the motion in Houdini, then bring it to UE
+<a id="pro-3"></a>
 
-Random furniture motion and room bending gradually formed the dream space. Codex later helped with motion code and node connections, while I chose direction, parameters and visual results. To manage computation, I worked mainly in Houdini and brought caches into UE for Sequencer. Gameplay collision and interaction remained separate tasks.
+## Parameter interface and Houdini Engine
 
-[![Resolve the motion in Houdini, then bring it to UE](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+The room began as an adjustable volume with generated openings. Openings affected window/door placement, light entry and later deformation, so they needed a durable role in the asset.
 
-<a id="read-4"></a>
+Common dimensions and controls were exposed in an HDA with ranges. UE integration required compatible versions, consistent naming and a working session. Connection failures were addressed by recreating the session before cooking and updating parameters.
 
-## What this prototype taught me
+[![Parameter interface and Houdini Engine](../../../../../records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png)](../../../../../records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png)
 
-The costliest rework came from decisions left unresolved upstream. Early subdivision increased geometry, UV and export costs; excessive nesting made local edits harder. Next time I would establish identities, deformation and UVs before adding detail. Computationally heavy early effects were dropped and helped define the project's budget.
+<a id="pro-4"></a>
 
+## Animation and cache delivery
 
+Procedural motion drove furniture scattering, with explicit controls for important objects. I resolved most animation in Houdini to avoid continuous dual-application evaluation, then used geometry caches in UE Sequencer.
+
+This was a scene-animation path. Gameplay collision, physics and interaction require their own implementation. Scene FPS, cache sampling and playback rate also need consistent time handling to avoid overlapping manual and procedural drivers.
+
+[![Animation and cache delivery](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+
+<a id="pro-5"></a>
+
+## Performance constraints and decisions
+
+Wall bending required segmentation, but subdividing the entire asset increased geometry, UV evaluation and cache costs. Historical tests produced chair and room animation files of roughly 2 GB and 4 GB; aggressive reduction damaged small parts and silhouettes.
+
+The resulting priority was to plan deformation regions, low-density references and UVs before detail, and restrict subdivision to necessary geometry.
+
+[![Performance constraints and decisions](../../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)](../../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+
+<a id="pro-6"></a>
+
+## Outcome
+
+The work produced adjustable furniture, a room shell, environmental motion prototypes and a cache-based UE sequencing path. The central lesson was to design parameters together with object identity, UVs and delivery requirements.
 
 ---
 
+<a id="read-1"></a>
+<a id="read-2"></a>
+<a id="read-3"></a>
+<a id="read-4"></a>
 <a id="layout-section-1"></a>
 <a id="asset-packaging"></a>
 <a id="layout-section-2"></a>
@@ -72,4 +103,4 @@ The costliest rework came from decisions left unresolved upstream. Early subdivi
 <a id="next-time"></a>
 <a id="layout-section-12"></a>
 
-[All process images and original production notes](SOURCE_NOTES.md)
+[Full node records and process images](SOURCE_NOTES.md)

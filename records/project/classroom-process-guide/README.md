@@ -16,16 +16,16 @@
 
 ## 美术制作
 
-1. [先找视觉焦点，再细化场景](../../environment/composition-and-value-development/README.md)
-2. [贴图与材质：选择适合这个项目的制作方式](../../environment/texturing-and-look-development/README.md)
-3. [补齐窗外世界，再回到室内构图](../../environment/exterior-depth-and-detail/README.md)
-4. [把细节放在观众会看的地方](../../environment/focal-detail-and-color-finishing/README.md)
+1. [视觉开发：构图层级、明度结构与色彩设计](../../environment/composition-and-value-development/README.md)
+2. [表面制作管线：UV 准备、Painter 贴图与 UE 材质整合](../../environment/texturing-and-look-development/README.md)
+3. [环境扩展：远景构建、模块复用与场景整合](../../environment/exterior-depth-and-detail/README.md)
+4. [重点资产精修：表面细节、冷暖关系与视觉整合](../../environment/focal-detail-and-color-finishing/README.md)
 
 ## 技术实现
 
-1. [程序化教室：从桌椅建模到空间运动](../../houdini/modeling-and-initial-motion/README.md)
-2. [UV 与动画：一次反复返工后的流程调整](../../houdini/uv-and-material-workflow/README.md)
-3. [代码辅助资产制作：把一次结果变成可调整的工具](../../houdini/code-assisted-prop-production/README.md)
+1. [程序化教室资产系统：参数化建模与动画输出](../../houdini/modeling-and-initial-motion/README.md)
+2. [动画资产 UV 管线：参考映射、拓扑对应与贴图连续性](../../houdini/uv-and-material-workflow/README.md)
+3. [代码辅助程序化资产：生成规则、控制接口与质量检查](../../houdini/code-assisted-prop-production/README.md)
 
 [蓝图交互](../../../UI_System.md) · [Dream System](../../../Dream_System.md)
 

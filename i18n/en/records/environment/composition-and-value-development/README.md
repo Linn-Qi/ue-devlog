@@ -6,17 +6,19 @@
 </p>
 <!-- language-switch:end -->
 
-# Find the focal point before refining the scene
+# Visual development: composition, value structure and colour
 
-Flying furniture and bending walls were not enough to make the image work. I shifted from adding another effect to deciding where the viewer should look first.
+For the transformed classroom, I used painted studies, value comparisons and scene iteration to establish foreground framing, middle-ground subjects and a primary light area. Motion and asset detail were organized around that visual hierarchy.
+
+**Technical focus:** Painted studies · value comparisons · warm/cool zones · spatial layering
 
 [← Portfolio](../../../README.md) · [Process overview](../../project/classroom-process-guide/README.md)
 
-[Use a painted study to establish the big relationships](#read-1) · [Compare in black and white](#read-2) · [References supply direction; I make the decisions](#read-3)
+[Colour studies and visual hierarchy](#read-1) · [Value structure and focal placement](#read-2) · [Reference analysis and scene iteration](#read-3)
 
 <a id="read-1"></a>
 
-## Use a painted study to establish the big relationships
+## Colour studies and visual hierarchy
 
 I painted over the existing spatial and motion idea, simplifying it into blue-violet, warm pink and dark shapes. This let me judge colour zones, value areas and directional forms without getting lost in materials. The study needed a direction, not every chair.
 
@@ -24,7 +26,7 @@ I painted over the existing spatial and motion idea, simplifying it into blue-vi
 
 <a id="read-2"></a>
 
-## Compare in black and white
+## Value structure and focal placement
 
 A black-and-white comparison exposed whether the bright area was focused and the foreground silhouettes remained readable. I placed the main light near a golden-section area and used curved walls, tilted furniture and occlusion to lead toward it. The viewing sequence mattered more than exact ratios.
 
@@ -32,7 +34,7 @@ A black-and-white comparison exposed whether the bright area was focused and the
 
 <a id="read-3"></a>
 
-## References supply direction; I make the decisions
+## Reference analysis and scene iteration
 
 I later compared AI-generated and Pinterest references for light, colour and atmosphere, then revised my own scene. Architectural collage habits helped me try directions quickly without copying every reference object. Each refinement had to strengthen the focus rather than compete with it.
 

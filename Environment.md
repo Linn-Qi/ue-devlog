@@ -12,10 +12,10 @@
 
 [← 个人作品集](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-- [先找视觉焦点，再细化场景](records/environment/composition-and-value-development/README.md)
-- [贴图与材质：选择适合这个项目的制作方式](records/environment/texturing-and-look-development/README.md)
-- [补齐窗外世界，再回到室内构图](records/environment/exterior-depth-and-detail/README.md)
-- [把细节放在观众会看的地方](records/environment/focal-detail-and-color-finishing/README.md)
+- [视觉开发：构图层级、明度结构与色彩设计](records/environment/composition-and-value-development/README.md)
+- [表面制作管线：UV 准备、Painter 贴图与 UE 材质整合](records/environment/texturing-and-look-development/README.md)
+- [环境扩展：远景构建、模块复用与场景整合](records/environment/exterior-depth-and-detail/README.md)
+- [重点资产精修：表面细节、冷暖关系与视觉整合](records/environment/focal-detail-and-color-finishing/README.md)
 
 ---
 

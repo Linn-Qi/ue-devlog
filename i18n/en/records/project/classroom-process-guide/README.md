@@ -16,16 +16,16 @@ This reading path works back from the images: how I developed composition, built
 
 ## Art production
 
-1. [Find the focal point before refining the scene](../../environment/composition-and-value-development/README.md)
-2. [Texturing and materials: choosing a practical workflow](../../environment/texturing-and-look-development/README.md)
-3. [Build the world outside the window, then refine the interior](../../environment/exterior-depth-and-detail/README.md)
-4. [Put detail where the viewer will look](../../environment/focal-detail-and-color-finishing/README.md)
+1. [Visual development: composition, value structure and colour](../../environment/composition-and-value-development/README.md)
+2. [Surface pipeline: UV preparation, Painter texturing and UE integration](../../environment/texturing-and-look-development/README.md)
+3. [Environment extension: background construction, modular reuse and integration](../../environment/exterior-depth-and-detail/README.md)
+4. [Focal-asset finishing: surface detail, colour contrast and visual integration](../../environment/focal-detail-and-color-finishing/README.md)
 
 ## Technical implementation
 
-1. [A procedural classroom: modeling and motion](../../houdini/modeling-and-initial-motion/README.md)
-2. [UVs and animation: rebuilding the workflow after repeated rework](../../houdini/uv-and-material-workflow/README.md)
-3. [Code-assisted assets: from a single result to adjustable tools](../../houdini/code-assisted-prop-production/README.md)
+1. [Procedural classroom assets: parametric modeling and animation output](../../houdini/modeling-and-initial-motion/README.md)
+2. [UV pipeline for animated assets: reference mapping and topology correspondence](../../houdini/uv-and-material-workflow/README.md)
+3. [Code-assisted procedural assets: rules, controls and quality checks](../../houdini/code-assisted-prop-production/README.md)
 
 [Blueprint interaction](../../../UI_System.md) · [Dream System](../../../Dream_System.md)
 

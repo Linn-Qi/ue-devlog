@@ -12,8 +12,8 @@
 
 [← 个人作品集](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-- [先找视觉焦点，再细化场景](records/environment/composition-and-value-development/README.md)
-- [把细节放在观众会看的地方](records/environment/focal-detail-and-color-finishing/README.md)
+- [视觉开发：构图层级、明度结构与色彩设计](records/environment/composition-and-value-development/README.md)
+- [重点资产精修：表面细节、冷暖关系与视觉整合](records/environment/focal-detail-and-color-finishing/README.md)
 
 ---
 

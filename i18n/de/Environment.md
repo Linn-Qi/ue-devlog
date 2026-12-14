@@ -12,10 +12,10 @@ Ich beginne mit Raum und Licht und entwickle dann Assets und Oberflächendetails
 
 [← Portfolio](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
-- [Zuerst den Blickpunkt finden, dann die Szene verfeinern](records/environment/composition-and-value-development/README.md)
-- [Texturen und Materialien: einen passenden Ablauf wählen](records/environment/texturing-and-look-development/README.md)
-- [Die Welt vor dem Fenster ergänzen und den Innenraum verfeinern](records/environment/exterior-depth-and-detail/README.md)
-- [Details dort setzen, wo der Blick hinfällt](records/environment/focal-detail-and-color-finishing/README.md)
+- [Visuelle Entwicklung: Komposition, Helligkeitsstruktur und Farbe](records/environment/composition-and-value-development/README.md)
+- [Oberflächenpipeline: UV-Vorbereitung, Painter-Texturen und UE-Integration](records/environment/texturing-and-look-development/README.md)
+- [Umgebungserweiterung: Hintergrundaufbau, modulare Nutzung und Integration](records/environment/exterior-depth-and-detail/README.md)
+- [Fokus-Asset-Verfeinerung: Oberflächen, Farbkontrast und Integration](records/environment/focal-detail-and-color-finishing/README.md)
 
 ---
 

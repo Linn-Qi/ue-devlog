@@ -6,17 +6,19 @@
 </p>
 <!-- language-switch:end -->
 
-# MetaHuman: a portrait and facial-control experiment
+# Digital-human study: MetaHuman portrait construction and facial driving
 
-I wanted a digital character based on myself. Starting with a facial mesh in Blender, I explored MetaHuman appearance editing and Live Link Face control as an independent early study.
+This early study connected Blender face preparation, MetaHuman appearance construction and Live Link Face driving. The objective was a self-portrait character and an evaluation of production cost and facial control.
+
+**Technical focus:** Blender face preparation · MetaHuman appearance · Live Link Face
 
 [← Portfolio](../../../README.md) · [Process overview](../../project/classroom-process-guide/README.md)
 
-[From facial mesh to character appearance](#read-1) · [Try facial performance control](#read-2) · [Why I did not continue](#read-3)
+[Facial mesh and character construction](#read-1) · [Facial driving and presentation tests](#read-2) · [Resource cost and workflow decision](#read-3)
 
 <a id="read-1"></a>
 
-## From facial mesh to character appearance
+## Facial mesh and character construction
 
 I acquired and prepared the facial model in Blender, brought it into the MetaHuman face-shape workflow and adjusted features and appearance. I wanted a recognizable portrait rather than an untouched default character.
 
@@ -24,7 +26,7 @@ I acquired and prepared the facial model in Blender, brought it into the MetaHum
 
 <a id="read-2"></a>
 
-## Try facial performance control
+## Facial driving and presentation tests
 
 I tried expression control with Live Link Face, comparing the camera image with the digital face. I tested different character states and kept both facial-process images and a full-body presentation.
 
@@ -32,7 +34,7 @@ I tried expression control with Live Link Face, comparing the camera image with 
 
 <a id="read-3"></a>
 
-## Why I did not continue
+## Resource cost and workflow decision
 
 The character resources felt too heavy for my needs, and facial control did not reach the result I wanted. I did not continue with MetaHuman. The useful experience was connecting model preparation, appearance and performance, and learning what to prioritize in a future character approach.
 

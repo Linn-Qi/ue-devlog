@@ -6,17 +6,19 @@
 </p>
 <!-- language-switch:end -->
 
-# Die Welt vor dem Fenster ergänzen und den Innenraum verfeinern
+# Umgebungserweiterung: Hintergrundaufbau, modulare Nutzung und Integration
 
-Möbel und Raum bildeten Vorder- und Mittelgrund, doch vor dem Fenster fehlte die Welt. Ich ergänzte Gebäude, Bäume und Sportplatz und entwickelte die räumliche Komposition in Photoshop weiter.
+Für räumliche Tiefe ergänzte ich Außengebäude und Vegetation mit bildbasiertem Boden, wiederverwendbarer Raumhülle und Photoshop-Planung. Der Aufwand richtete sich nach Kameradistanz und Sichtbarkeit.
+
+**Technischer Schwerpunkt:** Houdini-Gebäude · Baumkarten und SpeedTree · Photoshop-Collage · parametrische Hülle
 
 [← Portfolio](../../../README.md) · [Prozessübersicht](../../project/classroom-process-guide/README.md)
 
-[Gebäude prozedural organisieren](#read-1) · [Baumkulissen in der Ferne, eigener Baum in der Nähe](#read-2) · [Räumliche Entscheidungen zuerst in Photoshop treffen](#read-3) · [Rahmung, Wiederverwendung und finales Licht](#read-4)
+[Parametrische Gebäude und Steuerungsumfang](#read-1) · [Vegetationsstufen und bildbasierte Hintergründe](#read-2) · [Raumplanung und Hüllenwiederverwendung](#read-3) · [Vordergrundrahmung, Assetnutzung und Licht](#read-4)
 
 <a id="read-1"></a>
 
-## Gebäude prozedural organisieren
+## Parametrische Gebäude und Steuerungsumfang
 
 Ich erzeugte Gebäude in Houdini und platzierte sie in UE. Maße, Öffnungen und wiederholte Module beschrieb ich zunehmend wie Bausteine, mit für die Kamera relevanten Reglern. Nicht die Anzahl der Parameter zählte, sondern schnelle, sinnvolle Änderungen.
 
@@ -24,7 +26,7 @@ Ich erzeugte Gebäude in Houdini und platzierte sie in UE. Maße, Öffnungen und
 
 <a id="read-2"></a>
 
-## Baumkulissen in der Ferne, eigener Baum in der Nähe
+## Vegetationsstufen und bildbasierte Hintergründe
 
 Entfernte Vegetation folgte der Architekturdarstellung: Bilder sammeln, Karten erstellen und in Houdini anordnen. Für den näheren Baum brauchte ich mehr räumliche Form und testete SpeedTree. Eine Sportplatztextur trug den Großteil der Bodeninformation; Modellierzeit blieb für sichtbares Volumen.
 
@@ -32,7 +34,7 @@ Entfernte Vegetation folgte der Architekturdarstellung: Bilder sammeln, Karten e
 
 <a id="read-3"></a>
 
-## Räumliche Entscheidungen zuerst in Photoshop treffen
+## Raumplanung und Hüllenwiederverwendung
 
 Hilfslinien und Bildcollagen klärten, wo Volumen hingehören und wo Raum frei bleiben sollte. Nach diesen Entscheidungen kehrte ich zu 3D zurück. Auch die Klassenraumhülle wurde wiederverwendet: Geänderte Abmessungen ergaben einen Flur.
 
@@ -40,7 +42,7 @@ Hilfslinien und Bildcollagen klärten, wo Volumen hingehören und wo Raum frei b
 
 <a id="read-4"></a>
 
-## Rahmung, Wiederverwendung und finales Licht
+## Vordergrundrahmung, Assetnutzung und Licht
 
 Eine nahe Tür rahmte den Vordergrund, die Außenwelt ergänzte Tiefe. Ich nutzte Assets wieder und bearbeitete einen vorhandenen Vorhang in Blender. Zum Schluss prüfte ich Materialien und Raum zunächst heller und formte danach die Atmosphäre, statt Probleme in immer dunkleren Schatten zu verstecken.
 

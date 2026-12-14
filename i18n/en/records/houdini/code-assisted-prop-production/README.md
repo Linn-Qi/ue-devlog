@@ -6,48 +6,75 @@
 </p>
 <!-- language-switch:end -->
 
-# Code-assisted assets: from a single result to adjustable tools
+# Code-assisted procedural assets: rules, controls and quality checks
 
-As the prop list grew, I needed a faster way to build. I worked with Codex on nodes and Python, breaking bookcases, books, display boards and curtains into structures I could adjust repeatedly.
+To improve prop iteration, I translated bookcases, books, display boards and curtains into Houdini node structures and Python generation rules. Assets needed to remain editable by dimensions, count, materials and motion requirements after their initial creation.
 
-[← Portfolio](../../../README.md) · [Process overview](../../project/classroom-process-guide/README.md)
+[← Project overview](../../../projects/ein-leben-mehr/README.md) · [Houdini](../../../Houdini.md)
 
-[Describe the structure, not just the appearance](#read-1) · [Not every generated result was worth keeping](#read-2) · [Keep useful controls in the working interface](#read-3) · [The reusable part is the method](#read-4)
+[Modules and asset rules](#pro-1) · [Bookcase and books: identity-based motion](#pro-2) · [Boards and curtains: parameterized revision](#pro-3) · [Quality and performance issues](#pro-4) · [Reusable method](#pro-5)
 
-<a id="read-1"></a>
+<a id="pro-1"></a>
 
-## Describe the structure, not just the appearance
+## Modules and asset rules
 
-A bookcase needed shelves, books, materials and dimensions, beyond a convincing silhouette. Each book's parts also had to move together. I defined the requirements, parameters and visual checks; Codex helped turn them into code. That created a route for revision.
+| Module | Content |
+| --- | --- |
+| Geometry | Dimensions, hierarchy, repetition and arrangement |
+| Semantic groups | Cabinet body, covers/pages, paper and attachments |
+| Surface preparation | UVs, material sets and texture scale |
+| Animation | Object identity, start time, displacement and variation |
+| Delivery | Preview, export and UE integration |
 
-[![Describe the structure, not just the appearance](../../../../../records/project/2026-12-14-art-and-code-props/images/07-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/07-original.png)
+I defined requirements, structure, parameters, visual evaluation and revision acceptance. Codex assisted with Python, node connections and repetitive operations.
 
-<a id="read-2"></a>
+<a id="pro-2"></a>
 
-## Not every generated result was worth keeping
+## Bookcase and books: identity-based motion
 
-I tried a code-generated tree and rejected its shape for this scene. Generation is only the first step; silhouette, detail, UVs, materials, complexity and revision cost still matter. I preferred changing direction rather than repairing a result simply because time had already been spent.
+The cabinet comprised a body, shelves and books. Every component of a book needed consistent motion, so the controller operated by book identity rather than independent point randomization.
 
-[![Not every generated result was worth keeping](../../../../../records/project/2026-12-14-art-and-code-props/images/06-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/06-original.png)
+Prototype code derived random seeds from object IDs to choose participating books, start delays and movement distances. It read time through `hou.frame()` and computed current positions, producing variation within a shared rule while retaining timing controls.
 
-<a id="read-3"></a>
+Attaching an object to an already animated parent is a separate transform problem. Later work used dual Stash/rest-pose references for rigid following rather than duplicating the parent's motion code.
 
-## Keep useful controls in the working interface
+[![Bookcase and books: identity-based motion](../../../../../records/project/2026-12-14-art-and-code-props/images/07-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/07-original.png)
 
-Display boards, paper and curtains suited controls for size, count and spacing. Exposed parameters were easier than repeatedly explaining the entire code. The new workflow still needed checks for excessive geometry, material-slot confusion, coplanar overlaps and unusable UVs before moving downstream.
+<a id="pro-3"></a>
 
-[![Keep useful controls in the working interface](../../../../../records/project/2026-12-14-art-and-code-props/images/08-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/08-original.png)
+## Boards and curtains: parameterized revision
 
-<a id="read-4"></a>
+Display boards were organized as frames, paper and attachments with size, count, spacing and random-distribution controls. Curtain work focused on overall dimensions, ties and folds.
 
-## The reusable part is the method
+Exposing common controls reduced repeated code edits. Responsibilities still needed separation so that unrelated settings did not accumulate in one difficult-to-maintain node.
 
-The useful result was a method for turning a visual goal into structure, parameters and checks. It required clearer judgment, not less. Later asset work continued toward explicit inputs, editable results and understandable failures.
+[![Boards and curtains: parameterized revision](../../../../../records/project/2026-12-14-art-and-code-props/images/08-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/08-original.png)
 
+<a id="pro-4"></a>
 
+## Quality and performance issues
+
+- **Geometry scale:** subdivision and repeated parts could inflate asset size.
+- **Overlaps:** coplanar or intersecting components could produce UE flicker.
+- **Surface organization:** visible geometry still needed usable material slots, Texture Sets and UVs.
+- **Maintenance:** long code without clear parameters remained expensive to understand and revise.
+
+A code-generated tree was rejected because its silhouette did not suit the scene. Evaluation moved from successful generation to editability, texturing, delivery and sustained use.
+
+[![Quality and performance issues](../../../../../records/project/2026-12-14-art-and-code-props/images/06-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/06-original.png)
+
+<a id="pro-5"></a>
+
+## Reusable method
+
+Define geometry rules → establish object/material groups → prepare UVs → add controls → check across applications. The bookcase, book and board experiments informed later asset R&D; specific versions, parameters and images remain in the production notes.
 
 ---
 
+<a id="read-1"></a>
+<a id="read-2"></a>
+<a id="read-3"></a>
+<a id="read-4"></a>
 <a id="layout-section-1"></a>
 <a id="layout-section-2"></a>
 <a id="layout-section-3"></a>
@@ -55,4 +82,4 @@ The useful result was a method for turning a visual goal into structure, paramet
 <a id="layout-section-5"></a>
 <a id="layout-section-6"></a>
 
-[All process images and original production notes](SOURCE_NOTES.md)
+[Full node records and process images](SOURCE_NOTES.md)

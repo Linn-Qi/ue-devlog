@@ -16,16 +16,16 @@ Dieser Leseweg führt von den Bildern zurück zum Prozess: Komposition, Assets, 
 
 ## Gestalterische Produktion
 
-1. [Zuerst den Blickpunkt finden, dann die Szene verfeinern](../../environment/composition-and-value-development/README.md)
-2. [Texturen und Materialien: einen passenden Ablauf wählen](../../environment/texturing-and-look-development/README.md)
-3. [Die Welt vor dem Fenster ergänzen und den Innenraum verfeinern](../../environment/exterior-depth-and-detail/README.md)
-4. [Details dort setzen, wo der Blick hinfällt](../../environment/focal-detail-and-color-finishing/README.md)
+1. [Visuelle Entwicklung: Komposition, Helligkeitsstruktur und Farbe](../../environment/composition-and-value-development/README.md)
+2. [Oberflächenpipeline: UV-Vorbereitung, Painter-Texturen und UE-Integration](../../environment/texturing-and-look-development/README.md)
+3. [Umgebungserweiterung: Hintergrundaufbau, modulare Nutzung und Integration](../../environment/exterior-depth-and-detail/README.md)
+4. [Fokus-Asset-Verfeinerung: Oberflächen, Farbkontrast und Integration](../../environment/focal-detail-and-color-finishing/README.md)
 
 ## Technische Umsetzung
 
-1. [Ein prozeduraler Klassenraum: Modellierung und Bewegung](../../houdini/modeling-and-initial-motion/README.md)
-2. [UVs und Animation: den Ablauf nach wiederholter Nacharbeit ändern](../../houdini/uv-and-material-workflow/README.md)
-3. [Codegestützte Assets: vom Einzelergebnis zum anpassbaren Werkzeug](../../houdini/code-assisted-prop-production/README.md)
+1. [Prozedurale Klassenraum-Assets: parametrische Modellierung und Animationsausgabe](../../houdini/modeling-and-initial-motion/README.md)
+2. [UV-Pipeline für animierte Assets: Referenzabbildung und Topologiezuordnung](../../houdini/uv-and-material-workflow/README.md)
+3. [Codegestützte prozedurale Assets: Regeln, Regler und Qualitätsprüfung](../../houdini/code-assisted-prop-production/README.md)
 
 [Blueprint-Interaktion](../../../UI_System.md) · [Dream System](../../../Dream_System.md)
 

@@ -6,48 +6,79 @@
 </p>
 <!-- language-switch:end -->
 
-# Ein prozeduraler Klassenraum: Modellierung und Bewegung
+# Prozedurale Klassenraum-Assets: parametrische Modellierung und Animationsausgabe
 
-Ich wollte einen geordneten Klassenraum, der sich in einen Traumraum verwandeln kann. Ausgehend von Möbeln und Raumhülle machte ich Maße, Anordnung, Öffnungen und Bewegung zu veränderbaren Regeln.
+Für normalen Klassenraum und veränderten Traumraum entwickelte ich Möbel, Raumhülle und prozedurale Bewegung in Houdini. HDA-Regler und Geometriecaches verbinden die Arbeit mit Unreal Engine. Im Mittelpunkt stand die Abstimmung von Assetstruktur, Parametern, UVs und Animationsdaten.
 
-[← Portfolio](../../../README.md) · [Prozessübersicht](../../project/classroom-process-guide/README.md)
+[← Projektüberblick](../../../projects/ein-leben-mehr/README.md) · [Houdini](../../../Houdini.md)
 
-[Möbel aus steuerbaren Teilen aufbauen](#read-1) · [Raumhülle und Parameter](#read-2) · [Bewegung in Houdini ausarbeiten, dann nach UE bringen](#read-3) · [Erfahrungen aus dem Prototyp](#read-4)
+[Ziele und Aufgaben](#pro-1) · [Systementwurf: Struktur, Steuerung und Bewegung](#pro-2) · [Parameterschnittstelle und Houdini Engine](#pro-3) · [Animation und Cache-Ausgabe](#pro-4) · [Performance und Produktionsentscheidungen](#pro-5) · [Ergebnis](#pro-6)
 
-<a id="read-1"></a>
+<a id="pro-1"></a>
 
-## Möbel aus steuerbaren Teilen aufbauen
+## Ziele und Aufgaben
 
-Die frühen Möbel entstanden durch manuell verbundene Nodes. Getrennte Tischplatten und Gestelle erlaubten je einen Steuerpunkt für Höhe und Platzierung. Spätere Änderungen machten stabile Objektidentitäten wichtig: Auch nach Löschen, Umordnen oder Zusammenführen muss jedes Teil dem richtigen Tisch gehören.
+| Ziel | Umsetzung |
+| --- | --- |
+| Möbelmaße und Anordnung | Bauteiltrennung, Steuerpunkte und Zufallsattribute |
+| Raumproportionen und Öffnungen | Parametrische Hülle, Booleans und HDA-Regler |
+| Umgebungsbewegung | Attribute Wrangle / codegesteuerte Translation und Rotation |
+| Szenenablauf in UE | Geometry Cache und Sequencer |
 
-[![Möbel aus steuerbaren Teilen aufbauen](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
+Frühe Geometrie und Netzwerke baute ich manuell. Codex unterstützte später Bewegungscode und Node-Verbindungen. Struktur, Regler, Parameter, Gestaltung und softwareübergreifende Prüfungen lagen bei mir.
 
-<a id="read-2"></a>
+<a id="pro-2"></a>
 
-## Raumhülle und Parameter
+## Systementwurf: Struktur, Steuerung und Bewegung
 
-Ich begann mit einem anpassbaren Raumvolumen und Boolean-Öffnungen. Dabei berücksichtigte ich spätere Fenster, Türen und den Lichteinfall. Über HDA-Parameter wurden Einstellungen in UE zugänglich. Passende Versionen und das Neuerstellen einer getrennten Session waren wichtige Schritte für die Verbindung.
+Oberteile und Tragstrukturen der Möbel wurden getrennt organisiert. Verteilungspunkte steuerten Position und Höhe, sodass Varianten ohne individuelle Modellbearbeitung entstanden.
 
-[![Raumhülle und Parameter](../../../../../records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png)](../../../../../records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png)
+Auch in der Animation musste jedes Bauteil seinem Möbelsatz zugeordnet bleiben. Viele Pack-/Transform-Verschachtelungen und Punktnummerabhängigkeiten erschwerten die Wartung. Stabile Objektidentitäten, klare Transformhierarchie und eindeutige Steuerungsverantwortung wurden deshalb zentral. Pack und Subnet erfüllen unterschiedliche Aufgaben.
 
-<a id="read-3"></a>
+[![Systementwurf: Struktur, Steuerung und Bewegung](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
 
-## Bewegung in Houdini ausarbeiten, dann nach UE bringen
+<a id="pro-3"></a>
 
-Zufällige Möbelbewegung und Raumverbiegung formten nach und nach den Traumraum. Codex half später bei Bewegungscode und Node-Verbindungen; Richtung, Parameter und Bildwirkung bestimmte ich. Zur Begrenzung des Rechenaufwands arbeitete ich vor allem in Houdini und brachte Caches für Sequencer nach UE. Gameplay-Kollision und Interaktion blieben eigene Aufgaben.
+## Parameterschnittstelle und Houdini Engine
 
-[![Bewegung in Houdini ausarbeiten, dann nach UE bringen](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+Der Raum begann als anpassbares Volumen mit erzeugten Öffnungen. Diese bestimmten Fenster-/Türplatzierung, Lichteinfall und spätere Verformung und mussten dauerhaft in die Assetstruktur passen.
 
-<a id="read-4"></a>
+Häufige Maße und Regler wurden mit Wertebereichen im HDA bereitgestellt. Die UE-Anbindung erforderte passende Versionen, konsistente Namen und eine funktionierende Session. Bei Verbindungsfehlern wurde die Session vor Cook und Parameteraktualisierung neu erstellt.
 
-## Erfahrungen aus dem Prototyp
+[![Parameterschnittstelle und Houdini Engine](../../../../../records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png)](../../../../../records/project/2026-12-14-word-process-images/images/img008-afd872934cfb.png)
 
-Die teuerste Nacharbeit entstand durch ungeklärte Entscheidungen am Anfang. Frühe Unterteilung verteuerte Geometrie, UVs und Export; zu viele Verschachtelungen erschwerten lokale Änderungen. Künftig würde ich Identitäten, Verformung und UVs vor Details festlegen. Rechenintensive frühe Effekte wurden verworfen und halfen, das Budget einzugrenzen.
+<a id="pro-4"></a>
 
+## Animation und Cache-Ausgabe
 
+Prozedurale Bewegung steuerte die Möbelverteilung; wichtige Objekte behielten gezielte Regler. Die wesentliche Animation entstand in Houdini, um ständige doppelte Berechnung zu vermeiden. Geometriecaches wurden anschließend in UE Sequencer eingesetzt.
+
+Diese Ausgabe diente der Szenenanimation. Gameplay-Kollision, Physik und Interaktion sind eigene Implementierungen. Szenen-FPS, Cache-Abtastung und Wiedergaberate müssen ebenfalls abgestimmt sein.
+
+[![Animation und Cache-Ausgabe](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+
+<a id="pro-5"></a>
+
+## Performance und Produktionsentscheidungen
+
+Wandverbiegung erforderte Segmente. Eine Unterteilung des gesamten Assets erhöhte jedoch Geometrie-, UV- und Cachekosten. Historische Tests ergaben ungefähr 2 GB für Stuhl- und 4 GB für Raumanimation; starke Reduktion beschädigte kleine Bauteile und Silhouetten.
+
+Daraus folgte: Verformungsbereiche, niedrig aufgelöste Referenzen und UVs vor Details planen und nur notwendige Geometrie unterteilen.
+
+[![Performance und Produktionsentscheidungen](../../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)](../../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+
+<a id="pro-6"></a>
+
+## Ergebnis
+
+Es entstanden anpassbare Möbel, eine Raumhülle, Bewegungsprototypen und eine cachebasierte UE-Sequenzierung. Parameter müssen gemeinsam mit Objektidentität, UVs und Ausgabeanforderungen entworfen werden.
 
 ---
 
+<a id="read-1"></a>
+<a id="read-2"></a>
+<a id="read-3"></a>
+<a id="read-4"></a>
 <a id="layout-section-1"></a>
 <a id="asset-packaging"></a>
 <a id="layout-section-2"></a>
@@ -72,4 +103,4 @@ Die teuerste Nacharbeit entstand durch ungeklärte Entscheidungen am Anfang. Fr�
 <a id="next-time"></a>
 <a id="layout-section-12"></a>
 
-[Alle Prozessbilder und ursprünglichen Produktionsnotizen](SOURCE_NOTES.md)
+[Vollständige Node-Notizen und Prozessbilder](SOURCE_NOTES.md)
