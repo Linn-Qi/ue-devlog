@@ -8,78 +8,65 @@
 
 # Ein Leben Mehr
 
-**Narrative environments, interaction and Technical Art · Main project**
+**Environment Art, Lighting & Procedural Production**
 
-[← Back to portfolio](../../README.md) · [Capabilities](../../CAPABILITIES.md)
+[← Back to portfolio](../../README.md)
 
-[![Ein Leben Mehr — Demo](../../../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/01-original.png)
+A narrative environment project centred on a classroom. I connect its everyday and transformed states through composition, lighting, surface materials and procedural motion.
 
-I develop a normal classroom and its transformed space in UE5, connecting environment art, lighting, materials, Houdini procedural assets and Blueprint interaction. Start with the two visual states, then explore production and technical records.
+[![Normal classroom](../../../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/03-original.png)
 
-| Normal classroom | Transformed space |
-| --- | --- |
-| [![Normal classroom](../../../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![Transformed classroom](../../../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
-
-### Environment-art showcase
-
-[![Ruined interior](../../../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](../../Environment.md)
-
-[Explore environment production →](../../Environment.md)
+[![Transformed classroom](../../../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/02-original.png)
 
 ## My contribution
 
-Spatial composition, lighting and surface colour; asset production and cross-application integration; procedural generation, UV troubleshooting and Blueprint-system R&D. AI/Codex assists some later code and node operations; I own the goals, artistic judgment, checks and workflow decisions.
+Scene composition, lighting and colour, asset production and integration, Painter surface work, Houdini procedural systems and UE Blueprint integration. AI/Codex assisted some later code and node operations; I directed the production goals, visual decisions and result inspection.
 
-## Selected technical outcomes
+<a id="environment-lighting"></a>
 
-### 1. Parametric classroom asset system
+## Environment and lighting production
 
-**Goal** — Adapt furniture and the classroom shell to changes in dimensions, counts and spatial layout.
+### Composition and spatial depth
 
-**Method** — Separate desktops, supports and shell components; use control points for placement and height; expose dimensions and openings through HDA parameters. Reuse shell rules to create a corridor.
+Painted colour studies and grayscale comparisons establish the value structure. Foreground framing, classroom furniture and exterior scenery define the viewing order. Furniture directions and curved space in the transformation are composed around the focal light area.
 
-**Result and validation** — Adjustable furniture and room shells were produced, with documented Houdini Engine parameter operations. The figure shows the room parameter panel in UE.
+[View paint studies, scene iterations and final images](../../records/environment/composition-and-value-development/README.md)
 
-[![Parametric classroom asset system](../../../../records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png)](../../../../records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png)
+### Lighting, colour and focal detail
 
-[Method and production evidence](../../records/houdini/modeling-and-initial-motion/README.md)
+Window light establishes the classroom's value hierarchy, with warm wood surfaces and cooler shadow areas. Finishing concentrates on the foreground door, illuminated chairs and assets near the visual focus. Painter textures and UE material colour blending unify the surface treatment.
 
-### 2. Animated UVs: separating reference mapping from live geometry
+[View focal assets and surface finishing](../../records/environment/focal-detail-and-color-finishing/README.md)
 
-**Goal** — Retain texture correspondence through deformation and manage the effect of topology edits on existing materials.
+## How procedural systems support the image
 
-**Method** — Unwrap a static reference branch while retaining current positions on the animated branch. Validate correspondence per face and local corner before copying UVs; inspect orientation, density and stretching with a checker.
+Furniture and room shells are separated into adjustable components. Control points and HDA parameters govern dimensions and layout; existing shell rules also generate a corridor. Python/node rules assist prop generation, followed by selection and adjustment for the shot.
 
-**Result and validation** — A historical classroom version restored UVs to animation and exported 40 frames. A later lamp-reference repair evaluated successfully at frame 1 with 0 out-of-range final UV corners. Another upstream lamp edit caused a regression; arbitrary topology changes remain unsupported.
+[![HDA](../../../../records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png)](../../records/houdini/modeling-and-initial-motion/README.md)
 
-[![Animated UVs: separating reference mapping from live geometry](../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)](../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+### Animation and engine integration
 
-[Method and production evidence](../../records/houdini/uv-and-material-workflow/README.md) · [Reference repair measurements and subsequent regression](../../records/houdini/2026-12-06-classroom-lights-uv/README.md)
+The deformation workflow separates static UV references from live geometry and checks texture correspondence per face corner. A documented classroom version completed a 40-frame export. Alembic Geometry Cache plays through Sequencer in UE, while Dream System organizes environment-state transitions.
 
-### 3. Geometry Cache and UE scene integration
+## Technical breakdown
 
-**Goal** — Bring Houdini motion into UE for shot assembly and the normal/transformed classroom.
-
-**Method** — Export Alembic, import as Geometry Cache and play it through Sequencer. Align frame rate and sampling range, then assemble the scene with lighting, materials and Dream System.
-
-**Result and validation** — Engine import and Sequencer playback are documented and were used in classroom production. Historical chair and room caches were approximately 2 GB and 4 GB, exposing the production cost of global subdivision and cache size. Gameplay collision for cached motion requires separate handling.
-
-[![Geometry Cache and UE scene integration](../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)](../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
-
-[Method and production evidence](../../Houdini_SOURCE_NOTES.md#word-20261214-engine)
-
-## Production and technical breakdown
-
-| Area | Detailed records |
+| Production area | Record |
 | --- | --- |
-| Environment-art process | [Illustrated process guide](../../records/project/classroom-process-guide/README.md) |
-| Procedural assets and UVs | [Houdini](../../Houdini.md) |
-| Blueprint interaction and UI | [Original full development record](../../UI_System.md) |
-| Dream transformation | [Dream System](../../Dream_System.md) |
-| Textures and materials | [Material record](../../Material.md) · [Painter Python](../../Substance_Painter_AI_Codec.md) |
-| Packaging and deployment | [Full record](../../Packaging.md) |
-| Current technical status | [Results, failures and pending checks](../../RECENT_WORK.md) |
+| Parametric modeling and HDA | [Parametric modeling and HDA](../../records/houdini/modeling-and-initial-motion/README.md) |
+| Animated UVs and texture continuity | [Animated UVs and texture continuity](../../records/houdini/uv-and-material-workflow/README.md) |
+| Code-assisted assets | [Code-assisted assets](../../records/houdini/code-assisted-prop-production/README.md) |
+| Blueprint interaction and UI | [Blueprint interaction and UI](../../UI_System.md) |
+| Environment-state transitions | [Environment-state transitions](../../Dream_System.md) |
 
-Start with the area that interests you; each case includes process images, methods and problems encountered.
+[Full production process](../../records/project/classroom-process-guide/README.md)
+
+<details>
+<summary>Production records and validation scope</summary>
+
+Version-specific cache costs, topology-edit effects and unfinished experiments remain in the production archive for further technical reading.
+
+[Research and production archive](../../RESEARCH_ARCHIVE.md) · [Current technical status, debugging and stopped work](../../RECENT_WORK.md)
+
+</details>
 
 [← Back to portfolio](../../README.md)

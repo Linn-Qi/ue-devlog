@@ -6,21 +6,13 @@
 </p>
 <!-- language-switch:end -->
 
-# Kompetenzen
+# Kompetenzen und Aufgaben
 
-**Technical Environment Artist / Procedural Environment & Real-Time Visual Systems**
+**Technical Environment Artist | Environment · Lighting · Procedural Systems**
 
-Mein Hintergrund in Licht- und Raumgestaltung prägt Abläufe zwischen Environment Art, prozeduralen Assets, Animation, Materialien und Engine-Integration. **Ein Leben Mehr** ist das Hauptprojekt; die Abschlussarbeit von 2024 und das MetaHuman-Experiment dokumentieren frühere eigenständige Forschung.
+Mein Schwerpunkt liegt auf UE5-Environment-Art, Licht und prozeduralen Houdini-Umgebungen. Architektur- und Kunstausbildung fließen in Komposition, Materialien und Echtzeit-Szenenproduktion ein.
 
-[← Portfolio](README.md) · [Hauptprojekt und technische Ergebnisse](projects/ein-leben-mehr/README.md)
-
-## Prozedurale Umgebungen und Asset-Pipelines
-
-**Produktionsproblem:** Objektorganisation, Animation, UVs und Export bei geänderten Asset-Parametern konsistent halten.
-
-Möbel, Raumhüllen und Requisiten entstehen aus Houdini-Komponenten, Kontrollpunkten, HDA-Parametern und Python-/Node-Regeln. Ich untersuche die Zuordnung von Flächenecken zwischen UV-Referenz und dynamischer Geometrie und übernehme Animationen per Geometry Cache in UE. Die Aufzeichnungen enthalten auch die praktischen Kosten großer Caches, Topologieänderungen und Rückfälle bei Materialslots.
-
-[Parametrische Assets und Animationsexport](records/houdini/modeling-and-initial-motion/README.md) · [Animierte UV-Pipeline](records/houdini/uv-and-material-workflow/README.md) · [Codegestützte Requisiten](records/houdini/code-assisted-prop-production/README.md)
+[← Zurück zum Portfolio](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
 ## Environment Art und visuelle Entwicklung
 
@@ -29,6 +21,22 @@ Möbel, Raumhüllen und Requisiten entstehen aus Houdini-Komponenten, Kontrollpu
 Gemalte Farbstudien, Graustufenprüfungen und architektonische Collagen legen die Blickführung fest. Oberflächentexturen entstehen in Painter; Licht und Warm-Kalt-Verhältnisse werden in UE abgestimmt. Die Ausarbeitung konzentriert sich auf Vordergrund und Hauptlichtbereiche; entfernte Assets und Kulissen richten sich nach dem Kamerabild.
 
 [Farbstudie, UE-Iteration und finales Bild](records/environment/composition-and-value-development/README.md) · [Umgebungsproduktion](Environment.md)
+
+## Licht- und Materialentwicklung
+
+**Produktionsschwerpunkt:** Raumwirkung durch Fensterlicht, Helligkeitshierarchie und Warm-Kalt-Beziehungen entwickeln und wichtige Assets lesbar halten.
+
+In UE stimme ich Licht und Materialfarbe ab; Painter dient den Details von Holz, Wänden und Vordergrundoberflächen. Beleuchtung und Kameradistanz bestimmen den Ausarbeitungsaufwand, damit Texturen und Reflexionen die Komposition unterstützen.
+
+[Wichtige Assets und Farbausarbeitung](records/environment/focal-detail-and-color-finishing/README.md) · [Texturierung und Szenenintegration](records/environment/texturing-and-look-development/README.md)
+
+## Prozedurale Umgebungen und Asset-Pipelines
+
+**Produktionsproblem:** Objektorganisation, Animation, UVs und Export bei geänderten Asset-Parametern konsistent halten.
+
+Möbel, Raumhüllen und Requisiten entstehen aus Houdini-Komponenten, Kontrollpunkten, HDA-Parametern und Python-/Node-Regeln. Ich untersuche die Zuordnung von Flächenecken zwischen UV-Referenz und dynamischer Geometrie und übernehme Animationen per Geometry Cache in UE. Die Aufzeichnungen enthalten auch die praktischen Kosten großer Caches, Topologieänderungen und Rückfälle bei Materialslots.
+
+[Parametrische Assets und Animationsexport](records/houdini/modeling-and-initial-motion/README.md) · [Animierte UV-Pipeline](records/houdini/uv-and-material-workflow/README.md) · [Codegestützte Requisiten](records/houdini/code-assisted-prop-production/README.md)
 
 ## UE-Blueprints und Echtzeit-Szenensysteme
 
@@ -46,14 +54,9 @@ Rhino/Grasshopper lieferte Raumformen, TouchDesigner die Partikelvisuals und UE 
 
 [Abschlussarbeit und Umsetzung](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
-## Digital-Human-Forschung | MetaHuman-Selbstporträt
-
-Aus einem Blender-Gesichtsmodell entwickelte ich ein MetaHuman-Erscheinungsbild und erprobte Live Link Face zur Gesichtssteuerung. Der Fall enthält **4 Originalbilder**. Ressourcenbedarf und Steuerqualität führten dazu, diesen Charakter-Workflow nicht weiterzuverfolgen.
-
-[Figurenexperiment und Produktionsentscheidung](records/digital-humans/2024-metahuman-self-portrait/README.md)
-
 ## Verantwortung und Zusammenarbeit
 
 Visuelle Richtung, Komposition, Licht, Asset-Auswahl, Ergebniskontrolle und Workflow-Entscheidungen liegen bei mir. Frühere audiovisuelle und Digital-Human-Experimente entstanden im eigenständigen Lernen; spätere Code- und Node-Entwicklung nutzte teilweise AI/Codex-Unterstützung. Der tatsächliche Fertigstellungsumfang ist je Fall angegeben.
 
-[Archivierte Kompetenzen und Hintergrund](CAPABILITIES_ARCHIVE.md)
+
+[Forschungs- und Produktionsarchiv](RESEARCH_ARCHIVE.md)

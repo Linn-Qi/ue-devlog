@@ -8,72 +8,48 @@
 
 # Linn-Qi
 
-**Technical Environment Artist / Procedural Environment & Real-Time Visual Systems**
+**Technical Environment Artist | Environment · Lighting · Procedural Systems**
 
-I bring a background in lighting and spatial design to games and real-time 3D, combining environment art, Houdini procedural assets, UE Blueprints and cross-application workflows. Explore the capabilities below, then click a selected work for its methods and technical breakdown.
-
-[Capabilities and background](CAPABILITIES.md)
-
-## Capabilities and selected work
-
-| Capability | Focus | Selected work |
-| --- | --- | --- |
-| Game and engine development | UE5 · Blueprints · interaction and dream transformation | [Ein Leben Mehr](#selected-ein-leben-mehr) |
-| Procedural environments and Technical Art | Houdini · Python · UV · asset and scene integration | [Ein Leben Mehr](#selected-ein-leben-mehr) |
-| Lighting and real-time audiovisual work | TouchDesigner · Rhino/Grasshopper · UE · MagicQ | [Graduation project](#selected-audiovisual) |
-| Character and digital-human research | Blender · MetaHuman · Live Link Face | [Early character study](#selected-metahuman) |
+I focus on UE5 environment art, lighting and Houdini procedural environments, bringing architectural space and fine-art training into composition, materials and real-time scene production.
 
 ## Selected work
 
 <a id="selected-ein-leben-mehr"></a>
 
-### 01 · Ein Leben Mehr
+### 01 · Environment Art & Lighting | Ein Leben Mehr
 
-**Main project | Narrative environments and real-time Technical Art**
+[![Normal classroom](../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](projects/ein-leben-mehr/README.md)
 
-[![Ein Leben Mehr — Demo](../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](projects/ein-leben-mehr/README.md)
+A normal classroom and its transformed counterpart, connecting composition, light, surface detail and procedural motion within one narrative environment.
 
+- **Environment art:** Spatial depth, focal hierarchy and selective asset finishing.
+- **Lighting and materials:** Daylight structure, warm/cool separation and surface detail.
+- **Procedural production:** Parametric classrooms, reusable props and animation integration.
 
-**Deliverables:** Procedural classroom generation · Deformation and UV pipeline · Unreal Engine integration
-
-A normal classroom and transformed dream space: composition, lighting, materials, procedural assets, interaction and environment transformation. I direct the visuals, production and technical integration, with AI/Codex assisting later code and node R&D.
-
-[**Explore the project: visuals, responsibilities and technical breakdown →**](projects/ein-leben-mehr/README.md)
+[**View the project and production breakdown →**](projects/ein-leben-mehr/README.md)
 
 <a id="selected-audiovisual"></a>
 
-### 02 · Space, generative visuals and lighting
+### 02 · Spatial Visuals & Lighting | 2024 graduation project
 
-**2024 graduation project | Earlier case study**
+[![Spatial Visuals & Lighting | 2024 graduation project](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
-[![Golden audiovisual space](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+A real-time audiovisual environment combining parametric space, particle visuals and projection lighting. Rhino/Grasshopper, TouchDesigner and UE provide spatial forms, visual content and scene presentation.
 
-Independent early research combining Rhino/Grasshopper forms, TouchDesigner particle visuals and UE spatial projection with MagicQ/DMX fixture organization. Includes 27 original process images.
+[**View the space, visuals and lighting case →**](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
-[**View the work and process →**](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+## Core strengths and evidence
 
-<a id="selected-metahuman"></a>
+| Strength | Work and technical case |
+| --- | --- |
+| Environment art and composition | [Visual development and image comparisons](records/environment/composition-and-value-development/README.md) |
+| Lighting and colour | [Lighting, materials and scene integration](projects/ein-leben-mehr/README.md#environment-lighting) |
+| Procedural assets and animation | [Houdini asset system](records/houdini/modeling-and-initial-motion/README.md) |
 
-<details>
-<summary>Further research: MetaHuman portrait and facial control</summary>
-
-
-
-### 03 · MetaHuman portrait and facial control
-
-**2024 character experiment | Research and decisions**
-
-[![MetaHuman](../../records/project/2026-12-14-metahuman-study/images/04-preview.webp)](records/digital-humans/2024-metahuman-self-portrait/README.md)
-
-From a Blender facial mesh to MetaHuman appearance and Live Link Face experiments. Includes character presentation, process images and the decision not to continue because of resource demands and control results.
-
-[**View the study and outcome →**](records/digital-humans/2024-metahuman-self-portrait/README.md)
-
-
-</details>
+[Capabilities and responsibilities](CAPABILITIES.md)
 
 ---
 
-Go deeper: each case links to technical chapters, originals and production records.
+<a id="selected-metahuman"></a>
 
-[Archived project introduction and technical index](PROJECT_ARCHIVE.md)
+[Research and production archive](RESEARCH_ARCHIVE.md)

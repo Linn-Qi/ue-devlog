@@ -8,72 +8,48 @@
 
 # Linn-Qi
 
-**Technical Environment Artist / Procedural Environment & Real-Time Visual Systems**
+**Technical Environment Artist | Environment · Lighting · Procedural Systems**
 
-Mein Hintergrund in Licht- und Raumgestaltung fließt in Spiele und Echtzeit-3D ein: Environment Art, prozedurale Houdini-Assets, UE-Blueprints und softwareübergreifende Abläufe. Die folgenden Kompetenzen führen zu ausgewählten Arbeiten; ein Klick auf das Bild öffnet Methoden und technische Details.
-
-[Kompetenzen und Hintergrund](CAPABILITIES.md)
-
-## Kompetenzen und zugehörige Arbeiten
-
-| Kompetenz | Schwerpunkt | Ausgewählte Arbeit |
-| --- | --- | --- |
-| Spiel- und Engine-Entwicklung | UE5 · Blueprints · Interaktion und Traumtransformation | [Ein Leben Mehr](#selected-ein-leben-mehr) |
-| Prozedurale Umgebungen und Technical Art | Houdini · Python · UV · Asset- und Szenenintegration | [Ein Leben Mehr](#selected-ein-leben-mehr) |
-| Licht und audiovisuelle Echtzeitarbeit | TouchDesigner · Rhino/Grasshopper · UE · MagicQ | [Abschlussarbeit](#selected-audiovisual) |
-| Figuren- und Digital-Human-Forschung | Blender · MetaHuman · Live Link Face | [Frühe Figurenstudie](#selected-metahuman) |
+Mein Schwerpunkt liegt auf UE5-Environment-Art, Licht und prozeduralen Houdini-Umgebungen. Architektur- und Kunstausbildung fließen in Komposition, Materialien und Echtzeit-Szenenproduktion ein.
 
 ## Ausgewählte Arbeiten
 
 <a id="selected-ein-leben-mehr"></a>
 
-### 01 · Ein Leben Mehr
+### 01 · Environment Art & Licht | Ein Leben Mehr
 
-**Hauptprojekt | Narrative Umgebungen und Echtzeit-Technical-Art**
+[![Normaler Klassenraum](../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](projects/ein-leben-mehr/README.md)
 
-[![Ein Leben Mehr — Demo](../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](projects/ein-leben-mehr/README.md)
+Ein normaler Klassenraum und sein veränderter Zustand verbinden Komposition, Licht, Oberflächendetails und prozedurale Bewegung innerhalb einer narrativen Umgebung.
 
+- **Environment Art:** Räumliche Tiefe, Blickführung und gezielte Asset-Ausarbeitung.
+- **Licht und Materialien:** Tageslichtstruktur, Warm-Kalt-Trennung und Oberflächendetails.
+- **Prozedurale Produktion:** Parametrische Räume, wiederverwendbare Requisiten und Animationsintegration.
 
-**Ergebnisse:** Prozedurale Klassenraumgenerierung · Verformungs- und UV-Pipeline · Unreal-Engine-Integration
-
-Normaler Klassenraum und veränderter Traumraum: Komposition, Licht, Materialien, prozedurale Assets, Interaktion und Transformation. Ich verantworte Gestaltung, Produktion und technische Integration; KI/Codex unterstützt spätere Code- und Node-Entwicklung.
-
-[**Zum Projekt: Bilder, Aufgaben und technische Details →**](projects/ein-leben-mehr/README.md)
+[**Projekt und Produktionsaufbau ansehen →**](projects/ein-leben-mehr/README.md)
 
 <a id="selected-audiovisual"></a>
 
-### 02 · Raum, generative Visuals und Licht
+### 02 · Raumvisuals & Licht | Abschlussarbeit 2024
 
-**Abschlussarbeit 2024 | Historische Fallstudie**
+[![Raumvisuals & Licht | Abschlussarbeit 2024](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
-[![Goldener audiovisueller Raum](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+Eine audiovisuelle Echtzeitumgebung aus parametrischem Raum, Partikelvisuals und Projektionslicht. Rhino/Grasshopper, TouchDesigner und UE liefern Raumformen, visuelle Inhalte und Szenendarstellung.
 
-Frühe selbstständige Forschung mit Rhino-/Grasshopper-Formen, TouchDesigner-Partikelvisuals, UE-Raumprojektion und MagicQ-/DMX-Leuchtenorganisation. Mit 27 originalen Prozessbildern.
+[**Fallstudie zu Raum, Visuals und Licht →**](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
-[**Arbeit und Umsetzung ansehen →**](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+## Kernkompetenzen und Nachweise
 
-<a id="selected-metahuman"></a>
+| Kompetenz | Arbeit und technischer Fall |
+| --- | --- |
+| Environment Art und Komposition | [Visuelle Entwicklung und Bildvergleiche](records/environment/composition-and-value-development/README.md) |
+| Licht und Farbe | [Licht, Materialien und Szenenintegration](projects/ein-leben-mehr/README.md#environment-lighting) |
+| Prozedurale Assets und Animation | [Houdini-Asset-System](records/houdini/modeling-and-initial-motion/README.md) |
 
-<details>
-<summary>Weitere Forschung: MetaHuman-Porträt und Gesichtssteuerung</summary>
-
-
-
-### 03 · MetaHuman-Porträt und Gesichtssteuerung
-
-**Figurenexperiment 2024 | Forschung und Entscheidungen**
-
-[![MetaHuman](../../records/project/2026-12-14-metahuman-study/images/04-preview.webp)](records/digital-humans/2024-metahuman-self-portrait/README.md)
-
-Vom Blender-Gesichtsmesh zur MetaHuman-Gestaltung und zu Live-Link-Face-Versuchen. Enthält Figurendarstellung, Prozessbilder und die Entscheidung gegen eine Fortsetzung wegen Ressourcenbedarf und Steuerungsergebnis.
-
-[**Forschung und Ergebnis ansehen →**](records/digital-humans/2024-metahuman-self-portrait/README.md)
-
-
-</details>
+[Kompetenzen und Aufgaben](CAPABILITIES.md)
 
 ---
 
-Vertiefung: Jeder Fall führt zu technischen Kapiteln, Originalbildern und Produktionsberichten.
+<a id="selected-metahuman"></a>
 
-[Archivierte Projektvorstellung und technischer Index](PROJECT_ARCHIVE.md)
+[Forschungs- und Produktionsarchiv](RESEARCH_ARCHIVE.md)

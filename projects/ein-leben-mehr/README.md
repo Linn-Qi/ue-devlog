@@ -8,78 +8,65 @@
 
 # Ein Leben Mehr
 
-**叙事环境、交互与技术美术 · 主项目**
+**环境美术、灯光与程序化制作**
 
-[← 返回个人作品集](../../README.md) · [能力总览](../../CAPABILITIES.md)
+[← 返回作品集](../../README.md)
 
-[![Ein Leben Mehr — Demo](../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](../../records/project/2026-12-14-selected-covers/images/01-original.png)
+一个以教室为核心的叙事环境项目。我把日常空间与异变空间作为两种视觉状态，通过构图、灯光、表面材质及程序化运动建立联系。
 
-我在 UE5 中制作常态教室与异变空间，贯通环境美术、灯光、材质、Houdini 程序化资产和蓝图交互。下面先看两种空间状态，再按兴趣进入制作与技术记录。
+[![常态教室](../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](../../records/project/2026-12-14-selected-covers/images/03-original.png)
 
-| 常态教室 | 异变空间 |
+[![异变教室](../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../records/project/2026-12-14-selected-covers/images/02-original.png)
+
+## 我的职责
+
+负责场景构图、灯光与色彩、资产制作和整合、Painter 表面处理，以及 Houdini 程序化系统与 UE 蓝图接入。后期部分代码与节点操作由 AI／Codex 辅助；制作目标、视觉判断和结果检查由我负责。
+
+<a id="environment-lighting"></a>
+
+## 环境与灯光制作
+
+### 构图与空间层次
+
+先用手绘色稿和灰度对照确定明度结构，再用前景遮挡、中景桌椅和窗外远景组织观看顺序。异变动画的家具方向和空间曲线围绕主亮区展开。
+
+[查看色稿、场景迭代与最终画面](../../records/environment/composition-and-value-development/README.md)
+
+### 灯光、色彩与重点细节
+
+以窗光建立教室的明暗层次，用木材暖色与阴影冷色分区。精修集中于前景门、受光椅子及视觉焦点附近的资产；通过 Painter 纹理和 UE 材质混色统一表面表现。
+
+[查看重点资产与表面精修](../../records/environment/focal-detail-and-color-finishing/README.md)
+
+## 程序化系统如何支持画面
+
+桌椅与教室壳体拆分为可调部件，通过控制点和 HDA 参数控制尺寸与布局；已有壳体规则也复用于走廊。小型资产由 Python／节点规则辅助生成，再按镜头需要筛选和调整。
+
+[![HDA](../../records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png)](../../records/houdini/modeling-and-initial-motion/README.md)
+
+### 动画与引擎整合
+
+变形流程分离静止 UV 参考与动态几何，并按面角关系检查贴图对应。已记录的教室版本完成 40 帧导出；Alembic Geometry Cache 在 UE 中通过 Sequencer 播放，Dream System 组织环境状态转换。
+
+## 技术拆解
+
+| 制作环节 | 对应记录 |
 | --- | --- |
-| [![常态教室](../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![异变教室](../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../records/project/2026-12-14-selected-covers/images/02-original.png) |
+| 参数化建模与 HDA | [参数化建模与 HDA](../../records/houdini/modeling-and-initial-motion/README.md) |
+| 动画 UV 与纹理连续性 | [动画 UV 与纹理连续性](../../records/houdini/uv-and-material-workflow/README.md) |
+| 代码辅助资产 | [代码辅助资产](../../records/houdini/code-assisted-prop-production/README.md) |
+| 蓝图交互与 UI | [蓝图交互与 UI](../../UI_System.md) |
+| 环境状态转换 | [环境状态转换](../../Dream_System.md) |
 
-### 环境美术展示
+[完整制作过程](../../records/project/classroom-process-guide/README.md)
 
-[![废墟空间](../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](../../Environment.md)
+<details>
+<summary>制作记录与验证范围</summary>
 
-[查看环境制作记录 →](../../Environment.md)
+各版本的缓存成本、拓扑修改影响和未完成尝试保留在制作档案中，可按具体问题查阅。
 
-## 我的工作
+[研究与制作档案](../../RESEARCH_ARCHIVE.md) · [当前技术状态、排错与停止决策](../../RECENT_WORK.md)
 
-空间与构图、灯光和表面色彩；资产制作与跨软件整合；程序化生成、UV 排错和蓝图系统研发。后期由 AI／Codex 辅助部分代码与节点操作，我负责目标、审美判断、检查与流程取舍。
+</details>
 
-## 代表性技术成果
-
-### 1. 参数化教室资产系统
-
-**目标** — 让桌椅与教室壳体适应尺寸、数量和空间布局变化。
-
-**方法** — 拆分桌面、支撑和壳体部件，以控制点组织位置与高度，将尺寸和开口参数暴露到 HDA 接口；复用壳体规则生成走廊。
-
-**结果与验证** — 已制作可调桌椅与房间壳体，并记录 Houdini Engine 参数操作。下面展示 UE 中的房间参数面板。
-
-[![参数化教室资产系统](../../records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png)](../../records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png)
-
-[技术方法与过程](../../records/houdini/modeling-and-initial-motion/README.md)
-
-### 2. 动画 UV：静止参考与动态几何分离
-
-**目标** — 在变形动画中保留贴图对应，并控制拓扑修改对已有材质的影响。
-
-**方法** — 在静止参考分支展开 UV，动态分支保留当前几何位置；按面和局部面角检查对应，再复制 UV。用棋盘格检查朝向、密度和拉伸。
-
-**结果与验证** — 历史教室版本完成了正确 UV 接回动画与 40 帧导出。后续灯位修复在本机第 1 帧求值通过，最终 UV 越界角点为 0；再次修改上游灯位后仍出现回归，不能视为任意拓扑均已兼容。
-
-[![动画 UV：静止参考与动态几何分离](../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)](../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
-
-[技术方法与过程](../../records/houdini/uv-and-material-workflow/README.md) · [参考更新实测与后续回归](../../records/houdini/2026-12-06-classroom-lights-uv/README.md)
-
-### 3. Geometry Cache 与 UE 场景整合
-
-**目标** — 把 Houdini 运动结果带入 UE，纳入镜头编排与常态／异变空间制作。
-
-**方法** — 导出 Alembic，作为 Geometry Cache 导入 UE，通过 Sequencer 播放；对齐帧率和采样范围，再与灯光、材质及 Dream System 共同组织场景。
-
-**结果与验证** — 已有引擎导入和 Sequencer 播放记录，并用于教室制作。历史椅子与房间缓存约为 2 GB、4 GB，暴露了整体细分与缓存体积的生产成本；缓存动画的 Gameplay 碰撞需另行处理。
-
-[![Geometry Cache 与 UE 场景整合](../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)](../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
-
-[技术方法与过程](../../Houdini_SOURCE_NOTES.md#word-20261214-engine)
-
-## 制作方法与技术拆解
-
-| 方向 | 详细记录 |
-| --- | --- |
-| 环境美术全过程 | [图文过程总览](../../records/project/classroom-process-guide/README.md) |
-| 程序化资产与 UV | [Houdini](../../Houdini.md) |
-| 蓝图交互与 UI | [原有完整开发记录](../../UI_System.md) |
-| 梦境转换 | [Dream System](../../Dream_System.md) |
-| 贴图与材质 | [材质记录](../../Material.md) · [Painter Python](../../Substance_Painter_AI_Codec.md) |
-| 打包与部署 | [完整记录](../../Packaging.md) |
-| 当前技术状态 | [结果、失败与待验证项](../../RECENT_WORK.md) |
-
-从感兴趣的方向开始阅读，案例中包含过程图、制作方法与遇到的问题。
-
-[← 返回个人作品集](../../README.md)
+[← 返回作品集](../../README.md)

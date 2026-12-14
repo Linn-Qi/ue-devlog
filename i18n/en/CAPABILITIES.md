@@ -6,21 +6,13 @@
 </p>
 <!-- language-switch:end -->
 
-# Capabilities
+# Capabilities and responsibilities
 
-**Technical Environment Artist / Procedural Environment & Real-Time Visual Systems**
+**Technical Environment Artist | Environment · Lighting · Procedural Systems**
 
-My background in lighting and spatial design informs workflows connecting environment art, procedural assets, animation, materials and engine integration. **Ein Leben Mehr** is the main project; the 2024 graduation work and MetaHuman experiment document earlier independent research.
+I focus on UE5 environment art, lighting and Houdini procedural environments, bringing architectural space and fine-art training into composition, materials and real-time scene production.
 
-[← Portfolio](README.md) · [Main project and technical outcomes](projects/ein-leben-mehr/README.md)
-
-## Procedural environments and asset pipelines
-
-**Production problem:** Keeping object organization, animation, UVs and export consistent when asset parameters change.
-
-I build furniture, classroom shells and props through Houdini component structures, control points, HDA parameters and Python/node rules. I investigate face-corner correspondence between reference UVs and live geometry and bring animation into UE through Geometry Cache. The records include the practical costs of cache size, topology changes and material-slot regressions.
-
-[Parametric assets and animation export](records/houdini/modeling-and-initial-motion/README.md) · [Animated UV pipeline](records/houdini/uv-and-material-workflow/README.md) · [Code-assisted props](records/houdini/code-assisted-prop-production/README.md)
+[← Back to portfolio](README.md) · [Ein Leben Mehr](projects/ein-leben-mehr/README.md)
 
 ## Environment art and visual development
 
@@ -29,6 +21,22 @@ I build furniture, classroom shells and props through Houdini component structur
 Painted colour studies, grayscale checks and architectural collage establish the viewing order. I develop surface textures in Painter and tune lighting and warm/cool relationships in UE. Finishing targets the foreground and focal light areas; distant assets and scenic backdrops are chosen for the shot.
 
 [Paint study, UE iteration and final comparison](records/environment/composition-and-value-development/README.md) · [Environment production](Environment.md)
+
+## Lighting and material development
+
+**Production focus:** Establishing spatial atmosphere through window light, value hierarchy and warm/cool relationships while keeping focal assets readable.
+
+I coordinate lighting and material colour in UE and use Painter for wood, walls and foreground surface detail. Light exposure and camera distance guide finishing effort so texture and reflections support the composition.
+
+[Focal assets and colour finishing](records/environment/focal-detail-and-color-finishing/README.md) · [Texturing and scene integration](records/environment/texturing-and-look-development/README.md)
+
+## Procedural environments and asset pipelines
+
+**Production problem:** Keeping object organization, animation, UVs and export consistent when asset parameters change.
+
+I build furniture, classroom shells and props through Houdini component structures, control points, HDA parameters and Python/node rules. I investigate face-corner correspondence between reference UVs and live geometry and bring animation into UE through Geometry Cache. The records include the practical costs of cache size, topology changes and material-slot regressions.
+
+[Parametric assets and animation export](records/houdini/modeling-and-initial-motion/README.md) · [Animated UV pipeline](records/houdini/uv-and-material-workflow/README.md) · [Code-assisted props](records/houdini/code-assisted-prop-production/README.md)
 
 ## UE Blueprints and real-time scene systems
 
@@ -46,14 +54,9 @@ Rhino/Grasshopper provided spatial forms, TouchDesigner particle visuals, and UE
 
 [Graduation work and implementation](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
-## Digital-human research | MetaHuman self-portrait
-
-I developed a MetaHuman appearance from a Blender facial model and tested Live Link Face facial driving. The case contains **4 original images**. Resource demands and control quality led me to discontinue this character workflow.
-
-[Character experiment and production decision](records/digital-humans/2024-metahuman-self-portrait/README.md)
-
 ## Responsibilities and collaboration
 
 I own visual direction, composition, lighting, asset selection, result inspection and workflow decisions. Earlier audiovisual and digital-human experiments were independent learning; later code and node development partly used AI/Codex assistance. Each case states its actual completion scope.
 
-[Archived capabilities and background](CAPABILITIES_ARCHIVE.md)
+
+[Research and production archive](RESEARCH_ARCHIVE.md)

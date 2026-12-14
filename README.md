@@ -8,72 +8,48 @@
 
 # Linn-Qi
 
-**Technical Environment Artist / Procedural Environment & Real-Time Visual Systems**
+**Technical Environment Artist | Environment · Lighting · Procedural Systems**
 
-我将灯光与空间设计背景带入游戏和实时三维制作，结合环境美术、Houdini 程序化资产、UE 蓝图与跨软件工作流。以下按能力和代表作组织，点击作品图片进入制作方法与技术细节。
-
-[完整能力与经历](CAPABILITIES.md)
-
-## 能力与对应作品
-
-| 能力 | 重点 | 代表作 |
-| --- | --- | --- |
-| 游戏与引擎开发 | UE5 · Blueprints · 交互与梦境转换 | [Ein Leben Mehr](#selected-ein-leben-mehr) |
-| 程序化环境与技术美术 | Houdini · Python · UV · 资产与场景整合 | [Ein Leben Mehr](#selected-ein-leben-mehr) |
-| 灯光与实时视听 | TouchDesigner · Rhino/Grasshopper · UE · MagicQ | [毕业作品](#selected-audiovisual) |
-| 人物与数字人研究 | Blender · MetaHuman · Live Link Face | [早期人物实验](#selected-metahuman) |
+我专注于 UE5 环境美术、灯光与 Houdini 程序化环境，将建筑空间与绘画训练用于构图、材质和实时场景制作。
 
 ## 代表作
 
 <a id="selected-ein-leben-mehr"></a>
 
-### 01 · Ein Leben Mehr
+### 01 · 环境美术与灯光｜Ein Leben Mehr
 
-**主项目｜叙事环境与实时技术美术**
+[![常态教室](records/project/2026-12-14-selected-covers/images/03-preview.webp)](projects/ein-leben-mehr/README.md)
 
-[![Ein Leben Mehr — Demo](records/project/2026-12-14-selected-covers/images/01-preview.webp)](projects/ein-leben-mehr/README.md)
+从常态教室到异变空间，围绕同一叙事环境组织构图、光色、表面细节和程序化动画。
 
+- **环境美术：** 前中后景、视觉焦点与重点资产精修。
+- **灯光与材质：** 日光层次、冷暖分区与表面质感。
+- **程序化制作：** 参数化教室、可复用道具与动画导入。
 
-**交付重点：** 参数化教室生成 · 变形动画与 UV 对应 · Unreal Engine 场景整合
-
-常态教室与异变空间：从构图、灯光和材质，到程序化资产、交互系统及梦境转换。我负责视觉方向、制作与技术整合，并在后期研发中使用 AI／Codex 辅助代码与节点工作。
-
-[**进入项目：画面、职责与技术拆解 →**](projects/ein-leben-mehr/README.md)
+[**查看作品与制作拆解 →**](projects/ein-leben-mehr/README.md)
 
 <a id="selected-audiovisual"></a>
 
-### 02 · 空间、生成视觉与灯光联动
+### 02 · 空间视觉与灯光｜2024 毕业作品
 
-**2024 毕业作品｜历史补充案例**
+[![空间视觉与灯光｜2024 毕业作品](records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
-[![金色视听空间](records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+以参数化空间、粒子视觉和投影灯光构建实时视听环境。Rhino／Grasshopper、TouchDesigner 与 UE 分别承担空间、视觉内容和场景呈现。
 
-Rhino／Grasshopper 形体、TouchDesigner 粒子视觉和 UE 空间投影，结合 MagicQ／DMX 灯具组织的早期独立研究。内含 27 张原始过程图。
+[**查看空间、视觉与灯光案例 →**](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
-[**查看作品与实现过程 →**](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+## 核心能力与对应证据
 
-<a id="selected-metahuman"></a>
+| 能力 | 作品与技术案例 |
+| --- | --- |
+| 环境美术与构图 | [视觉开发与画面对照](records/environment/composition-and-value-development/README.md) |
+| 灯光与色彩设计 | [灯光、材质与场景整合](projects/ein-leben-mehr/README.md#environment-lighting) |
+| 程序化资产与动画 | [Houdini 资产系统](records/houdini/modeling-and-initial-motion/README.md) |
 
-<details>
-<summary>更多研究：MetaHuman 肖像与面部控制</summary>
-
-
-
-### 03 · MetaHuman 肖像与面部控制
-
-**2024 人物实验｜研究与取舍**
-
-[![MetaHuman](records/project/2026-12-14-metahuman-study/images/04-preview.webp)](records/digital-humans/2024-metahuman-self-portrait/README.md)
-
-从 Blender 脸部模型到 MetaHuman 外观与 Live Link Face 尝试。保留角色呈现、过程截图及因资源负担和控制效果而未继续采用的决定。
-
-[**查看研究过程与结果 →**](records/digital-humans/2024-metahuman-self-portrait/README.md)
-
-
-</details>
+[能力与制作职责](CAPABILITIES.md)
 
 ---
 
-继续深入：每个案例分别链接到技术章节、原图与制作记录。
+<a id="selected-metahuman"></a>
 
-[项目历史介绍与技术索引](PROJECT_ARCHIVE.md)
+[研究与制作档案](RESEARCH_ARCHIVE.md)
