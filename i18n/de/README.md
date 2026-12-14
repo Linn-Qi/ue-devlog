@@ -10,45 +10,43 @@
 
 **Technical Environment Artist | Environment · Lighting · Procedural Systems**
 
-Mein Schwerpunkt liegt auf UE5-Environment-Art, Licht und prozeduralen Houdini-Umgebungen. Architektur- und Kunstausbildung fließen in Komposition, Materialien und Echtzeit-Szenenproduktion ein.
+Mein Schwerpunkt liegt auf UE5-Environment-Art, Licht und prozeduraler Houdini-Produktion. Raumgestaltung und Kunstausbildung verbinden dabei visuelle Richtung und technische Umsetzung.
+
+## Drei Produktionsschwerpunkte
+
+- **Environment Art** — Komposition, räumliche Tiefe, Materialien und gezielte Asset-Ausarbeitung. [Visuelle Entwicklung →](records/environment/composition-and-value-development/README.md)
+- **Licht** — Tageslichtgestaltung, Helligkeitsstruktur, Warm-Kalt-Beziehungen und Atmosphäre. [Licht- und Farbausarbeitung →](records/environment/focal-detail-and-color-finishing/README.md)
+- **Prozedurale Produktion** — Parametrische Houdini-Assets, wiederverwendbare Generierungsregeln und UE-Animationsintegration. [Prozedurales Asset-System →](records/houdini/modeling-and-initial-motion/README.md)
 
 ## Ausgewählte Arbeiten
 
 <a id="selected-ein-leben-mehr"></a>
 
-### 01 · Environment Art & Licht | Ein Leben Mehr
+### 01 · Ein Leben Mehr | Narrative Umgebungen & Echtzeitproduktion
 
-[![Normaler Klassenraum](../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](projects/ein-leben-mehr/README.md)
+[![Demo-Menü](../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](projects/ein-leben-mehr/README.md)
 
-Ein normaler Klassenraum und sein veränderter Zustand verbinden Komposition, Licht, Oberflächendetails und prozedurale Bewegung innerhalb einer narrativen Umgebung.
+Vom Demo-Menü bis zum normalen und veränderten Klassenraum: Environment Art, Licht, Oberflächendetails und prozedurale Bewegung folgen einer gemeinsamen Kompositions- und Farbrichtung.
 
-- **Environment Art:** Räumliche Tiefe, Blickführung und gezielte Asset-Ausarbeitung.
-- **Licht und Materialien:** Tageslichtstruktur, Warm-Kalt-Trennung und Oberflächendetails.
-- **Prozedurale Produktion:** Parametrische Räume, wiederverwendbare Requisiten und Animationsintegration.
+| Normaler Klassenraum | Veränderter Klassenraum |
+| --- | --- |
+| [![Normaler Klassenraum](../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](projects/ein-leben-mehr/README.md) | [![Veränderter Klassenraum](../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](projects/ein-leben-mehr/README.md) |
 
-[**Projekt und Produktionsaufbau ansehen →**](projects/ein-leben-mehr/README.md)
+[**Zum Hauptprojekt: Beitrag, Produktion und technische Details →**](projects/ein-leben-mehr/README.md)
 
 <a id="selected-audiovisual"></a>
 
-### 02 · Raumvisuals & Licht | Abschlussarbeit 2024
+### 02 · Umgebung & räumliches Licht
 
-[![Raumvisuals & Licht | Abschlussarbeit 2024](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
-
-Eine audiovisuelle Echtzeitumgebung aus parametrischem Raum, Partikelvisuals und Projektionslicht. Rhino/Grasshopper, TouchDesigner und UE liefern Raumformen, visuelle Inhalte und Szenendarstellung.
-
-[**Fallstudie zu Raum, Visuals und Licht →**](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
-
-## Kernkompetenzen und Nachweise
-
-| Kompetenz | Arbeit und technischer Fall |
+| Ruinenumgebung · Raum & Tageslicht | Abschlussarbeit 2024 · Generative Visuals & Licht |
 | --- | --- |
-| Environment Art und Komposition | [Visuelle Entwicklung und Bildvergleiche](records/environment/composition-and-value-development/README.md) |
-| Licht und Farbe | [Licht, Materialien und Szenenintegration](projects/ein-leben-mehr/README.md#environment-lighting) |
-| Prozedurale Assets und Animation | [Houdini-Asset-System](records/houdini/modeling-and-initial-motion/README.md) |
-
-[Kompetenzen und Aufgaben](CAPABILITIES.md)
+| [![Ruinenumgebung · Raum & Tageslicht](../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](Environment.md) | [![Abschlussarbeit 2024 · Generative Visuals & Licht](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
+| Architekturstruktur, Vordergrundrahmung und Tageslicht schaffen räumliche Tiefe und einen visuellen Schwerpunkt. | Raum aus Rhino/Grasshopper, Visuals aus TouchDesigner und Projektionslicht in UE bilden eine audiovisuelle Umgebung. |
+| [Umgebungsproduktion ansehen →](Environment.md) | [Audiovisuelle Arbeit und Umsetzung ansehen →](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 
 ---
+
+[Kompetenzen und Aufgaben](CAPABILITIES.md)
 
 <a id="selected-metahuman"></a>
 

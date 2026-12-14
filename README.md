@@ -10,45 +10,43 @@
 
 **Technical Environment Artist | Environment · Lighting · Procedural Systems**
 
-我专注于 UE5 环境美术、灯光与 Houdini 程序化环境，将建筑空间与绘画训练用于构图、材质和实时场景制作。
+我专注于 UE5 环境美术、灯光与 Houdini 程序化制作，以空间设计和绘画训练连接视觉方向与技术实现。
 
-## 代表作
+## 三个制作重点
+
+- **环境美术** — 构图层次、前中后景、材质与重点资产精修。 [查看视觉开发 →](records/environment/composition-and-value-development/README.md)
+- **灯光** — 日光组织、明度结构、冷暖关系与空间氛围。 [查看光色与精修 →](records/environment/focal-detail-and-color-finishing/README.md)
+- **程序化制作** — Houdini 参数化资产、可复用生成规则与 UE 动画接入。 [查看资产系统 →](records/houdini/modeling-and-initial-motion/README.md)
+
+## 精选作品
 
 <a id="selected-ein-leben-mehr"></a>
 
-### 01 · 环境美术与灯光｜Ein Leben Mehr
+### 01 · Ein Leben Mehr｜叙事环境与实时制作
 
-[![常态教室](records/project/2026-12-14-selected-covers/images/03-preview.webp)](projects/ein-leben-mehr/README.md)
+[![Demo 主界面](records/project/2026-12-14-selected-covers/images/01-preview.webp)](projects/ein-leben-mehr/README.md)
 
-从常态教室到异变空间，围绕同一叙事环境组织构图、光色、表面细节和程序化动画。
+从 Demo 主界面到常态教室与异变空间：以统一的构图和光色方向，整合环境美术、灯光、表面细节及程序化动画。
 
-- **环境美术：** 前中后景、视觉焦点与重点资产精修。
-- **灯光与材质：** 日光层次、冷暖分区与表面质感。
-- **程序化制作：** 参数化教室、可复用道具与动画导入。
+| 常态教室 | 异变教室 |
+| --- | --- |
+| [![常态教室](records/project/2026-12-14-selected-covers/images/03-preview.webp)](projects/ein-leben-mehr/README.md) | [![异变教室](records/project/2026-12-14-selected-covers/images/02-preview.webp)](projects/ein-leben-mehr/README.md) |
 
-[**查看作品与制作拆解 →**](projects/ein-leben-mehr/README.md)
+[**进入主项目：职责、制作方法与技术拆解 →**](projects/ein-leben-mehr/README.md)
 
 <a id="selected-audiovisual"></a>
 
-### 02 · 空间视觉与灯光｜2024 毕业作品
+### 02 · 环境与空间灯光
 
-[![空间视觉与灯光｜2024 毕业作品](records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
-
-以参数化空间、粒子视觉和投影灯光构建实时视听环境。Rhino／Grasshopper、TouchDesigner 与 UE 分别承担空间、视觉内容和场景呈现。
-
-[**查看空间、视觉与灯光案例 →**](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
-
-## 核心能力与对应证据
-
-| 能力 | 作品与技术案例 |
+| 废墟环境 · 空间与自然光 | 2024 毕业作品 · 生成视觉与灯光 |
 | --- | --- |
-| 环境美术与构图 | [视觉开发与画面对照](records/environment/composition-and-value-development/README.md) |
-| 灯光与色彩设计 | [灯光、材质与场景整合](projects/ein-leben-mehr/README.md#environment-lighting) |
-| 程序化资产与动画 | [Houdini 资产系统](records/houdini/modeling-and-initial-motion/README.md) |
-
-[能力与制作职责](CAPABILITIES.md)
+| [![废墟环境 · 空间与自然光](records/project/2026-12-14-selected-covers/images/05-preview.webp)](Environment.md) | [![2024 毕业作品 · 生成视觉与灯光](records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
+| 通过建筑结构、前景遮挡和日光建立空间纵深与视觉焦点。 | 将 Rhino／Grasshopper 空间、TouchDesigner 视觉和 UE 投影灯光整合为视听环境。 |
+| [查看环境制作 →](Environment.md) | [查看展演作品与实现过程 →](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 
 ---
+
+[能力与制作职责](CAPABILITIES.md)
 
 <a id="selected-metahuman"></a>
 

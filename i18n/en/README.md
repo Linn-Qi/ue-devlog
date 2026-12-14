@@ -10,45 +10,43 @@
 
 **Technical Environment Artist | Environment · Lighting · Procedural Systems**
 
-I focus on UE5 environment art, lighting and Houdini procedural environments, bringing architectural space and fine-art training into composition, materials and real-time scene production.
+I focus on UE5 environment art, lighting and Houdini procedural production, connecting visual direction with technical implementation through spatial design and fine-art training.
+
+## Three production strengths
+
+- **Environment art** — Composition, spatial depth, materials and selective asset finishing. [Visual development →](records/environment/composition-and-value-development/README.md)
+- **Lighting** — Daylight design, value structure, warm/cool relationships and atmosphere. [Lighting and colour finishing →](records/environment/focal-detail-and-color-finishing/README.md)
+- **Procedural production** — Parametric Houdini assets, reusable generation rules and UE animation integration. [Procedural asset system →](records/houdini/modeling-and-initial-motion/README.md)
 
 ## Selected work
 
 <a id="selected-ein-leben-mehr"></a>
 
-### 01 · Environment Art & Lighting | Ein Leben Mehr
+### 01 · Ein Leben Mehr | Narrative Environments & Real-Time Production
 
-[![Normal classroom](../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](projects/ein-leben-mehr/README.md)
+[![Demo menu](../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](projects/ein-leben-mehr/README.md)
 
-A normal classroom and its transformed counterpart, connecting composition, light, surface detail and procedural motion within one narrative environment.
+From the demo menu to the normal classroom and its transformed state: environment art, lighting, surface detail and procedural motion follow a shared composition and colour direction.
 
-- **Environment art:** Spatial depth, focal hierarchy and selective asset finishing.
-- **Lighting and materials:** Daylight structure, warm/cool separation and surface detail.
-- **Procedural production:** Parametric classrooms, reusable props and animation integration.
+| Normal classroom | Transformed classroom |
+| --- | --- |
+| [![Normal classroom](../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](projects/ein-leben-mehr/README.md) | [![Transformed classroom](../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](projects/ein-leben-mehr/README.md) |
 
-[**View the project and production breakdown →**](projects/ein-leben-mehr/README.md)
+[**Explore the main project: contribution, production and technical breakdown →**](projects/ein-leben-mehr/README.md)
 
 <a id="selected-audiovisual"></a>
 
-### 02 · Spatial Visuals & Lighting | 2024 graduation project
+### 02 · Environment & Spatial Lighting
 
-[![Spatial Visuals & Lighting | 2024 graduation project](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
-
-A real-time audiovisual environment combining parametric space, particle visuals and projection lighting. Rhino/Grasshopper, TouchDesigner and UE provide spatial forms, visual content and scene presentation.
-
-[**View the space, visuals and lighting case →**](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
-
-## Core strengths and evidence
-
-| Strength | Work and technical case |
+| Ruined environment · Space & daylight | 2024 graduation project · Generative visuals & lighting |
 | --- | --- |
-| Environment art and composition | [Visual development and image comparisons](records/environment/composition-and-value-development/README.md) |
-| Lighting and colour | [Lighting, materials and scene integration](projects/ein-leben-mehr/README.md#environment-lighting) |
-| Procedural assets and animation | [Houdini asset system](records/houdini/modeling-and-initial-motion/README.md) |
-
-[Capabilities and responsibilities](CAPABILITIES.md)
+| [![Ruined environment · Space & daylight](../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](Environment.md) | [![2024 graduation project · Generative visuals & lighting](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
+| Architectural structure, foreground framing and daylight establish spatial depth and a visual focus. | Rhino/Grasshopper space, TouchDesigner visuals and UE projection lighting form an audiovisual environment. |
+| [View environment production →](Environment.md) | [View the audiovisual project and implementation →](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 
 ---
+
+[Capabilities and responsibilities](CAPABILITIES.md)
 
 <a id="selected-metahuman"></a>
 
