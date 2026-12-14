@@ -71,3 +71,7 @@ Ich habe frühere VR-Forschung erwähnt. Geräte, Interaktionsmethoden, Laufzeit
 - **XR-Rollen:** relevante gestalterische und technische Fälle sowie gesonderte Nachweise für Interaktion und Geräteausführung.
 
 Jede Fallstudie wird nach „Ziel → mein Beitrag → Methode → Ergebnis → Belege und Grenzen“ ergänzt. Abgeschlossene Arbeiten, gescheiterte Versuche, Vorschläge und ungeprüfte Punkte bleiben getrennt. Für bestehende Ergebnisse gelten die jeweiligen Einträge; dieses Update ergänzt nur Dokumentation und enthält keine neuen Modell-, Plugin- oder Engine-Tests.
+
+### Frühere Fallstudie: Audiovisuelle Inszenierung und DMX (2024)
+
+[Fallstudie TouchDesigner × Rhino × Unreal Engine × DMX / MagicQ (2024)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md). Dokumentiert generative Visuals, Rhino/Datasmith, UE-Medien und DMX-Fixture-Konfiguration sowie die von der Autorin beschriebene MagicQ-Anbindung. Protokolle, Zeitsynchronisation und reale Leuchten sind nicht geprüft. Eigenständiges Projekt von 2024, keine KI-Pipeline von 2026.
