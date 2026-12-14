@@ -6,6 +6,69 @@
 </p>
 <!-- language-switch:end -->
 
+# Linn-Qi
+
+**Technical Environment Art · Procedural Environments · Real-time Visuals**
+
+我将灯光与空间设计背景带入游戏和实时三维制作，结合环境美术、Houdini 程序化资产、UE 蓝图与跨软件工作流。以下按能力和代表作组织，点击作品图片进入制作方法与技术细节。
+
+[完整能力与经历](CAPABILITIES.md)
+
+## 能力与对应作品
+
+| 能力 | 重点 | 代表作 |
+| --- | --- | --- |
+| 游戏与引擎开发 | UE5 · Blueprints · 交互与梦境转换 | [Ein Leben Mehr](#selected-ein-leben-mehr) |
+| 程序化环境与技术美术 | Houdini · Python · UV · 资产与场景整合 | [Ein Leben Mehr](#selected-ein-leben-mehr) |
+| 灯光与实时视听 | TouchDesigner · Rhino/Grasshopper · UE · MagicQ | [毕业作品](#selected-audiovisual) |
+| 人物与数字人研究 | Blender · MetaHuman · Live Link Face | [早期人物实验](#selected-metahuman) |
+
+## 代表作
+
+<a id="selected-ein-leben-mehr"></a>
+
+### 01 · Ein Leben Mehr
+
+**主项目｜叙事环境与实时技术美术**
+
+[![Ein Leben Mehr](records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](projects/ein-leben-mehr/README.md)
+
+常态教室与异变空间：从构图、灯光和材质，到程序化资产、交互系统及梦境转换。我负责视觉方向、制作与技术整合，并在后期研发中使用 AI／Codex 辅助代码与节点工作。
+
+[**进入项目：画面、职责与技术拆解 →**](projects/ein-leben-mehr/README.md)
+
+<a id="selected-audiovisual"></a>
+
+### 02 · 空间、生成视觉与灯光联动
+
+**2024 毕业作品｜历史补充案例**
+
+[![视听与灯光空间](records/project/2026-12-14-graduation-audiovisual/images/12-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+
+Rhino／Grasshopper 形体、TouchDesigner 粒子视觉和 UE 空间投影，结合 MagicQ／DMX 灯具组织的早期独立研究。内含 27 张原始过程图。
+
+[**查看作品与实现过程 →**](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+
+<a id="selected-metahuman"></a>
+
+### 03 · MetaHuman 肖像与面部控制
+
+**2024 人物实验｜研究与取舍**
+
+[![MetaHuman](records/project/2026-12-14-metahuman-study/images/04-preview.webp)](records/digital-humans/2024-metahuman-self-portrait/README.md)
+
+从 Blender 脸部模型到 MetaHuman 外观与 Live Link Face 尝试。保留角色呈现、过程截图及因资源负担和控制效果而未继续采用的决定。
+
+[**查看研究过程与结果 →**](records/digital-humans/2024-metahuman-self-portrait/README.md)
+
+---
+
+继续深入：每个案例分别链接到技术章节、原图与制作记录。
+
+<details>
+<summary>原有 Ein Leben Mehr 介绍与技术索引（完整保留）</summary>
+
+<!-- original-project-readme:start -->
 <a id="ein-leben-mehr"></a>
 
 # Ein Leben Mehr
@@ -199,3 +262,6 @@ Visual Studio 工具链排错
 ## 历史项目｜2024 实时虚拟展演与灯光系统
 
 [TouchDesigner × Rhino × Unreal Engine × DMX / MagicQ：生成视觉、空间投影与虚拟舞台灯光（2024）](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)。独立于《Ein Leben Mehr》的早期跨软件视觉系统实践，提供原始截图证据索引、组件职责、验证边界，以及中英德三语技术案例。
+<!-- original-project-readme:end -->
+
+</details>

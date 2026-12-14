@@ -6,6 +6,69 @@
 </p>
 <!-- language-switch:end -->
 
+# Linn-Qi
+
+**Technical Environment Art · Procedural Environments · Real-time Visuals**
+
+Mein Hintergrund in Licht- und Raumgestaltung fließt in Spiele und Echtzeit-3D ein: Environment Art, prozedurale Houdini-Assets, UE-Blueprints und softwareübergreifende Abläufe. Die folgenden Kompetenzen führen zu ausgewählten Arbeiten; ein Klick auf das Bild öffnet Methoden und technische Details.
+
+[Kompetenzen und Hintergrund](CAPABILITIES.md)
+
+## Kompetenzen und zugehörige Arbeiten
+
+| Kompetenz | Schwerpunkt | Ausgewählte Arbeit |
+| --- | --- | --- |
+| Spiel- und Engine-Entwicklung | UE5 · Blueprints · Interaktion und Traumtransformation | [Ein Leben Mehr](#selected-ein-leben-mehr) |
+| Prozedurale Umgebungen und Technical Art | Houdini · Python · UV · Asset- und Szenenintegration | [Ein Leben Mehr](#selected-ein-leben-mehr) |
+| Licht und audiovisuelle Echtzeitarbeit | TouchDesigner · Rhino/Grasshopper · UE · MagicQ | [Abschlussarbeit](#selected-audiovisual) |
+| Figuren- und Digital-Human-Forschung | Blender · MetaHuman · Live Link Face | [Frühe Figurenstudie](#selected-metahuman) |
+
+## Ausgewählte Arbeiten
+
+<a id="selected-ein-leben-mehr"></a>
+
+### 01 · Ein Leben Mehr
+
+**Hauptprojekt | Narrative Umgebungen und Echtzeit-Technical-Art**
+
+[![Ein Leben Mehr](../../records/project/2026-12-14-focal-detail-finishing/images/14-preview.webp)](projects/ein-leben-mehr/README.md)
+
+Normaler Klassenraum und veränderter Traumraum: Komposition, Licht, Materialien, prozedurale Assets, Interaktion und Transformation. Ich verantworte Gestaltung, Produktion und technische Integration; KI/Codex unterstützt spätere Code- und Node-Entwicklung.
+
+[**Zum Projekt: Bilder, Aufgaben und technische Details →**](projects/ein-leben-mehr/README.md)
+
+<a id="selected-audiovisual"></a>
+
+### 02 · Raum, generative Visuals und Licht
+
+**Abschlussarbeit 2024 | Historische Fallstudie**
+
+[![Audiovisueller Lichtraum](../../records/project/2026-12-14-graduation-audiovisual/images/12-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+
+Frühe selbstständige Forschung mit Rhino-/Grasshopper-Formen, TouchDesigner-Partikelvisuals, UE-Raumprojektion und MagicQ-/DMX-Leuchtenorganisation. Mit 27 originalen Prozessbildern.
+
+[**Arbeit und Umsetzung ansehen →**](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+
+<a id="selected-metahuman"></a>
+
+### 03 · MetaHuman-Porträt und Gesichtssteuerung
+
+**Figurenexperiment 2024 | Forschung und Entscheidungen**
+
+[![MetaHuman](../../records/project/2026-12-14-metahuman-study/images/04-preview.webp)](records/digital-humans/2024-metahuman-self-portrait/README.md)
+
+Vom Blender-Gesichtsmesh zur MetaHuman-Gestaltung und zu Live-Link-Face-Versuchen. Enthält Figurendarstellung, Prozessbilder und die Entscheidung gegen eine Fortsetzung wegen Ressourcenbedarf und Steuerungsergebnis.
+
+[**Forschung und Ergebnis ansehen →**](records/digital-humans/2024-metahuman-self-portrait/README.md)
+
+---
+
+Vertiefung: Jeder Fall führt zu technischen Kapiteln, Originalbildern und Produktionsberichten.
+
+<details>
+<summary>Ursprüngliche Ein-Leben-Mehr-Einführung und Technikindex (vollständig erhalten)</summary>
+
+<!-- original-project-readme:start -->
 <a id="ein-leben-mehr"></a>
 
 # Ein Leben Mehr
@@ -199,3 +262,6 @@ Dieser Hintergrund prägt den Schwerpunkt des Projekts auf Atmosphäre, Erzähle
 ## Früheres Projekt | Audiovisuelle Echtzeitinstallation 2024
 
 [TouchDesigner × Rhino × Unreal Engine × DMX / MagicQ: Raumprojektion und virtuelle Bühnenbeleuchtung (2024)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md). Eigenständige historische Fallstudie mit Nachweisen, Produktionsüberblick, klaren Verifikationsgrenzen sowie chinesischer, englischer und deutscher Fassung; nicht Teil von *Ein Leben Mehr*.
+<!-- original-project-readme:end -->
+
+</details>
