@@ -345,4 +345,12 @@
 
 ## 空间推敲与异变教室的精修起点
 
-[Photoshop 拼贴、走廊复用、Blender 窗帘与明亮条件下的调光](records/environment/exterior-depth-and-detail/README.md#photoshop-reuse-and-lighting)。本人口述在这一阶段复用了此前 Dream System，并行推敲常态与异变画面，下一步转向精细痕迹和表面塑造。图片分卷缺少 .001，尚未逐图核对；这里不新增蓝图或插件运行验收。
+[Photoshop 拼贴、走廊复用、Blender 窗帘与明亮条件下的调光](records/environment/exterior-depth-and-detail/README.md#photoshop-reuse-and-lighting)。本人口述在这一阶段复用了此前 Dream System，并行推敲常态与异变画面，下一步转向精细痕迹和表面塑造。分卷现已补齐；211003 与 230903 分别记录 12 月 8 日的常态和异变视觉状态，不代表完整过渡动画、蓝图或插件运行验收。
+
+[![PS10 | 常态教室的进一步光色整合](records/project/2026-12-14-photoshop-reuse-lighting/images/10-preview.webp)](records/project/2026-12-14-photoshop-reuse-lighting/images/10-original.png)
+
+**2026-12-08 211003 — 常态教室的进一步光色整合**
+
+[![PS11 | 异变教室的整体视觉阶段](records/project/2026-12-14-photoshop-reuse-lighting/images/11-preview.webp)](records/project/2026-12-14-photoshop-reuse-lighting/images/11-original.png)
+
+**2026-12-08 230903 — 异变教室的整体视觉阶段**

@@ -1,0 +1,330 @@
+{
+  "recorded": "2026-12-14",
+  "source_archives": [
+    "建筑生就是骚操作多.7z.001",
+    "建筑生就是骚操作多.7z.002",
+    "建筑生就是骚操作多.7z.003"
+  ],
+  "policy": "All 11 original PNG files retained byte-for-byte, shared WebP previews. Images matched to existing dictation, without new native project changes or runtime validation.",
+  "images": [
+    {
+      "id": 1,
+      "name": "屏幕截图 2026-12-05 121210.png",
+      "width": 3487,
+      "height": 1905,
+      "bytes": 6861772,
+      "sha256": "3dd0080101e868ffa2c0afeb541f9ec26f09a1c3f1b4e709f89a0568d2cc643a",
+      "caption": [
+        "Photoshop 建筑基准线与室内外拼贴",
+        "Photoshop architectural guides and interior/exterior collage",
+        "Architekturhilfslinien und Innen-/Außencollage in Photoshop"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/01-original.png",
+          "bytes": 6861772,
+          "sha256": "3dd0080101e868ffa2c0afeb541f9ec26f09a1c3f1b4e709f89a0568d2cc643a",
+          "git_sha": "be5e51965b3b9503cd31e48f2c1077588f92b012"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/01-preview.webp",
+          "bytes": 231628,
+          "sha256": "68a9bb84b8647a8383ab7145d66593c3040a26ae36cac157aee423292b80c53e",
+          "git_sha": "0877e6d3e677d4dad3fbd6982cc6096ce0dd093c"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "屏幕截图 2026-12-05 130921.png",
+      "width": 2428,
+      "height": 1506,
+      "bytes": 4709971,
+      "sha256": "efa6cbcd9e2467120a428c2cba51ef8064333a6a33d5c616b9a717da5676215d",
+      "caption": [
+        "Photoshop 中进一步整合的画面方案",
+        "Further integrated image plan in Photoshop",
+        "Weiter ausgearbeiteter Bildentwurf in Photoshop"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/02-original.png",
+          "bytes": 4709971,
+          "sha256": "efa6cbcd9e2467120a428c2cba51ef8064333a6a33d5c616b9a717da5676215d",
+          "git_sha": "f753067c223681a769de7e83e5050002e46033af"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/02-preview.webp",
+          "bytes": 229540,
+          "sha256": "05b5b57a89b7a4cc52da2753f448bb08ec42488e9707b29df826d76b14b98328",
+          "git_sha": "71f0bfb6a80d467e52b6e0c43344f06bccefe905"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "屏幕截图 2026-12-05 174924.png",
+      "width": 3705,
+      "height": 2056,
+      "bytes": 2597572,
+      "sha256": "7167e50e72f9c9515e71c6517a4f18917291968c87c2977d2a4f35d9e1f496c7",
+      "caption": [
+        "走廊壳体与 Houdini 节点组织",
+        "Corridor shell and Houdini node organization",
+        "Flurhülle und Node-Struktur in Houdini"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/03-original.png",
+          "bytes": 2597572,
+          "sha256": "7167e50e72f9c9515e71c6517a4f18917291968c87c2977d2a4f35d9e1f496c7",
+          "git_sha": "86223451088bb26c88fbfdf02cd4a787fadfbb17"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/03-preview.webp",
+          "bytes": 122602,
+          "sha256": "f8e784f4c7aeae89a370a54a48ad8025e7ea74d05dfa7b48a10cb6b5d45a5fe8",
+          "git_sha": "13f0c1541a5f2109d2b7bcd5641843719e6ba5eb"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "屏幕截图 2026-12-06 132519.png",
+      "width": 3468,
+      "height": 1779,
+      "bytes": 3347322,
+      "sha256": "84539ce3278da0e539a26ec7753d8caf2dcbde9755c4b03e7c78f82c976dc0a0",
+      "caption": [
+        "Houdini 凉亭模型与控制界面",
+        "Pavilion model and controls in Houdini",
+        "Pavillonmodell und Regler in Houdini"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/04-original.png",
+          "bytes": 3347322,
+          "sha256": "84539ce3278da0e539a26ec7753d8caf2dcbde9755c4b03e7c78f82c976dc0a0",
+          "git_sha": "906bfa15628e00fc64976327f4511520a4922276"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/04-preview.webp",
+          "bytes": 121370,
+          "sha256": "c8e62744a552a525f95114e7b9201a1a4fc97d68087558a8171c089cb0d9d883",
+          "git_sha": "5d6c17e29fd04c431c50623b55d46e34fe396960"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "屏幕截图 2026-12-06 205114.png",
+      "width": 1635,
+      "height": 858,
+      "bytes": 2385834,
+      "sha256": "4289045d2f8e4a161fc397e898d7fcfa0432b15b246024c84ccf0cb4af03b553",
+      "caption": [
+        "窗外景观与室内遮挡的阶段效果",
+        "Exterior scenery and interior occlusion study",
+        "Zwischenstand von Außenszenerie und Innenraumabschattung"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/05-original.png",
+          "bytes": 2385834,
+          "sha256": "4289045d2f8e4a161fc397e898d7fcfa0432b15b246024c84ccf0cb4af03b553",
+          "git_sha": "ad476da63ad5ccadf3213c56490f7541d6752875"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/05-preview.webp",
+          "bytes": 304238,
+          "sha256": "60e79974dede3d2d340af1320e22f6aaf9d3d3b7438d980a16fb621a71114650",
+          "git_sha": "7d0ae3fe57a09324b7982e4aa871407e3ca5aefe"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "屏幕截图 2026-12-07 155907.png",
+      "width": 2494,
+      "height": 1390,
+      "bytes": 1643501,
+      "sha256": "9612ba5d90cece97a77230a0392aa2ef6addd414155b8fe7bb9371e73c3e86a5",
+      "caption": [
+        "Houdini 中的背包模型试验",
+        "Backpack-model experiment in Houdini",
+        "Rucksackmodellversuch in Houdini"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/06-original.png",
+          "bytes": 1643501,
+          "sha256": "9612ba5d90cece97a77230a0392aa2ef6addd414155b8fe7bb9371e73c3e86a5",
+          "git_sha": "dc80583d8b575a9865f0c9065b13536cadfa5b70"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/06-preview.webp",
+          "bytes": 129170,
+          "sha256": "9a86f7fa1abd52262890b68d798585d243ae8cb29dc635f1b11d2589613746f1",
+          "git_sha": "df933e46a01b94045d84f1499e09beedacb6c858"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "屏幕截图 2026-12-07 162557.png",
+      "width": 3696,
+      "height": 2106,
+      "bytes": 2408763,
+      "sha256": "fd3e59c89bbeb9a6b2aacc82cecaec1f6947559fa3eb11ef021b6d2bb67d17dd",
+      "caption": [
+        "Painter 背包表面与二维布局",
+        "Backpack surface and 2D layout in Painter",
+        "Rucksackoberfläche und 2D-Layout in Painter"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/07-original.png",
+          "bytes": 2408763,
+          "sha256": "fd3e59c89bbeb9a6b2aacc82cecaec1f6947559fa3eb11ef021b6d2bb67d17dd",
+          "git_sha": "e90d2b0272e52cbacb1b286c47fe69e31237535d"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/07-preview.webp",
+          "bytes": 105210,
+          "sha256": "1f26a16444544e4f168578183a4e560eba506b7ca412405e98570c75409baf76",
+          "git_sha": "cc526946b6f870ddc017b09d48c5cc64bbb285a5"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "屏幕截图 2026-12-08 152856.png",
+      "width": 1879,
+      "height": 1171,
+      "bytes": 2751864,
+      "sha256": "272b04b80685d9e6f1763db40f103472953f2b2d810af1da89327a0480d25487",
+      "caption": [
+        "UE 窗帘与教室整合画面",
+        "Curtain and classroom integration in UE",
+        "Vorhang und Klassenraumintegration in UE"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/08-original.png",
+          "bytes": 2751864,
+          "sha256": "272b04b80685d9e6f1763db40f103472953f2b2d810af1da89327a0480d25487",
+          "git_sha": "5420fb06b38ff1a02a5d089808d6211bc1985303"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/08-preview.webp",
+          "bytes": 199890,
+          "sha256": "3fe051a3183d3ba19ea04ee67d9f4a385ed5a8ed63f0bd2d17f8a526630e9ec1",
+          "git_sha": "0d811b1027cdeb19ef4563eabadde6a00b995412"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "屏幕截图 2026-12-08 193325.png",
+      "width": 2845,
+      "height": 1804,
+      "bytes": 7499755,
+      "sha256": "6bda14f844582a47988dc3ee70334462afa540f2f95dc50a770e2fdb074f0102",
+      "caption": [
+        "教室表面、色彩与光照的精修阶段",
+        "Classroom surface, colour and lighting refinement",
+        "Verfeinerung von Oberflächen, Farbe und Licht im Klassenraum"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/09-original.png",
+          "bytes": 7499755,
+          "sha256": "6bda14f844582a47988dc3ee70334462afa540f2f95dc50a770e2fdb074f0102",
+          "git_sha": "9fe2b297f4d6ebbf182ba18d9c1a2011e7c52921"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/09-preview.webp",
+          "bytes": 240966,
+          "sha256": "17a52d5917f27a4ae807c2c7d4704a579a0333e02b590c9a710a382b730ff0a6",
+          "git_sha": "10cfdfdc56ca285747f29bae5a35dfcc17925f61"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "屏幕截图 2026-12-08 211003.png",
+      "width": 3030,
+      "height": 1833,
+      "bytes": 8495526,
+      "sha256": "c864403168122e68459276a95353d8a85575ae47fc8642c45904e79d138e628d",
+      "caption": [
+        "常态教室的进一步光色整合",
+        "Further lighting and colour integration of the normal classroom",
+        "Weitere Licht- und Farbintegration des normalen Klassenraums"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/10-original.png",
+          "bytes": 8495526,
+          "sha256": "c864403168122e68459276a95353d8a85575ae47fc8642c45904e79d138e628d",
+          "git_sha": "c718258130e58b5427fb94b9814ea23d33f489ed"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/10-preview.webp",
+          "bytes": 262898,
+          "sha256": "83e6fb534d5cb1f1cba8d9f8c855d8d960c2b8b041bd05b1936cb2434f9affc4",
+          "git_sha": "ba4465a2d4c94f413fce81f50cee2b5eac861f5d"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "屏幕截图 2026-12-08 230903.png",
+      "width": 3145,
+      "height": 1755,
+      "bytes": 9156001,
+      "sha256": "b523ab562452c5eb73337edab55cd58c09926d009a946c1827a096adb7af9183",
+      "caption": [
+        "异变教室的整体视觉阶段",
+        "Overall visual stage of the transformed classroom",
+        "Visueller Gesamtstand des veränderten Klassenraums"
+      ],
+      "assets": [
+        {
+          "kind": "original",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/11-original.png",
+          "bytes": 9156001,
+          "sha256": "b523ab562452c5eb73337edab55cd58c09926d009a946c1827a096adb7af9183",
+          "git_sha": "a501434ce71553973e9eddab3000819c7c1ab27b"
+        },
+        {
+          "kind": "preview",
+          "path": "records/project/2026-12-14-photoshop-reuse-lighting/images/11-preview.webp",
+          "bytes": 271766,
+          "sha256": "1a97f59fc4367bc063e90ba22f4a36f660faff7a2febfa0281817088cc733871",
+          "git_sha": "79662dee6a9742230a9b351ada1687bb8e4f09a3"
+        }
+      ]
+    }
+  ]
+}

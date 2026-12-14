@@ -14,7 +14,7 @@ Aktualisiert: 2026-12-14
 
 ## 1. Vom Innenraum zur räumlichen Tiefe
 
-Tische bilden den Vordergrund, der Klassenraum den Mittelgrund; Fenster und Licht schaffen bereits Raum. Es fehlte ein überzeugender Hintergrund. Statt nur weitere Innenraumobjekte hinzuzufügen, ergänzte ich Gebäude, Vegetation und Boden, um Innen und Außen aus dem vorgesehenen Kamerablick zu verbinden. Die 14 erhaltenen Screenshots stammen vom 29. November und 3. Dezember 2026. Der AAA-Titel des Archivs ist ein Quelldateiname, keine Qualitätszertifizierung.
+Tische bilden den Vordergrund, der Klassenraum den Mittelgrund; Fenster und Licht schaffen bereits Raum. Es fehlte ein überzeugender Hintergrund. Statt nur weitere Innenraumobjekte hinzuzufügen, ergänzte ich Gebäude, Vegetation und Boden, um Innen und Außen aus dem vorgesehenen Kamerablick zu verbinden. Die ersten 14 Screenshots stammen vom 29. November und 3. Dezember 2026; elf Ergänzungen umfassen den 5.–8. Dezember. Alle 25 historischen Originale bleiben erhalten, zusätzlich zu einer ausdrücklich gekennzeichneten KI-Methodenillustration. Der AAA-Titel des Archivs ist ein Quelldateiname, keine Qualitätszertifizierung.
 
 
 ## 2. Houdini-Gebäude: steuerbare Module beschreiben
@@ -114,11 +114,22 @@ Die Beleuchtung blieb ein iterativer Prozess: Nach Gebäuden, Baumkulisse oder O
 
 <a id="photoshop-reuse-and-lighting"></a>
 
+Hier wurden elf Screenshots vom 5.–8. Dezember 2026 ergänzt. Original-PNGs bleiben mit verlinkten leichten Vorschaubildern erhalten. Dateidaten ordnen den Ablauf, ersetzen aber keine Projektabnahme.
+
 ## 7. Räumliche Photoshop-Collage: erst entscheiden, dann umsetzen
 
 Nach Gebäuden, Baumkulisse und Sportplatz zeichnete ich in Photoshop Architektur- und Perspektivhilfslinien und ordnete kleine Bilder an. Der Außenhintergrund half mir zu entscheiden, wo Objekte hingehören, welche Volumen bleiben und wo Freiraum nötig ist. Das umfasst Texturerstellung und Bildplanung; nicht jeder Photoshop-Schritt ist bereits eine am Mesh angewandte UV-Textur.
 
-Der Ansatz setzt meine Erfahrung mit Architekturpräsentationen fort: das Gesamtbild in 2D vergleichen, die Richtung festlegen und anschließend Assets, Positionen und Materialien in 3D umsetzen. Das reduziert planloses Hinzufügen einzelner Objekte, ersetzt aber keine räumliche Prüfung. Bilder werden nach Eingang des vollständigen Archivs zugeordnet; ältere Screenshots ersetzen diesen Photoshop-Prozess nicht.
+Der Ansatz setzt meine Erfahrung mit Architekturpräsentationen fort: das Gesamtbild in 2D vergleichen, die Richtung festlegen und anschließend Assets, Positionen und Materialien in 3D umsetzen. Das reduziert planloses Hinzufügen einzelner Objekte, ersetzt aber keine räumliche Prüfung. Die Photoshop-Ansichten 121210 und 130921 zeigen Hilfslinien/Collage beziehungsweise den weiter integrierten Bildentwurf.
+
+
+[![PS01 | 2026-12-05 121210 — Architekturhilfslinien und Innen-/Außencollage in Photoshop](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/01-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/01-original.png)
+
+**PS01 | 2026-12-05 121210 — Architekturhilfslinien und Innen-/Außencollage in Photoshop**
+
+[![PS02 | 2026-12-05 130921 — Weiter ausgearbeiteter Bildentwurf in Photoshop](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/02-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/02-original.png)
+
+**PS02 | 2026-12-05 130921 — Weiter ausgearbeiteter Bildentwurf in Photoshop**
 
 ## 8. Erste praktische Wiederverwendung: vom Klassenraum zum Flur
 
@@ -128,20 +139,59 @@ Der modulare Nutzen liegt in wiederverwendbarer, editierbarer Logik statt nur im
 
 Links setzte ich außerdem einen KI-unterstützt erzeugten Pavillon ein. Zusammen mit dem gegenüberliegenden Hintergrund organisierte er Tiefe und Abschattung. Laut Rückblick war sein Größen-/Assetumfang noch zu groß, er befand sich aber bereits in der Szene. Diese historische Integrationsmeldung bestätigt weder die separat dokumentierte spätere HDA-Paketierung noch Performanceprüfungen.
 
+
+[![PS03 | 2026-12-05 174924 — Flurhülle und Node-Struktur in Houdini](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/03-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/03-original.png)
+
+**PS03 | 2026-12-05 174924 — Flurhülle und Node-Struktur in Houdini**
+
+[![PS04 | 2026-12-06 132519 — Pavillonmodell und Regler in Houdini](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/04-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/04-original.png)
+
+**PS04 | 2026-12-06 132519 — Pavillonmodell und Regler in Houdini**
+
+[![PS05 | 2026-12-06 205114 — Zwischenstand von Außenszenerie und Innenraumabschattung](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/05-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/05-original.png)
+
+**PS05 | 2026-12-06 205114 — Zwischenstand von Außenszenerie und Innenraumabschattung**
+
 ## 9. Kleine Requisiten, Blender-Vorhang und Prüfung bei hellerem Licht
 
 Ich ergänzte kleine Requisiten wie Taschen. Der getestete KI-Ansatz hatte weiterhin Probleme mit deren gekrümmter Struktur und erforderte Beurteilung und Überarbeitung. Daraus folgt keine generelle Unfähigkeit der KI, gekrümmte Flächen zu erzeugen.
 
-Für den Vorhang verwendete ich ein früher in Blender erstelltes Modell wieder und arbeitete dort weiter. Vorhandenes Asset und Animationsziel bestimmten die Werkzeugwahl; eine Anwendung wurde nicht grundsätzlich ausgeschlossen. Der mündliche Verweis 152856 wartet auf Bildzuordnung. Eine vollständige Vorhanganimation oder ein UE-Import wird hier nicht abgenommen.
+Für den Vorhang verwendete ich ein früher in Blender erstelltes Modell wieder und arbeitete dort weiter. Vorhandenes Asset und Animationsziel bestimmten die Werkzeugwahl; eine Anwendung wurde nicht grundsätzlich ausgeschlossen. 152856 ist eine UE-Ansicht vom 8. Dezember zur Vorhang-/Klassenraumintegration, kein Blender-Bearbeitungsbild. Der Blender-Herstellungsweg stammt aus meinem Diktat; das Einzelbild bestätigt keine vollständige Vorhanganimation.
 
 Ich bemerkte die Tendenz, die Szene immer dunkler zu machen: Dunkelheit stärkt Atmosphäre, kann aber Schwächen von Assets und Oberflächen verdecken. Deshalb prüfte ich zuerst bei hellerem Tageslicht, ob Modelle, Materialien, Tiefe und Motiv bestehen, und verfeinerte danach die Stimmung. **Heller heißt weder maximale Leistung aller Lichter noch Verzicht auf Helligkeitskontraste.** Belichtung, indirektes Licht, Materialreaktion und finale Kamera müssen zusammen beurteilt werden.
 
-Es folgten Modelländerungen, Texturen, wiederverwendete Assets anderer Szenen und weitere Bildvergleiche. Die mündlichen Angaben 20514, 193/32/5 und 21103 bleiben ungeprüfte Hinweise statt ergänzter Zeitstempel oder Daten.
+Es folgten Modelländerungen, Texturen, wiederverwendete Assets anderer Szenen und weitere Bildvergleiche. Die Dateinamen ordnen 20514 dem 6. Dezember 205114, 193/32/5 dem 8. Dezember 193325 und 21103 demselben Tag 211003 zu. Sie dokumentieren Außenintegration und weitere Verfeinerung des normalen Klassenraums.
+
+
+[![PS06 | 2026-12-07 155907 — Rucksackmodellversuch in Houdini](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/06-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/06-original.png)
+
+**PS06 | 2026-12-07 155907 — Rucksackmodellversuch in Houdini**
+
+[![PS07 | 2026-12-07 162557 — Rucksackoberfläche und 2D-Layout in Painter](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/07-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/07-original.png)
+
+**PS07 | 2026-12-07 162557 — Rucksackoberfläche und 2D-Layout in Painter**
+
+[![PS08 | 2026-12-08 152856 — Vorhang und Klassenraumintegration in UE](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/08-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/08-original.png)
+
+**PS08 | 2026-12-08 152856 — Vorhang und Klassenraumintegration in UE**
+
+[![PS09 | 2026-12-08 193325 — Verfeinerung von Oberflächen, Farbe und Licht im Klassenraum](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/09-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/09-original.png)
+
+**PS09 | 2026-12-08 193325 — Verfeinerung von Oberflächen, Farbe und Licht im Klassenraum**
+
+[![PS10 | 2026-12-08 211003 — Weitere Licht- und Farbintegration des normalen Klassenraums](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/10-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/10-original.png)
+
+**PS10 | 2026-12-08 211003 — Weitere Licht- und Farbintegration des normalen Klassenraums**
 
 ## 10. Zurück zu Dream System: normaler und veränderter Klassenraum
 
-Nach dem Aufbau der Grundlage verwendete ich das frühere Dream System für den veränderten Klassenraum wieder und betrachtete normale und veränderte Bildzustände parallel. Das als 23093 bezeichnete Bild empfand ich als sauber und ansprechend, aber noch nicht fertig verfeinert. Bild, Version und Systemimplementierung sind noch zuzuordnen.
+Nach dem Aufbau der Grundlage verwendete ich das frühere Dream System für den veränderten Klassenraum wieder und betrachtete normale und veränderte Bildzustände parallel. Das als 23093 bezeichnete Bild empfand ich als sauber und ansprechend, aber noch nicht fertig verfeinert. Der Verweis entspricht nun 2026-12-08 230903: sichtbar sind fliegende Möbel, gebogener Raum, lokale helle Bereiche und eine blauviolette Umgebung. Das bildet einen visuellen Kontrast zu 211003, bestätigt aber weder Blueprint, Auslösung, Übergänge noch Pluginimplementierung des Dream System.
 
 Die nächste Frage betrifft **feine Oberflächenspuren und lokale Ausarbeitung** auf Basis der bestehenden Komposition und Beleuchtung. Mehr Schmutz, Dunkelheit oder Polygone bedeutet nicht automatisch höhere Qualität. Die konkrete Methode folgt im nächsten Bericht mit Bildern. Dieser Eintrag endet bei der Aufgabenstellung und erfindet keine fertige Bildhauerei, Abnutzungsebenen oder Laufzeittests.
 
-**Bilder ausstehend:** Empfangen wurden nur `建筑生就是骚操作多.7z.002` und `.003`; die zugehörige `.001` fehlt. Deshalb ist noch keine vollständige Extraktion möglich. Zuerst wird das Diktat gesichert; die Bildzuordnung folgt nach Eingang des ersten Teils.
+
+[![PS11 | 2026-12-08 230903 — Visueller Gesamtstand des veränderten Klassenraums](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/11-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/11-original.png)
+
+**PS11 | 2026-12-08 230903 — Visueller Gesamtstand des veränderten Klassenraums**
+
+[Originalbilder und Prüfsummen dieser Serie](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/manifest.json)

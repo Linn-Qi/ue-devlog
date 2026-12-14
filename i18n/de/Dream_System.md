@@ -345,4 +345,12 @@ Eine weitere Aufgabe betrifft die [Paketierung der Pavillon-HDA](records/houdini
 
 ## Raumplanung und nächste Verfeinerung des veränderten Klassenraums
 
-[Photoshop-Collage, Flurwiederverwendung, Blender-Vorhang und Prüfung bei hellerem Licht](records/environment/exterior-depth-and-detail/README.md#photoshop-reuse-and-lighting)。Mein Bericht beschreibt die Wiederverwendung des früheren Dream System für normale und veränderte Ansichten; als Nächstes folgt die feine Oberflächenarbeit. Archivteil .001 fehlt, die Bildzuordnung steht aus. Dies ist keine neue Laufzeitabnahme von Blueprint oder Plugin.
+[Photoshop-Collage, Flurwiederverwendung, Blender-Vorhang und Prüfung bei hellerem Licht](records/environment/exterior-depth-and-detail/README.md#photoshop-reuse-and-lighting)。Mein Bericht beschreibt die Wiederverwendung des früheren Dream System für normale und veränderte Ansichten; als Nächstes folgt die feine Oberflächenarbeit. Das Archiv ist nun vollständig. 211003 und 230903 zeigen am 8. Dezember den normalen und veränderten Bildzustand, keine Abnahme des gesamten Übergangs, Blueprints oder Plugins.
+
+[![PS10 | Weitere Licht- und Farbintegration des normalen Klassenraums](../../records/project/2026-12-14-photoshop-reuse-lighting/images/10-preview.webp)](../../records/project/2026-12-14-photoshop-reuse-lighting/images/10-original.png)
+
+**2026-12-08 211003 — Weitere Licht- und Farbintegration des normalen Klassenraums**
+
+[![PS11 | Visueller Gesamtstand des veränderten Klassenraums](../../records/project/2026-12-14-photoshop-reuse-lighting/images/11-preview.webp)](../../records/project/2026-12-14-photoshop-reuse-lighting/images/11-original.png)
+
+**2026-12-08 230903 — Visueller Gesamtstand des veränderten Klassenraums**

@@ -345,4 +345,12 @@ A separate task concerns [pavilion HDA packaging](records/houdini/2026-12-11-pav
 
 ## Spatial planning and the next refinement of the transformed classroom
 
-[Photoshop collage, corridor reuse, Blender curtain and brighter-light inspection](records/environment/exterior-depth-and-detail/README.md#photoshop-reuse-and-lighting)。My account describes reusing the earlier Dream System while developing normal and transformed views, with fine surface refinement next. Archive volume .001 is missing, so image matching is pending; this is not new Blueprint or plugin runtime acceptance.
+[Photoshop collage, corridor reuse, Blender curtain and brighter-light inspection](records/environment/exterior-depth-and-detail/README.md#photoshop-reuse-and-lighting)。My account describes reusing the earlier Dream System while developing normal and transformed views, with fine surface refinement next. The archive is now complete. 211003 and 230903 record the normal and transformed visual states on 8 December, not complete-transition, Blueprint or plugin runtime acceptance.
+
+[![PS10 | Further lighting and colour integration of the normal classroom](../../records/project/2026-12-14-photoshop-reuse-lighting/images/10-preview.webp)](../../records/project/2026-12-14-photoshop-reuse-lighting/images/10-original.png)
+
+**2026-12-08 211003 — Further lighting and colour integration of the normal classroom**
+
+[![PS11 | Overall visual stage of the transformed classroom](../../records/project/2026-12-14-photoshop-reuse-lighting/images/11-preview.webp)](../../records/project/2026-12-14-photoshop-reuse-lighting/images/11-original.png)
+
+**2026-12-08 230903 — Overall visual stage of the transformed classroom**

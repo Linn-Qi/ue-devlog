@@ -14,7 +14,7 @@ Updated: 2026-12-14
 
 ## 1. From interior to layered depth
 
-Desks supply the foreground, the classroom the middle ground, and windows and light already establish space. What remained was a convincing background outside. Instead of only adding interior props, I developed buildings, vegetation and ground to connect inside and outside from the intended camera. The 14 retained screenshots are dated 29 November and 3 December 2026. The archive's AAA-themed title is a source filename, not a production-quality certification.
+Desks supply the foreground, the classroom the middle ground, and windows and light already establish space. What remained was a convincing background outside. Instead of only adding interior props, I developed buildings, vegetation and ground to connect inside and outside from the intended camera. The first 14 screenshots are dated 29 November and 3 December 2026; eleven later additions cover 5–8 December. All 25 historical originals are retained, alongside one explicitly labeled AI method illustration. The archive's AAA-themed title is a source filename, not a production-quality certification.
 
 
 ## 2. Houdini buildings: describe controllable modules
@@ -114,11 +114,22 @@ Lighting remained iterative: each building, tree band and surface addition requi
 
 <a id="photoshop-reuse-and-lighting"></a>
 
+Eleven screenshots dated 5–8 December 2026 have been added here. Original PNGs are retained with lightweight previews linking to them. File dates organize the sequence and do not replace project acceptance checks.
+
 ## 7. Photoshop spatial collage: decide what belongs before building it
 
 After establishing buildings, tree bands and the sports ground, I used Photoshop to draw architectural/perspective guides and arrange small images. The exterior backdrop helped me decide where objects belonged, which masses to retain and where to leave space. This included both texture creation and visual planning; not every Photoshop operation represents a UV texture already applied to a mesh.
 
-The approach extends my architectural presentation-board experience: compare the whole image in 2D, choose a direction, then implement assets, placement and materials in 3D. It reduces adding objects one at a time without a plan, while still requiring spatial checks. Images await the complete archive; older screenshots are not substituted for this Photoshop process.
+The approach extends my architectural presentation-board experience: compare the whole image in 2D, choose a direction, then implement assets, placement and materials in 3D. It reduces adding objects one at a time without a plan, while still requiring spatial checks. The Photoshop views 121210 and 130921 record guides/collage and the further integrated image plan respectively.
+
+
+[![PS01 | 2026-12-05 121210 — Photoshop architectural guides and interior/exterior collage](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/01-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/01-original.png)
+
+**PS01 | 2026-12-05 121210 — Photoshop architectural guides and interior/exterior collage**
+
+[![PS02 | 2026-12-05 130921 — Further integrated image plan in Photoshop](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/02-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/02-original.png)
+
+**PS02 | 2026-12-05 130921 — Further integrated image plan in Photoshop**
 
 ## 8. First practical shell reuse: classroom to corridor
 
@@ -128,20 +139,59 @@ The modular value lies in reusable editable logic, beyond duplicating a finished
 
 I also placed an AI-assisted pavilion on the left, complementing the opposite backdrop to organize exterior depth and occlusion. In my account its size/asset scale remained excessive, but it was in the scene. This historical integration report does not certify the separately documented later HDA packaging or performance tests.
 
+
+[![PS03 | 2026-12-05 174924 — Corridor shell and Houdini node organization](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/03-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/03-original.png)
+
+**PS03 | 2026-12-05 174924 — Corridor shell and Houdini node organization**
+
+[![PS04 | 2026-12-06 132519 — Pavilion model and controls in Houdini](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/04-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/04-original.png)
+
+**PS04 | 2026-12-06 132519 — Pavilion model and controls in Houdini**
+
+[![PS05 | 2026-12-06 205114 — Exterior scenery and interior occlusion study](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/05-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/05-original.png)
+
+**PS05 | 2026-12-06 205114 — Exterior scenery and interior occlusion study**
+
 ## 9. Small props, a Blender curtain and lighting in a brighter state
 
 I added small props such as bags. My tested AI-assisted approach still struggled with their curved structure and needed judgment and revision; this is not a general claim that AI cannot produce curved surfaces.
 
-For the curtain, I reused a model I had previously made in Blender and continued working there, drawing on an existing asset and my curtain-animation goal. Tool choices adapt to the task rather than permanently excluding an application. Spoken reference 152856 awaits image matching; complete curtain animation or UE import is not certified here.
+For the curtain, I reused a model I had previously made in Blender and continued working there, drawing on an existing asset and my curtain-animation goal. Tool choices adapt to the task rather than permanently excluding an application. 152856 is a UE view from 8 December showing curtain/classroom integration, not a Blender operation screenshot. The Blender production account comes from my dictation; this still image does not certify the complete curtain animation.
 
 I noticed a tendency to make the scene progressively darker: darkness can strengthen mood but also conceal weak assets and surfaces. My response was to inspect the scene in brighter daylight first, checking models, materials, depth and the subject before refining atmosphere. **Brighter does not mean maximizing every light or eliminating value contrast.** Exposure, indirect light, material response and the final camera need consideration together.
 
-I continued revising models, producing textures, reusing assets from other scenes and comparing the overall result. Spoken references 20514, 193/32/5 and 21103 remain unmatched clues, not reconstructed timestamps or dates.
+I continued revising models, producing textures, reusing assets from other scenes and comparing the overall result. Filenames now resolve 20514 to 6 December 205114, 193/32/5 to 8 December 193325, and 21103 to that day's 211003. They trace exterior integration and further normal-classroom refinement.
+
+
+[![PS06 | 2026-12-07 155907 — Backpack-model experiment in Houdini](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/06-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/06-original.png)
+
+**PS06 | 2026-12-07 155907 — Backpack-model experiment in Houdini**
+
+[![PS07 | 2026-12-07 162557 — Backpack surface and 2D layout in Painter](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/07-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/07-original.png)
+
+**PS07 | 2026-12-07 162557 — Backpack surface and 2D layout in Painter**
+
+[![PS08 | 2026-12-08 152856 — Curtain and classroom integration in UE](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/08-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/08-original.png)
+
+**PS08 | 2026-12-08 152856 — Curtain and classroom integration in UE**
+
+[![PS09 | 2026-12-08 193325 — Classroom surface, colour and lighting refinement](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/09-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/09-original.png)
+
+**PS09 | 2026-12-08 193325 — Classroom surface, colour and lighting refinement**
+
+[![PS10 | 2026-12-08 211003 — Further lighting and colour integration of the normal classroom](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/10-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/10-original.png)
+
+**PS10 | 2026-12-08 211003 — Further lighting and colour integration of the normal classroom**
 
 ## 10. Back to Dream System: developing normal and transformed classroom views
 
-With the foundation established, I reused the earlier Dream System for the transformed classroom while considering both normal and transformed images. I found the view referred to as 23093 clean and attractive, yet still needing refinement. Its precise image, version and system implementation await matching.
+With the foundation established, I reused the earlier Dream System for the transformed classroom while considering both normal and transformed images. I found the view referred to as 23093 clean and attractive, yet still needing refinement. That reference now matches 2026-12-08 230903: flying furniture, curved space, local highlights and a blue-violet environment are visible. It contrasts with the normal classroom in 211003, without independently validating Dream System Blueprint, triggering, transitions or plugin implementation.
 
 The next question is **fine surface traces and local refinement** on top of the established composition and lighting. More dirt, darkness or polygons is not automatically higher quality. The actual method belongs to the next account and images. This record stops at identifying that need, without inventing completed sculpting, wear layers or runtime tests.
 
-**Images pending:** only `建筑生就是骚操作多.7z.002` and `.003` were received; the matching `.001` is missing, so the archive cannot yet be fully extracted. These notes preserve the dictation first. Images will be matched after the first volume arrives.
+
+[![PS11 | 2026-12-08 230903 — Overall visual stage of the transformed classroom](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/11-preview.webp)](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/images/11-original.png)
+
+**PS11 | 2026-12-08 230903 — Overall visual stage of the transformed classroom**
+
+[Source images and checksums for this batch](../../../../../records/project/2026-12-14-photoshop-reuse-lighting/manifest.json)
