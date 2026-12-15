@@ -42,9 +42,9 @@ Vom Demo-Menü bis zum normalen und veränderten Klassenraum: Environment Art, L
 
 | Ruinenumgebung · Raum & Tageslicht | Abschlussarbeit 2024 · Generative Visuals & Licht |
 | --- | --- |
-| [![Ruinenumgebung · Raum & Tageslicht](../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](Environment.md) | [![Abschlussarbeit 2024 · Generative Visuals & Licht](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
+| [![Ruinenumgebung · Raum & Tageslicht](../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](projects/abandoned-house/README.md) | [![Abschlussarbeit 2024 · Generative Visuals & Licht](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 | Architekturstruktur, Vordergrundrahmung und Tageslicht schaffen räumliche Tiefe und einen visuellen Schwerpunkt. | Raum aus Rhino/Grasshopper, Visuals aus TouchDesigner und Projektionslicht in UE bilden eine audiovisuelle Umgebung. |
-| [Umgebungsproduktion ansehen →](Environment.md) | [Audiovisuelle Arbeit und Umsetzung ansehen →](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
+| [Umgebungsproduktion ansehen →](projects/abandoned-house/README.md) | [Audiovisuelle Arbeit und Umsetzung ansehen →](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 
 ---
 

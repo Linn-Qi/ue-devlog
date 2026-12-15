@@ -42,9 +42,9 @@
 
 | 废墟环境 · 空间与自然光 | 2024 毕业作品 · 生成视觉与灯光 |
 | --- | --- |
-| [![废墟环境 · 空间与自然光](records/project/2026-12-14-selected-covers/images/05-preview.webp)](Environment.md) | [![2024 毕业作品 · 生成视觉与灯光](records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
+| [![废墟环境 · 空间与自然光](records/project/2026-12-14-selected-covers/images/05-preview.webp)](projects/abandoned-house/README.md) | [![2024 毕业作品 · 生成视觉与灯光](records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 | 通过建筑结构、前景遮挡和日光建立空间纵深与视觉焦点。 | 将 Rhino／Grasshopper 空间、TouchDesigner 视觉和 UE 投影灯光整合为视听环境。 |
-| [查看环境制作 →](Environment.md) | [查看展演作品与实现过程 →](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
+| [查看环境制作 →](projects/abandoned-house/README.md) | [查看展演作品与实现过程 →](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 
 ---
 

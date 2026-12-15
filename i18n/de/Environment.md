@@ -6,6 +6,9 @@
 </p>
 <!-- language-switch:end -->
 
+[Eigenständiger Fall: verlassene Architektur, Tageslicht und Szenenfigur](projects/abandoned-house/README.md)
+
+
 # Environment Art: von der Komposition zum fertigen Bild
 
 Ich beginne mit Raum und Licht und entwickle dann Assets und Oberflächendetails. Vier Kapitel führen durch die Klassenraumproduktion.

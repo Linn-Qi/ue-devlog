@@ -6,6 +6,9 @@
 </p>
 <!-- language-switch:end -->
 
+[Standalone case: abandoned architecture, daylight and scene character](projects/abandoned-house/README.md)
+
+
 # Environment art: composition to final image
 
 I start with space and lighting, then develop assets and surface detail. These four chapters follow the classroom's production.

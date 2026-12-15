@@ -1,0 +1,17 @@
+{
+  "source_project": "https://www.artstation.com/artwork/L4DYBk",
+  "files": [
+    {
+      "path": "projects/abandoned-house/images/environment-and-character.webp",
+      "sha": "8e1097727e3bc008059a14b0dcb3763888f5a864",
+      "bytes": 177304,
+      "source": "https://cdnb.artstation.com/p/assets/images/images/099/889/347/large/linn-qi-740-2026-06-12-162008.webp?1781253074"
+    },
+    {
+      "path": "projects/abandoned-house/images/environment-detail-views.webp",
+      "sha": "252b89383e6a904282519074ed0b858ff865c1e7",
+      "bytes": 271838,
+      "source": "https://cdna.artstation.com/p/assets/images/images/099/889/350/large/linn-qi-740-2026-06-12-163021.webp?1781253079"
+    }
+  ]
+}

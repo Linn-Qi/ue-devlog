@@ -6,6 +6,9 @@
 </p>
 <!-- language-switch:end -->
 
+[独立案例：废弃建筑环境、自然光与场景人物](projects/abandoned-house/README.md)
+
+
 # 环境美术：从构图到最终画面
 
 我从空间和光色开始，再补资产与表面细节。下面四个专题串起教室的制作过程。

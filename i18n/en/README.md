@@ -42,9 +42,9 @@ From the demo menu to the normal classroom and its transformed state: environmen
 
 | Ruined environment · Space & daylight | 2024 graduation project · Generative visuals & lighting |
 | --- | --- |
-| [![Ruined environment · Space & daylight](../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](Environment.md) | [![2024 graduation project · Generative visuals & lighting](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
+| [![Ruined environment · Space & daylight](../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](projects/abandoned-house/README.md) | [![2024 graduation project · Generative visuals & lighting](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 | Architectural structure, foreground framing and daylight establish spatial depth and a visual focus. | Rhino/Grasshopper space, TouchDesigner visuals and UE projection lighting form an audiovisual environment. |
-| [View environment production →](Environment.md) | [View the audiovisual project and implementation →](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
+| [View environment production →](projects/abandoned-house/README.md) | [View the audiovisual project and implementation →](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 
 ---
 
