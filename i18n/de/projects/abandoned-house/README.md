@@ -16,6 +16,19 @@ Ein Ruinenraum aus beschädigter Architektur, geneigten Holzkonstruktionen und V
 
 [![Abandoned House | Environment Art](../../../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/05-original.png)
 
+## Aufgaben und Integration von UE-Systemen
+
+Das Projekt verbindet Umgebungsaufbau, UE-Szenensysteme und die Einbindung von Figurenanimation. Wasser, Atmosphäre, Licht, Vegetation und Landschaft entstanden unter Verwendung der entsprechenden UE-Systeme. Hinzu kam der Figurenablauf von ZBrush über Skelettbindung und Skinning bis zur Animation in UE.
+
+| Bereich | Arbeit im Projekt |
+| --- | --- |
+| ZBrush-Figur | Erstellung der Szenenfigur und Übernahme in UE. |
+| Wasser | Verwendung des UE-Wassersystems für Wasserflächen der Szene. |
+| Atmosphäre | Einsatz der UE-Atmosphärensysteme für die Raumstimmung. |
+| Licht | Ausarbeitung von Beleuchtung, Lichthierarchie und Blickzentrum. |
+| Vegetation | Organisation der Pflanzen mit dem UE-Foliage-System. |
+| Landschaft | Aufbau des Untergrunds mit dem UE-Landscape-System. |
+
 ## Räumliche Tiefe und Blickfolge
 
 Stützen im Vordergrund und diagonale Balken rahmen die Szene. Fenster und beleuchtete Wände bilden hellere Bereiche. Naher Schutt, Gräser und Wasser, die Figur und Konstruktionen im Mittelgrund sowie entfernte Fenster und Vegetation erzeugen Tiefe.
@@ -26,7 +39,13 @@ Tageslicht fällt durch Dachöffnungen und Fenster und gliedert Holz, Backstein,
 
 [![Detailansichten der Umgebung](../../../../projects/abandoned-house/images/environment-detail-views.webp)](../../../../projects/abandoned-house/images/environment-detail-views.webp)
 
-## Figurengestaltung für die Szene
+## Figuren-Rigging und Animationseinbindung
+
+Die Figur entstand in ZBrush und wurde in UE übernommen. Dort folgten Skelettbindung und Skinning, die Anpassung der Kleidungsgewichte sowie die Anbindung an Control Rig und eine Geh-Animation. Dieser Ablauf verbindet die Figurenerstellung mit Bewegung innerhalb der Szene.
+
+**Figurenerstellung in ZBrush → Skelettbindung und Skinning in UE → Anpassung der Kleidungsgewichte → Control-Rig-Anbindung → Geh-Animation**
+
+### Erscheinungsbild und Kleidungsentwurf
 
 Für diese Szene untersuchte ich Erscheinungsbild und Kleidung der Figur, um Silhouette, Farbe und Raumatmosphäre aufeinander abzustimmen. Der Kleidungsvorschlag des Entwurfsblatts wurde nicht übernommen; die fertige Szene verwendet andere Kleidung. Die Figur dient im finalen Bild als Maßstab und Blickpunkt.
 
