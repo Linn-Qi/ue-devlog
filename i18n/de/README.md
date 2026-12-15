@@ -10,6 +10,8 @@
 
 **Technical Environment Artist | Environment · Lighting · Procedural Systems**
 
+[Lebenslauf ansehen (PDF, Englisch)](../../assets/cv/Silin_Qi_CV_2027.pdf) · [PDF herunterladen](https://github.com/Linn-Qi/ue-devlog/raw/refs/heads/main/assets/cv/Silin_Qi_CV_2027.pdf?download=1)
+
 Mein Schwerpunkt liegt auf UE5-Environment-Art, Licht und prozeduraler Houdini-Produktion. Raumgestaltung und Kunstausbildung verbinden dabei visuelle Richtung und technische Umsetzung.
 
 ## Drei Produktionsschwerpunkte

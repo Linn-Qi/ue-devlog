@@ -10,6 +10,8 @@
 
 **Technical Environment Artist | Environment · Lighting · Procedural Systems**
 
+[查看英文简历（PDF）](assets/cv/Silin_Qi_CV_2027.pdf) · [下载 PDF](https://github.com/Linn-Qi/ue-devlog/raw/refs/heads/main/assets/cv/Silin_Qi_CV_2027.pdf?download=1)
+
 我专注于 UE5 环境美术、灯光与 Houdini 程序化制作，以空间设计和绘画训练连接视觉方向与技术实现。
 
 ## 三个制作重点
