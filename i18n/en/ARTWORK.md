@@ -8,7 +8,7 @@
 
 # Artwork | Drawing & Digital Painting
 
-Figure, colour and structure studies. This section presents my observation and expression through drawing, complementing my environment art, lighting and spatial work.
+Figure, colour and structure studies, illustrated maps and commissioned illustrations. This section presents my observation and expression through drawing, complementing my environment art, lighting and spatial work.
 
 [← Back to portfolio](README.md) · [Capabilities and responsibilities](CAPABILITIES.md) · [CV (PDF)](../../assets/cv/Silin_Qi_CV_2027.pdf)
 
@@ -33,6 +33,36 @@ Broad value shapes organise the forehead, cheekbones, nose and jaw. Warm/cool di
 ### Front and side structure
 
 Front and side sketches compare the placement of the eyes, nose, mouth and jaw. Horizontal guides connect corresponding features; visible construction lines retain the structural thinking.
+
+<a id="illustrated-map"></a>
+
+## 02 · Illustrated Map | Spatial Routes & Narrative
+
+A vertical map combines a dragon painted in greyscale, a stepped space and gold text markers. A bright upper focal area leads into a winding route that connects the lower nodes, allowing space and text to guide the reading.
+
+The work demonstrates atmosphere painting, spatial layering, route organisation and the layout of text with imagery.
+
+> Images to be added: the complete map and details of the dragon and annotated route.
+
+<a id="commission-atmosphere"></a>
+
+## 03 · Commissioned Illustration | Figure & Atmosphere
+
+A commissioned painting combining a figure with an environment. A blue-violet starry sky, an orange-yellow focal area and buildings on both sides organise the space. The figure's profile pose and flowing hair connect foreground and background.
+
+The painting focuses on colour integration, warm/cool contrast and lighting atmosphere. The currently supplied presentation is a screenshot of a published video; the original painting file is pending.
+
+> Image to be added: the figure with the starry architectural setting.
+
+<a id="commission-character-series"></a>
+
+## 04 · Commissioned Figure Series | Action & Clothing
+
+This commission comprises three figure illustrations. A video-publication screenshot of one work has been supplied so far.
+
+The shown image uses a forward-leaning pose, hands, a diagonal weapon and flowing fabric to establish motion. Teal clothing separates the figure from the dark background. The focus is on pose, expression, costume detail and colour.
+
+> Images to be added: the original of the shown illustration, followed by the other two works when available.
 
 ## Connection to environment art
 

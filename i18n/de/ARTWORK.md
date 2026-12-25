@@ -8,7 +8,7 @@
 
 # Künstlerische Arbeiten | Zeichnung & digitale Malerei
 
-Figuren-, Farb- und Strukturstudien. Dieser Bereich zeigt meine zeichnerische Beobachtung und Gestaltung als Ergänzung zu Environment Art, Licht und Raumgestaltung.
+Figuren-, Farb- und Strukturstudien, handgezeichnete Karten und Auftragsillustrationen. Dieser Bereich zeigt meine zeichnerische Beobachtung und Gestaltung als Ergänzung zu Environment Art, Licht und Raumgestaltung.
 
 [← Zurück zum Portfolio](README.md) · [Kompetenzen und Aufgaben](CAPABILITIES.md) · [Lebenslauf (PDF, Englisch)](../../assets/cv/Silin_Qi_CV_2027.pdf)
 
@@ -33,6 +33,36 @@ Größere Hell-Dunkel-Flächen gliedern Stirn, Wangenknochen, Nase und Kiefer. W
 ### Vorder- und Seitenansicht
 
 Die Skizzen vergleichen die Positionen von Augen, Nase, Mund und Kiefer. Horizontale Hilfslinien verbinden entsprechende Merkmale; sichtbare Konstruktionslinien machen die strukturellen Überlegungen nachvollziehbar.
+
+<a id="illustrated-map"></a>
+
+## 02 · Handgezeichnete Karte | Raumwege & Erzählung
+
+Die vertikale Karte verbindet einen in Graustufen gemalten Drachen, einen treppenartigen Raum und goldene Textmarkierungen. Ein heller Schwerpunkt im oberen Bereich führt zu einem gewundenen Weg zwischen den unteren Stationen. Raum und Text lenken gemeinsam den Blick.
+
+Die Arbeit zeigt Atmosphärenmalerei, räumliche Staffelung, Wegeführung und die Gestaltung von Bild und Text.
+
+> Abbildungen folgen: vollständige Karte sowie Details des Drachen und der beschrifteten Route.
+
+<a id="commission-atmosphere"></a>
+
+## 03 · Auftragsillustration | Figur & Atmosphäre
+
+Eine Auftragsmalerei verbindet eine Figur mit ihrer Umgebung. Ein blauvioletter Sternenhimmel, ein orangegelber Lichtbereich und seitliche Gebäude gliedern den Raum. Die seitliche Körperhaltung und das wehende Haar verbinden Vorder- und Hintergrund.
+
+Im Mittelpunkt stehen die farbliche Verbindung von Figur und Umgebung, Warm-Kalt-Kontraste und Lichtstimmung. Aktuell liegt ein Screenshot einer Videoveröffentlichung vor; die ursprüngliche Bilddatei wird ergänzt.
+
+> Werkabbildung folgt: Figur vor Sternenhimmel und Architektur.
+
+<a id="commission-character-series"></a>
+
+## 04 · Figurenserie als Auftragsarbeit | Bewegung & Kleidung
+
+Der Auftrag umfasst drei Figurenillustrationen. Bisher wurde ein Screenshot einer Videoveröffentlichung zu einer der Arbeiten bereitgestellt.
+
+Eine nach vorn geneigte Haltung, die Hände, eine diagonale Waffe und fließender Stoff erzeugen Bewegung. Türkisfarbene Kleidung hebt die Figur vom dunklen Hintergrund ab. Schwerpunkte sind Pose, Ausdruck, Kostümdetails und Farbe.
+
+> Abbildungen folgen: Original der gezeigten Illustration und anschließend die beiden weiteren Arbeiten, sobald sie vorliegen.
 
 ## Verbindung zur Environment Art
 
