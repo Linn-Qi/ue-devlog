@@ -46,6 +46,15 @@ From the demo menu to the normal classroom and its transformed state: environmen
 | Architectural structure, foreground framing and daylight establish spatial depth and a visual focus. | Rhino/Grasshopper space, TouchDesigner visuals and UE projection lighting form an audiovisual environment. |
 | [View environment production →](projects/abandoned-house/README.md) | [View the audiovisual project and implementation →](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 
+<a id="selected-drawing"></a>
+
+### 03 · Artwork | Drawing & Digital Painting
+
+Full-body figures, painted portraits and front/side structure studies complement my environment work with a focus on form, values and colour.
+
+[**View artwork and study notes →**](ARTWORK.md)
+
+
 ---
 
 [Capabilities and responsibilities](CAPABILITIES.md)

@@ -46,6 +46,15 @@
 | 通过建筑结构、前景遮挡和日光建立空间纵深与视觉焦点。 | 将 Rhino／Grasshopper 空间、TouchDesigner 视觉和 UE 投影灯光整合为视听环境。 |
 | [查看环境制作 →](projects/abandoned-house/README.md) | [查看展演作品与实现过程 →](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 
+<a id="selected-drawing"></a>
+
+### 03 · 美术作品｜手绘与数字板绘
+
+人物全身造型、头像上色与正侧面结构练习，补充展示二维造型、明暗与色彩基础。
+
+[**查看绘画作品与补充说明 →**](ARTWORK.md)
+
+
 ---
 
 [能力与制作职责](CAPABILITIES.md)

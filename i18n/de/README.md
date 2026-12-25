@@ -46,6 +46,15 @@ Vom Demo-Menü bis zum normalen und veränderten Klassenraum: Environment Art, L
 | Architekturstruktur, Vordergrundrahmung und Tageslicht schaffen räumliche Tiefe und einen visuellen Schwerpunkt. | Raum aus Rhino/Grasshopper, Visuals aus TouchDesigner und Projektionslicht in UE bilden eine audiovisuelle Umgebung. |
 | [Umgebungsproduktion ansehen →](projects/abandoned-house/README.md) | [Audiovisuelle Arbeit und Umsetzung ansehen →](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 
+<a id="selected-drawing"></a>
+
+### 03 · Künstlerische Arbeiten | Zeichnung & digitale Malerei
+
+Ganzkörperdarstellungen, gemalte Porträts und Strukturstudien ergänzen meine Umgebungsarbeiten um Form, Helligkeit und Farbe.
+
+[**Zeichnungen und Werkbeschreibungen ansehen →**](ARTWORK.md)
+
+
 ---
 
 [Kompetenzen und Aufgaben](CAPABILITIES.md)
