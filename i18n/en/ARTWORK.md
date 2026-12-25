@@ -8,72 +8,90 @@
 
 # Artwork | Drawing & Digital Painting
 
-Figure, colour and structure studies, illustrated maps and commissioned illustrations. This section presents my observation and expression through drawing, complementing my environment art, lighting and spatial work.
+Figure studies, paid music illustrations and watercolour spaces demonstrate my drawing practice in silhouette, structure, values, colour and atmosphere.
 
-[← Back to portfolio](README.md) · [Capabilities and responsibilities](CAPABILITIES.md) · [CV (PDF)](../../assets/cv/Silin_Qi_CV_2027.pdf)
+[← Back to portfolio](README.md) · [Capabilities](CAPABILITIES.md) · [CV (PDF)](../../assets/cv/Silin_Qi_CV_2027.pdf)
+
+[01 Figures & form](#portrait) · [02 Music commissions](#music-illustration) · [03 Watercolour & space](#watercolour-space)
+
+<a id="portrait"></a>
+
+## 01 · Figures & Form | Digital Painting, Heads & Drawing
 
 <a id="character-study"></a>
 
-## 01 · Figure Study | Form, Colour & Head Structure
+### Figure and head study board
 
-This study board brings together a full-body figure, a painted portrait and front/side head sketches, showing observation at both silhouette and facial-structure scales.
+[![Full-body figure, painted portrait and front/side head studies](../../assets/art/character-study.png)](../../assets/art/character-study.png)
 
-<!-- Add the supplied original artwork here once its image file is available. -->
+The full-body figure, painted portrait and front/side head sketches share one board, presenting silhouette, costume colour, facial volume and feature placement. Grey-green clothing contrasts with the red-brown bag; construction lines retain the observational process.
 
-> Artwork image to be added: full-body figure, painted portrait and front/side structure sketches.
+### Plaster bust drawing
 
-### Figure and clothing
+<a href="../../assets/art/plaster-bust-study.jpg"><img src="../../assets/art/plaster-bust-study.jpg" width="440" alt="Plaster bust drawing with head, curls, drapery and base"></a>
 
-A loose jacket, cuffed trousers, shoes and a shoulder bag establish the silhouette. Grey-green clothing contrasts with the red-brown bag. Folds and brushwork describe volume, while the hands and strap help explain the pose.
+Values describe the head, curls, drapery and base, while the background supports the light plaster surfaces. This complements the digital work with drawing on paper. Click the image for a larger view.
 
-### Portrait and colour
+<a id="music-illustration"></a>
 
-Broad value shapes organise the forehead, cheekbones, nose and jaw. Warm/cool differences distinguish the hair, skin and collar. The portrait and full-body study show how form is handled at different scales.
+## 02 · Paid Music Illustration Commissions
 
-### Front and side structure
-
-Front and side sketches compare the placement of the eyes, nose, mouth and jaw. Horizontal guides connect corresponding features; visible construction lines retain the structural thinking.
-
-<a id="illustrated-map"></a>
-
-## 02 · Illustrated Map | Spatial Routes & Narrative
-
-A vertical map combines a dragon painted in greyscale, a stepped space and gold text markers. A bright upper focal area leads into a winding route that connects the lower nodes, allowing space and text to guide the reading.
-
-The work demonstrates atmosphere painting, spatial layering, route organisation and the layout of text with imagery.
-
-> Images to be added: the complete map and details of the dragon and annotated route.
-
-<a id="commission-atmosphere"></a>
-
-## 03 · Commissioned Illustration | Figure & Atmosphere
-
-A commissioned painting combining a figure with an environment. A blue-violet starry sky, an orange-yellow focal area and buildings on both sides organise the space. The figure's profile pose and flowing hair connect foreground and background.
-
-The painting focuses on colour integration, warm/cool contrast and lighting atmosphere. The currently supplied presentation is a screenshot of a published video; the original painting file is pending.
-
-> Image to be added: the figure with the starry architectural setting.
+Two paid painting commissions for music works. My contribution was the illustration; the images below are screenshots from the finished videos, with links to those videos.
 
 <a id="commission-character-series"></a>
 
-## 04 · Commissioned Figure Series | Action & Clothing
+### Figure illustration associated with “竹林剑影”
 
-This commission comprises three figure illustrations. A video-publication screenshot of one work has been supplied so far.
+[![Commissioned figure with teal clothing, dynamic pose and weapon](../../assets/art/commission-character-action.png)](../../assets/art/commission-character-action.png)
 
-The shown image uses a forward-leaning pose, hands, a diagonal weapon and flowing fabric to establish motion. Teal clothing separates the figure from the dark background. The focus is on pose, expression, costume detail and colour.
+A forward-leaning pose, hands, a diagonal weapon and flowing fabric establish motion. The image focuses on expression, costume detail and a cool atmosphere. This commission comprised three figure illustrations; one is shown here.
 
-> Images to be added: the original of the shown illustration, followed by the other two works when available.
+[Watch the finished video | Bilibili](https://www.bilibili.com/video/BV1A1LMzUEFN/?spm_id_from=333.1387.homepage.video_card.click)
 
-## Connection to environment art
+<a id="commission-atmosphere"></a>
 
-Drawing studies focus on silhouette, proportion, volume, values and colour. In my environments, these observations inform foreground/background organisation, material separation and lighting.
+### Music illustration | Figure & atmosphere
 
-[Environment composition and colour studies](records/environment/composition-and-value-development/README.md) · [Lighting and colour finishing](records/environment/focal-detail-and-color-finishing/README.md)
+[![Music illustration with figure, starry sky, architecture and warm light](../../assets/art/commission-starry-scene.png)](../../assets/art/commission-starry-scene.png)
 
-## Portfolio & PDF
+A blue-violet sky, buildings on both sides and an orange-yellow focal area organise the image. The profile pose and flowing hair connect foreground and background, focusing on colour integration and lighting atmosphere.
 
-- [Online portfolio](README.md)
-- [CV PDF](../../assets/cv/Silin_Qi_CV_2027.pdf)
-- Artwork portfolio PDF: to be added when the file or public link is available.
+[Watch the finished video | Bilibili](https://www.bilibili.com/video/BV1M84y157ss/?spm_id_from=333.1387.homepage.video_card.click)
 
-Further figure drawings, environment colour studies and other artwork can be added here with concise notes and original images.
+<a id="watercolour-space"></a>
+
+## 03 · Watercolour, Architecture & Space | Colour Studies
+
+Three watercolours explore architectural volume, forest light and park depth. An illustrated map combines painting with routes and text. These studies connect to my observation of space and lighting in environment art.
+
+### Architecture | Volume & colour temperature
+
+[![Architectural watercolour with warm walls, roofs and vegetation](../../assets/art/watercolour-architecture.png)](../../assets/art/watercolour-architecture.png)
+
+Roof, facade and tree colour masses distinguish volume. Warm walls and cooler vegetation establish spatial layers.
+
+### Forest | Light & reserved paper
+
+<a href="../../assets/art/watercolour-forest.jpg"><img src="../../assets/art/watercolour-forest.jpg" width="560" alt="Forest watercolour with yellow-green foliage, reserved paper and dark foreground"></a>
+
+Transparent washes, reserved paper and shifts from yellow-green to blue-green describe light through foliage. Dark foreground plants support the brighter middle area.
+
+### Park | Vertical space & colour
+
+<a href="../../assets/art/watercolour-park.jpg"><img src="../../assets/art/watercolour-park.jpg" width="310" alt="Vertical park watercolour with trees, light, grass and a foreground seat"></a>
+
+Trees, grass and a foreground seat are arranged in a vertical composition. Blue-green shade, yellow-orange highlights and ground shadows establish spatial rhythm.
+
+<a id="illustrated-map"></a>
+
+### Illustrated map | Routes & narrative
+
+<a href="../../assets/art/illustrated-map.png"><img src="../../assets/art/illustrated-map.png" width="350" alt="Illustrated map with greyscale dragon, stepped space and gold text markers"></a>
+
+A greyscale dragon, stepped space and gold text markers organise the vertical composition. A bright upper focal area leads into the winding route below, combining painting, text and space.
+
+---
+
+[Online portfolio](README.md) · [Environment composition](records/environment/composition-and-value-development/README.md) · [Lighting and colour](records/environment/focal-detail-and-color-finishing/README.md)
+
+Artwork portfolio PDF: file or public link to be added.

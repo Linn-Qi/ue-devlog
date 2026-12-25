@@ -8,72 +8,90 @@
 
 # 美术作品｜手绘与数字板绘
 
-人物造型、色彩与结构练习，以及手绘地图和委托插画。这里展示我在二维绘画中的观察与表达，作为环境美术、灯光和空间作品的补充。
+人物造型、付费曲绘与水彩空间练习，补充展示我在轮廓、结构、明暗、配色和氛围表达上的绘画基础。
 
 [← 返回作品集](README.md) · [能力与制作职责](CAPABILITIES.md) · [英文简历（PDF）](assets/cv/Silin_Qi_CV_2027.pdf)
 
+[01 人像与造型](#portrait) · [02 付费曲绘](#music-illustration) · [03 水彩、建筑与空间](#watercolour-space)
+
+<a id="portrait"></a>
+
+## 01 · 人像与造型｜数字板绘、头像与素描
+
 <a id="character-study"></a>
 
-## 01 · 人物习作｜造型、色彩与头部结构
+### 人物设定与头像
 
-这张作品板将人物全身造型、头像上色与正侧面头部草图放在一起，展示同一人物从整体轮廓到面部结构的观察。
+[![人物全身造型、头像上色及正侧面结构草图](assets/art/character-study.png)](assets/art/character-study.png)
 
-<!-- 原图收到后在此插入 assets/art/character-study.png 或实际收到的文件；当前不建立无效图片链接。 -->
+全身造型、上色头像和正侧面头部草图保留在同一张作品板上，展示人物轮廓、服装配色、面部体积与五官位置的处理。灰绿外套与红棕色斜挎包形成色彩对照，结构草图保留了观察和推敲的过程。
 
-> 作品图待补：人物全身造型、头像上色及正侧面结构草图。
+### 石膏像素描
 
-### 全身造型与服装
+<a href="assets/art/plaster-bust-study.jpg"><img src="assets/art/plaster-bust-study.jpg" width="440" alt="石膏胸像素描：头部、卷发、衣褶与底座的明暗塑造"></a>
 
-以宽松外套、卷边裤、鞋子和斜挎包组织人物轮廓。灰绿服装与红棕色包形成色彩对照，衣褶和笔触表现服装体积，手部与肩带的关系帮助交代姿态。
+通过头部、卷发、衣褶与底座的明暗关系表现体积，并用背景衬托石膏亮面，补充展示纸上素描与造型训练。点击图片可查看大图。
 
-### 头像与色彩
+<a id="music-illustration"></a>
 
-用较大的明暗面组织额头、颧部、鼻部和下颌，再以头发、肤色和衣领的冷暖差异区分材质。头像局部与全身图共同展示不同尺度下的造型处理。
+## 02 · 付费曲绘｜音乐作品委托插画
 
-### 正侧面结构草图
-
-通过正面与侧面草图比较眼、鼻、口和下颌的位置。水平辅助线说明各视角的对应关系，保留草稿线条以呈现结构思考。
-
-<a id="illustrated-map"></a>
-
-## 02 · 手绘地图｜空间路径与叙事
-
-以灰度龙形、阶梯空间和金色文字节点组织一张竖向地图。上部亮区建立视觉焦点，下部曲折的路径连接不同节点，让空间与文字共同引导阅读。
-
-这件作品补充展示手绘氛围、空间层次、路线组织与图文排版。
-
-> 作品图待补：地图全图，以及龙形与路径文字局部。
-
-<a id="commission-atmosphere"></a>
-
-## 03 · 委托插画｜人物与场景氛围
-
-人物与环境结合的委托绘画。画面以蓝紫色星空、橙黄色亮区与两侧建筑组织空间，人物的侧向姿态和飘动头发连接前景与背景。
-
-绘画重点是人物与背景的色彩统一、冷暖对比和光照氛围。当前提供的展示材料为视频发布截图，原画文件待补。
-
-> 作品图待补：人物与星空建筑场景插画。
+两项付费绘画委托，负责曲绘绘制。下方以成品视频中的截图展示绘画，并附对应视频链接。
 
 <a id="commission-character-series"></a>
 
-## 04 · 人物插画系列委托｜动作与服装
+### 《竹林剑影》相关人物曲绘
 
-这项委托包含三张人物作品；目前提供了其中一张的视频发布截图。
+[![人物曲绘：青绿色服装、动态姿态与武器](assets/art/commission-character-action.png)](assets/art/commission-character-action.png)
 
-这张图以人物前倾姿态、手部、斜向延伸的武器和飘动衣料建立动势，青绿色服装与暗色背景形成层次。展示重点是动作组织、人物表情、服装细节与色彩表现。
+人物前倾姿态、手部、斜向延伸的武器和飘动衣料共同建立动势，展示人物表情、服装细节与冷色氛围的处理。这项委托包含三张人物作品，此处选其中一张展示。
 
-> 作品图待补：当前人物插画原图；其余两张收到后补入同一系列。
+[观看成品视频｜Bilibili](https://www.bilibili.com/video/BV1A1LMzUEFN/?spm_id_from=333.1387.homepage.video_card.click)
 
-## 绘画与环境制作的联系
+<a id="commission-atmosphere"></a>
 
-绘画练习关注轮廓、比例、体积、明暗和配色；环境作品中，这些观察转化为前中后景组织、材质区分与光色安排。
+### 音乐曲绘委托｜人物与场景氛围
 
-[查看环境构图与色稿](records/environment/composition-and-value-development/README.md) · [查看灯光与色彩精修](records/environment/focal-detail-and-color-finishing/README.md)
+[![音乐曲绘：人物、星空、建筑与暖色亮区](assets/art/commission-starry-scene.png)](assets/art/commission-starry-scene.png)
 
-## 作品集与 PDF
+以蓝紫色星空、两侧建筑和橙黄色亮区组织画面，人物的侧向姿态及飘动头发连接前景与背景。重点是人物与环境的色彩统一、冷暖对照和光照氛围。
 
-- [在线作品集首页](README.md)
-- [英文简历 PDF](assets/cv/Silin_Qi_CV_2027.pdf)
-- 美术作品集 PDF：待提供文件或公开链接后补充。
+[观看成品视频｜Bilibili](https://www.bilibili.com/video/BV1M84y157ss/?spm_id_from=333.1387.homepage.video_card.click)
 
-后续可在这一章节继续加入人物、场景色稿及其他绘画作品，每件配简短说明和原图。
+<a id="watercolour-space"></a>
+
+## 03 · 水彩、建筑与空间｜日常色彩练习
+
+三张水彩分别关注建筑体积、林间透光和公园纵深；手绘地图则将绘画与路径、文字组织结合。这些练习也连接到我在环境美术中的空间与光色观察。
+
+### 建筑水彩｜体积与冷暖
+
+[![建筑水彩：暖色建筑、屋顶、树木与前后层次](assets/art/watercolour-architecture.png)](assets/art/watercolour-architecture.png)
+
+通过屋顶、立面和树木的色块区分建筑体积，用暖色墙面与偏冷植被组织前后层次。
+
+### 林间水彩｜透光与留白
+
+<a href="assets/art/watercolour-forest.jpg"><img src="assets/art/watercolour-forest.jpg" width="560" alt="林间水彩：黄绿色树叶、纸面留白与深色前景"></a>
+
+通过透明色层、纸面留白和黄绿至蓝绿的变化表现树叶间透光，以前景深色植被衬托中部亮区。
+
+### 公园水彩｜竖幅空间与色彩
+
+<a href="assets/art/watercolour-park.jpg"><img src="assets/art/watercolour-park.jpg" width="310" alt="竖幅公园水彩：树木、光斑、草地和前景座椅"></a>
+
+以竖幅组织树木、草地与前景座椅，用蓝绿色树荫、黄橙色亮部和地面投影建立空间节奏。
+
+<a id="illustrated-map"></a>
+
+### 手绘地图｜空间路径与叙事
+
+<a href="assets/art/illustrated-map.png"><img src="assets/art/illustrated-map.png" width="350" alt="手绘叙事地图：灰度龙形、阶梯空间与金色文字路径"></a>
+
+以灰度龙形、阶梯空间和金色文字节点组织竖向画面。上部亮区建立焦点，下部曲折路径连接节点，让绘画、文字与空间共同引导阅读。
+
+---
+
+[在线作品集](README.md) · [环境构图与色稿](records/environment/composition-and-value-development/README.md) · [灯光与色彩精修](records/environment/focal-detail-and-color-finishing/README.md)
+
+美术作品集 PDF：待补文件或公开链接。

@@ -50,7 +50,9 @@ Vom Demo-Menü bis zum normalen und veränderten Klassenraum: Environment Art, L
 
 ### 03 · Künstlerische Arbeiten | Zeichnung & digitale Malerei
 
-Ganzkörperdarstellungen, gemalte Porträts und Strukturstudien ergänzen meine Umgebungsarbeiten um Form, Helligkeit und Farbe.
+[![Ganzkörperdarstellung, Porträt und Kopfstudien in Vorder- und Seitenansicht](../../assets/art/character-study.png)](ARTWORK.md)
+
+Drei Bereiche: **Figur und Form → zwei bezahlte Musikillustrationsaufträge → Aquarell, Architektur und Raum**, mit Figurentafel, Gipsbüstenzeichnung, drei Aquarellen und gezeichneter Karte.
 
 [**Zeichnungen und Werkbeschreibungen ansehen →**](ARTWORK.md)
 
