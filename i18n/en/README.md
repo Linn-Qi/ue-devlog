@@ -50,7 +50,7 @@ From the demo menu to the normal classroom and its transformed state: environmen
 
 ### 03 · Artwork | Drawing & Digital Painting
 
-[![Full-body figure, painted portrait and front/side head studies](../../assets/art/character-study.png)](ARTWORK.md)
+[![Full-body figure, painted portrait and front/side head studies](../../assets/art/previews/character-study.webp)](ARTWORK.md)
 
 Three sections: **figures and form → two paid music illustration commissions → watercolour, architecture and space**, including a figure board, plaster bust drawing, three watercolours and an illustrated map.
 

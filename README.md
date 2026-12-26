@@ -50,7 +50,7 @@
 
 ### 03 · 美术作品｜手绘与数字板绘
 
-[![人物全身造型、头像上色与正侧面结构草图](assets/art/character-study.png)](ARTWORK.md)
+[![人物全身造型、头像上色与正侧面结构草图](assets/art/previews/character-study.webp)](ARTWORK.md)
 
 按三部分展示：**人像与造型 → 两项付费曲绘 → 水彩、建筑与空间练习**，包含人物设定、石膏素描、三张水彩与手绘地图。
 

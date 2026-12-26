@@ -50,7 +50,7 @@ Vom Demo-Menü bis zum normalen und veränderten Klassenraum: Environment Art, L
 
 ### 03 · Künstlerische Arbeiten | Zeichnung & digitale Malerei
 
-[![Ganzkörperdarstellung, Porträt und Kopfstudien in Vorder- und Seitenansicht](../../assets/art/character-study.png)](ARTWORK.md)
+[![Ganzkörperdarstellung, Porträt und Kopfstudien in Vorder- und Seitenansicht](../../assets/art/previews/character-study.webp)](ARTWORK.md)
 
 Drei Bereiche: **Figur und Form → zwei bezahlte Musikillustrationsaufträge → Aquarell, Architektur und Raum**, mit Figurentafel, Gipsbüstenzeichnung, drei Aquarellen und gezeichneter Karte.
 

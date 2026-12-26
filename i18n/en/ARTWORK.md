@@ -14,6 +14,8 @@ Figure studies, paid music illustrations and watercolour spaces demonstrate my d
 
 [01 Figures & form](#portrait) · [02 Music commissions](#music-illustration) · [03 Watercolour & space](#watercolour-space)
 
+Click an image to open its full-resolution original directly.
+
 <a id="portrait"></a>
 
 ## 01 · Figures & Form | Digital Painting, Heads & Drawing
@@ -22,13 +24,13 @@ Figure studies, paid music illustrations and watercolour spaces demonstrate my d
 
 ### Figure and head study board
 
-[![Full-body figure, painted portrait and front/side head studies](../../assets/art/character-study.png)](../../assets/art/character-study.png)
+[![Full-body figure, painted portrait and front/side head studies](../../assets/art/previews/character-study.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/character-study.png?raw=true)
 
 The full-body figure, painted portrait and front/side head sketches share one board, presenting silhouette, costume colour, facial volume and feature placement. Grey-green clothing contrasts with the red-brown bag; construction lines retain the observational process.
 
 ### Plaster bust drawing
 
-<a href="../../assets/art/plaster-bust-study.jpg"><img src="../../assets/art/plaster-bust-study.jpg" width="440" alt="Plaster bust drawing with head, curls, drapery and base"></a>
+<a href="https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/plaster-bust-study.jpg?raw=true"><img src="../../assets/art/previews/plaster-bust-study.webp" width="440" alt="Plaster bust drawing with head, curls, drapery and base"></a>
 
 Values describe the head, curls, drapery and base, while the background supports the light plaster surfaces. This complements the digital work with drawing on paper. Click the image for a larger view.
 
@@ -42,7 +44,7 @@ Two paid painting commissions for music works. My contribution was the illustrat
 
 ### Figure illustration associated with “竹林剑影”
 
-[![Commissioned figure with teal clothing, dynamic pose and weapon](../../assets/art/commission-character-action.png)](../../assets/art/commission-character-action.png)
+[![Commissioned figure with teal clothing, dynamic pose and weapon](../../assets/art/previews/commission-character-action.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/commission-character-action.png?raw=true)
 
 A forward-leaning pose, hands, a diagonal weapon and flowing fabric establish motion. The image focuses on expression, costume detail and a cool atmosphere. This commission comprised three figure illustrations; one is shown here.
 
@@ -52,7 +54,7 @@ A forward-leaning pose, hands, a diagonal weapon and flowing fabric establish mo
 
 ### Music illustration | Figure & atmosphere
 
-[![Music illustration with figure, starry sky, architecture and warm light](../../assets/art/commission-starry-scene.png)](../../assets/art/commission-starry-scene.png)
+[![Music illustration with figure, starry sky, architecture and warm light](../../assets/art/previews/commission-starry-scene.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/commission-starry-scene.png?raw=true)
 
 A blue-violet sky, buildings on both sides and an orange-yellow focal area organise the image. The profile pose and flowing hair connect foreground and background, focusing on colour integration and lighting atmosphere.
 
@@ -66,19 +68,19 @@ Three watercolours explore architectural volume, forest light and park depth. An
 
 ### Architecture | Volume & colour temperature
 
-[![Architectural watercolour with warm walls, roofs and vegetation](../../assets/art/watercolour-architecture.png)](../../assets/art/watercolour-architecture.png)
+[![Architectural watercolour with warm walls, roofs and vegetation](../../assets/art/previews/watercolour-architecture.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/watercolour-architecture.png?raw=true)
 
 Roof, facade and tree colour masses distinguish volume. Warm walls and cooler vegetation establish spatial layers.
 
 ### Forest | Light & reserved paper
 
-<a href="../../assets/art/watercolour-forest.jpg"><img src="../../assets/art/watercolour-forest.jpg" width="560" alt="Forest watercolour with yellow-green foliage, reserved paper and dark foreground"></a>
+<a href="https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/watercolour-forest.jpg?raw=true"><img src="../../assets/art/previews/watercolour-forest.webp" width="560" alt="Forest watercolour with yellow-green foliage, reserved paper and dark foreground"></a>
 
 Transparent washes, reserved paper and shifts from yellow-green to blue-green describe light through foliage. Dark foreground plants support the brighter middle area.
 
 ### Park | Vertical space & colour
 
-<a href="../../assets/art/watercolour-park.jpg"><img src="../../assets/art/watercolour-park.jpg" width="310" alt="Vertical park watercolour with trees, light, grass and a foreground seat"></a>
+<a href="https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/watercolour-park.jpg?raw=true"><img src="../../assets/art/previews/watercolour-park.webp" width="310" alt="Vertical park watercolour with trees, light, grass and a foreground seat"></a>
 
 Trees, grass and a foreground seat are arranged in a vertical composition. Blue-green shade, yellow-orange highlights and ground shadows establish spatial rhythm.
 
@@ -86,7 +88,7 @@ Trees, grass and a foreground seat are arranged in a vertical composition. Blue-
 
 ### Illustrated map | Routes & narrative
 
-<a href="../../assets/art/illustrated-map.png"><img src="../../assets/art/illustrated-map.png" width="350" alt="Illustrated map with greyscale dragon, stepped space and gold text markers"></a>
+<a href="https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/illustrated-map.png?raw=true"><img src="../../assets/art/previews/illustrated-map.webp" width="350" alt="Illustrated map with greyscale dragon, stepped space and gold text markers"></a>
 
 A greyscale dragon, stepped space and gold text markers organise the vertical composition. A bright upper focal area leads into the winding route below, combining painting, text and space.
 

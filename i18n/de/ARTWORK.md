@@ -14,6 +14,8 @@ Figurenstudien, bezahlte Musikillustrationen und Aquarellräume zeigen meine zei
 
 [01 Figur & Form](#portrait) · [02 Musikillustrationen](#music-illustration) · [03 Aquarell & Raum](#watercolour-space)
 
+Ein Klick auf ein Bild öffnet direkt das hochauflösende Original.
+
 <a id="portrait"></a>
 
 ## 01 · Figur & Form | Digitale Malerei, Köpfe & Zeichnung
@@ -22,13 +24,13 @@ Figurenstudien, bezahlte Musikillustrationen und Aquarellräume zeigen meine zei
 
 ### Figuren- und Kopfstudien
 
-[![Ganzkörperdarstellung, gemaltes Porträt und Kopfskizzen in Vorder- und Seitenansicht](../../assets/art/character-study.png)](../../assets/art/character-study.png)
+[![Ganzkörperdarstellung, gemaltes Porträt und Kopfskizzen in Vorder- und Seitenansicht](../../assets/art/previews/character-study.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/character-study.png?raw=true)
 
 Ganzkörperdarstellung, Porträt und Kopfskizzen bleiben auf einer gemeinsamen Tafel. Sie zeigen Silhouette, Kleidungsfarben, Gesichtsvolumen und die Position der Gesichtszüge. Graugrüne Kleidung und die rotbraune Tasche bilden einen Farbkontrast; Konstruktionslinien zeigen die zeichnerischen Überlegungen.
 
 ### Zeichnung einer Gipsbüste
 
-<a href="../../assets/art/plaster-bust-study.jpg"><img src="../../assets/art/plaster-bust-study.jpg" width="440" alt="Gipsbüstenzeichnung mit Kopf, Locken, Gewand und Sockel"></a>
+<a href="https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/plaster-bust-study.jpg?raw=true"><img src="../../assets/art/previews/plaster-bust-study.webp" width="440" alt="Gipsbüstenzeichnung mit Kopf, Locken, Gewand und Sockel"></a>
 
 Hell-Dunkel-Beziehungen formen Kopf, Locken, Gewand und Sockel. Der Hintergrund hebt die hellen Gipsflächen hervor. Die Papierzeichnung ergänzt die digitalen Arbeiten. Ein Klick öffnet die größere Ansicht.
 
@@ -42,7 +44,7 @@ Zwei bezahlte Malaufträge für Musikwerke. Mein Beitrag war die Illustration. D
 
 ### Figurenillustration im Zusammenhang mit „竹林剑影“
 
-[![Auftragsillustration mit türkisfarbener Kleidung, dynamischer Pose und Waffe](../../assets/art/commission-character-action.png)](../../assets/art/commission-character-action.png)
+[![Auftragsillustration mit türkisfarbener Kleidung, dynamischer Pose und Waffe](../../assets/art/previews/commission-character-action.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/commission-character-action.png?raw=true)
 
 Die nach vorn geneigte Haltung, Hände, eine diagonale Waffe und wehender Stoff erzeugen Bewegung. Im Mittelpunkt stehen Ausdruck, Kostümdetails und kühle Atmosphäre. Der Auftrag umfasste drei Figurenillustrationen; hier ist eine davon zu sehen.
 
@@ -52,7 +54,7 @@ Die nach vorn geneigte Haltung, Hände, eine diagonale Waffe und wehender Stoff 
 
 ### Musikillustration | Figur & Atmosphäre
 
-[![Musikillustration mit Figur, Sternenhimmel, Architektur und warmem Licht](../../assets/art/commission-starry-scene.png)](../../assets/art/commission-starry-scene.png)
+[![Musikillustration mit Figur, Sternenhimmel, Architektur und warmem Licht](../../assets/art/previews/commission-starry-scene.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/commission-starry-scene.png?raw=true)
 
 Ein blauvioletter Himmel, seitliche Gebäude und ein orangegelber Lichtbereich gliedern die Komposition. Körperhaltung und wehendes Haar verbinden Vorder- und Hintergrund. Schwerpunkte sind die farbliche Verbindung von Figur und Umgebung sowie die Lichtstimmung.
 
@@ -66,19 +68,19 @@ Drei Aquarelle beschäftigen sich mit Architekturvolumen, Waldlicht und Parktief
 
 ### Architektur | Volumen & Warm-Kalt-Beziehungen
 
-[![Architekturaquarell mit warmen Fassaden, Dächern und Vegetation](../../assets/art/watercolour-architecture.png)](../../assets/art/watercolour-architecture.png)
+[![Architekturaquarell mit warmen Fassaden, Dächern und Vegetation](../../assets/art/previews/watercolour-architecture.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/watercolour-architecture.png?raw=true)
 
 Farbflächen von Dach, Fassade und Bäumen unterscheiden die Volumen. Warme Wände und kühlere Vegetation schaffen räumliche Ebenen.
 
 ### Wald | Licht & ausgespartes Papier
 
-<a href="../../assets/art/watercolour-forest.jpg"><img src="../../assets/art/watercolour-forest.jpg" width="560" alt="Waldaquarell mit gelbgrünem Laub, ausgespartem Papier und dunklem Vordergrund"></a>
+<a href="https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/watercolour-forest.jpg?raw=true"><img src="../../assets/art/previews/watercolour-forest.webp" width="560" alt="Waldaquarell mit gelbgrünem Laub, ausgespartem Papier und dunklem Vordergrund"></a>
 
 Transparente Farbschichten, ausgespartes Papier und Übergänge von Gelbgrün zu Blaugrün beschreiben Licht zwischen den Blättern. Dunkle Pflanzen im Vordergrund stützen den helleren Mittelbereich.
 
 ### Park | Hochformat & Farbe
 
-<a href="../../assets/art/watercolour-park.jpg"><img src="../../assets/art/watercolour-park.jpg" width="310" alt="Hochformatiges Parkaquarell mit Bäumen, Licht, Gras und einer Sitzgelegenheit im Vordergrund"></a>
+<a href="https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/watercolour-park.jpg?raw=true"><img src="../../assets/art/previews/watercolour-park.webp" width="310" alt="Hochformatiges Parkaquarell mit Bäumen, Licht, Gras und einer Sitzgelegenheit im Vordergrund"></a>
 
 Bäume, Gras und eine Sitzgelegenheit gliedern das Hochformat. Blaugrüner Schatten, gelborange Lichtbereiche und Bodenschatten erzeugen räumlichen Rhythmus.
 
@@ -86,7 +88,7 @@ Bäume, Gras und eine Sitzgelegenheit gliedern das Hochformat. Blaugrüner Schat
 
 ### Gezeichnete Karte | Wege & Erzählung
 
-<a href="../../assets/art/illustrated-map.png"><img src="../../assets/art/illustrated-map.png" width="350" alt="Gezeichnete Karte mit Graustufendrache, Treppenraum und goldenen Textmarkierungen"></a>
+<a href="https://github.com/Linn-Qi/ue-devlog/blob/main/assets/art/illustrated-map.png?raw=true"><img src="../../assets/art/previews/illustrated-map.webp" width="350" alt="Gezeichnete Karte mit Graustufendrache, Treppenraum und goldenen Textmarkierungen"></a>
 
 Ein Graustufendrache, ein treppenartiger Raum und goldene Textmarkierungen gliedern das Hochformat. Der helle Schwerpunkt oben führt zur gewundenen Route darunter und verbindet Malerei, Text und Raum.
 
