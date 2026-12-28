@@ -26,13 +26,13 @@ Mein Schwerpunkt liegt auf UE5-Environment-Art, Licht und prozeduraler Houdini-P
 
 ### 01 · Ein Leben Mehr | Narrative Umgebungen & Echtzeitproduktion
 
-[![Demo-Menü](../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](projects/ein-leben-mehr/README.md)
+[![Demo-Menü](../../assets/previews/site/4a5dcc6796f81497.webp)](projects/ein-leben-mehr/README.md)
 
 Vom Demo-Menü bis zum normalen und veränderten Klassenraum: Environment Art, Licht, Oberflächendetails und prozedurale Bewegung folgen einer gemeinsamen Kompositions- und Farbrichtung.
 
 | Normaler Klassenraum | Veränderter Klassenraum |
 | --- | --- |
-| [![Normaler Klassenraum](../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](projects/ein-leben-mehr/README.md) | [![Veränderter Klassenraum](../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](projects/ein-leben-mehr/README.md) |
+| [![Normaler Klassenraum](../../assets/previews/site/2f1739cc52aaffc9.webp)](projects/ein-leben-mehr/README.md) | [![Veränderter Klassenraum](../../assets/previews/site/c8534499f22cfa15.webp)](projects/ein-leben-mehr/README.md) |
 
 [**Zum Hauptprojekt: Beitrag, Produktion und technische Details →**](projects/ein-leben-mehr/README.md)
 
@@ -42,7 +42,7 @@ Vom Demo-Menü bis zum normalen und veränderten Klassenraum: Environment Art, L
 
 | Ruinenumgebung · Raum & Tageslicht | Abschlussarbeit 2024 · Generative Visuals & Licht |
 | --- | --- |
-| [![Ruinenumgebung · Raum & Tageslicht](../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](projects/abandoned-house/README.md) | [![Abschlussarbeit 2024 · Generative Visuals & Licht](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
+| [![Ruinenumgebung · Raum & Tageslicht](../../assets/previews/site/db545b3269eb0d9c.webp)](projects/abandoned-house/README.md) | [![Abschlussarbeit 2024 · Generative Visuals & Licht](../../assets/previews/site/6a262ddc104eb816.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 | Architekturstruktur, Vordergrundrahmung und Tageslicht schaffen räumliche Tiefe und einen visuellen Schwerpunkt. | Raum aus Rhino/Grasshopper, Visuals aus TouchDesigner und Projektionslicht in UE bilden eine audiovisuelle Umgebung. |
 | [Umgebungsproduktion ansehen →](projects/abandoned-house/README.md) | [Audiovisuelle Arbeit und Umsetzung ansehen →](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 

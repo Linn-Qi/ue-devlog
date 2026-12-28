@@ -48,7 +48,7 @@
 
 人物前倾姿态、手部、斜向延伸的武器和飘动衣料共同建立动势，展示人物表情、服装细节与冷色氛围的处理。这项委托包含三张人物作品，此处选其中一张展示。
 
-[观看成品视频｜Bilibili](https://www.bilibili.com/video/BV1A1LMzUEFN/?spm_id_from=333.1387.homepage.video_card.click)
+[观看成品视频｜Bilibili](https://www.bilibili.com/video/BV1A1LMzUEFN/)
 
 <a id="commission-atmosphere"></a>
 
@@ -58,7 +58,7 @@
 
 以蓝紫色星空、两侧建筑和橙黄色亮区组织画面，人物的侧向姿态及飘动头发连接前景与背景。重点是人物与环境的色彩统一、冷暖对照和光照氛围。
 
-[观看成品视频｜Bilibili](https://www.bilibili.com/video/BV1M84y157ss/?spm_id_from=333.1387.homepage.video_card.click)
+[观看成品视频｜Bilibili](https://www.bilibili.com/video/BV1M84y157ss/)
 
 <a id="watercolour-space"></a>
 
@@ -95,5 +95,3 @@
 ---
 
 [在线作品集](README.md) · [环境构图与色稿](records/environment/composition-and-value-development/README.md) · [灯光与色彩精修](records/environment/focal-detail-and-color-finishing/README.md)
-
-美术作品集 PDF：待补文件或公开链接。

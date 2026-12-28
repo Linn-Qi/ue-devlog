@@ -13,7 +13,6 @@
 <!-- layout:v1:end -->
 
 
-
 Aktualisiert: 2026-12-14. Quellen sind meine aktuelle Schilderung, frühere Produktionsaufzeichnungen und aus Word extrahierte Prozessbilder. Die Produktion umfasst mehrere Phasen; das Kapitel ist thematisch geordnet. Das Dokumentationsdatum ist kein Produktionsdatum.
 
 Die Arbeit begann mit prozeduralen Tischen/Stühlen und Raum-Blockouts. Danach folgten Parameteroberflächen, Houdini Engine, Zufallsbewegung, Raumverformung und Cache-Import. Im Mittelpunkt steht, **wie Modellstruktur, Bauteilidentität, UVs und Bewegung spätere Änderungen beeinflussen**.
@@ -21,7 +20,6 @@ Die Arbeit begann mit prozeduralen Tischen/Stühlen und Raum-Blockouts. Danach f
 Ich legte Produktionsziele fest, erstellte frühe manuelle Node-Experimente, entschied über Parameter und Bildwirkung und prüfte Ergebnisse in Houdini und UE. Später unterstützte Codex beim Schreiben von Python-, Attribute-Wrangle- und Node-Verbindungscode; meine Rückmeldungen führten zu Korrekturen. Diese Unterstützung ersetzt die gestalterischen und technischen Entscheidungen nicht und bestätigt nicht automatisch jeden Versuch.
 
 [Zurück zu den Houdini-Themen](../../../Houdini.md) · [Alle 29 Originalbilder](../../project/2026-12-14-word-process-images/README.md)
-
 
 
 <!-- layout:v1:start -->
@@ -42,7 +40,6 @@ Ich legte Produktionsziele fest, erstellte frühe manuelle Node-Experimente, ent
 <!-- layout:v1:end -->
 
 
-
 <!-- layout:v1:start -->
 <a id="layout-section-1"></a>
 <!-- layout:v1:end -->
@@ -60,7 +57,6 @@ Ich legte Produktionsziele fest, erstellte frühe manuelle Node-Experimente, ent
 - [Nächster Produktionsablauf und aktueller Umfang](#next-time)
 
 <a id="asset-packaging"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -92,9 +88,7 @@ Für die Bedienung in UE übernahm ich die benötigten Parameter in die Asset-Ob
 <!-- layout:v1:end -->
 
 
-
 <a id="session"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -117,7 +111,7 @@ Die Session-Verbindung benötigt eine kompatible Kombination aus Houdini, UE und
 <summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
 <!-- layout:v1:end -->
 
-![IMG021 | UE Message Log: Diagnoseansicht](../../../../../records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png)
+[![IMG021 | UE Message Log: Diagnoseansicht](../../../../../assets/previews/site/d4fbeb8ba3670f74.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png?raw=true)
 
 **IMG021｜UE Message Log: Diagnoseansicht**
 
@@ -126,9 +120,7 @@ Die Session-Verbindung benötigt eine kompatible Kombination aus Houdini, UE und
 <!-- layout:v1:end -->
 
 
-
 <a id="desk-height"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -141,7 +133,7 @@ Eine Kernfunktion war die zufällige Höhenverstellung. Verteilungspunkte steuer
 
 Ich erwähnte zwei Systeme. Ausgeführt wurden in dieser Schilderung die **zufällige Höhensteuerung** und die spätere **zufällige Flug-/Dekonstruktionsbewegung**; entsprechend sind sie hier eingeordnet.
 
-![IMG019 | Tisch/Stuhl-Verteilung und Generierungsnetzwerk in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
+[![IMG019 | Tisch/Stuhl-Verteilung und Generierungsnetzwerk in Houdini](../../../../../assets/previews/site/885eea21e7c5826a.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png?raw=true)
 
 **IMG019｜Tisch/Stuhl-Verteilung und Generierungsnetzwerk in Houdini**
 
@@ -151,14 +143,13 @@ Ich erwähnte zwei Systeme. Ausgeführt wurden in dieser Schilderung die **zufä
 <summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
 <!-- layout:v1:end -->
 
-![IMG022 | Tisch/Stuhl-Streuung mit Parametern und Nodes](../../../../../records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png)
+[![IMG022 | Tisch/Stuhl-Streuung mit Parametern und Nodes](../../../../../assets/previews/site/b3f7b1cf7981a403.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png?raw=true)
 
 **IMG022｜Tisch/Stuhl-Streuung mit Parametern und Nodes**
 
 <!-- layout:v1:start -->
 </details>
 <!-- layout:v1:end -->
-
 
 
 ### Bauteilidentität vor lokalen Änderungen festlegen
@@ -170,13 +161,12 @@ Ich hatte Holz und Metall getrennt mit Kennungen versehen. Nach dem Zusammenfüh
 Künftige Strukturen sollten **Instanzidentität, Bauteilidentität und Materialklassifikation** trennen und vor dem Zusammenführen auf Kollisionen prüfen. Stabile Kennungen, benannte Gruppen und upstream Parameter sind vorübergehenden Punktnummern vorzuziehen. Auch der frühere Rat zu weniger Transform-Nodes meint weniger überlappende, angesammelte Korrekturen, kein Verbot normaler Transform-Nodes.
 
 
-
 <!-- layout:v1:start -->
 <details>
 <summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
 <!-- layout:v1:end -->
 
-![IMG005 | Tisch/Stuhl-Anordnung und Attributtabelle in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png)
+[![IMG005 | Tisch/Stuhl-Anordnung und Attributtabelle in Houdini](../../../../../assets/previews/site/02220f54fe6225ab.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png?raw=true)
 
 **IMG005｜Tisch/Stuhl-Anordnung und Attributtabelle in Houdini**
 
@@ -185,9 +175,7 @@ Künftige Strukturen sollten **Instanzidentität, Bauteilidentität und Material
 <!-- layout:v1:end -->
 
 
-
 <a id="curves"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -202,12 +190,11 @@ Meine Erfahrung mit den Modelliermethoden war gemischt: Wiederholte Unterteilung
 
 **Reverse ändert die Polygon-Eckpunktreihenfolge; Pack bündelt Geometrie.** Die Flächen sind dort umzukehren, wo interne Polygone zugänglich sind; Normalen und Transformationen müssen geprüft werden. Pack repariert nicht automatisch Normalen und entfernt keine Dreiecke.
 
-![IMG006 | Prüfung von Stuhl und Tischbeinen aus niedriger Perspektive in UE](../../../../../records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png)
+[![IMG006 | Prüfung von Stuhl und Tischbeinen aus niedriger Perspektive in UE](../../../../../assets/previews/site/384d8e56b4637e19.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png?raw=true)
 
 **IMG006｜Prüfung von Stuhl und Tischbeinen aus niedriger Perspektive in UE**
 
 <a id="boolean"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -233,7 +220,7 @@ Nach dem Ausschneiden stellte sich eine weitere Frage: Tür/Fenster manuell plat
 ![IMG012 | Türelement und getrennte Wandsegmente](../../../../../records/project/2026-12-14-word-process-images/images/img012-b8dfb64bd1e0.png)
 
 **IMG012｜Türelement und getrennte Wandsegmente**
-![IMG015 | Fensteröffnungen und Parameterbearbeitung](../../../../../records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png)
+[![IMG015 | Fensteröffnungen und Parameterbearbeitung](../../../../../assets/previews/site/8ed64082be66ea62.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png?raw=true)
 
 **IMG015｜Fensteröffnungen und Parameterbearbeitung**
 
@@ -242,11 +229,9 @@ Nach dem Ausschneiden stellte sich eine weitere Frage: Tür/Fenster manuell plat
 <!-- layout:v1:end -->
 
 
-
 Laut meiner Schilderung wurden die dunkelblaue Wand und der weiße Platzhalter in UE geometrisch brauchbar dargestellt. Die Blöcke dienten Experimenten zur Tür-/Fensterplatzierung; einzelne Bilder bestimmen nicht die endgültige Funktion jedes Bauteils. **Die UVs nach Pack waren zu diesem Zeitpunkt noch nicht geprüft.**
 
 Außerdem sah ich mehrere Teilungslinien beziehungsweise eine Triangulierung auf Wänden. Nach Reverse und Pack wirkte das rosa Raumbeispiel besser. Da mehrere Änderungen gemeinsam stattfanden, ist damit nicht bewiesen, dass Pack Dreiecke entfernte. Unsichtbare Teilungslinien belegen keine Quad-Topologie. Geometrie, Normalen, Import-Triangulierung und Viewport-Darstellung müssen getrennt untersucht werden.
-
 
 
 <!-- layout:v1:start -->
@@ -254,7 +239,7 @@ Außerdem sah ich mehrere Teilungslinien beziehungsweise eine Triangulierung auf
 <summary>Weitere Prozessbilder · 2 Bilder · aufklappen</summary>
 <!-- layout:v1:end -->
 
-![IMG014 | Wand- und Tisch/Stuhl-Vorschau in UE](../../../../../records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png)
+[![IMG014 | Wand- und Tisch/Stuhl-Vorschau in UE](../../../../../assets/previews/site/ed650c6d19abb12e.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png?raw=true)
 
 **IMG014｜Wand- und Tisch/Stuhl-Vorschau in UE**
 ![IMG017 | Raum-Asset und Parameteransicht in UE](../../../../../records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png)
@@ -266,9 +251,7 @@ Außerdem sah ich mehrere Teilungslinien beziehungsweise eine Triangulierung auf
 <!-- layout:v1:end -->
 
 
-
 <a id="preview"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -281,12 +264,11 @@ Eine Echtzeitvorschau zwischen Houdini und UE wurde ausprobiert oder erwogen. Di
 
 Für Bildvergleiche sollten Kameraposition, Ausrichtung, Brennweite, Seitenverhältnis und Maßstab möglichst übereinstimmen. Das unterstützt die Beurteilung der Bewegungskomposition, ersetzt aber keine Material-, Licht- oder Leistungsprüfung in der Engine. Bandbreite, CPU, GPU und Speicher wurden in dieser Runde nicht gemessen; ein bestimmter „versteckter Bug“ ist deshalb nicht als Ursache der Verzögerungen nachgewiesen.
 
-![IMG004 | UE-Szene neben dem Houdini-Fenster für Tische/Stühle](../../../../../records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png)
+[![IMG004 | UE-Szene neben dem Houdini-Fenster für Tische/Stühle](../../../../../assets/previews/site/5166a20b657281de.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png?raw=true)
 
 **IMG004｜UE-Szene neben dem Houdini-Fenster für Tische/Stühle**
 
 <a id="animation"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -301,7 +283,7 @@ Zusätzlich versuchte ich einstellbare Kontrollen, etwa höher fliegende Tische 
 
 Meine Priorität ist **prozedurale Steuerung großer Umgebungsbewegungen mit wenigen ausdrücklichen Kontrollen für wichtige Objekte**. Nach der Sichtprüfung Parameter und Version sichern und das Ergebnis cachen, statt wiederholt downstream einzelne Punkte zu bearbeiten. Daraus folgt weder, dass prozedurale Bewegung nie überarbeitet werden darf, noch, dass jedes Objekt vollständig automatisch sein muss.
 
-![IMG024 | Verformungsvorschau von Tischen/Stühlen und Raum in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+[![IMG024 | Verformungsvorschau von Tischen/Stühlen und Raum in Houdini](../../../../../assets/previews/site/7f33685e516607c8.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png?raw=true)
 
 **IMG024｜Verformungsvorschau von Tischen/Stühlen und Raum in Houdini**
 
@@ -311,17 +293,16 @@ Meine Priorität ist **prozedurale Steuerung großer Umgebungsbewegungen mit wen
 <summary>Weitere Prozessbilder · 2 Bilder · aufklappen</summary>
 <!-- layout:v1:end -->
 
-![IMG023 | Dekonstruierter Klassenraum bei warmem Licht](../../../../../records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png)
+[![IMG023 | Dekonstruierter Klassenraum bei warmem Licht](../../../../../assets/previews/site/ea9557d0fc2ad025.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png?raw=true)
 
 **IMG023｜Dekonstruierter Klassenraum bei warmem Licht**
-![IMG027 | Schwebende Bauteile und Klassenraum bei warmem Licht](../../../../../records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png)
+[![IMG027 | Schwebende Bauteile und Klassenraum bei warmem Licht](../../../../../assets/previews/site/b895e7a1d2505c13.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png?raw=true)
 
 **IMG027｜Schwebende Bauteile und Klassenraum bei warmem Licht**
 
 <!-- layout:v1:start -->
 </details>
 <!-- layout:v1:end -->
-
 
 
 ### Cache-Import bedeutet noch keine Gameplay-Integration
@@ -339,7 +320,6 @@ In Substance Painter lässt sich über die Mesh-Aktualisierung eine andere Datei
 <a id="uv"></a>
 
 
-
 <!-- layout:v1:start -->
 <a id="layout-section-9"></a>
 <!-- layout:v1:end -->
@@ -350,7 +330,7 @@ Zum Biegen der Wände experimentierte ich mit Kurven-/Verformungssteuerungen. Be
 
 Ich berichtete von etwa **2 GB** für Stuhlanimationen und **4 GB** für Raumanimationen. Das sind Erinnerungen an unterschiedliche historische Ausgaben, keine neuen Messungen und keine zu addierenden Angaben zur aktuellen Release-Größe. Starke Polygonreduktion beschädigte Silhouetten und Bauteile und ließ Stühle zerbrochen wirken. Eine zufriedenstellende Gesamtbalance von Datenumfang und Bildqualität ist noch nicht nachgewiesen.
 
-![IMG025 | Biegevorschau der Raumstruktur in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+[![IMG025 | Biegevorschau der Raumstruktur in Houdini](../../../../../assets/previews/site/eec3d62f126c2a22.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png?raw=true)
 
 **IMG025｜Biegevorschau der Raumstruktur in Houdini**
 
@@ -363,7 +343,6 @@ Ein Verfahren für einen kurzen Bildtest ist nicht automatisch für ein Echtzeit
 <a id="props"></a>
 
 
-
 <!-- layout:v1:start -->
 <a id="layout-section-10"></a>
 <!-- layout:v1:end -->
@@ -372,7 +351,7 @@ Ein Verfahren für einen kurzen Bildtest ist nicht automatisch für ein Echtzeit
 
 Nach dem Import von Raum und Tischen/Stühlen in UE richtete ich Licht ein und erweiterte über Code Buch-/Papiersysteme und Teile der Buchanimation. Spätere Node-Ansichten zeigen die Asset-Organisation in Zweigen und die Umgebungsbewegungsversuche.
 
-![IMG003 | Klassenraum bei Tageslicht und Tisch/Stuhl-Materialvorschau in UE](../../../../../records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png)
+[![IMG003 | Klassenraum bei Tageslicht und Tisch/Stuhl-Materialvorschau in UE](../../../../../assets/previews/site/af668f923387a46e.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png?raw=true)
 
 **IMG003｜Klassenraum bei Tageslicht und Tisch/Stuhl-Materialvorschau in UE**
 
@@ -382,10 +361,10 @@ Nach dem Import von Raum und Tischen/Stühlen in UE richtete ich Licht ein und e
 <summary>Weitere Prozessbilder · 2 Bilder · aufklappen</summary>
 <!-- layout:v1:end -->
 
-![IMG028 | Tischobjekte, Tisch/Stuhl-Anordnung und Node-Struktur](../../../../../records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png)
+[![IMG028 | Tischobjekte, Tisch/Stuhl-Anordnung und Node-Struktur](../../../../../assets/previews/site/8a56f9d04cd204c5.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png?raw=true)
 
 **IMG028｜Tischobjekte, Tisch/Stuhl-Anordnung und Node-Struktur**
-![IMG029 | Klassenraum-Assets und gegliedertes Node-Netzwerk](../../../../../records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png)
+[![IMG029 | Klassenraum-Assets und gegliedertes Node-Netzwerk](../../../../../assets/previews/site/329b4e9d0da07885.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png?raw=true)
 
 **IMG029｜Klassenraum-Assets und gegliedertes Node-Netzwerk**
 
@@ -394,11 +373,9 @@ Nach dem Import von Raum und Tischen/Stühlen in UE richtete ich Licht ein und e
 <!-- layout:v1:end -->
 
 
-
 Details werden später unter Requisitengenerierung, Anbindung/Bewegung und UV/Materialien geführt. Die vorhandenen Einträge zur [starren Mitführung mit zwei Stash-Referenzen](../2026-12-09-rigid-follow-stash/README.md) und [zufälligen Tisch-Bücherstapelanordnung](../2026-12-09-desktop-books-random/README.md) enthalten abgegrenzte Ergebnisse. Sie bestätigen keine erfolgreiche spätere Boolean-UV-Reparatur der Möbel oder Reparatur der importierten Requisiten im Projekt 120. Deren unvollständiger beziehungsweise gestoppter Status bleibt erhalten.
 
 <a id="early-effects-experiment"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -431,8 +408,6 @@ Zuerst bestimme ich meine Komposition und Absicht. Danach beschreibe ich die gew
 Der wiederverwendbare Ablauf lautet: **eigener Entwurf/Ziel → Beschreibung und Analyse → KI-Referenzen → eigene Bewertung und Auswahl → Houdini-/UE-Versuche → anhand visueller und praktischer Ergebnisse fortsetzen oder stoppen**.
 
 
-
-
 <!-- layout:v1:start -->
 <details>
 <summary>Weitere Prozessbilder · 1 Bilder · aufklappen</summary>
@@ -445,7 +420,6 @@ Der wiederverwendbare Ablauf lautet: **eigener Entwurf/Ziel → Beschreibung und
 <!-- layout:v1:start -->
 </details>
 <!-- layout:v1:end -->
-
 
 
 Mit dieser Ergänzung ist bestätigt, dass die frühere Wolkencollage mit mehreren Ansichten KI-generiert war. Sie wird als KI-Referenz eingeordnet, nicht als meine Handmalerei, finales UE-Rendering oder implementierter Animationseffekt. Sie beschreibt gewünschte Raumverteilung, Farbe und Form. Die neuen UE-Bilder zeigen außerdem Materialtests und eine Verarbeitung von Proxy- zu Static-Meshes. Eine Fortschrittsanzeige von 100% allein bestätigt weder die anschließende Bedienbarkeit des Editors noch abgeschlossene Animations- oder Leistungstests.
@@ -469,14 +443,11 @@ Mit dieser Ergänzung ist bestätigt, dass die frühere Wolkencollage mit mehrer
 <!-- layout:v1:end -->
 
 
-
-
 ### Methoden und sichtbare Ergebnisse
 
 Die bereitgestellten Bilder zeigen mehrere Versuchszweige, keine vollständig geprüfte zusammenhängende Pipeline:
 
 - Auf Punkte kopierte Kugeln wurden über VDB-Umwandlung, Formänderung, Glättung und Rückwandlung in Polygone zu Gruppenformen verarbeitet. Zufallsauswahl und Shortest-Path-Nodes sind ebenfalls sichtbar.
-
 
 
 <!-- layout:v1:start -->
@@ -493,9 +464,7 @@ Die bereitgestellten Bilder zeigen mehrere Versuchszweige, keine vollständig ge
 <!-- layout:v1:end -->
 
 
-
 - Ein weiterer Zweig enthält Voronoi, Remesh, Noise und VDB und zeigt farbige organische Formen.
-
 
 
 <!-- layout:v1:start -->
@@ -512,9 +481,7 @@ Die bereitgestellten Bilder zeigen mehrere Versuchszweige, keine vollständig ge
 <!-- layout:v1:end -->
 
 
-
 - Ein Verbindungsversuch nutzt Nachbarschaftsverbindungen, PolyWire und VDB für netzartige oder verzweigte Strukturen.
-
 
 
 <!-- layout:v1:start -->
@@ -531,9 +498,7 @@ Die bereitgestellten Bilder zeigen mehrere Versuchszweige, keine vollständig ge
 <!-- layout:v1:end -->
 
 
-
 - UE-Bilder zeigen Tests mit dem Klassenraum. In einer Sequencer-Ansicht ist eine Geometry-Cache-Spur namens `air1` zu sehen. Das dokumentiert einen Test, nicht die Abnahme vollständiger Animation, Leistung oder Gameplay-Anbindung.
-
 
 
 <!-- layout:v1:start -->
@@ -548,7 +513,6 @@ Die bereitgestellten Bilder zeigen mehrere Versuchszweige, keine vollständig ge
 <!-- layout:v1:start -->
 </details>
 <!-- layout:v1:end -->
-
 
 
 - Die letzte Wolkencollage ist eine KI-generierte Referenz für seitliche Formen, Mittelweg und Höhenstaffelung, keine eigene Handmalerei oder umgesetzte Wirkung.
@@ -566,7 +530,6 @@ Vor der Ausweitung auf den gesamten Raum sollten Bildwirkung und Rechenkosten an
 Dieser Abschnitt dokumentiert **visuelle Forschung, einen technischen Versuch und eine Stoppentscheidung**, keinen fertigen Effekt und keine bestätigte Leistungsoptimierung.
 
 <a id="next-time"></a>
-
 
 
 <!-- layout:v1:start -->

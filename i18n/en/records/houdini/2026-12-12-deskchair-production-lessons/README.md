@@ -27,7 +27,7 @@ The operations have different roles: **Pack packages geometry; Reverse changes p
 
 The lesson is to **address orientation in the source model before output and verify it in UE**. Diagnosis still depends on winding, normals, and transforms; this is not a rule to Reverse every imported curved surface. This entry records the approach I used, without independently reproducing the cause in this round.
 
-![Houdini desk/chair generation and node network](../../../../../records/houdini/2026-12-12-deskchair-production-lessons/images/01-houdini-deskchair.png)
+[![Houdini desk/chair generation and node network](../../../../../assets/previews/site/372fb03a6dae0700.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/houdini/2026-12-12-deskchair-production-lessons/images/01-houdini-deskchair.png?raw=true)
 
 **Figure 01 | Houdini desk/chair generation and node network.** Shows prototypes, copied layout, and node organization as modeling-stage context. The exact Reverse connection and before/after orientation comparison can be added later.
 
@@ -41,7 +41,7 @@ Each transform should have a clear purpose. Transform is a normal procedural mod
 
 The principle is to **keep prototype structure and transform responsibilities clear so later changes remain manageable**.
 
-![Desk/chair layout and Houdini asset parameters in UE](../../../../../records/houdini/2026-12-12-deskchair-production-lessons/images/02-ue-deskchair-layout.png)
+[![Desk/chair layout and Houdini asset parameters in UE](../../../../../assets/previews/site/8e5c168a5d463859.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/houdini/2026-12-12-deskchair-production-lessons/images/02-ue-deskchair-layout.png?raw=true)
 
 **Figure 02 | Desk/chair layout and Houdini asset parameters in UE.** Records scene adjustment after import and illustrates why source-model controls and scene placement need distinct responsibilities.
 
@@ -55,7 +55,7 @@ Besides the filename, verify **the output location, the source path stored by th
 
 The convention is to **keep output naming and the source-to-asset relationship stable within the same update workflow, then update the existing asset**. `space4` is retained as the spoken base name; the extension, output node, and exact interface can be added when corresponding material is available.
 
-![Houdini assets and a camera preview in the UE level](../../../../../records/houdini/2026-12-12-deskchair-production-lessons/images/03-ue-houdini-camera-preview.png)
+[![Houdini assets and a camera preview in the UE level](../../../../../assets/previews/site/b9a8e80997de95fc.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/houdini/2026-12-12-deskchair-production-lessons/images/03-ue-houdini-camera-preview.png?raw=true)
 
 **Figure 03 | Houdini assets and a camera preview in the UE level.** Shows engine integration, but not the `space4` filename or reimport operation.
 

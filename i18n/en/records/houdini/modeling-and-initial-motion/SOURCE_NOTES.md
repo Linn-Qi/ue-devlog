@@ -13,7 +13,6 @@
 <!-- layout:v1:end -->
 
 
-
 Updated: 2026-12-14. Sources: my account in this conversation, earlier production records, and process images extracted from Word. Production spans several stages; this chapter is organized by topic, not by the date of documentation.
 
 The work began with procedural desks/chairs and room blockouts, then connected parameter exposure, Houdini Engine, random motion, room deformation, and cache import. Its central question is **how model structure, part identity, UVs, and motion affect later changes**.
@@ -21,7 +20,6 @@ The work began with procedural desks/chairs and room blockouts, then connected p
 I defined the production goals, built the early manual node experiments, made parameter and visual decisions, and checked results in Houdini and UE. Codex subsequently assisted with Python, Attribute Wrangle, and node-connection code, with corrections driven by my feedback. Coding assistance does not replace those production decisions or mean that every attempt was validated.
 
 [Back to Houdini topics](../../../Houdini.md) · [All 29 original images](../../project/2026-12-14-word-process-images/README.md)
-
 
 
 <!-- layout:v1:start -->
@@ -41,7 +39,6 @@ I defined the production goals, built the early manual node experiments, made pa
 - [Next production sequence and current scope](#next-time)
 
 <a id="asset-packaging"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -73,9 +70,7 @@ To make the asset adjustable in UE, I promoted the required parameters and confi
 <!-- layout:v1:end -->
 
 
-
 <a id="session"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -98,7 +93,7 @@ Session connectivity depends on a compatible Houdini, UE, and plugin combination
 <summary>More process images · 1 images · expand</summary>
 <!-- layout:v1:end -->
 
-![IMG021 | UE Message Log: diagnostic interface](../../../../../records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png)
+[![IMG021 | UE Message Log: diagnostic interface](../../../../../assets/previews/site/d4fbeb8ba3670f74.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png?raw=true)
 
 **IMG021｜UE Message Log: diagnostic interface**
 
@@ -107,9 +102,7 @@ Session connectivity depends on a compatible Houdini, UE, and plugin combination
 <!-- layout:v1:end -->
 
 
-
 <a id="desk-height"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -122,7 +115,7 @@ One core feature was random height. Distribution points drove desk/chair sets, w
 
 I mentioned two systems. The two developed in this account are **random height control** and the later **random flying/deconstruction motion**, so they are organized that way here.
 
-![IMG019 | Desk/chair distribution and generation network in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
+[![IMG019 | Desk/chair distribution and generation network in Houdini](../../../../../assets/previews/site/885eea21e7c5826a.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png?raw=true)
 
 **IMG019｜Desk/chair distribution and generation network in Houdini**
 
@@ -132,14 +125,13 @@ I mentioned two systems. The two developed in this account are **random height c
 <summary>More process images · 1 images · expand</summary>
 <!-- layout:v1:end -->
 
-![IMG022 | Desk/chair scatter with parameters and nodes](../../../../../records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png)
+[![IMG022 | Desk/chair scatter with parameters and nodes](../../../../../assets/previews/site/b3f7b1cf7981a403.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png?raw=true)
 
 **IMG022｜Desk/chair scatter with parameters and nodes**
 
 <!-- layout:v1:start -->
 </details>
 <!-- layout:v1:end -->
-
 
 
 ### Establish part identity before local edits
@@ -151,13 +143,12 @@ I had assigned identifiers to wood and metal separately. After merging, selectio
 Future designs should distinguish **instance identity, part identity, and material classification**, checking for collisions before merging. Prefer stable identifiers, named groups, and upstream parameters over temporary point numbers. Likewise, the earlier advice to use fewer Transform nodes means reducing overlapping accumulated adjustments, not prohibiting ordinary Transform nodes.
 
 
-
 <!-- layout:v1:start -->
 <details>
 <summary>More process images · 1 images · expand</summary>
 <!-- layout:v1:end -->
 
-![IMG005 | Desk/chair array and attribute table in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png)
+[![IMG005 | Desk/chair array and attribute table in Houdini](../../../../../assets/previews/site/02220f54fe6225ab.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png?raw=true)
 
 **IMG005｜Desk/chair array and attribute table in Houdini**
 
@@ -166,9 +157,7 @@ Future designs should distinguish **instance identity, part identity, and materi
 <!-- layout:v1:end -->
 
 
-
 <a id="curves"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -183,12 +172,11 @@ My experience of the modeling methods was mixed: repeated subdivision of a squar
 
 **Reverse changes polygon winding; Pack packages geometry.** Reverse faces at a stage where the internal polygons are accessible, and check normals and transforms. Pack does not automatically fix normals or remove triangles.
 
-![IMG006 | Low-angle chair and desk-leg inspection in UE](../../../../../records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png)
+[![IMG006 | Low-angle chair and desk-leg inspection in UE](../../../../../assets/previews/site/384d8e56b4637e19.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png?raw=true)
 
 **IMG006｜Low-angle chair and desk-leg inspection in UE**
 
 <a id="boolean"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -214,7 +202,7 @@ After cutting an opening, a new question emerged: should a door/window be placed
 ![IMG012 | Door element and separated wall segments](../../../../../records/project/2026-12-14-word-process-images/images/img012-b8dfb64bd1e0.png)
 
 **IMG012｜Door element and separated wall segments**
-![IMG015 | Window openings and parameter-editing interface](../../../../../records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png)
+[![IMG015 | Window openings and parameter-editing interface](../../../../../assets/previews/site/8ed64082be66ea62.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png?raw=true)
 
 **IMG015｜Window openings and parameter-editing interface**
 
@@ -223,11 +211,9 @@ After cutting an opening, a new question emerged: should a door/window be placed
 <!-- layout:v1:end -->
 
 
-
 In my account, the dark-blue wall and white placeholder displayed successfully in UE at the geometry level. The blocks were used for door/window placement experiments; a single screenshot does not establish every element's final purpose. **UV correctness after Pack had not been checked at that stage.**
 
 I also saw multiple division lines or triangulation across walls. After adding Reverse and Pack, the pink-room example appeared visually improved. Because multiple changes happened together, this does not show that Pack removed triangles. Hidden division lines are not proof of quad topology. Geometry, normals, import triangulation, and viewport display need separate inspection.
-
 
 
 <!-- layout:v1:start -->
@@ -235,7 +221,7 @@ I also saw multiple division lines or triangulation across walls. After adding R
 <summary>More process images · 2 images · expand</summary>
 <!-- layout:v1:end -->
 
-![IMG014 | Wall and desk/chair scene preview in UE](../../../../../records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png)
+[![IMG014 | Wall and desk/chair scene preview in UE](../../../../../assets/previews/site/ed650c6d19abb12e.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png?raw=true)
 
 **IMG014｜Wall and desk/chair scene preview in UE**
 ![IMG017 | Room asset and parameter panel in UE](../../../../../records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png)
@@ -247,9 +233,7 @@ I also saw multiple division lines or triangulation across walls. After adding R
 <!-- layout:v1:end -->
 
 
-
 <a id="preview"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -262,12 +246,11 @@ I tried or considered real-time Houdini–UE preview, but simultaneous evaluatio
 
 For comparison, match camera position, orientation, focal length, aspect ratio, and scene scale as closely as possible. This helps evaluate motion composition, but does not replace engine-side material, lighting, or performance checks. No bandwidth, CPU, GPU, or memory measurements were taken in this round, so a specific hidden bug is not established as the cause of the stalls.
 
-![IMG004 | UE scene alongside the Houdini desk/chair window](../../../../../records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png)
+[![IMG004 | UE scene alongside the Houdini desk/chair window](../../../../../assets/previews/site/5166a20b657281de.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png?raw=true)
 
 **IMG004｜UE scene alongside the Houdini desk/chair window**
 
 <a id="animation"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -282,7 +265,7 @@ I also tried adjustable controls, such as making desks fly higher or chairs trav
 
 My priority is **procedural control for large-scale environment motion, with a few explicit controls for important objects**. Once reviewed, save parameters and a version, then cache the result to reduce repeated downstream point edits. This does not mean procedural motion can never be revised or that every object must be fully automatic.
 
-![IMG024 | Desk/chair and room deformation preview in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+[![IMG024 | Desk/chair and room deformation preview in Houdini](../../../../../assets/previews/site/7f33685e516607c8.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png?raw=true)
 
 **IMG024｜Desk/chair and room deformation preview in Houdini**
 
@@ -292,17 +275,16 @@ My priority is **procedural control for large-scale environment motion, with a f
 <summary>More process images · 2 images · expand</summary>
 <!-- layout:v1:end -->
 
-![IMG023 | Deconstructed classroom under warm lighting](../../../../../records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png)
+[![IMG023 | Deconstructed classroom under warm lighting](../../../../../assets/previews/site/ea9557d0fc2ad025.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png?raw=true)
 
 **IMG023｜Deconstructed classroom under warm lighting**
-![IMG027 | Floating elements and classroom view in warm light](../../../../../records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png)
+[![IMG027 | Floating elements and classroom view in warm light](../../../../../assets/previews/site/b895e7a1d2505c13.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png?raw=true)
 
 **IMG027｜Floating elements and classroom view in warm light**
 
 <!-- layout:v1:start -->
 </details>
 <!-- layout:v1:end -->
-
 
 
 ### Cache import does not complete gameplay integration
@@ -320,7 +302,6 @@ Substance Painter allows selecting a replacement mesh through project mesh-updat
 <a id="uv"></a>
 
 
-
 <!-- layout:v1:start -->
 <a id="layout-section-9"></a>
 <!-- layout:v1:end -->
@@ -331,7 +312,7 @@ I experimented with curve/deformation controls to bend walls. Insufficient segme
 
 I reported chair animation files of about **2 GB** and room animation files of about **4 GB**. These are recollections of different historical outputs, not new measurements or figures to add together as the current release size. Aggressive reduction damaged silhouettes and components, making chairs look broken. A satisfactory overall balance between size and visual quality has not yet been demonstrated.
 
-![IMG025 | Room-structure bending preview in Houdini](../../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+[![IMG025 | Room-structure bending preview in Houdini](../../../../../assets/previews/site/eec3d62f126c2a22.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png?raw=true)
 
 **IMG025｜Room-structure bending preview in Houdini**
 
@@ -344,7 +325,6 @@ A method suitable for a short visual test is not automatically suitable for a re
 <a id="props"></a>
 
 
-
 <!-- layout:v1:start -->
 <a id="layout-section-10"></a>
 <!-- layout:v1:end -->
@@ -353,7 +333,7 @@ A method suitable for a short visual test is not automatically suitable for a re
 
 After importing the room and desks/chairs into UE, I added lighting and used code to expand book/paper systems and some book animation. The later node views show branches organizing assets and the environment-motion experiments.
 
-![IMG003 | Daylit classroom and desk/chair material preview in UE](../../../../../records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png)
+[![IMG003 | Daylit classroom and desk/chair material preview in UE](../../../../../assets/previews/site/af668f923387a46e.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png?raw=true)
 
 **IMG003｜Daylit classroom and desk/chair material preview in UE**
 
@@ -363,10 +343,10 @@ After importing the room and desks/chairs into UE, I added lighting and used cod
 <summary>More process images · 2 images · expand</summary>
 <!-- layout:v1:end -->
 
-![IMG028 | Desktop props, desk/chair layout, and node organization](../../../../../records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png)
+[![IMG028 | Desktop props, desk/chair layout, and node organization](../../../../../assets/previews/site/8a56f9d04cd204c5.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png?raw=true)
 
 **IMG028｜Desktop props, desk/chair layout, and node organization**
-![IMG029 | Classroom assets and organized node network](../../../../../records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png)
+[![IMG029 | Classroom assets and organized node network](../../../../../assets/previews/site/329b4e9d0da07885.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png?raw=true)
 
 **IMG029｜Classroom assets and organized node network**
 
@@ -375,11 +355,9 @@ After importing the room and desks/chairs into UE, I added lighting and used cod
 <!-- layout:v1:end -->
 
 
-
 Further details belong in prop generation, attachment/motion, and UV/material topics. The existing [dual-Stash rigid-follow](../2026-12-09-rigid-follow-stash/README.md) and [desktop book-stack randomization](../2026-12-09-desktop-books-random/README.md) records contain scoped results. They do not establish success for the later desk/chair Boolean UV or 120 imported-prop repairs, which retain their unfinished/stopped status.
 
 <a id="early-effects-experiment"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -412,8 +390,6 @@ I establish my own composition and intent first, then describe the effect and us
 The reusable sequence is **my study/goal → description and analysis → AI-generated references → my evaluation and choices → Houdini/UE experiments → continue or stop based on visual and practical results**.
 
 
-
-
 <!-- layout:v1:start -->
 <details>
 <summary>More process images · 1 images · expand</summary>
@@ -426,7 +402,6 @@ The reusable sequence is **my study/goal → description and analysis → AI-gen
 <!-- layout:v1:start -->
 </details>
 <!-- layout:v1:end -->
-
 
 
 This update confirms that the earlier multi-view cloud collage was AI-generated. It must be labeled as an AI reference, not my painting, a final UE render, or an implemented animated effect. It illustrates intended spatial distribution, color, and form. The newer UE screenshots also show material tests and a proxy-to-static-mesh processing dialog. A displayed 100% progress value alone does not establish editor recovery or completed animation/performance checks.
@@ -450,14 +425,11 @@ This update confirms that the earlier multi-view cloud collage was AI-generated.
 <!-- layout:v1:end -->
 
 
-
-
 ### Methods and visible results
 
 The supplied screenshots show several experimental branches, not a single fully validated pipeline:
 
 - Spheres copied to points, followed by VDB conversion, reshaping, smoothing, and conversion back to polygons produced clustered forms. Random selection and shortest-path nodes are also visible.
-
 
 
 <!-- layout:v1:start -->
@@ -474,9 +446,7 @@ The supplied screenshots show several experimental branches, not a single fully 
 <!-- layout:v1:end -->
 
 
-
 - Another branch includes Voronoi, Remesh, noise, and VDB operations, producing colored organic forms.
-
 
 
 <!-- layout:v1:start -->
@@ -493,9 +463,7 @@ The supplied screenshots show several experimental branches, not a single fully 
 <!-- layout:v1:end -->
 
 
-
 - A connected-form experiment uses adjacency connections, PolyWire, and VDB nodes to explore net-like or branching structures.
-
 
 
 <!-- layout:v1:start -->
@@ -512,9 +480,7 @@ The supplied screenshots show several experimental branches, not a single fully 
 <!-- layout:v1:end -->
 
 
-
 - UE screenshots show classroom integration tests. One Sequencer view contains a Geometry Cache track named `air1`. This records a test, not validated complete animation, performance, or Gameplay.
-
 
 
 <!-- layout:v1:start -->
@@ -529,7 +495,6 @@ The supplied screenshots show several experimental branches, not a single fully 
 <!-- layout:v1:start -->
 </details>
 <!-- layout:v1:end -->
-
 
 
 - The final multi-view cloud collage is an AI-generated reference for side forms, a central route, and height layers, not my painting or an implemented result.
@@ -547,7 +512,6 @@ Before expanding to an entire classroom, evaluate both appearance and computatio
 This section documents **visual exploration, a technical experiment, and a stop decision**, not a delivered final effect or validated performance optimization.
 
 <a id="next-time"></a>
-
 
 
 <!-- layout:v1:start -->

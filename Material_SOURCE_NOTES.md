@@ -20,8 +20,6 @@
 [完整过程与 15 张历史截图](records/environment/texturing-and-look-development/README.md) — Painter 拼贴、UV／材质槽检查、Sampler 取舍与 UE 光照整合；地板闪烁仍未解决。本记录不覆盖后来限定范围的成功或停止决定。
 
 
-
-
 <a id="overview"></a>
 
 ## **概述**
@@ -78,7 +76,7 @@
 项目资产变得更容易维护、修改和优化。
 
 
-<img width="3806" height="1869" alt="屏幕截图 2026-05-22 172227" src="https://github.com/user-attachments/assets/faba5acc-3b49-4279-bf26-27cb3c909ffc" />
+<a href="https://github.com/user-attachments/assets/faba5acc-3b49-4279-bf26-27cb3c909ffc"><img width="960" alt="屏幕截图 2026-05-22 172227" src="assets/previews/site/7a3e684af6eec152.webp" /></a>
 
 ---
 
@@ -125,7 +123,7 @@ Blender 主要用于：
 
 干净的几何显著改善了下游工作流。
 
-<img width="3791" height="1441" alt="屏幕截图 2026-06-01 142555" src="https://github.com/user-attachments/assets/ad647c60-a1e9-44b1-9e9b-876c126f617b" />
+<a href="https://github.com/user-attachments/assets/ad647c60-a1e9-44b1-9e9b-876c126f617b"><img width="960" alt="屏幕截图 2026-06-01 142555" src="assets/previews/site/5d6c84cf7ef5c693.webp" /></a>
 
 ---
 
@@ -171,8 +169,7 @@ Blender 主要用于：
 
 **好的贴图始于好的 UV 布局。**
 
-<img width="925" height="668" alt="屏幕截图 2026-05-15 165902" src="https://github.com/user-attachments/assets/bc03238a-6f92-4205-91d9-b25b34d8adb8" />
-
+<a href="https://github.com/user-attachments/assets/bc03238a-6f92-4205-91d9-b25b34d8adb8"><img width="925" alt="屏幕截图 2026-05-15 165902" src="assets/previews/site/765979d1301f4c53.webp" /></a>
 
 
 ---
@@ -222,7 +219,7 @@ Blender 主要用于：
 形成了可复用的工作流，用于快速制作辅助环境资产。
 
 
-<img width="1614" height="930" alt="屏幕截图 2026-05-21 105336" src="https://github.com/user-attachments/assets/b92a87f9-fd31-42ed-9615-59e18103ce39" />
+<a href="https://github.com/user-attachments/assets/b92a87f9-fd31-42ed-9615-59e18103ce39"><img width="960" alt="屏幕截图 2026-05-21 105336" src="assets/previews/site/e2fbc9b3812c959f.webp" /></a>
 
 ---
 
@@ -267,7 +264,7 @@ Blender 主要用于：
 
 Substance Painter 成为管线中的核心材质制作工具。
 
-<img width="1890" height="992" alt="屏幕截图 2026-05-21 140327" src="https://github.com/user-attachments/assets/71eee27f-323f-44ca-b782-924f0103c3e4" />
+<a href="https://github.com/user-attachments/assets/71eee27f-323f-44ca-b782-924f0103c3e4"><img width="960" alt="屏幕截图 2026-05-21 140327" src="assets/previews/site/28d0df3ec1a3f549.webp" /></a>
 ---
 
 <a id="glass-material-development"></a>
@@ -315,8 +312,8 @@ Substance Painter 成为管线中的核心材质制作工具。
 * 反射调整
 * 室内可读性优化
 
-<img width="1407" height="866" alt="屏幕截图 2026-05-18 132950" src="https://github.com/user-attachments/assets/f21df2e0-ae03-4afa-ad63-f6642ff3a20c" />
-<img width="1909" height="1013" alt="屏幕截图 2026-05-17 153348" src="https://github.com/user-attachments/assets/d30734fe-99f8-4023-8671-79073e462ff6" />
+<a href="https://github.com/user-attachments/assets/f21df2e0-ae03-4afa-ad63-f6642ff3a20c"><img width="960" alt="屏幕截图 2026-05-18 132950" src="assets/previews/site/07ea1929885f4a74.webp" /></a>
+<a href="https://github.com/user-attachments/assets/d30734fe-99f8-4023-8671-79073e462ff6"><img width="960" alt="屏幕截图 2026-05-17 153348" src="assets/previews/site/58dd4b0d70336029.webp" /></a>
 
 ---
 
@@ -390,4 +387,3 @@ Substance Painter 成为管线中的核心材质制作工具。
 近期有两类不同目标：保留既有 SP 贴图所需的旧 UV，以及为三个新增道具建立独立可绘制 UV／Texture Set。桌椅 Boolean 旧 UV 恢复未通过本轮原生安装并已暂停；新增道具方案允许补展，但最新版本仍待本机和 SP 复验，详见[新增道具 UV 记录](records/houdini/2026-12-10-new-props-uv/README.md)。不能将旧材质集重排当作已经完成的修复。
 
 天花板彩云目标是接近 PS 的 Hard Light 效果，已讨论 `Blend_HardLight → Lerp → Base Color`、遮罩、强度、稳定 UV 及色彩处理差异。**这只是方案说明，没有本轮实际 UE／Painter 材质实施或渲染验收**，见[强光混色完整记录](records/unreal/2026-12-11-ceiling-hardlight/README.md)。
-

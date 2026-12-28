@@ -17,7 +17,6 @@
 **FIN21 | 2026-12-11 214003 — Author-selected final normal-classroom image**
 
 
-
 <a id="exterior-depth-nov29-dec03"></a>
 
 ## Background depth and detail refinement
@@ -48,8 +47,8 @@ This environment was developed through an iterative production workflow combinin
 
 The goal was not only to create a visually appealing scene, but also to support narrative delivery, player navigation, and future gameplay interactions.
 
-<img width="1785" height="1057" alt="屏幕截图 2026-05-22 113804" src="https://github.com/user-attachments/assets/e979823a-bf38-489a-a8a3-2e777af62d99" />
-<img width="3208" height="1593" alt="屏幕截图 2026-05-31 163056" src="https://github.com/user-attachments/assets/730fa32b-0bd0-4bd8-a630-4da66ad75dfa" />
+<a href="https://github.com/user-attachments/assets/e979823a-bf38-489a-a8a3-2e777af62d99"><img width="960" alt="屏幕截图 2026-05-22 113804" src="../../assets/previews/site/936246e1018fcf35.webp" /></a>
+<a href="https://github.com/user-attachments/assets/730fa32b-0bd0-4bd8-a630-4da66ad75dfa"><img width="960" alt="屏幕截图 2026-05-31 163056" src="../../assets/previews/site/4bf462eb49a6c469.webp" /></a>
 
 
 ---
@@ -88,7 +87,7 @@ The objective was to validate space and player movement as early as possible.
 
 A playable environment structure was established before asset production began.
 
-<img width="1570" height="1678" alt="屏幕截图 2026-06-01 132706" src="https://github.com/user-attachments/assets/b44578e5-13c7-4a50-b31e-eedab33f29d8" />
+<a href="https://github.com/user-attachments/assets/b44578e5-13c7-4a50-b31e-eedab33f29d8"><img width="960" alt="屏幕截图 2026-06-01 132706" src="../../assets/previews/site/b8c4f74e7ea14e14.webp" /></a>
 
 
 ---
@@ -101,11 +100,11 @@ These images were extracted directly from my uploaded Word document on 2026-12-1
 
 [All 29 images and source index](records/project/2026-12-14-word-process-images/README.md)
 
-![IMG014 | Wall and desk/chair scene preview in UE](../../records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png)
+[![IMG014 | Wall and desk/chair scene preview in UE](../../assets/previews/site/ed650c6d19abb12e.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png?raw=true)
 
 **IMG014｜Wall and desk/chair scene preview in UE** · 534 × 351 px
 
-![IMG003 | Daylit classroom and desk/chair material preview in UE](../../records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png)
+[![IMG003 | Daylit classroom and desk/chair material preview in UE](../../assets/previews/site/af668f923387a46e.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png?raw=true)
 
 **IMG003｜Daylit classroom and desk/chair material preview in UE** · 620 × 306 px
 
@@ -144,9 +143,9 @@ A clear visual language was established before asset integration.
 
 This allowed lighting to become part of the design process rather than a final polish step.
 
-<img width="2893" height="1499" alt="屏幕截图 2026-05-01 164334" src="https://github.com/user-attachments/assets/29368e38-3562-46a7-b587-290bf0bfa5da" />
-<img width="1697" height="1486" alt="屏幕截图 2026-05-01 164218" src="https://github.com/user-attachments/assets/614b42e9-7305-428f-adec-4198f6796cec" />
-<img width="2744" height="1508" alt="屏幕截图 2026-05-01 164425" src="https://github.com/user-attachments/assets/67b92759-9b4a-4111-a507-597f8eb0b8bf" />
+<a href="https://github.com/user-attachments/assets/29368e38-3562-46a7-b587-290bf0bfa5da"><img width="960" alt="屏幕截图 2026-05-01 164334" src="../../assets/previews/site/ac4a2c5fcf94b56e.webp" /></a>
+<a href="https://github.com/user-attachments/assets/614b42e9-7305-428f-adec-4198f6796cec"><img width="960" alt="屏幕截图 2026-05-01 164218" src="../../assets/previews/site/76104c8b1028f61a.webp" /></a>
+<a href="https://github.com/user-attachments/assets/67b92759-9b4a-4111-a507-597f8eb0b8bf"><img width="960" alt="屏幕截图 2026-05-01 164425" src="../../assets/previews/site/a31400b60a8e1342.webp" /></a>
 
 ---
 
@@ -179,7 +178,7 @@ before entering the refinement phase.
 
 A complete environmental prototype was created rapidly, allowing faster iteration and evaluation.
 
-<img width="3037" height="1808" alt="屏幕截图 2026-05-03 211844" src="https://github.com/user-attachments/assets/e27de46d-4e73-4065-bbae-b1370aa3ec19" />
+<a href="https://github.com/user-attachments/assets/e27de46d-4e73-4065-bbae-b1370aa3ec19"><img width="960" alt="屏幕截图 2026-05-03 211844" src="../../assets/previews/site/625ec835059de7b1.webp" /></a>
 
 
 ---
@@ -228,9 +227,9 @@ The project adopted a fully dynamic lighting workflow.
 
 Improved workflow flexibility and faster scene development.
 
-<img width="3278" height="1818" alt="屏幕截图 2026-05-06 135431" src="https://github.com/user-attachments/assets/d97ec700-2a55-4bfa-bcbb-fda60f4300af" />
-<img width="1202" height="691" alt="屏幕截图 2026-05-05 152921" src="https://github.com/user-attachments/assets/71ce9f90-7d4a-451e-ac1d-474d37ec771e" />
-<img width="2582" height="1780" alt="屏幕截图 2026-05-05 115030" src="https://github.com/user-attachments/assets/21eb32e5-92a5-4bdd-bc7e-aa516ebb9e10" />
+<a href="https://github.com/user-attachments/assets/d97ec700-2a55-4bfa-bcbb-fda60f4300af"><img width="960" alt="屏幕截图 2026-05-06 135431" src="../../assets/previews/site/4c19812df6ec37e5.webp" /></a>
+<a href="https://github.com/user-attachments/assets/71ce9f90-7d4a-451e-ac1d-474d37ec771e"><img width="960" alt="屏幕截图 2026-05-05 152921" src="../../assets/previews/site/c8b0be58744831a2.webp" /></a>
+<a href="https://github.com/user-attachments/assets/21eb32e5-92a5-4bdd-bc7e-aa516ebb9e10"><img width="960" alt="屏幕截图 2026-05-05 115030" src="../../assets/previews/site/368560998f4a5390.webp" /></a>
 
 
 ---
@@ -278,7 +277,7 @@ Unreal Engine
 * Limited runtime control
 * Difficult to modify after export
 
-<img width="3773" height="1504" alt="屏幕截图 2026-06-01 133533" src="https://github.com/user-attachments/assets/da156dbf-6073-4b45-812a-9286c81d659a" />
+<a href="https://github.com/user-attachments/assets/da156dbf-6073-4b45-812a-9286c81d659a"><img width="960" alt="屏幕截图 2026-06-01 133533" src="../../assets/previews/site/be220f3d122d95df.webp" /></a>
 
 ---
 
@@ -308,7 +307,7 @@ Small Motion:
 
 This hybrid workflow provided both realism and runtime flexibility.
 
-<img width="2293" height="1611" alt="屏幕截图 2026-06-01 103205" src="https://github.com/user-attachments/assets/80e0bad9-cc66-4ee0-88ff-26ca76cbb5cc" />
+<a href="https://github.com/user-attachments/assets/80e0bad9-cc66-4ee0-88ff-26ca76cbb5cc"><img width="960" alt="屏幕截图 2026-06-01 103205" src="../../assets/previews/site/74ff5f3a8f97b84e.webp" /></a>
 
 
 ---
@@ -349,7 +348,7 @@ Validation areas:
 
 Improved scene stability and reduced debugging time later in production.
 
-<img width="698" height="640" alt="屏幕截图 2026-05-26 093216" src="https://github.com/user-attachments/assets/e70f7420-5355-42a8-8550-79a4976df625" />
+<a href="https://github.com/user-attachments/assets/e70f7420-5355-42a8-8550-79a4976df625"><img width="698" alt="屏幕截图 2026-05-26 093216" src="../../assets/previews/site/d197f120b9f60430.webp" /></a>
 
 
 ---
@@ -371,8 +370,8 @@ Design considerations included:
 The objective was to support storytelling through environmental design rather than relying solely on dialogue or UI.
 
 
-<img width="1472" height="792" alt="屏幕截图 2026-06-01 091652" src="https://github.com/user-attachments/assets/bd195f75-588b-4cf9-823c-a008d400a971" />
-<img width="1186" height="920" alt="屏幕截图 2026-05-12 212707" src="https://github.com/user-attachments/assets/582da198-44b1-48f6-a5ef-805daf117821" />
+<a href="https://github.com/user-attachments/assets/bd195f75-588b-4cf9-823c-a008d400a971"><img width="960" alt="屏幕截图 2026-06-01 091652" src="../../assets/previews/site/497fdc225253dd45.webp" /></a>
+<a href="https://github.com/user-attachments/assets/582da198-44b1-48f6-a5ef-805daf117821"><img width="960" alt="屏幕截图 2026-05-12 212707" src="../../assets/previews/site/a50416076612ae50.webp" /></a>
 
 
 ---
@@ -393,7 +392,6 @@ The environment production process evolved from simple scene assembly into a str
 The final result combines artistic direction with technical implementation to create an interactive narrative environment.
 
 
-
 <a id="2026-12-12-中文补充正常教室与梦境空间"></a>
 
 ## 2026-12-12 Supplement: The Normal Classroom and Dream Space
@@ -409,4 +407,3 @@ The final result combines artistic direction with technical implementation to cr
 Extracted frames from the normal classroom and the deconstructed/floating dream classroom videos were reviewed. Discussion covered the main focal point, silhouette separation, window brightness, secondary highlights, and camera pacing; visual direction reference images were also created as requested. The user found the changes difficult to distinguish. The target was then narrowed to Hard Light blending for the colored clouds on the ceiling.
 
 No UE level, lighting, exposure, material, UV, or animation was changed in this round. “AAA-like” describes the target and assessment of the images shown; it does not certify the production scope or performance of the entire game. See [video review and reference-image feedback](records/unreal/2026-12-11-classroom-visual/README.md).
-

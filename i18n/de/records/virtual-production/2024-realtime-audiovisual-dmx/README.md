@@ -14,7 +14,7 @@ Die Abschlussarbeit verband Architekturform, dynamische Medien und virtuelles Li
 
 [← Portfolio](../../../README.md) · [Prozessübersicht](SOURCE_NOTES.md)
 
-[![Abschlussarbeit: Raum, generative Visuals und Licht](../../../../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/04-original.png)
+[![Abschlussarbeit: Raum, generative Visuals und Licht](../../../../../assets/previews/site/6a262ddc104eb816.webp)](../../../../../records/project/2026-12-14-selected-covers/images/04-original.png)
 
 [Parametrische Raumstruktur](#read-1) · [Generative Medien und Raumprojektion](#read-2) · [DMX-Konfiguration und erste Blueprint-Steuerung](#read-3) · [Ausgabe und übertragbare Methoden](#read-4)
 
@@ -47,7 +47,6 @@ Mit MagicQ und UE DMX untersuchte ich Leuchtennummern, Adressen und Steuerungsbe
 ## Ausgabe und übertragbare Methoden
 
 Wegen Hardwaregrenzen bewahrte ich die Arbeit vor allem als Bildschirmaufnahmen; das Projekt finde ich heute nicht mehr. Geblieben ist die Gewohnheit, Geometrie, Visuals und Licht auf Werkzeuge aufzuteilen und gemeinsam im Raum zu beurteilen. Das wurde eine Grundlage späterer Environment- und Technical-Art-Arbeit.
-
 
 
 ---

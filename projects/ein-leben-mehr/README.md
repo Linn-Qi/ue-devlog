@@ -14,9 +14,9 @@
 
 一个以教室为核心的叙事环境项目。我把日常空间与异变空间作为两种视觉状态，通过构图、灯光、表面材质及程序化运动建立联系。
 
-[![常态教室](../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](../../records/project/2026-12-14-selected-covers/images/03-original.png)
+[![常态教室](../../assets/previews/site/2f1739cc52aaffc9.webp)](../../records/project/2026-12-14-selected-covers/images/03-original.png)
 
-[![异变教室](../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../records/project/2026-12-14-selected-covers/images/02-original.png)
+[![异变教室](../../assets/previews/site/c8534499f22cfa15.webp)](../../records/project/2026-12-14-selected-covers/images/02-original.png)
 
 ## 我的职责
 

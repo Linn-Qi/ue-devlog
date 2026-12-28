@@ -20,7 +20,7 @@
 
 | 本人手绘色稿 | UE 制作阶段 | 选定最终画面 |
 | --- | --- | --- |
-| [![本人手绘色稿](../../project/2026-12-14-uv3-composition/images/01-preview.webp)](../../project/2026-12-14-uv3-composition/images/01-original.png) | [![UE 制作阶段](../../project/2026-12-14-uv3-composition/images/05-preview.webp)](../../project/2026-12-14-uv3-composition/images/05-original.png) | [![选定最终画面](../../project/2026-12-14-selected-covers/images/02-preview.webp)](../../project/2026-12-14-selected-covers/images/02-original.png) |
+| [![本人手绘色稿](../../project/2026-12-14-uv3-composition/images/01-preview.webp)](../../project/2026-12-14-uv3-composition/images/01-original.png) | [![UE 制作阶段](../../project/2026-12-14-uv3-composition/images/05-preview.webp)](../../project/2026-12-14-uv3-composition/images/05-original.png) | [![选定最终画面](../../../assets/previews/site/c8534499f22cfa15.webp)](../../project/2026-12-14-selected-covers/images/02-original.png) |
 
 这组图片展示视觉方向如何落到场景：前景遮挡、倾斜空间和冷暖分区逐步形成层次。机位与布局随制作调整，不是同一帧的严格前后对比。
 
@@ -28,7 +28,7 @@
 
 ## 色彩草图与视觉层级
 
-我在已有空间和动态基础上画色稿，用蓝紫、粉暖和深色块概括画面。这个步骤让我暂时离开零碎材质，先看冷暖分区、亮暗面积和形状走势。色稿不需要把每一把椅子画完，它需要回答整体方向。
+在已有空间与运动方案上绘制色稿，用蓝紫、暖粉和深色块概括冷暖分区、明暗面积与形状走势，再据此确定细节制作方向。
 
 [![用手绘色稿找大关系](../../../records/project/2026-12-14-uv3-composition/images/01-preview.webp)](../../../records/project/2026-12-14-uv3-composition/images/01-original.png)
 
@@ -36,7 +36,7 @@
 
 ## 明度结构与焦点布局
 
-我把画面转成黑白对照，检查亮点是否足够集中、前景轮廓是否清楚，再在黄金分割附近安排主要亮区。弯曲墙面、倾斜家具和前景遮挡一起把视线带向那里。黄金分割是我的构图参考，真正重要的是观看顺序。
+通过灰度对照检查亮区集中度与前景轮廓，在接近黄金分割的位置安排主亮区。弯曲墙体、倾斜家具和遮挡关系共同引导视线，最终取舍以实际观看顺序为准。
 
 [![黑白对照让问题更明显](../../../records/project/2026-12-14-uv3-composition/images/02-preview.webp)](../../../records/project/2026-12-14-uv3-composition/images/02-original.png)
 
@@ -44,10 +44,9 @@
 
 ## 参考分析与场景迭代
 
-后来我用 AI 图像和 Pinterest 素材比较光色与气氛，再回到自己的场景调整。我借鉴建筑图板的拼贴方法，快速试方向，而不是原样复制参考图里的每个物件。细化时继续问：它有没有强化重点，还是又增加了一个争夺注意力的东西？
+用 AI 生成图像与 Pinterest 参考比较光色和氛围，通过建筑图板式拼贴测试方案，再回到三维场景调整。参考用于视觉方向判断，细化以强化原有焦点为目标。
 
 [![AI 生成的光色参考](../../../records/project/2026-12-14-art-and-code-props/images/02-preview.webp)](../../../records/project/2026-12-14-art-and-code-props/images/02-original.png)
-
 
 
 ---

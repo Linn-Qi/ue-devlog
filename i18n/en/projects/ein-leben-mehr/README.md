@@ -14,9 +14,9 @@
 
 A narrative environment project centred on a classroom. I connect its everyday and transformed states through composition, lighting, surface materials and procedural motion.
 
-[![Normal classroom](../../../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/03-original.png)
+[![Normal classroom](../../../../assets/previews/site/2f1739cc52aaffc9.webp)](../../../../records/project/2026-12-14-selected-covers/images/03-original.png)
 
-[![Transformed classroom](../../../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/02-original.png)
+[![Transformed classroom](../../../../assets/previews/site/c8534499f22cfa15.webp)](../../../../records/project/2026-12-14-selected-covers/images/02-original.png)
 
 ## My contribution
 

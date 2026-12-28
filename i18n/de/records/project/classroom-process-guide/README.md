@@ -12,7 +12,7 @@ Dieser Leseweg führt von den Bildern zurück zum Prozess: Komposition, Assets, 
 
 | Normal | Verändert |
 | --- | --- |
-| [![Normaler Klassenraum](../../../../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![Veränderter Klassenraum](../../../../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
+| [![Normaler Klassenraum](../../../../../assets/previews/site/2f1739cc52aaffc9.webp)](../../../../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![Veränderter Klassenraum](../../../../../assets/previews/site/c8534499f22cfa15.webp)](../../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
 
 ## Gestalterische Produktion
 

@@ -20,8 +20,6 @@
 [Ablauf und 15 historische Screenshots](records/environment/texturing-and-look-development/README.md) — Painter-Collage, UV-/Materialprüfung, Sampler-Abwägung und UE-Lichtintegration. Das Bodenflimmern bleibt offen; spätere begrenzte Abnahmen und Stoppentscheidungen bleiben gültig.
 
 
-
-
 <a id="overview"></a>
 
 ## **Überblick**
@@ -78,7 +76,7 @@ Dieser Prozess umfasste:
 Die Projekt-Assets ließen sich leichter warten, ändern und optimieren.
 
 
-<img width="3806" height="1869" alt="屏幕截图 2026-05-22 172227" src="https://github.com/user-attachments/assets/faba5acc-3b49-4279-bf26-27cb3c909ffc" />
+<a href="https://github.com/user-attachments/assets/faba5acc-3b49-4279-bf26-27cb3c909ffc"><img width="960" alt="屏幕截图 2026-05-22 172227" src="../../assets/previews/site/7a3e684af6eec152.webp" /></a>
 
 ---
 
@@ -125,7 +123,7 @@ Schon kleine Modellierungsfehler können später bei der Texturierung und Materi
 
 Saubere Geometrie verbesserte die nachfolgenden Workflows erheblich.
 
-<img width="3791" height="1441" alt="屏幕截图 2026-06-01 142555" src="https://github.com/user-attachments/assets/ad647c60-a1e9-44b1-9e9b-876c126f617b" />
+<a href="https://github.com/user-attachments/assets/ad647c60-a1e9-44b1-9e9b-876c126f617b"><img width="960" alt="屏幕截图 2026-06-01 142555" src="../../assets/previews/site/5d6c84cf7ef5c693.webp" /></a>
 
 ---
 
@@ -171,8 +169,7 @@ Die Materialien wurden leichter steuerbar und die Projektionsworkflows deutlich 
 
 **Eine gute Textur beginnt mit einem guten UV-Layout.**
 
-<img width="925" height="668" alt="屏幕截图 2026-05-15 165902" src="https://github.com/user-attachments/assets/bc03238a-6f92-4205-91d9-b25b34d8adb8" />
-
+<a href="https://github.com/user-attachments/assets/bc03238a-6f92-4205-91d9-b25b34d8adb8"><img width="925" alt="屏幕截图 2026-05-15 165902" src="../../assets/previews/site/765979d1301f4c53.webp" /></a>
 
 
 ---
@@ -222,7 +219,7 @@ Kleine Umgebungs-Assets schnell erstellen, ohne die visuelle Qualität zu beeint
 Ein wiederverwendbarer Workflow zur schnellen Herstellung ergänzender Umgebungs-Assets.
 
 
-<img width="1614" height="930" alt="屏幕截图 2026-05-21 105336" src="https://github.com/user-attachments/assets/b92a87f9-fd31-42ed-9615-59e18103ce39" />
+<a href="https://github.com/user-attachments/assets/b92a87f9-fd31-42ed-9615-59e18103ce39"><img width="960" alt="屏幕截图 2026-05-21 105336" src="../../assets/previews/site/e2fbc9b3812c959f.webp" /></a>
 
 ---
 
@@ -267,7 +264,7 @@ Im Vergleich zu Blender-Materialien:
 
 Substance Painter wurde zum zentralen Werkzeug für die Materialproduktion innerhalb der Pipeline.
 
-<img width="1890" height="992" alt="屏幕截图 2026-05-21 140327" src="https://github.com/user-attachments/assets/71eee27f-323f-44ca-b782-924f0103c3e4" />
+<a href="https://github.com/user-attachments/assets/71eee27f-323f-44ca-b782-924f0103c3e4"><img width="960" alt="屏幕截图 2026-05-21 140327" src="../../assets/previews/site/28d0df3ec1a3f549.webp" /></a>
 ---
 
 <a id="glass-material-development"></a>
@@ -315,8 +312,8 @@ Das endgültige Material brachte Realismus und visuelle Klarheit in Einklang.
 * Abstimmung der Reflexionen
 * Optimierung der Lesbarkeit im Innenraum
 
-<img width="1407" height="866" alt="屏幕截图 2026-05-18 132950" src="https://github.com/user-attachments/assets/f21df2e0-ae03-4afa-ad63-f6642ff3a20c" />
-<img width="1909" height="1013" alt="屏幕截图 2026-05-17 153348" src="https://github.com/user-attachments/assets/d30734fe-99f8-4023-8671-79073e462ff6" />
+<a href="https://github.com/user-attachments/assets/f21df2e0-ae03-4afa-ad63-f6642ff3a20c"><img width="960" alt="屏幕截图 2026-05-18 132950" src="../../assets/previews/site/07ea1929885f4a74.webp" /></a>
+<a href="https://github.com/user-attachments/assets/d30734fe-99f8-4023-8671-79073e462ff6"><img width="960" alt="屏幕截图 2026-05-17 153348" src="../../assets/previews/site/58dd4b0d70336029.webp" /></a>
 
 ---
 
@@ -390,4 +387,3 @@ Während der Produktion ergaben sich mehrere wichtige Erkenntnisse:
 Zuletzt gab es zwei unterschiedliche Ziele: die alten UVs für bestehende SP-Texturen zu erhalten und für drei neue Requisiten eigene bemalbare UVs/Texture Sets einzurichten. Die Wiederherstellung der alten Boolean-UVs von Tischen und Stühlen bestand den nativen Installationslauf dieser Runde nicht und wurde pausiert. Der Ansatz für die neuen Requisiten erlaubt ergänzendes Unwrapping, doch die neueste Version muss weiterhin lokal und in SP erneut geprüft werden; siehe [UV-Aufzeichnung zu den neuen Requisiten](records/houdini/2026-12-10-new-props-uv/README.md). Eine Neuordnung der alten Materialsätze darf nicht als abgeschlossene Reparatur dargestellt werden.
 
 Die farbigen Wolken an der Decke sollen dem Hard-Light-Effekt in PS nahekommen. Besprochen wurden `Blend_HardLight → Lerp → Base Color`, Masken, Stärke, stabile UVs und Unterschiede der Farbverarbeitung. **Dies ist nur eine Beschreibung des Ansatzes; in dieser Runde wurden keine tatsächlichen UE-/Painter-Materialänderungen umgesetzt und keine Renderings abgenommen**; siehe [vollständige Aufzeichnung zur Hard-Light-Mischung](records/unreal/2026-12-11-ceiling-hardlight/README.md).
-

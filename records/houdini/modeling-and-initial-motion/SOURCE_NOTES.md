@@ -13,7 +13,6 @@
 <!-- layout:v1:end -->
 
 
-
 记录更新：2026-12-14。来源为本次口述、此前制作记录及 Word 中提取的过程图。实际制作跨越多个阶段，本页按主题梳理，不把整理日期当成制作日期。
 
 这项研究从程序化桌椅和墙体草模出发，逐步连接参数封装、Houdini Engine、随机运动、房间变形和缓存导入。重点是理解**模型结构、零件身份、UV 和运动如何共同影响后续修改**。
@@ -21,7 +20,6 @@
 我负责制作目标、早期手工节点实验、参数与视觉判断，以及在 Houdini 和 UE 中检查结果；之后由 Codex 协助编写 Python／Attribute Wrangle 和节点连接代码。我也通过反复反馈修正方案。代码辅助不替代这些制作决策，也不代表所有尝试都已验证。
 
 [返回 Houdini 主题入口](../../../Houdini.md) · [全部 29 张原图](../../project/2026-12-14-word-process-images/README.md)
-
 
 
 <!-- layout:v1:start -->
@@ -41,7 +39,6 @@
 - [下次制作顺序与当前边界](#next-time)
 
 <a id="asset-packaging"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -73,9 +70,7 @@
 <!-- layout:v1:end -->
 
 
-
 <a id="session"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -98,7 +93,7 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <summary>更多过程图 · 1 张 · 点击展开</summary>
 <!-- layout:v1:end -->
 
-![IMG021 | UE Message Log：诊断过程界面](../../../records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png)
+[![IMG021 | UE Message Log：诊断过程界面](../../../assets/previews/site/d4fbeb8ba3670f74.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png?raw=true)
 
 **IMG021｜UE Message Log：诊断过程界面**
 
@@ -107,9 +102,7 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <!-- layout:v1:end -->
 
 
-
 <a id="desk-height"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -122,7 +115,7 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 口述提到当时开发了两个系统；本次明确展开的是**高度随机控制**和后续的**随机飞散／解构运动**，暂按这两类整理。
 
-![IMG019 | Houdini 桌椅分布与生成网络](../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
+[![IMG019 | Houdini 桌椅分布与生成网络](../../../assets/previews/site/885eea21e7c5826a.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png?raw=true)
 
 **IMG019｜Houdini 桌椅分布与生成网络**
 
@@ -132,14 +125,13 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <summary>更多过程图 · 1 张 · 点击展开</summary>
 <!-- layout:v1:end -->
 
-![IMG022 | 桌椅散布结果与参数／节点界面](../../../records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png)
+[![IMG022 | 桌椅散布结果与参数／节点界面](../../../assets/previews/site/b3f7b1cf7981a403.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png?raw=true)
 
 **IMG022｜桌椅散布结果与参数／节点界面**
 
 <!-- layout:v1:start -->
 </details>
 <!-- layout:v1:end -->
-
 
 
 ### 零件身份必须早于手动编辑建立
@@ -151,13 +143,12 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 今后的结构设计应把**实例身份、零件身份、材质分类**分开，并在合并前验证身份不会碰撞。尽量通过稳定标识、命名分组和上游参数选择对象；不要把临时点号当成长期身份。之前“少加 Transform”的经验也应理解为减少职责重叠的累积变换，而不是禁止正常的 Transform 节点。
 
 
-
 <!-- layout:v1:start -->
 <details>
 <summary>更多过程图 · 1 张 · 点击展开</summary>
 <!-- layout:v1:end -->
 
-![IMG005 | Houdini 中的桌椅阵列与属性表](../../../records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png)
+[![IMG005 | Houdini 中的桌椅阵列与属性表](../../../assets/previews/site/02220f54fe6225ab.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png?raw=true)
 
 **IMG005｜Houdini 中的桌椅阵列与属性表**
 
@@ -166,9 +157,7 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <!-- layout:v1:end -->
 
 
-
 <a id="curves"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -183,12 +172,11 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 **Reverse 改变面绕序，Pack 打包几何，两者职责不同。** 需要在可访问内部多边形的阶段翻面，并检查法线与变换；Pack 不会自动修复法线或消除三角面。
 
-![IMG006 | UE 中椅子与桌腿的低视角检查](../../../records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png)
+[![IMG006 | UE 中椅子与桌腿的低视角检查](../../../assets/previews/site/384d8e56b4637e19.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png?raw=true)
 
 **IMG006｜UE 中椅子与桌腿的低视角检查**
 
 <a id="boolean"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -214,7 +202,7 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 ![IMG012 | 门体与两侧墙段的拆分预览](../../../records/project/2026-12-14-word-process-images/images/img012-b8dfb64bd1e0.png)
 
 **IMG012｜门体与两侧墙段的拆分预览**
-![IMG015 | 窗洞墙体与参数编辑界面](../../../records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png)
+[![IMG015 | 窗洞墙体与参数编辑界面](../../../assets/previews/site/8ed64082be66ea62.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png?raw=true)
 
 **IMG015｜窗洞墙体与参数编辑界面**
 
@@ -223,11 +211,9 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <!-- layout:v1:end -->
 
 
-
 口述确认深蓝墙体与白色占位构件进入 UE 后在模型层面显示可用；占位块用于门窗位置实验，单张图片不能确定每个构件的最终用途。**当时尚未验证 Pack 之后的 UV 是否正确。**
 
 另一个现象是墙面出现多条分割线／三角化显示。我当时在加入 Reverse 与 Pack 后，看到粉色房间示例的表面显示改善。由于几步处理一起发生，不能据此证明 Pack 删除了三角面，也不能把“看不到分割线”当成拓扑已变成四边面的证据。几何面、法线、导入三角化和视口显示需要分别检查。
-
 
 
 <!-- layout:v1:start -->
@@ -235,7 +221,7 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <summary>更多过程图 · 2 张 · 点击展开</summary>
 <!-- layout:v1:end -->
 
-![IMG014 | UE 中的墙体与桌椅场景预览](../../../records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png)
+[![IMG014 | UE 中的墙体与桌椅场景预览](../../../assets/previews/site/ed650c6d19abb12e.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png?raw=true)
 
 **IMG014｜UE 中的墙体与桌椅场景预览**
 ![IMG017 | UE 中的房间资产与参数面板](../../../records/project/2026-12-14-word-process-images/images/img017-a851ea47f401.png)
@@ -247,9 +233,7 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <!-- layout:v1:end -->
 
 
-
 <a id="preview"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -262,12 +246,11 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 为了比较画面，两端需要尽量匹配机位、朝向、焦距、画幅和尺度；这有助于运动构图判断，但不能替代引擎中的材质、灯光和性能检查。本轮没有测量带宽、CPU、GPU 或内存占用，因此不将卡顿归因于某一个已证实的“隐形 bug”。
 
-![IMG004 | UE 场景与 Houdini 桌椅窗口对照](../../../records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png)
+[![IMG004 | UE 场景与 Houdini 桌椅窗口对照](../../../assets/previews/site/5166a20b657281de.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png?raw=true)
 
 **IMG004｜UE 场景与 Houdini 桌椅窗口对照**
 
 <a id="animation"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -282,7 +265,7 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 我的制作优先级是**让大规模环境运动尽量程序化，关键对象保留少量明确控制**。评审通过后固定参数、保存版本并缓存，减少在下游逐点 Edit 后反复返工；这不是说程序化运动永远不能再调，也不是所有对象都必须完全自动。
 
-![IMG024 | Houdini 中的桌椅与房间变形预览](../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+[![IMG024 | Houdini 中的桌椅与房间变形预览](../../../assets/previews/site/7f33685e516607c8.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png?raw=true)
 
 **IMG024｜Houdini 中的桌椅与房间变形预览**
 
@@ -292,17 +275,16 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <summary>更多过程图 · 2 张 · 点击展开</summary>
 <!-- layout:v1:end -->
 
-![IMG023 | 暖色灯光下的解构教室预览](../../../records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png)
+[![IMG023 | 暖色灯光下的解构教室预览](../../../assets/previews/site/ea9557d0fc2ad025.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png?raw=true)
 
 **IMG023｜暖色灯光下的解构教室预览**
-![IMG027 | 暖光下的悬浮构件与教室画面](../../../records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png)
+[![IMG027 | 暖光下的悬浮构件与教室画面](../../../assets/previews/site/b895e7a1d2505c13.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png?raw=true)
 
 **IMG027｜暖光下的悬浮构件与教室画面**
 
 <!-- layout:v1:start -->
 </details>
 <!-- layout:v1:end -->
-
 
 
 ### 缓存导入成功，不等于游戏逻辑已经接通
@@ -320,7 +302,6 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <a id="uv"></a>
 
 
-
 <!-- layout:v1:start -->
 <a id="layout-section-9"></a>
 <!-- layout:v1:end -->
@@ -331,7 +312,7 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 我报告过椅子动画约 **2 GB**、房间动画约 **4 GB**。这是不同历史输出的体量印象，本轮未重新测量，也不能相加当作当前发行包大小。大幅减面又曾损失轮廓和构件，出现椅子破碎的观感；文件大小与视觉质量之间尚无满意的完整优化结果。
 
-![IMG025 | Houdini 房间结构弯曲预览](../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+[![IMG025 | Houdini 房间结构弯曲预览](../../../assets/previews/site/eec3d62f126c2a22.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png?raw=true)
 
 **IMG025｜Houdini 房间结构弯曲预览**
 
@@ -344,7 +325,6 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <a id="props"></a>
 
 
-
 <!-- layout:v1:start -->
 <a id="layout-section-10"></a>
 <!-- layout:v1:end -->
@@ -353,7 +333,7 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 
 房间和桌椅进入 UE 后，我继续布置灯光，并通过代码扩展书本、纸张系统与部分书本动画。最后的节点图可看到资产按分支组织、桌椅及物件进入运动实验。
 
-![IMG003 | UE 中的日光教室与桌椅材质预览](../../../records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png)
+[![IMG003 | UE 中的日光教室与桌椅材质预览](../../../assets/previews/site/af668f923387a46e.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png?raw=true)
 
 **IMG003｜UE 中的日光教室与桌椅材质预览**
 
@@ -363,10 +343,10 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <summary>更多过程图 · 2 张 · 点击展开</summary>
 <!-- layout:v1:end -->
 
-![IMG028 | 桌面物件、桌椅布局与节点组织](../../../records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png)
+[![IMG028 | 桌面物件、桌椅布局与节点组织](../../../assets/previews/site/8a56f9d04cd204c5.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png?raw=true)
 
 **IMG028｜桌面物件、桌椅布局与节点组织**
-![IMG029 | 教室资产与分类节点网络](../../../records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png)
+[![IMG029 | 教室资产与分类节点网络](../../../assets/previews/site/329b4e9d0da07885.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png?raw=true)
 
 **IMG029｜教室资产与分类节点网络**
 
@@ -375,11 +355,9 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <!-- layout:v1:end -->
 
 
-
 这些内容后续分别整理到道具生成、附着／运动和 UV／材质章节，避免一篇建模章节承担全部细节。已有[双 Stash 刚体跟随](../2026-12-09-rigid-follow-stash/README.md)和[桌面叠书随机摆放](../2026-12-09-desktop-books-random/README.md)的限定范围结果；它们不证明后来的桌椅 Boolean UV 或 120 新道具修复成功，后两项仍按原记录保留未完成／停止状态。
 
 <a id="early-effects-experiment"></a>
-
 
 
 <!-- layout:v1:start -->
@@ -412,8 +390,6 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 可复用的过程为：**本人底稿／目标 → 文字描述与分析 → AI 生成参考 → 本人比较取舍 → Houdini／UE 实验 → 依据视觉与性能结果决定继续或停止。**
 
 
-
-
 <!-- layout:v1:start -->
 <details>
 <summary>更多过程图 · 1 张 · 点击展开</summary>
@@ -426,7 +402,6 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <!-- layout:v1:start -->
 </details>
 <!-- layout:v1:end -->
-
 
 
 本次补充确认了此前多视图气团拼图是 AI 生成参考，因此应明确标注为 AI 参考图，不当作本人手绘、UE 最终渲染或已经实现的动态效果。它展示的是期望的空间分布、色彩和形态。新的 UE 截图还展示材质测试以及代理网格转换为静态网格的处理界面；界面进度显示 100% 也不能单独证明后续编辑器恢复、动画或性能检查完成。
@@ -450,14 +425,11 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <!-- layout:v1:end -->
 
 
-
-
 ### 方法与可见结果
 
 这次提供的截图展示了几条实验分支，而不是一条已经验证完整的连续管线：
 
 - 球体复制到点后，经 VDB 转换、形态调整、平滑和转回多边形，形成团块；网络中还能看到随机选择和最短路径节点。
-
 
 
 <!-- layout:v1:start -->
@@ -474,9 +446,7 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <!-- layout:v1:end -->
 
 
-
 - 另一分支包含 Voronoi、Remesh、噪声与 VDB，形成带色彩变化的有机形态。
-
 
 
 <!-- layout:v1:start -->
@@ -493,9 +463,7 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <!-- layout:v1:end -->
 
 
-
 - 连线形态实验使用相邻连接、PolyWire 与 VDB 等节点，尝试网状或分支结构。
-
 
 
 <!-- layout:v1:start -->
@@ -512,9 +480,7 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <!-- layout:v1:end -->
 
 
-
 - UE 场景截图展示了形态与教室的组合测试；其中一张 Sequencer 画面可见名为 `air1` 的 Geometry Cache 轨道。这只说明有测试记录，不证明完整动画、性能或 Gameplay 已通过。
-
 
 
 <!-- layout:v1:start -->
@@ -529,7 +495,6 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 <!-- layout:v1:start -->
 </details>
 <!-- layout:v1:end -->
-
 
 
 - 最后一张多视图气团拼图是 AI 生成参考，用于表达两侧包围、中央留通道和高度层次，不计作本人手绘或已实现效果。
@@ -547,7 +512,6 @@ Session 连接依赖兼容的 Houdini、UE 和插件组合。遇到连接失败�
 本节记录的是**视觉探索、技术试验和停止决策**，不是最终特效交付，也不作为已经完成性能优化的证明。
 
 <a id="next-time"></a>
-
 
 
 <!-- layout:v1:start -->

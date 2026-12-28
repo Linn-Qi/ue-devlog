@@ -20,7 +20,7 @@ Für den veränderten Klassenraum entwickelte ich mit Farbstudien, Helligkeitsve
 
 | Eigene gemalte Farbstudie | UE-Produktionsstand | Ausgewähltes finales Bild |
 | --- | --- | --- |
-| [![Eigene gemalte Farbstudie](../../../../../records/project/2026-12-14-uv3-composition/images/01-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/01-original.png) | [![UE-Produktionsstand](../../../../../records/project/2026-12-14-uv3-composition/images/05-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/05-original.png) | [![Ausgewähltes finales Bild](../../../../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
+| [![Eigene gemalte Farbstudie](../../../../../records/project/2026-12-14-uv3-composition/images/01-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/01-original.png) | [![UE-Produktionsstand](../../../../../records/project/2026-12-14-uv3-composition/images/05-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/05-original.png) | [![Ausgewähltes finales Bild](../../../../../assets/previews/site/c8534499f22cfa15.webp)](../../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
 
 Die Stadien zeigen die Entwicklung von Vordergrundrahmung, geneigtem Raum und Warm-Kalt-Trennung. Kamera und Anordnung änderten sich während der Produktion; es handelt sich nicht um einen bildgleichen Vorher-Nachher-Vergleich.
 
@@ -47,7 +47,6 @@ Der Schwarzweißvergleich zeigte, ob die helle Fläche gebündelt und Vordergrun
 Später verglich ich KI-Bilder und Pinterest-Referenzen für Licht, Farbe und Atmosphäre und überarbeitete meine Szene. Die Collagepraxis aus Architekturpräsentationen beschleunigte Richtungsversuche, ohne Referenzobjekte vollständig zu kopieren. Jede Verfeinerung sollte den Blickpunkt stärken statt mit ihm zu konkurrieren.
 
 [![KI-generierte Licht- und Farbreferenz](../../../../../records/project/2026-12-14-art-and-code-props/images/02-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/02-original.png)
-
 
 
 ---

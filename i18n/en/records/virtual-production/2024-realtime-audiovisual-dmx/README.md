@@ -14,7 +14,7 @@ My graduation project combined architectural form, dynamic media and virtual lig
 
 [← Portfolio](../../../README.md) · [Process overview](SOURCE_NOTES.md)
 
-[![Graduation project: space, generative visuals and lighting](../../../../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/04-original.png)
+[![Graduation project: space, generative visuals and lighting](../../../../../assets/previews/site/6a262ddc104eb816.webp)](../../../../../records/project/2026-12-14-selected-covers/images/04-original.png)
 
 [Parametric spatial structure](#read-1) · [Generative media and spatial projection](#read-2) · [DMX configuration and early Blueprint control](#read-3) · [Delivery and transferable methods](#read-4)
 
@@ -47,7 +47,6 @@ I explored MagicQ with UE DMX for fixture IDs, addresses and control relationshi
 ## Delivery and transferable methods
 
 Hardware limitations led me to preserve the work mainly through screen recordings; I can no longer locate the project. The lasting lesson was to divide geometry, visuals and lighting across tools and evaluate them together in one space. It became a foundation for later environment and Technical Art work.
-
 
 
 ---

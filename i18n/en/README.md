@@ -26,13 +26,13 @@ I focus on UE5 environment art, lighting and Houdini procedural production, conn
 
 ### 01 · Ein Leben Mehr | Narrative Environments & Real-Time Production
 
-[![Demo menu](../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](projects/ein-leben-mehr/README.md)
+[![Demo menu](../../assets/previews/site/4a5dcc6796f81497.webp)](projects/ein-leben-mehr/README.md)
 
 From the demo menu to the normal classroom and its transformed state: environment art, lighting, surface detail and procedural motion follow a shared composition and colour direction.
 
 | Normal classroom | Transformed classroom |
 | --- | --- |
-| [![Normal classroom](../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](projects/ein-leben-mehr/README.md) | [![Transformed classroom](../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](projects/ein-leben-mehr/README.md) |
+| [![Normal classroom](../../assets/previews/site/2f1739cc52aaffc9.webp)](projects/ein-leben-mehr/README.md) | [![Transformed classroom](../../assets/previews/site/c8534499f22cfa15.webp)](projects/ein-leben-mehr/README.md) |
 
 [**Explore the main project: contribution, production and technical breakdown →**](projects/ein-leben-mehr/README.md)
 
@@ -42,7 +42,7 @@ From the demo menu to the normal classroom and its transformed state: environmen
 
 | Ruined environment · Space & daylight | 2024 graduation project · Generative visuals & lighting |
 | --- | --- |
-| [![Ruined environment · Space & daylight](../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](projects/abandoned-house/README.md) | [![2024 graduation project · Generative visuals & lighting](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
+| [![Ruined environment · Space & daylight](../../assets/previews/site/db545b3269eb0d9c.webp)](projects/abandoned-house/README.md) | [![2024 graduation project · Generative visuals & lighting](../../assets/previews/site/6a262ddc104eb816.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 | Architectural structure, foreground framing and daylight establish spatial depth and a visual focus. | Rhino/Grasshopper space, TouchDesigner visuals and UE projection lighting form an audiovisual environment. |
 | [View environment production →](projects/abandoned-house/README.md) | [View the audiovisual project and implementation →](records/virtual-production/2024-realtime-audiovisual-dmx/README.md) |
 

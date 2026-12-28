@@ -8,7 +8,7 @@
 
 <a id="substance-painter-ai-codec"></a>
 
-# Substance Painter AI Codec
+# Painter 代码辅助材质工作流
 
 <a id="2026-11-26--旧石灰灰泥与-painter-python-工作流"></a>
 
@@ -67,4 +67,3 @@
 - 仓库里的日志使用通用路径与纹理集显示名。实际恢复时以当前 Painter 日志路径为准。
 
 [Adobe Painter 填充图层与投射 API](https://experienceleague.adobe.com/en/docs/substance-3d-dev/painter-python/api/substancepainter-package/layerstack-module/layers-and-effects/fill)
-

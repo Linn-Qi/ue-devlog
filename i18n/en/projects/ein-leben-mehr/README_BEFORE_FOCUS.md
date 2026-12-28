@@ -12,17 +12,17 @@
 
 [← Back to portfolio](../../README.md) · [Capabilities](../../CAPABILITIES.md)
 
-[![Ein Leben Mehr — Demo](../../../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/01-original.png)
+[![Ein Leben Mehr — Demo](../../../../assets/previews/site/4a5dcc6796f81497.webp)](../../../../records/project/2026-12-14-selected-covers/images/01-original.png)
 
 I develop a normal classroom and its transformed space in UE5, connecting environment art, lighting, materials, Houdini procedural assets and Blueprint interaction. Start with the two visual states, then explore production and technical records.
 
 | Normal classroom | Transformed space |
 | --- | --- |
-| [![Normal classroom](../../../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![Transformed classroom](../../../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
+| [![Normal classroom](../../../../assets/previews/site/2f1739cc52aaffc9.webp)](../../../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![Transformed classroom](../../../../assets/previews/site/c8534499f22cfa15.webp)](../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
 
 ### Environment-art showcase
 
-[![Ruined interior](../../../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](../../Environment.md)
+[![Ruined interior](../../../../assets/previews/site/db545b3269eb0d9c.webp)](../../Environment.md)
 
 [Explore environment production →](../../Environment.md)
 
@@ -52,7 +52,7 @@ Spatial composition, lighting and surface colour; asset production and cross-app
 
 **Result and validation** — A historical classroom version restored UVs to animation and exported 40 frames. A later lamp-reference repair evaluated successfully at frame 1 with 0 out-of-range final UV corners. Another upstream lamp edit caused a regression; arbitrary topology changes remain unsupported.
 
-[![Animated UVs: separating reference mapping from live geometry](../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)](../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+[![Animated UVs: separating reference mapping from live geometry](../../../../assets/previews/site/eec3d62f126c2a22.webp)](../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
 
 [Method and production evidence](../../records/houdini/uv-and-material-workflow/README.md) · [Reference repair measurements and subsequent regression](../../records/houdini/2026-12-06-classroom-lights-uv/README.md)
 
@@ -64,7 +64,7 @@ Spatial composition, lighting and surface colour; asset production and cross-app
 
 **Result and validation** — Engine import and Sequencer playback are documented and were used in classroom production. Historical chair and room caches were approximately 2 GB and 4 GB, exposing the production cost of global subdivision and cache size. Gameplay collision for cached motion requires separate handling.
 
-[![Geometry Cache and UE scene integration](../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)](../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+[![Geometry Cache and UE scene integration](../../../../assets/previews/site/7f33685e516607c8.webp)](../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
 
 [Method and production evidence](../../Houdini_SOURCE_NOTES.md#word-20261214-engine)
 

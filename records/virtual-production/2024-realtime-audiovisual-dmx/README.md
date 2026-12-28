@@ -14,7 +14,7 @@
 
 [← 个人作品集](../../../README.md) · [制作过程总览](SOURCE_NOTES.md)
 
-[![毕业作品：空间、生成视觉与灯光联动](../../project/2026-12-14-selected-covers/images/04-preview.webp)](../../project/2026-12-14-selected-covers/images/04-original.png)
+[![毕业作品：空间、生成视觉与灯光联动](../../../assets/previews/site/6a262ddc104eb816.webp)](../../project/2026-12-14-selected-covers/images/04-original.png)
 
 [参数化空间结构](#read-1) · [生成视觉与空间投影](#read-2) · [DMX 配置与初步蓝图控制](#read-3) · [输出方式与方法积累](#read-4)
 
@@ -22,7 +22,7 @@
 
 ## 参数化空间结构
 
-我当时已经在做参数化尝试。Grasshopper 网络把坐标、半径、数量和几何操作连起来，再把相关形体带到 UE。多边形结构、带状形态与桁架一起建立了空间骨架。后来转向 Houdini，是因为它更适合我现在的工作方式，并不是那时还没有开始程序化。
+Grasshopper 网络连接坐标、半径、数量与几何操作，生成多边形、带状形态和桁架，再导入 UE 组织空间。该实践早于后续 Houdini 工作，记录了早期参数化方法。
 
 [![Rhino／Grasshopper 组织空间形体](../../project/2026-12-14-graduation-audiovisual/images/09-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/09-original.png)
 
@@ -30,7 +30,7 @@
 
 ## 生成视觉与空间投影
 
-TouchDesigner 中的噪声、阈值、数学处理和点变换产生粒子与线性图案。我把这些视觉内容放进 UE，尝试投放到墙面、柱体和地面，让图像参与空间构图，而不是只停在一块屏幕里。
+TouchDesigner 通过噪声、阈值、数学处理与点变换生成粒子和线性图案。视觉内容在 UE 中投放至墙面、柱体与地面，参与空间构图。
 
 [![TouchDesigner 制作视觉，UE 组织投影空间](../../project/2026-12-14-graduation-audiovisual/images/05-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/05-original.png)
 
@@ -38,7 +38,7 @@ TouchDesigner 中的噪声、阈值、数学处理和点变换产生粒子与线
 
 ## DMX 配置与初步蓝图控制
 
-我也尝试了 MagicQ 与 UE DMX 的配合，组织灯具编号、地址和控制关系，并接触了初步蓝图。空间里继续试射灯、线束、碎片化影像与冷暖切换。具体协议和同步设置当时没有完整留下，现在保留这些实验的视觉与制作记录。
+尝试 MagicQ 与 UE DMX 配合，设置灯具编号、地址与初步蓝图控制，并测试射灯、光束及冷暖变化。协议与同步设置未完整保存，现有材料仅支持对历史视觉和配置过程的说明。
 
 [![灯具控制、蓝图与不同光色状态](../../project/2026-12-14-graduation-audiovisual/images/04-preview.webp)](../../project/2026-12-14-graduation-audiovisual/images/04-original.png)
 
@@ -46,8 +46,7 @@ TouchDesigner 中的噪声、阈值、数学处理和点变换产生粒子与线
 
 ## 输出方式与方法积累
 
-当时受电脑性能限制，我主要通过录屏保留效果，原工程如今也找不到了。这段经历让我形成了跨软件分工的习惯：形体、视觉和灯光各自制作，再放回同一空间判断。它是后续环境与技术美术研究的一个起点。
-
+受当时硬件限制，输出主要以录屏保存。原工程已遗失，无法重新验证实时同步；截图与录屏保留了形体、视觉和灯光的跨软件制作过程。
 
 
 ---

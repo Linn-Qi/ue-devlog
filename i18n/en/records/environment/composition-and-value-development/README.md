@@ -20,7 +20,7 @@ For the transformed classroom, I used painted studies, value comparisons and sce
 
 | My painted colour study | UE production stage | Selected final image |
 | --- | --- | --- |
-| [![My painted colour study](../../../../../records/project/2026-12-14-uv3-composition/images/01-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/01-original.png) | [![UE production stage](../../../../../records/project/2026-12-14-uv3-composition/images/05-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/05-original.png) | [![Selected final image](../../../../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
+| [![My painted colour study](../../../../../records/project/2026-12-14-uv3-composition/images/01-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/01-original.png) | [![UE production stage](../../../../../records/project/2026-12-14-uv3-composition/images/05-preview.webp)](../../../../../records/project/2026-12-14-uv3-composition/images/05-original.png) | [![Selected final image](../../../../../assets/previews/site/c8534499f22cfa15.webp)](../../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
 
 These stages show how foreground framing, a tilted space and warm/cool separation developed into a scene. Camera and layout evolved during production; this is not a frame-matched before/after comparison.
 
@@ -47,7 +47,6 @@ A black-and-white comparison exposed whether the bright area was focused and the
 I later compared AI-generated and Pinterest references for light, colour and atmosphere, then revised my own scene. Architectural collage habits helped me try directions quickly without copying every reference object. Each refinement had to strengthen the focus rather than compete with it.
 
 [![AI-generated lighting and colour reference](../../../../../records/project/2026-12-14-art-and-code-props/images/02-preview.webp)](../../../../../records/project/2026-12-14-art-and-code-props/images/02-original.png)
-
 
 
 ---

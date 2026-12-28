@@ -16,15 +16,21 @@ I focus on UE5 environment art, lighting and Houdini procedural environments, br
 
 ## Environment art and visual development
 
-**Production problem:** Organizing space, lighting, colour and focal assets into a readable image within limited production time.
+Organizing space, lighting, colour and focal assets into a readable image within limited production time.
 
 Painted colour studies, grayscale checks and architectural collage establish the viewing order. I develop surface textures in Painter and tune lighting and warm/cool relationships in UE. Finishing targets the foreground and focal light areas; distant assets and scenic backdrops are chosen for the shot.
 
 [Paint study, UE iteration and final comparison](records/environment/composition-and-value-development/README.md) · [Environment production](Environment.md)
 
+## Drawing and digital painting
+
+Figure studies, painted portraits, a plaster bust drawing and watercolours document my practice in proportion, value, colour and spatial observation.
+
+[View artwork and commissions](ARTWORK.md)
+
 ## Lighting and material development
 
-**Production focus:** Establishing spatial atmosphere through window light, value hierarchy and warm/cool relationships while keeping focal assets readable.
+Establishing spatial atmosphere through window light, value hierarchy and warm/cool relationships while keeping focal assets readable.
 
 I coordinate lighting and material colour in UE and use Painter for wood, walls and foreground surface detail. Light exposure and camera distance guide finishing effort so texture and reflections support the composition.
 
@@ -32,7 +38,7 @@ I coordinate lighting and material colour in UE and use Painter for wood, walls 
 
 ## Procedural environments and asset pipelines
 
-**Production problem:** Keeping object organization, animation, UVs and export consistent when asset parameters change.
+Keeping object organization, animation, UVs and export consistent when asset parameters change.
 
 I build furniture, classroom shells and props through Houdini component structures, control points, HDA parameters and Python/node rules. I investigate face-corner correspondence between reference UVs and live geometry and bring animation into UE through Geometry Cache. The records include the practical costs of cache size, topology changes and material-slot regressions.
 
@@ -40,15 +46,15 @@ I build furniture, classroom shells and props through Houdini component structur
 
 ## UE Blueprints and real-time scene systems
 
-**Production problem:** Organizing scene states, interaction UI, material transitions and shot playback into reusable systems.
+Organizing scene states, interaction UI, material transitions and shot playback into reusable systems.
 
 The project includes a PlayerController interaction architecture, Blueprint Interface communication, UI state management and Dream System environment transitions. Geometry Cache handles cached animation playback. Implementation and current status are documented in the corresponding technical records.
 
-[Handwritten UI and interaction records](UI_System.md) · [Dream System](Dream_System.md) · [Packaging and deployment](Packaging.md) · [Recent validation results](RECENT_WORK.md)
+[Blueprint interaction and UI](UI_System.md) · [Dream System](Dream_System.md) · [Packaging and deployment](Packaging.md) · [Recent validation results](RECENT_WORK.md)
 
 ## Cross-application visuals and lighting | 2024 graduation project
 
-**Production problem:** Combining parametric space, generative visuals and lighting in one real-time performance environment.
+Combining parametric space, generative visuals and lighting in one real-time performance environment.
 
 Rhino/Grasshopper provided spatial forms, TouchDesigner particle visuals, and UE model integration, media projection and DMX Fixture Patch, alongside experiments with MagicQ lighting control. The case contains **27 original process images**. The original project is lost; recordings and screenshots document the historical result. The exact control protocol and real-time synchronization cannot be rerun from the surviving material.
 

@@ -377,7 +377,7 @@ Diese Bilder wurden am 2026-12-14 direkt aus meinem hochgeladenen Word-Dokument 
 
 **IMG013｜Türwand und Node-Netzwerk** · 655 × 329 px
 
-![IMG015 | Fensteröffnungen und Parameterbearbeitung](../../records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png)
+[![IMG015 | Fensteröffnungen und Parameterbearbeitung](../../assets/previews/site/8ed64082be66ea62.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png?raw=true)
 
 **IMG015｜Fensteröffnungen und Parameterbearbeitung** · 677 × 386 px
 
@@ -1267,23 +1267,23 @@ Diese Bilder wurden am 2026-12-14 direkt aus meinem hochgeladenen Word-Dokument 
 
 [Alle 29 Bilder und Quellenverzeichnis](records/project/2026-12-14-word-process-images/README.md)
 
-![IMG019 | Tisch/Stuhl-Verteilung und Generierungsnetzwerk in Houdini](../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
+[![IMG019 | Tisch/Stuhl-Verteilung und Generierungsnetzwerk in Houdini](../../assets/previews/site/885eea21e7c5826a.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png?raw=true)
 
 **IMG019｜Tisch/Stuhl-Verteilung und Generierungsnetzwerk in Houdini** · 626 × 342 px
 
-![IMG022 | Tisch/Stuhl-Streuung mit Parametern und Nodes](../../records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png)
+[![IMG022 | Tisch/Stuhl-Streuung mit Parametern und Nodes](../../assets/previews/site/b3f7b1cf7981a403.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png?raw=true)
 
 **IMG022｜Tisch/Stuhl-Streuung mit Parametern und Nodes** · 569 × 273 px
 
-![IMG028 | Tischobjekte, Tisch/Stuhl-Anordnung und Node-Struktur](../../records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png)
+[![IMG028 | Tischobjekte, Tisch/Stuhl-Anordnung und Node-Struktur](../../assets/previews/site/8a56f9d04cd204c5.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png?raw=true)
 
 **IMG028｜Tischobjekte, Tisch/Stuhl-Anordnung und Node-Struktur** · 1268 × 808 px
 
-![IMG029 | Klassenraum-Assets und gegliedertes Node-Netzwerk](../../records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png)
+[![IMG029 | Klassenraum-Assets und gegliedertes Node-Netzwerk](../../assets/previews/site/329b4e9d0da07885.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png?raw=true)
 
 **IMG029｜Klassenraum-Assets und gegliedertes Node-Netzwerk** · 1267 × 817 px
 
-![IMG005 | Tisch/Stuhl-Anordnung und Attributtabelle in Houdini](../../records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png)
+[![IMG005 | Tisch/Stuhl-Anordnung und Attributtabelle in Houdini](../../assets/previews/site/02220f54fe6225ab.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png?raw=true)
 
 **IMG005｜Tisch/Stuhl-Anordnung und Attributtabelle in Houdini** · 706 × 363 px
 
@@ -1495,19 +1495,19 @@ Diese Bilder wurden am 2026-12-14 direkt aus meinem hochgeladenen Word-Dokument 
 
 [Alle 29 Bilder und Quellenverzeichnis](records/project/2026-12-14-word-process-images/README.md)
 
-![IMG002 | Houdini-Asset und Grundgeometrie in UE](../../records/project/2026-12-14-word-process-images/images/img002-6143351455d8.png)
+[![IMG002 | Houdini-Asset und Grundgeometrie in UE](../../assets/previews/site/ea23b5285e71fd58.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img002-6143351455d8.png?raw=true)
 
 **IMG002｜Houdini-Asset und Grundgeometrie in UE** · 583 × 344 px
 
-![IMG020 | Tisch/Stuhl-Anordnung und Anzeigefarben in UE](../../records/project/2026-12-14-word-process-images/images/img020-a4e23a6121e6.png)
+[![IMG020 | Tisch/Stuhl-Anordnung und Anzeigefarben in UE](../../assets/previews/site/5f4b6ff5b96abaea.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img020-a4e23a6121e6.png?raw=true)
 
 **IMG020｜Tisch/Stuhl-Anordnung und Anzeigefarben in UE** · 577 × 310 px
 
-![IMG004 | UE-Szene neben dem Houdini-Fenster für Tische/Stühle](../../records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png)
+[![IMG004 | UE-Szene neben dem Houdini-Fenster für Tische/Stühle](../../assets/previews/site/5166a20b657281de.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png?raw=true)
 
 **IMG004｜UE-Szene neben dem Houdini-Fenster für Tische/Stühle** · 645 × 327 px
 
-![IMG006 | Prüfung von Stuhl und Tischbeinen aus niedriger Perspektive in UE](../../records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png)
+[![IMG006 | Prüfung von Stuhl und Tischbeinen aus niedriger Perspektive in UE](../../assets/previews/site/384d8e56b4637e19.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png?raw=true)
 
 **IMG006｜Prüfung von Stuhl und Tischbeinen aus niedriger Perspektive in UE** · 427 × 410 px
 
@@ -1519,7 +1519,7 @@ Diese Bilder wurden am 2026-12-14 direkt aus meinem hochgeladenen Word-Dokument 
 
 **IMG007｜Houdini-Einträge in der UE-Plugin-Liste** · 611 × 365 px
 
-![IMG021 | UE Message Log: Diagnoseansicht](../../records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png)
+[![IMG021 | UE Message Log: Diagnoseansicht](../../assets/previews/site/d4fbeb8ba3670f74.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png?raw=true)
 
 **IMG021｜UE Message Log: Diagnoseansicht** · 594 × 346 px
 
@@ -1603,9 +1603,6 @@ Gesperrte UVs sollen erneutes Unwrap pro Frame vermeiden. Zuerst Cook- und Schre
 Dieses Prinzip wurde in der oben beschriebenen erfolgreichen Klassenzimmerreparatur angewandt: UVs auf der ausgewählten Low-Poly-Quelle erzeugen, vor ursprünglicher Unterteilung und Verformung anhand der Zuordnung in reguläres UV zurückschreiben und zwischen Animationsframes nicht erneut abwickeln. Bei künftigen Änderungen an der Quelltopologie die Zuordnung erneut prüfen.
 
 Wenn Wände pro Frame Boolean, Schnitte oder neue Flächen erhalten, zuerst stabile Teilbereiche, vorgeschnittene Modelle oder eine prüfbare Zuordnung entwerfen. **UVs eines eingefrorenen Frames dürfen nicht einfach in Vertex-Reihenfolge auf wechselnde Topologie kopiert werden.**
-
-
-
 
 
 </details>

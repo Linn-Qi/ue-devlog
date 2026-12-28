@@ -16,15 +16,21 @@ Mein Schwerpunkt liegt auf UE5-Environment-Art, Licht und prozeduralen Houdini-U
 
 ## Environment Art und visuelle Entwicklung
 
-**Produktionsproblem:** Raum, Licht, Farbe und wichtige Assets in begrenzter Produktionszeit zu einem lesbaren Bild organisieren.
+Raum, Licht, Farbe und wichtige Assets in begrenzter Produktionszeit zu einem lesbaren Bild organisieren.
 
 Gemalte Farbstudien, Graustufenprüfungen und architektonische Collagen legen die Blickführung fest. Oberflächentexturen entstehen in Painter; Licht und Warm-Kalt-Verhältnisse werden in UE abgestimmt. Die Ausarbeitung konzentriert sich auf Vordergrund und Hauptlichtbereiche; entfernte Assets und Kulissen richten sich nach dem Kamerabild.
 
 [Farbstudie, UE-Iteration und finales Bild](records/environment/composition-and-value-development/README.md) · [Umgebungsproduktion](Environment.md)
 
+## Zeichnung und digitale Malerei
+
+Figurenstudien, gemalte Porträts, eine Gipsbüstenzeichnung und Aquarelle dokumentieren meine Praxis in Proportion, Helligkeit, Farbe und räumlicher Beobachtung.
+
+[Zeichnungen und Auftragsarbeiten ansehen](ARTWORK.md)
+
 ## Licht- und Materialentwicklung
 
-**Produktionsschwerpunkt:** Raumwirkung durch Fensterlicht, Helligkeitshierarchie und Warm-Kalt-Beziehungen entwickeln und wichtige Assets lesbar halten.
+Raumwirkung durch Fensterlicht, Helligkeitshierarchie und Warm-Kalt-Beziehungen entwickeln und wichtige Assets lesbar halten.
 
 In UE stimme ich Licht und Materialfarbe ab; Painter dient den Details von Holz, Wänden und Vordergrundoberflächen. Beleuchtung und Kameradistanz bestimmen den Ausarbeitungsaufwand, damit Texturen und Reflexionen die Komposition unterstützen.
 
@@ -32,7 +38,7 @@ In UE stimme ich Licht und Materialfarbe ab; Painter dient den Details von Holz,
 
 ## Prozedurale Umgebungen und Asset-Pipelines
 
-**Produktionsproblem:** Objektorganisation, Animation, UVs und Export bei geänderten Asset-Parametern konsistent halten.
+Objektorganisation, Animation, UVs und Export bei geänderten Asset-Parametern konsistent halten.
 
 Möbel, Raumhüllen und Requisiten entstehen aus Houdini-Komponenten, Kontrollpunkten, HDA-Parametern und Python-/Node-Regeln. Ich untersuche die Zuordnung von Flächenecken zwischen UV-Referenz und dynamischer Geometrie und übernehme Animationen per Geometry Cache in UE. Die Aufzeichnungen enthalten auch die praktischen Kosten großer Caches, Topologieänderungen und Rückfälle bei Materialslots.
 
@@ -40,15 +46,15 @@ Möbel, Raumhüllen und Requisiten entstehen aus Houdini-Komponenten, Kontrollpu
 
 ## UE-Blueprints und Echtzeit-Szenensysteme
 
-**Produktionsproblem:** Szenenzustände, Interaktions-UI, Materialübergänge und Kamerawiedergabe als wiederverwendbare Systeme organisieren.
+Szenenzustände, Interaktions-UI, Materialübergänge und Kamerawiedergabe als wiederverwendbare Systeme organisieren.
 
 Das Projekt umfasst eine PlayerController-Interaktionsarchitektur, Kommunikation über Blueprint Interfaces, UI-Zustandsverwaltung und Umgebungsübergänge mit Dream System. Geometry Cache übernimmt die Wiedergabe gecachter Animationen. Implementierung und aktueller Stand stehen in den jeweiligen technischen Aufzeichnungen.
 
-[Handgeschriebene UI- und Interaktionsdokumentation](UI_System.md) · [Dream System](Dream_System.md) · [Paketierung und Bereitstellung](Packaging.md) · [Aktuelle Prüfergebnisse](RECENT_WORK.md)
+[Blueprint-Interaktion und UI](UI_System.md) · [Dream System](Dream_System.md) · [Paketierung und Bereitstellung](Packaging.md) · [Aktuelle Prüfergebnisse](RECENT_WORK.md)
 
 ## Softwareübergreifende Visuals und Licht | Abschlussarbeit 2024
 
-**Produktionsproblem:** Parametrischen Raum, generative Visuals und Licht in einer Echtzeit-Ausstellungsumgebung zusammenführen.
+Parametrischen Raum, generative Visuals und Licht in einer Echtzeit-Ausstellungsumgebung zusammenführen.
 
 Rhino/Grasshopper lieferte Raumformen, TouchDesigner die Partikelvisuals und UE die Modellintegration, Medienprojektion sowie DMX Fixture Patch. Hinzu kamen Versuche mit MagicQ-Lichtsteuerung. Der Fall enthält **27 originale Prozessbilder**. Das Originalprojekt ist verloren; Aufzeichnungen und Screenshots dokumentieren das historische Ergebnis. Das genaue Steuerprotokoll und die Echtzeitsynchronisation lassen sich mit dem erhaltenen Material nicht erneut ausführen.
 

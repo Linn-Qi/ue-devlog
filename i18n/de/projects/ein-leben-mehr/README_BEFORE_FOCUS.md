@@ -12,17 +12,17 @@
 
 [← Zurück zum Portfolio](../../README.md) · [Kompetenzen](../../CAPABILITIES.md)
 
-[![Ein Leben Mehr — Demo](../../../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/01-original.png)
+[![Ein Leben Mehr — Demo](../../../../assets/previews/site/4a5dcc6796f81497.webp)](../../../../records/project/2026-12-14-selected-covers/images/01-original.png)
 
 Ich entwickle einen normalen Klassenraum und seinen veränderten Zustand in UE5 und verbinde Environment Art, Licht, Materialien, prozedurale Houdini-Assets und Blueprint-Interaktion. Zuerst die beiden Bildzustände, danach Produktion und Technik nach Interesse.
 
 | Normaler Klassenraum | Veränderter Raum |
 | --- | --- |
-| [![Normaler Klassenraum](../../../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![Veränderter Klassenraum](../../../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
+| [![Normaler Klassenraum](../../../../assets/previews/site/2f1739cc52aaffc9.webp)](../../../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![Veränderter Klassenraum](../../../../assets/previews/site/c8534499f22cfa15.webp)](../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
 
 ### Environment-Art-Präsentation
 
-[![Ruinenraum](../../../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](../../Environment.md)
+[![Ruinenraum](../../../../assets/previews/site/db545b3269eb0d9c.webp)](../../Environment.md)
 
 [Zur Umgebungsproduktion →](../../Environment.md)
 
@@ -52,7 +52,7 @@ Raumkomposition, Licht und Oberflächenfarbe; Assetproduktion und softwareüberg
 
 **Ergebnis und Prüfung** — Eine historische Raumversion verband korrekte UVs wieder mit der Animation und exportierte 40 Frames. Eine spätere Reparatur der Lampenreferenz wurde lokal bei Frame 1 mit 0 UV-Ecken außerhalb des Bereichs ausgewertet. Eine erneute Änderung der vorgelagerten Lampenposition führte zu einem Rückfall; beliebige Topologieänderungen werden damit nicht abgedeckt.
 
-[![Animierte UVs: Referenzabbildung und dynamische Geometrie trennen](../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)](../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+[![Animierte UVs: Referenzabbildung und dynamische Geometrie trennen](../../../../assets/previews/site/eec3d62f126c2a22.webp)](../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
 
 [Methode und Produktionsnachweise](../../records/houdini/uv-and-material-workflow/README.md) · [Messwerte der Referenzreparatur und späterer Rückfall](../../records/houdini/2026-12-06-classroom-lights-uv/README.md)
 
@@ -64,7 +64,7 @@ Raumkomposition, Licht und Oberflächenfarbe; Assetproduktion und softwareüberg
 
 **Ergebnis und Prüfung** — Engine-Import und Sequencer-Wiedergabe sind dokumentiert und wurden für den Klassenraum verwendet. Historische Stuhl- und Raum-Caches lagen bei etwa 2 GB und 4 GB und machten die Produktionskosten globaler Unterteilung und großer Caches sichtbar. Gameplay-Kollision für Cache-Animation muss separat behandelt werden.
 
-[![Geometry Cache und UE-Szenenintegration](../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)](../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+[![Geometry Cache und UE-Szenenintegration](../../../../assets/previews/site/7f33685e516607c8.webp)](../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
 
 [Methode und Produktionsnachweise](../../Houdini_SOURCE_NOTES.md#word-20261214-engine)
 

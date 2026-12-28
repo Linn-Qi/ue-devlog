@@ -35,7 +35,7 @@ Furniture tops and supporting structures were organized separately. Distribution
 
 Animation also needed to retain each component's association with its furniture set. Extensive Pack/Transform nesting and point-number dependencies increased maintenance cost. Stable object identity, clear transform hierarchy and explicit control responsibilities became priorities. Pack handles geometry representation; Subnet organizes the network.
 
-[![System design: structure, controls and motion](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
+[![System design: structure, controls and motion](../../../../../assets/previews/site/885eea21e7c5826a.webp)](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
 
 <a id="pro-3"></a>
 
@@ -55,7 +55,7 @@ Procedural motion drove furniture scattering, with explicit controls for importa
 
 This was a scene-animation path. Gameplay collision, physics and interaction require their own implementation. Scene FPS, cache sampling and playback rate also need consistent time handling to avoid overlapping manual and procedural drivers.
 
-[![Animation and cache delivery](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+[![Animation and cache delivery](../../../../../assets/previews/site/7f33685e516607c8.webp)](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
 
 <a id="pro-5"></a>
 
@@ -65,7 +65,7 @@ Wall bending required segmentation, but subdividing the entire asset increased g
 
 The resulting priority was to plan deformation regions, low-density references and UVs before detail, and restrict subdivision to necessary geometry.
 
-[![Performance constraints and decisions](../../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)](../../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+[![Performance constraints and decisions](../../../../../assets/previews/site/eec3d62f126c2a22.webp)](../../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
 
 <a id="pro-6"></a>
 

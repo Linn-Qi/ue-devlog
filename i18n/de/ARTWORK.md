@@ -38,7 +38,7 @@ Hell-Dunkel-Beziehungen formen Kopf, Locken, Gewand und Sockel. Der Hintergrund 
 
 ## 02 · Bezahlte Auftragsillustrationen für Musik
 
-Zwei bezahlte Malaufträge für Musikwerke. Mein Beitrag war die Illustration. Die folgenden Abbildungen sind Screenshots aus den fertigen Videos und verlinken zu diesen.
+Zwei bezahlte Malaufträge für Musikwerke. Mein Beitrag war die Illustration. Die Abbildungen stammen aus den fertigen Videos; die zugehörigen Videolinks stehen jeweils darunter.
 
 <a id="commission-character-series"></a>
 
@@ -48,7 +48,7 @@ Zwei bezahlte Malaufträge für Musikwerke. Mein Beitrag war die Illustration. D
 
 Die nach vorn geneigte Haltung, Hände, eine diagonale Waffe und wehender Stoff erzeugen Bewegung. Im Mittelpunkt stehen Ausdruck, Kostümdetails und kühle Atmosphäre. Der Auftrag umfasste drei Figurenillustrationen; hier ist eine davon zu sehen.
 
-[Fertiges Video ansehen | Bilibili](https://www.bilibili.com/video/BV1A1LMzUEFN/?spm_id_from=333.1387.homepage.video_card.click)
+[Fertiges Video ansehen | Bilibili](https://www.bilibili.com/video/BV1A1LMzUEFN/)
 
 <a id="commission-atmosphere"></a>
 
@@ -58,7 +58,7 @@ Die nach vorn geneigte Haltung, Hände, eine diagonale Waffe und wehender Stoff 
 
 Ein blauvioletter Himmel, seitliche Gebäude und ein orangegelber Lichtbereich gliedern die Komposition. Körperhaltung und wehendes Haar verbinden Vorder- und Hintergrund. Schwerpunkte sind die farbliche Verbindung von Figur und Umgebung sowie die Lichtstimmung.
 
-[Fertiges Video ansehen | Bilibili](https://www.bilibili.com/video/BV1M84y157ss/?spm_id_from=333.1387.homepage.video_card.click)
+[Fertiges Video ansehen | Bilibili](https://www.bilibili.com/video/BV1M84y157ss/)
 
 <a id="watercolour-space"></a>
 
@@ -95,5 +95,3 @@ Ein Graustufendrache, ein treppenartiger Raum und goldene Textmarkierungen glied
 ---
 
 [Online-Portfolio](README.md) · [Umgebungskomposition](records/environment/composition-and-value-development/README.md) · [Licht und Farbe](records/environment/focal-detail-and-color-finishing/README.md)
-
-Kunstportfolio als PDF: Datei oder öffentlicher Link wird ergänzt.

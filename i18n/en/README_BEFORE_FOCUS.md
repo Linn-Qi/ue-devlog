@@ -31,7 +31,7 @@ I bring a background in lighting and spatial design to games and real-time 3D, c
 
 **Main project | Narrative environments and real-time Technical Art**
 
-[![Ein Leben Mehr — Demo](../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](projects/ein-leben-mehr/README.md)
+[![Ein Leben Mehr — Demo](../../assets/previews/site/4a5dcc6796f81497.webp)](projects/ein-leben-mehr/README.md)
 
 
 **Deliverables:** Procedural classroom generation · Deformation and UV pipeline · Unreal Engine integration
@@ -46,7 +46,7 @@ A normal classroom and transformed dream space: composition, lighting, materials
 
 **2024 graduation project | Earlier case study**
 
-[![Golden audiovisual space](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+[![Golden audiovisual space](../../assets/previews/site/6a262ddc104eb816.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
 Independent early research combining Rhino/Grasshopper forms, TouchDesigner particle visuals and UE spatial projection with MagicQ/DMX fixture organization. Includes 27 original process images.
 
@@ -56,7 +56,6 @@ Independent early research combining Rhino/Grasshopper forms, TouchDesigner part
 
 <details>
 <summary>Further research: MetaHuman portrait and facial control</summary>
-
 
 
 ### 03 · MetaHuman portrait and facial control

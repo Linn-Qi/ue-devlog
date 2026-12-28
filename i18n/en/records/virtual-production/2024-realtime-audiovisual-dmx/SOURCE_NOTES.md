@@ -10,7 +10,7 @@
 
 > Historical graduation project · optional further reading
 
-[![Author-selected golden-space cover](../../../../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/04-original.png)
+[![Author-selected golden-space cover](../../../../../assets/previews/site/6a262ddc104eb816.webp)](../../../../../records/project/2026-12-14-selected-covers/images/04-original.png)
 
 **Selected cover | Golden space, figure silhouette and polygonal structure**
 

@@ -16,7 +16,7 @@ Narrative Environment & Technical Art Project (UE5)
 
 ## Capabilities and portfolio reading paths
 
-[Procedural environments, real-time technical art, and Cinematic production](CAPABILITIES.md): the transition from Cinematic research to game and engine development, organized into game/engine, lighting, digital humans, and film storytelling, with XR/VR as a cross-disciplinary application.
+[Procedural environments, real-time technical art, and Cinematic production](CAPABILITIES.md): responsibilities in environment art, lighting, procedural production and real-time systems, linked to the relevant work and verification records.
 
 <a id="最新中文完整复盘2026-12-12"></a>
 
@@ -130,11 +130,11 @@ Dream-state material blending
 
 <a id="substance-painter-ai-codec"></a>
 
-### Substance Painter AI Codec
+### Code-assisted Painter material workflow
 
 A technical log covering aged lime plaster, the Painter Python console, project recovery after missing textures, and collaboration with AI.
 
-[View the Substance Painter AI Codec Workflow](Substance_Painter_AI_Codec.md)
+[View the Code-assisted Painter material workflow Workflow](Substance_Painter_AI_Codec.md)
 
 <a id="houdini"></a>
 

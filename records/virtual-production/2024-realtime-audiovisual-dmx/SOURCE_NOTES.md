@@ -10,7 +10,7 @@
 
 > 历史毕业作品 · 可选补充阅读
 
-[![作者选定的金色空间封面](../../project/2026-12-14-selected-covers/images/04-preview.webp)](../../project/2026-12-14-selected-covers/images/04-original.png)
+[![作者选定的金色空间封面](../../../assets/previews/site/6a262ddc104eb816.webp)](../../project/2026-12-14-selected-covers/images/04-original.png)
 
 **作者选定封面｜金色空间、人物剪影与多边形结构**
 

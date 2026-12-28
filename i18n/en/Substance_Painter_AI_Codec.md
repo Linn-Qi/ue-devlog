@@ -8,7 +8,7 @@
 
 <a id="substance-painter-ai-codec"></a>
 
-# Substance Painter AI Codec
+# Code-assisted Painter material workflow
 
 <a id="2026-11-26--旧石灰灰泥与-painter-python-工作流"></a>
 

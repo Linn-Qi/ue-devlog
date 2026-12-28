@@ -21,7 +21,6 @@
 **FIN22 | 2026-12-11 220359 — DaVinci Resolve 中的异变教室与后期**
 
 
-
 <a id="lookdev-nov23-28"></a>
 
 ## 11 月环境美术：贴图与材质整合
@@ -31,8 +30,6 @@
 [![LOOK13 | 梦境变形空间的美术阶段](records/project/2026-12-14-environment-lookdev/images/13-preview.webp)](records/project/2026-12-14-environment-lookdev/images/13-original.png)
 
 复用 11 月 26 日的变形教室画面，只作视觉阶段证据，不代表蓝图或插件运行验收。
-
-
 
 
 <a id="overview"></a>
@@ -53,7 +50,7 @@
 
 并通过集中式管理器架构统一协调。
 
-<img width="3216" height="1733" alt="屏幕截图 2026-05-31 163612" src="https://github.com/user-attachments/assets/0be5eef6-9744-44ad-bed0-6d2f0fd630f6" />
+<a href="https://github.com/user-attachments/assets/0be5eef6-9744-44ad-bed0-6d2f0fd630f6"><img width="960" alt="屏幕截图 2026-05-31 163612" src="assets/previews/site/7a6816dd0a07b67c.webp" /></a>
 
 
 ---
@@ -66,23 +63,23 @@
 
 [全部 29 张图片与来源索引](records/project/2026-12-14-word-process-images/README.md)
 
-![IMG024 | Houdini 中的桌椅与房间变形预览](records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+[![IMG024 | Houdini 中的桌椅与房间变形预览](assets/previews/site/7f33685e516607c8.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png?raw=true)
 
 **IMG024｜Houdini 中的桌椅与房间变形预览** · 559 × 421 px
 
-![IMG025 | Houdini 房间结构弯曲预览](records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+[![IMG025 | Houdini 房间结构弯曲预览](assets/previews/site/eec3d62f126c2a22.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png?raw=true)
 
 **IMG025｜Houdini 房间结构弯曲预览** · 927 × 475 px
 
-![IMG026 | UE 摄影机中的解构空间构图](records/project/2026-12-14-word-process-images/images/img026-838e20c902e5.png)
+[![IMG026 | UE 摄影机中的解构空间构图](assets/previews/site/e65a79a32952fa4d.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img026-838e20c902e5.png?raw=true)
 
 **IMG026｜UE 摄影机中的解构空间构图** · 780 × 452 px
 
-![IMG023 | 暖色灯光下的解构教室预览](records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png)
+[![IMG023 | 暖色灯光下的解构教室预览](assets/previews/site/ea9557d0fc2ad025.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png?raw=true)
 
 **IMG023｜暖色灯光下的解构教室预览** · 512 × 281 px
 
-![IMG027 | 暖光下的悬浮构件与教室画面](records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png)
+[![IMG027 | 暖光下的悬浮构件与教室画面](assets/previews/site/b895e7a1d2505c13.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png?raw=true)
 
 **IMG027｜暖光下的悬浮构件与教室画面** · 602 × 277 px
 
@@ -134,9 +131,9 @@
 
 所有转换逻辑得以集中管理，也更容易维护。
 
-<img width="2900" height="1352" alt="屏幕截图 2026-06-01 102503" src="https://github.com/user-attachments/assets/57e31d72-7a50-481d-bd85-732930c5087e" />
-<img width="2492" height="1083" alt="屏幕截图 2026-06-01 102517" src="https://github.com/user-attachments/assets/f2102a11-ba11-420e-bdfa-72bfdfb7981e" />
-<img width="3807" height="1664" alt="屏幕截图 2026-06-01 102848" src="https://github.com/user-attachments/assets/3ef622c9-f196-47f7-a605-9bcbc936cad1" />
+<a href="https://github.com/user-attachments/assets/57e31d72-7a50-481d-bd85-732930c5087e"><img width="960" alt="屏幕截图 2026-06-01 102503" src="assets/previews/site/dab43cc1992d9a07.webp" /></a>
+<a href="https://github.com/user-attachments/assets/f2102a11-ba11-420e-bdfa-72bfdfb7981e"><img width="960" alt="屏幕截图 2026-06-01 102517" src="assets/previews/site/80b28c0afcafe429.webp" /></a>
+<a href="https://github.com/user-attachments/assets/3ef622c9-f196-47f7-a605-9bcbc936cad1"><img width="960" alt="屏幕截图 2026-06-01 102848" src="assets/previews/site/f55434971d725a54.webp" /></a>
 
 
 ---
@@ -169,10 +166,10 @@
 
 整个环境可以通过一个集中的控制源完成转换。
 
-<img width="3344" height="1685" alt="屏幕截图 2026-06-01 103121" src="https://github.com/user-attachments/assets/edc05500-d05c-48df-bd9c-34e27c3dfd60" />
+<a href="https://github.com/user-attachments/assets/edc05500-d05c-48df-bd9c-34e27c3dfd60"><img width="960" alt="屏幕截图 2026-06-01 103121" src="assets/previews/site/7037f812e369a77a.webp" /></a>
 
 
-<img width="3033" height="1626" alt="屏幕截图 2026-05-28 215445" src="https://github.com/user-attachments/assets/862a8458-2cec-4b42-991d-6fac0e728f61" />
+<a href="https://github.com/user-attachments/assets/862a8458-2cec-4b42-991d-6fac0e728f61"><img width="960" alt="屏幕截图 2026-05-28 215445" src="assets/previews/site/170c61946cc7ae95.webp" /></a>
 
 
 ---
@@ -208,7 +205,7 @@
 
 转换呈现为统一的电影化事件，而不是彼此独立的效果。
 
-<img width="3799" height="1953" alt="屏幕截图 2026-06-01 135239" src="https://github.com/user-attachments/assets/81b09ac9-2aa0-4cf1-856d-272db88eb4f9" />
+<a href="https://github.com/user-attachments/assets/81b09ac9-2aa0-4cf1-856d-272db88eb4f9"><img width="960" alt="屏幕截图 2026-06-01 135239" src="assets/previews/site/5d016c7d4e0db990.webp" /></a>
 
 
 ---
@@ -248,7 +245,7 @@
 
 在视觉开发阶段，制作编辑器侧预览工具可以显著提高生产效率。
 
-<img width="3563" height="1565" alt="屏幕截图 2026-06-01 140213" src="https://github.com/user-attachments/assets/4eaf0749-cab7-4931-ae25-82b7fd555815" />
+<a href="https://github.com/user-attachments/assets/4eaf0749-cab7-4931-ae25-82b7fd555815"><img width="960" alt="屏幕截图 2026-06-01 140213" src="assets/previews/site/c6c0bcf5d4d49161.webp" /></a>
 
 
 ---
@@ -282,7 +279,7 @@
 
 梦境转换成为叙事体验的一部分，而不只是简单的视觉效果。
 
-<img width="3344" height="1623" alt="屏幕截图 2026-06-01 135516" src="https://github.com/user-attachments/assets/137d6404-e614-49f6-8cdd-f0723ee383d9" />
+<a href="https://github.com/user-attachments/assets/137d6404-e614-49f6-8cdd-f0723ee383d9"><img width="960" alt="屏幕截图 2026-06-01 135516" src="assets/previews/site/72d5a9ca35635ab1.webp" /></a>
 
 
 ---
@@ -311,7 +308,7 @@
 
 序列完成后，转换后的世界状态仍然保留。
 
-<img width="2454" height="1559" alt="屏幕截图 2026-06-01 135807" src="https://github.com/user-attachments/assets/63df3911-a9c9-44fd-b3ba-f5b3eaa3365f" />
+<a href="https://github.com/user-attachments/assets/63df3911-a9c9-44fd-b3ba-f5b3eaa3365f"><img width="960" alt="屏幕截图 2026-06-01 135807" src="assets/previews/site/3afb2d38ecfdb7ad.webp" /></a>
 
 
 ---
@@ -339,8 +336,6 @@
 它发展为一个集中式框架，通过单一且可扩展的系统控制环境转换、叙事推进、材质变化和电影化事件。
 
 
-
-
 <a id="2026-12-12-中文补充scenecue-与现有梦境蓝图的区别"></a>
 
 ## 2026-12-12 中文补充：SceneCue 与现有梦境蓝图的区别
@@ -354,7 +349,6 @@
 同日完整复盘已记录 SceneCue／WorldLook 的实际上传包比较和分享准备，见[插件定位与来源说明](records/project/2026-12-12-classroom-dream-retrospective/05-sharing-and-attribution.md)。本会话早期口述“Dream 天气蓝图”不能替代这些具体资产身份，也不把它们与本页原 `BP_DreamTransformManager` 自动合并。
 
 另有[凉亭 HDA 封装](records/houdini/2026-12-11-pavilion-hda/README.md)任务：仅源脚本与离线检查已准备，尚无真实 HDA 和 UE Bake 验收。SceneCue 的类加载、分享 ZIP 或社区展示不能作为该 HDA 的完成证据。
-
 
 
 <a id="photoshop-to-dream-art"></a>

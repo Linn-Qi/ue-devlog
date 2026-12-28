@@ -48,7 +48,7 @@ Two paid painting commissions for music works. My contribution was the illustrat
 
 A forward-leaning pose, hands, a diagonal weapon and flowing fabric establish motion. The image focuses on expression, costume detail and a cool atmosphere. This commission comprised three figure illustrations; one is shown here.
 
-[Watch the finished video | Bilibili](https://www.bilibili.com/video/BV1A1LMzUEFN/?spm_id_from=333.1387.homepage.video_card.click)
+[Watch the finished video | Bilibili](https://www.bilibili.com/video/BV1A1LMzUEFN/)
 
 <a id="commission-atmosphere"></a>
 
@@ -58,7 +58,7 @@ A forward-leaning pose, hands, a diagonal weapon and flowing fabric establish mo
 
 A blue-violet sky, buildings on both sides and an orange-yellow focal area organise the image. The profile pose and flowing hair connect foreground and background, focusing on colour integration and lighting atmosphere.
 
-[Watch the finished video | Bilibili](https://www.bilibili.com/video/BV1M84y157ss/?spm_id_from=333.1387.homepage.video_card.click)
+[Watch the finished video | Bilibili](https://www.bilibili.com/video/BV1M84y157ss/)
 
 <a id="watercolour-space"></a>
 
@@ -95,5 +95,3 @@ A greyscale dragon, stepped space and gold text markers organise the vertical co
 ---
 
 [Online portfolio](README.md) · [Environment composition](records/environment/composition-and-value-development/README.md) · [Lighting and colour](records/environment/focal-detail-and-color-finishing/README.md)
-
-Artwork portfolio PDF: file or public link to be added.

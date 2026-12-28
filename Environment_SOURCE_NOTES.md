@@ -17,7 +17,6 @@
 **FIN21 | 2026-12-11 214003 — 作者选定的常态教室定稿画面**
 
 
-
 <a id="exterior-depth-nov29-dec03"></a>
 
 ## 远景补全与细节深化
@@ -48,8 +47,8 @@
 
 目标不仅是建立有视觉吸引力的场景，也要支持叙事传达、玩家导航和未来的玩法交互。
 
-<img width="1785" height="1057" alt="屏幕截图 2026-05-22 113804" src="https://github.com/user-attachments/assets/e979823a-bf38-489a-a8a3-2e777af62d99" />
-<img width="3208" height="1593" alt="屏幕截图 2026-05-31 163056" src="https://github.com/user-attachments/assets/730fa32b-0bd0-4bd8-a630-4da66ad75dfa" />
+<a href="https://github.com/user-attachments/assets/e979823a-bf38-489a-a8a3-2e777af62d99"><img width="960" alt="屏幕截图 2026-05-22 113804" src="assets/previews/site/936246e1018fcf35.webp" /></a>
+<a href="https://github.com/user-attachments/assets/730fa32b-0bd0-4bd8-a630-4da66ad75dfa"><img width="960" alt="屏幕截图 2026-05-31 163056" src="assets/previews/site/4bf462eb49a6c469.webp" /></a>
 
 
 ---
@@ -88,7 +87,7 @@
 
 在资产制作开始前建立了可游玩的环境结构。
 
-<img width="1570" height="1678" alt="屏幕截图 2026-06-01 132706" src="https://github.com/user-attachments/assets/b44578e5-13c7-4a50-b31e-eedab33f29d8" />
+<a href="https://github.com/user-attachments/assets/b44578e5-13c7-4a50-b31e-eedab33f29d8"><img width="960" alt="屏幕截图 2026-06-01 132706" src="assets/previews/site/b8c4f74e7ea14e14.webp" /></a>
 
 
 ---
@@ -101,11 +100,11 @@
 
 [全部 29 张图片与来源索引](records/project/2026-12-14-word-process-images/README.md)
 
-![IMG014 | UE 中的墙体与桌椅场景预览](records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png)
+[![IMG014 | UE 中的墙体与桌椅场景预览](assets/previews/site/ed650c6d19abb12e.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png?raw=true)
 
 **IMG014｜UE 中的墙体与桌椅场景预览** · 534 × 351 px
 
-![IMG003 | UE 中的日光教室与桌椅材质预览](records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png)
+[![IMG003 | UE 中的日光教室与桌椅材质预览](assets/previews/site/af668f923387a46e.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png?raw=true)
 
 **IMG003｜UE 中的日光教室与桌椅材质预览** · 620 × 306 px
 
@@ -144,9 +143,9 @@
 
 灯光因此成为设计过程的一部分，而不只是最后的润色。
 
-<img width="2893" height="1499" alt="屏幕截图 2026-05-01 164334" src="https://github.com/user-attachments/assets/29368e38-3562-46a7-b587-290bf0bfa5da" />
-<img width="1697" height="1486" alt="屏幕截图 2026-05-01 164218" src="https://github.com/user-attachments/assets/614b42e9-7305-428f-adec-4198f6796cec" />
-<img width="2744" height="1508" alt="屏幕截图 2026-05-01 164425" src="https://github.com/user-attachments/assets/67b92759-9b4a-4111-a507-597f8eb0b8bf" />
+<a href="https://github.com/user-attachments/assets/29368e38-3562-46a7-b587-290bf0bfa5da"><img width="960" alt="屏幕截图 2026-05-01 164334" src="assets/previews/site/ac4a2c5fcf94b56e.webp" /></a>
+<a href="https://github.com/user-attachments/assets/614b42e9-7305-428f-adec-4198f6796cec"><img width="960" alt="屏幕截图 2026-05-01 164218" src="assets/previews/site/76104c8b1028f61a.webp" /></a>
+<a href="https://github.com/user-attachments/assets/67b92759-9b4a-4111-a507-597f8eb0b8bf"><img width="960" alt="屏幕截图 2026-05-01 164425" src="assets/previews/site/a31400b60a8e1342.webp" /></a>
 
 ---
 
@@ -179,7 +178,7 @@
 
 快速建立完整环境原型，以便更快地迭代和评估。
 
-<img width="3037" height="1808" alt="屏幕截图 2026-05-03 211844" src="https://github.com/user-attachments/assets/e27de46d-4e73-4065-bbae-b1370aa3ec19" />
+<a href="https://github.com/user-attachments/assets/e27de46d-4e73-4065-bbae-b1370aa3ec19"><img width="960" alt="屏幕截图 2026-05-03 211844" src="assets/previews/site/625ec835059de7b1.webp" /></a>
 
 
 ---
@@ -228,9 +227,9 @@
 
 提高了流程灵活性，加快了场景开发。
 
-<img width="3278" height="1818" alt="屏幕截图 2026-05-06 135431" src="https://github.com/user-attachments/assets/d97ec700-2a55-4bfa-bcbb-fda60f4300af" />
-<img width="1202" height="691" alt="屏幕截图 2026-05-05 152921" src="https://github.com/user-attachments/assets/71ce9f90-7d4a-451e-ac1d-474d37ec771e" />
-<img width="2582" height="1780" alt="屏幕截图 2026-05-05 115030" src="https://github.com/user-attachments/assets/21eb32e5-92a5-4bdd-bc7e-aa516ebb9e10" />
+<a href="https://github.com/user-attachments/assets/d97ec700-2a55-4bfa-bcbb-fda60f4300af"><img width="960" alt="屏幕截图 2026-05-06 135431" src="assets/previews/site/4c19812df6ec37e5.webp" /></a>
+<a href="https://github.com/user-attachments/assets/71ce9f90-7d4a-451e-ac1d-474d37ec771e"><img width="960" alt="屏幕截图 2026-05-05 152921" src="assets/previews/site/c8b0be58744831a2.webp" /></a>
+<a href="https://github.com/user-attachments/assets/21eb32e5-92a5-4bdd-bc7e-aa516ebb9e10"><img width="960" alt="屏幕截图 2026-05-05 115030" src="assets/previews/site/368560998f4a5390.webp" /></a>
 
 
 ---
@@ -278,7 +277,7 @@ Unreal Engine
 * 运行时控制有限
 * 导出后难以修改
 
-<img width="3773" height="1504" alt="屏幕截图 2026-06-01 133533" src="https://github.com/user-attachments/assets/da156dbf-6073-4b45-812a-9286c81d659a" />
+<a href="https://github.com/user-attachments/assets/da156dbf-6073-4b45-812a-9286c81d659a"><img width="960" alt="屏幕截图 2026-06-01 133533" src="assets/previews/site/be220f3d122d95df.webp" /></a>
 
 ---
 
@@ -308,7 +307,7 @@ Unreal Engine
 
 这种混合流程兼顾真实感与运行时灵活性。
 
-<img width="2293" height="1611" alt="屏幕截图 2026-06-01 103205" src="https://github.com/user-attachments/assets/80e0bad9-cc66-4ee0-88ff-26ca76cbb5cc" />
+<a href="https://github.com/user-attachments/assets/80e0bad9-cc66-4ee0-88ff-26ca76cbb5cc"><img width="960" alt="屏幕截图 2026-06-01 103205" src="assets/previews/site/74ff5f3a8f97b84e.webp" /></a>
 
 
 ---
@@ -349,7 +348,7 @@ Unreal Engine
 
 提高场景稳定性，减少了制作后期的调试时间。
 
-<img width="698" height="640" alt="屏幕截图 2026-05-26 093216" src="https://github.com/user-attachments/assets/e70f7420-5355-42a8-8550-79a4976df625" />
+<a href="https://github.com/user-attachments/assets/e70f7420-5355-42a8-8550-79a4976df625"><img width="698" alt="屏幕截图 2026-05-26 093216" src="assets/previews/site/d197f120b9f60430.webp" /></a>
 
 
 ---
@@ -371,8 +370,8 @@ Unreal Engine
 目标是用环境设计支撑叙事，而不只是依靠对话或 UI。
 
 
-<img width="1472" height="792" alt="屏幕截图 2026-06-01 091652" src="https://github.com/user-attachments/assets/bd195f75-588b-4cf9-823c-a008d400a971" />
-<img width="1186" height="920" alt="屏幕截图 2026-05-12 212707" src="https://github.com/user-attachments/assets/582da198-44b1-48f6-a5ef-805daf117821" />
+<a href="https://github.com/user-attachments/assets/bd195f75-588b-4cf9-823c-a008d400a971"><img width="960" alt="屏幕截图 2026-06-01 091652" src="assets/previews/site/497fdc225253dd45.webp" /></a>
+<a href="https://github.com/user-attachments/assets/582da198-44b1-48f6-a5ef-805daf117821"><img width="960" alt="屏幕截图 2026-05-12 212707" src="assets/previews/site/a50416076612ae50.webp" /></a>
 
 
 ---
@@ -393,7 +392,6 @@ Unreal Engine
 最终结果结合美术方向与技术实现，形成交互式叙事环境。
 
 
-
 <a id="2026-12-12-中文补充正常教室与梦境空间"></a>
 
 ## 2026-12-12 补充：正常教室与梦境空间
@@ -409,4 +407,3 @@ Unreal Engine
 对常态教室与梦境解构／悬浮教室视频进行了帧图评审，讨论主视觉、轮廓分离、窗口亮度、次要亮点和镜头节奏，并按请求制作了图片方向参考。用户反馈改图差别不明显；之后目标细化为天花板彩云的强光混色。
 
 本轮没有修改 UE 关卡、灯光、曝光、材质、UV 或动画。所谓“类 3A”是对所见画面的目标和评价，不认证整款游戏的制作规格或性能，详见[视频评审与参考图反馈](records/unreal/2026-12-11-classroom-visual/README.md)。
-

@@ -17,7 +17,6 @@
 **FIN21 | 2026-12-11 214003 — Vom Autor ausgewähltes finales normales Klassenraumbild**
 
 
-
 <a id="exterior-depth-nov29-dec03"></a>
 
 ## Hintergrundtiefe und Detailarbeit
@@ -48,8 +47,8 @@ Diese Umgebung entstand in einem iterativen Produktionsablauf, der Umgebungsnarr
 
 Das Ziel war nicht nur eine ansprechende Szene, sondern auch die Unterstützung von Erzählung, Spielerführung und späteren Gameplay-Interaktionen.
 
-<img width="1785" height="1057" alt="屏幕截图 2026-05-22 113804" src="https://github.com/user-attachments/assets/e979823a-bf38-489a-a8a3-2e777af62d99" />
-<img width="3208" height="1593" alt="屏幕截图 2026-05-31 163056" src="https://github.com/user-attachments/assets/730fa32b-0bd0-4bd8-a630-4da66ad75dfa" />
+<a href="https://github.com/user-attachments/assets/e979823a-bf38-489a-a8a3-2e777af62d99"><img width="960" alt="屏幕截图 2026-05-22 113804" src="../../assets/previews/site/936246e1018fcf35.webp" /></a>
+<a href="https://github.com/user-attachments/assets/730fa32b-0bd0-4bd8-a630-4da66ad75dfa"><img width="960" alt="屏幕截图 2026-05-31 163056" src="../../assets/previews/site/4bf462eb49a6c469.webp" /></a>
 
 
 ---
@@ -88,7 +87,7 @@ Raum und Spielerbewegung sollten möglichst früh überprüft werden.
 
 Eine spielbare Umgebungsstruktur stand bereits vor Beginn der Asset-Produktion fest.
 
-<img width="1570" height="1678" alt="屏幕截图 2026-06-01 132706" src="https://github.com/user-attachments/assets/b44578e5-13c7-4a50-b31e-eedab33f29d8" />
+<a href="https://github.com/user-attachments/assets/b44578e5-13c7-4a50-b31e-eedab33f29d8"><img width="960" alt="屏幕截图 2026-06-01 132706" src="../../assets/previews/site/b8c4f74e7ea14e14.webp" /></a>
 
 
 ---
@@ -101,11 +100,11 @@ Diese Bilder wurden am 2026-12-14 direkt aus meinem hochgeladenen Word-Dokument 
 
 [Alle 29 Bilder und Quellenverzeichnis](records/project/2026-12-14-word-process-images/README.md)
 
-![IMG014 | Wand- und Tisch/Stuhl-Vorschau in UE](../../records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png)
+[![IMG014 | Wand- und Tisch/Stuhl-Vorschau in UE](../../assets/previews/site/ed650c6d19abb12e.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img014-acc6c828b42b.png?raw=true)
 
 **IMG014｜Wand- und Tisch/Stuhl-Vorschau in UE** · 534 × 351 px
 
-![IMG003 | Klassenraum bei Tageslicht und Tisch/Stuhl-Materialvorschau in UE](../../records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png)
+[![IMG003 | Klassenraum bei Tageslicht und Tisch/Stuhl-Materialvorschau in UE](../../assets/previews/site/af668f923387a46e.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img003-a917a2521207.png?raw=true)
 
 **IMG003｜Klassenraum bei Tageslicht und Tisch/Stuhl-Materialvorschau in UE** · 620 × 306 px
 
@@ -144,9 +143,9 @@ Eine klare visuelle Sprache entstand bereits vor der Asset-Integration.
 
 Dadurch wurde die Beleuchtung Teil des Entwurfsprozesses und nicht nur ein abschließender Feinschliff.
 
-<img width="2893" height="1499" alt="屏幕截图 2026-05-01 164334" src="https://github.com/user-attachments/assets/29368e38-3562-46a7-b587-290bf0bfa5da" />
-<img width="1697" height="1486" alt="屏幕截图 2026-05-01 164218" src="https://github.com/user-attachments/assets/614b42e9-7305-428f-adec-4198f6796cec" />
-<img width="2744" height="1508" alt="屏幕截图 2026-05-01 164425" src="https://github.com/user-attachments/assets/67b92759-9b4a-4111-a507-597f8eb0b8bf" />
+<a href="https://github.com/user-attachments/assets/29368e38-3562-46a7-b587-290bf0bfa5da"><img width="960" alt="屏幕截图 2026-05-01 164334" src="../../assets/previews/site/ac4a2c5fcf94b56e.webp" /></a>
+<a href="https://github.com/user-attachments/assets/614b42e9-7305-428f-adec-4198f6796cec"><img width="960" alt="屏幕截图 2026-05-01 164218" src="../../assets/previews/site/76104c8b1028f61a.webp" /></a>
+<a href="https://github.com/user-attachments/assets/67b92759-9b4a-4111-a507-597f8eb0b8bf"><img width="960" alt="屏幕截图 2026-05-01 164425" src="../../assets/previews/site/a31400b60a8e1342.webp" /></a>
 
 ---
 
@@ -179,7 +178,7 @@ bevor die Verfeinerungsphase begann.
 
 Ein vollständiger Umgebungsprototyp entstand zügig und ermöglichte schnellere Iteration und Bewertung.
 
-<img width="3037" height="1808" alt="屏幕截图 2026-05-03 211844" src="https://github.com/user-attachments/assets/e27de46d-4e73-4065-bbae-b1370aa3ec19" />
+<a href="https://github.com/user-attachments/assets/e27de46d-4e73-4065-bbae-b1370aa3ec19"><img width="960" alt="屏幕截图 2026-05-03 211844" src="../../assets/previews/site/625ec835059de7b1.webp" /></a>
 
 
 ---
@@ -228,9 +227,9 @@ Das Projekt entschied sich für einen vollständig dynamischen Beleuchtungsablau
 
 Mehr Flexibilität im Ablauf und schnellere Szenenentwicklung.
 
-<img width="3278" height="1818" alt="屏幕截图 2026-05-06 135431" src="https://github.com/user-attachments/assets/d97ec700-2a55-4bfa-bcbb-fda60f4300af" />
-<img width="1202" height="691" alt="屏幕截图 2026-05-05 152921" src="https://github.com/user-attachments/assets/71ce9f90-7d4a-451e-ac1d-474d37ec771e" />
-<img width="2582" height="1780" alt="屏幕截图 2026-05-05 115030" src="https://github.com/user-attachments/assets/21eb32e5-92a5-4bdd-bc7e-aa516ebb9e10" />
+<a href="https://github.com/user-attachments/assets/d97ec700-2a55-4bfa-bcbb-fda60f4300af"><img width="960" alt="屏幕截图 2026-05-06 135431" src="../../assets/previews/site/4c19812df6ec37e5.webp" /></a>
+<a href="https://github.com/user-attachments/assets/71ce9f90-7d4a-451e-ac1d-474d37ec771e"><img width="960" alt="屏幕截图 2026-05-05 152921" src="../../assets/previews/site/c8b0be58744831a2.webp" /></a>
+<a href="https://github.com/user-attachments/assets/21eb32e5-92a5-4bdd-bc7e-aa516ebb9e10"><img width="960" alt="屏幕截图 2026-05-05 115030" src="../../assets/previews/site/368560998f4a5390.webp" /></a>
 
 
 ---
@@ -278,7 +277,7 @@ Unreal Engine
 * Begrenzte Kontrolle zur Laufzeit
 * Nach dem Export schwer zu ändern
 
-<img width="3773" height="1504" alt="屏幕截图 2026-06-01 133533" src="https://github.com/user-attachments/assets/da156dbf-6073-4b45-812a-9286c81d659a" />
+<a href="https://github.com/user-attachments/assets/da156dbf-6073-4b45-812a-9286c81d659a"><img width="960" alt="屏幕截图 2026-06-01 133533" src="../../assets/previews/site/be220f3d122d95df.webp" /></a>
 
 ---
 
@@ -308,7 +307,7 @@ Kleine Bewegungen:
 
 Dieser kombinierte Ablauf verband Realismus mit Flexibilität zur Laufzeit.
 
-<img width="2293" height="1611" alt="屏幕截图 2026-06-01 103205" src="https://github.com/user-attachments/assets/80e0bad9-cc66-4ee0-88ff-26ca76cbb5cc" />
+<a href="https://github.com/user-attachments/assets/80e0bad9-cc66-4ee0-88ff-26ca76cbb5cc"><img width="960" alt="屏幕截图 2026-06-01 103205" src="../../assets/previews/site/74ff5f3a8f97b84e.webp" /></a>
 
 
 ---
@@ -349,7 +348,7 @@ Prüfbereiche:
 
 Die Szene wurde stabiler und die spätere Fehlersuche nahm weniger Zeit in Anspruch.
 
-<img width="698" height="640" alt="屏幕截图 2026-05-26 093216" src="https://github.com/user-attachments/assets/e70f7420-5355-42a8-8550-79a4976df625" />
+<a href="https://github.com/user-attachments/assets/e70f7420-5355-42a8-8550-79a4976df625"><img width="698" alt="屏幕截图 2026-05-26 093216" src="../../assets/previews/site/d197f120b9f60430.webp" /></a>
 
 
 ---
@@ -371,8 +370,8 @@ Gestalterische Überlegungen:
 Die Erzählung sollte durch das Umgebungsdesign getragen werden, statt ausschließlich durch Dialoge oder UI.
 
 
-<img width="1472" height="792" alt="屏幕截图 2026-06-01 091652" src="https://github.com/user-attachments/assets/bd195f75-588b-4cf9-823c-a008d400a971" />
-<img width="1186" height="920" alt="屏幕截图 2026-05-12 212707" src="https://github.com/user-attachments/assets/582da198-44b1-48f6-a5ef-805daf117821" />
+<a href="https://github.com/user-attachments/assets/bd195f75-588b-4cf9-823c-a008d400a971"><img width="960" alt="屏幕截图 2026-06-01 091652" src="../../assets/previews/site/497fdc225253dd45.webp" /></a>
+<a href="https://github.com/user-attachments/assets/582da198-44b1-48f6-a5ef-805daf117821"><img width="960" alt="屏幕截图 2026-05-12 212707" src="../../assets/previews/site/a50416076612ae50.webp" /></a>
 
 
 ---
@@ -393,7 +392,6 @@ Die Umgebungsproduktion entwickelte sich vom einfachen Szenenaufbau zu einem str
 Das Ergebnis verbindet gestalterische Ausrichtung und technische Umsetzung zu einer interaktiven narrativen Umgebung.
 
 
-
 <a id="2026-12-12-中文补充正常教室与梦境空间"></a>
 
 ## Nachtrag vom 2026-12-12: Normaler Klassenraum und Traumraum
@@ -409,4 +407,3 @@ Das Ergebnis verbindet gestalterische Ausrichtung und technische Umsetzung zu ei
 Einzelbilder aus den Videos des normalen Klassenraums und des zerlegten beziehungsweise schwebenden Traumklassenraums wurden bewertet. Besprochen wurden Hauptmotiv, Silhouettentrennung, Fensterhelligkeit, Nebenlichter und Kamerarhythmus; auf Wunsch entstanden außerdem Referenzbilder für die gestalterische Richtung. Der Nutzer empfand die Änderungen als kaum erkennbar. Anschließend wurde das Ziel auf eine Hard-Light-Mischung für die farbigen Wolken an der Decke eingegrenzt.
 
 In dieser Runde wurden weder UE-Level noch Beleuchtung, Belichtung, Materialien, UVs oder Animation geändert. „AAA-ähnlich“ bezeichnet das Ziel und die Bewertung der gezeigten Bilder, nicht eine bestätigte Produktionsgröße oder Leistung des gesamten Spiels. Siehe [Videobewertung und Rückmeldung zu den Referenzbildern](records/unreal/2026-12-11-classroom-visual/README.md).
-

@@ -20,7 +20,7 @@
 
 ## 近景资产与表面精修
 
-前景的门必须清楚，中部泛蓝光的椅子也容易吸引目光。我在 Painter 继续做木纹、磨损与凹凸细节，主要精修了前景四把椅子。这样把时间集中到当前机位真正看得到的地方。 场景中也复用了已获商业授权的补充模型，再按整体画面调整。
+根据画面占比与受光情况，在 Painter 精修前景门和四把重点椅子的木纹、磨损与凹凸。补充模型按已有商业使用授权复用，并调整至场景的整体视觉方向。
 
 [![门和四把重点椅子](../../project/2026-12-14-focal-detail-finishing/images/02-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/02-original.png)
 
@@ -28,7 +28,7 @@
 
 ## 局部冷暖与材质色彩控制
 
-我把 UE 当成调色板，用 Lerp 和颜色参数调整局部关系。包所在的区域偏冷，于是把包改成红色，给它一个暖色对照。混色难的不是节点怎么连，而是决定哪里要对比、强度多大、面积多少。
+通过 UE 的 Lerp 与颜色参数调整局部冷暖。包所在区域偏冷，因此以红色作为暖色对照，同时控制对比强度与面积，维持画面层级。
 
 [![用冷暖关系统一画面](../../project/2026-12-14-focal-detail-finishing/images/15-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/15-original.png)
 
@@ -36,7 +36,7 @@
 
 ## 媒体制作与 Dream System 集成
 
-画面还缺一个中心线索。我用熟悉的达芬奇制作发光笑脸，再把它带入 UE，复用原先的 BP Dream System，让重点材质参与混合。对我来说，选哪款软件取决于哪条路线更快、更容易改，而不是所有效果都必须在 UE 里从零搭建。
+在 DaVinci Resolve 制作发光笑脸并导入 UE，作为中心视觉线索；复用 BP Dream System 控制重点材质混合。媒体制作与引擎整合分别处理，便于修改。
 
 [![达芬奇做笑脸，Dream System 负责融入场景](../../project/2026-12-14-focal-detail-finishing/images/12-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/12-original.png)
 
@@ -44,10 +44,9 @@
 
 ## 绘画式色彩与后期整合
 
-我在 Photoshop 试更丰富的色块关系，再回 Painter 制作表面。既有 UV 把一些构件拆成许多条块，连续笔触因此很费工，但我沿着现有布局继续调整。最后回达芬奇处理整体，选定常态与异变两种画面。参考给我方向，最终取舍仍回到自己的构图。
+在 Photoshop 测试色块关系，再由 Painter 落实表面。既有条带式 UV 增加了连续笔触的制作成本，本阶段沿用该布局。最后在 DaVinci Resolve 调整整体观感，选定常态与异变画面。
 
 [![继续加入印象派的光色](../../project/2026-12-14-focal-detail-finishing/images/19-preview.webp)](../../project/2026-12-14-focal-detail-finishing/images/19-original.png)
-
 
 
 ---

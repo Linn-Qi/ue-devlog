@@ -16,7 +16,7 @@ Projekt für narrative Umgebungen und Technical Art (UE5)
 
 ## Kompetenzen und Lesewege durch das Portfolio
 
-[Prozedurale Umgebungen, Echtzeit-Technical-Art und Cinematic-Produktion](CAPABILITIES.md): der Übergang von Cinematic-Forschung zur Spiele- und Engine-Entwicklung, gegliedert in Engine, Licht, digitale Menschen und filmische Erzählung; XR/VR ist eine bereichsübergreifende Anwendung.
+[Prozedurale Umgebungen, Echtzeit-Technical-Art und Cinematic-Produktion](CAPABILITIES.md): Aufgaben in Environment Art, Licht, prozeduraler Produktion und Echtzeitsystemen mit Links zu Arbeiten und dokumentierten Prüfergebnissen.
 
 <a id="最新中文完整复盘2026-12-12"></a>
 
@@ -130,7 +130,7 @@ Materialmischung für den Traumzustand
 
 <a id="substance-painter-ai-codec"></a>
 
-### Substance Painter AI Codec
+### Codegestützter Painter-Materialworkflow
 
 Technisches Protokoll zu gealtertem Kalkputz, der Python-Konsole in Painter, der Projektwiederherstellung nach fehlenden Texturen und der Zusammenarbeit mit KI.
 

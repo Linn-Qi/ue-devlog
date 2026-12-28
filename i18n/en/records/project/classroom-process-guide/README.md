@@ -12,7 +12,7 @@ This reading path works back from the images: how I developed composition, built
 
 | Normal | Transformed |
 | --- | --- |
-| [![Normal classroom](../../../../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![Transformed classroom](../../../../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
+| [![Normal classroom](../../../../../assets/previews/site/2f1739cc52aaffc9.webp)](../../../../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![Transformed classroom](../../../../../assets/previews/site/c8534499f22cfa15.webp)](../../../../../records/project/2026-12-14-selected-covers/images/02-original.png) |
 
 ## Art production
 

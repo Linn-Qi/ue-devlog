@@ -12,17 +12,17 @@
 
 [← 返回个人作品集](../../README.md) · [能力总览](../../CAPABILITIES.md)
 
-[![Ein Leben Mehr — Demo](../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](../../records/project/2026-12-14-selected-covers/images/01-original.png)
+[![Ein Leben Mehr — Demo](../../assets/previews/site/4a5dcc6796f81497.webp)](../../records/project/2026-12-14-selected-covers/images/01-original.png)
 
 我在 UE5 中制作常态教室与异变空间，贯通环境美术、灯光、材质、Houdini 程序化资产和蓝图交互。下面先看两种空间状态，再按兴趣进入制作与技术记录。
 
 | 常态教室 | 异变空间 |
 | --- | --- |
-| [![常态教室](../../records/project/2026-12-14-selected-covers/images/03-preview.webp)](../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![异变教室](../../records/project/2026-12-14-selected-covers/images/02-preview.webp)](../../records/project/2026-12-14-selected-covers/images/02-original.png) |
+| [![常态教室](../../assets/previews/site/2f1739cc52aaffc9.webp)](../../records/project/2026-12-14-selected-covers/images/03-original.png) | [![异变教室](../../assets/previews/site/c8534499f22cfa15.webp)](../../records/project/2026-12-14-selected-covers/images/02-original.png) |
 
 ### 环境美术展示
 
-[![废墟空间](../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](../../Environment.md)
+[![废墟空间](../../assets/previews/site/db545b3269eb0d9c.webp)](../../Environment.md)
 
 [查看环境制作记录 →](../../Environment.md)
 
@@ -52,7 +52,7 @@
 
 **结果与验证** — 历史教室版本完成了正确 UV 接回动画与 40 帧导出。后续灯位修复在本机第 1 帧求值通过，最终 UV 越界角点为 0；再次修改上游灯位后仍出现回归，不能视为任意拓扑均已兼容。
 
-[![动画 UV：静止参考与动态几何分离](../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)](../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+[![动画 UV：静止参考与动态几何分离](../../assets/previews/site/eec3d62f126c2a22.webp)](../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
 
 [技术方法与过程](../../records/houdini/uv-and-material-workflow/README.md) · [参考更新实测与后续回归](../../records/houdini/2026-12-06-classroom-lights-uv/README.md)
 
@@ -64,7 +64,7 @@
 
 **结果与验证** — 已有引擎导入和 Sequencer 播放记录，并用于教室制作。历史椅子与房间缓存约为 2 GB、4 GB，暴露了整体细分与缓存体积的生产成本；缓存动画的 Gameplay 碰撞需另行处理。
 
-[![Geometry Cache 与 UE 场景整合](../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)](../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+[![Geometry Cache 与 UE 场景整合](../../assets/previews/site/7f33685e516607c8.webp)](../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
 
 [技术方法与过程](../../Houdini_SOURCE_NOTES.md#word-20261214-engine)
 

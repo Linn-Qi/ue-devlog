@@ -14,7 +14,7 @@
 
 以破损建筑、倾斜木构和植被建立废墟空间，通过自然光组织观看顺序。这个案例补充展示我的空间与光色判断；角色设计探索服务于同一场景。
 
-[![Abandoned House｜废弃建筑环境](../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](../../records/project/2026-12-14-selected-covers/images/05-original.png)
+[![Abandoned House｜废弃建筑环境](../../assets/previews/site/db545b3269eb0d9c.webp)](../../records/project/2026-12-14-selected-covers/images/05-original.png)
 
 ## 制作职责与 UE 系统整合
 
@@ -37,7 +37,7 @@
 
 日光穿过屋顶破口与窗户，在木材、砖墙、植被和地面形成受光变化。木材和日光的暖色与阴影、积水的较冷色调构成对照；竖幅和横幅视角展示了不同取景中的光影与空间关系。
 
-[![环境局部视角](images/environment-detail-views.webp)](images/environment-detail-views.webp)
+[![环境局部视角](../../assets/previews/site/cff7c4ff69c16ee6.webp)](images/environment-detail-views.webp)
 
 ## 角色绑定与动画接入
 
@@ -49,7 +49,7 @@
 
 我为这个场景做过人物外观与服装设计探索，用于比较角色轮廓、配色与环境氛围。设计稿中的服装方案最终未采用，成品场景使用了不同的服装。人物在最终画面中提供尺度参照和视觉落点。
 
-[![环境局部、场景中的人物与人物近景](images/environment-and-character.webp)](images/environment-and-character.webp)
+[![环境局部、场景中的人物与人物近景](../../assets/previews/site/e9a08b5511e22074.webp)](images/environment-and-character.webp)
 
 ## 制作工具与作品链接
 

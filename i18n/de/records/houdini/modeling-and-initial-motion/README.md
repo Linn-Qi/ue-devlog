@@ -35,7 +35,7 @@ Oberteile und Tragstrukturen der Möbel wurden getrennt organisiert. Verteilungs
 
 Auch in der Animation musste jedes Bauteil seinem Möbelsatz zugeordnet bleiben. Viele Pack-/Transform-Verschachtelungen und Punktnummerabhängigkeiten erschwerten die Wartung. Stabile Objektidentitäten, klare Transformhierarchie und eindeutige Steuerungsverantwortung wurden deshalb zentral. Pack und Subnet erfüllen unterschiedliche Aufgaben.
 
-[![Systementwurf: Struktur, Steuerung und Bewegung](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
+[![Systementwurf: Struktur, Steuerung und Bewegung](../../../../../assets/previews/site/885eea21e7c5826a.webp)](../../../../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
 
 <a id="pro-3"></a>
 
@@ -55,7 +55,7 @@ Prozedurale Bewegung steuerte die Möbelverteilung; wichtige Objekte behielten g
 
 Diese Ausgabe diente der Szenenanimation. Gameplay-Kollision, Physik und Interaktion sind eigene Implementierungen. Szenen-FPS, Cache-Abtastung und Wiedergaberate müssen ebenfalls abgestimmt sein.
 
-[![Animation und Cache-Ausgabe](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+[![Animation und Cache-Ausgabe](../../../../../assets/previews/site/7f33685e516607c8.webp)](../../../../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
 
 <a id="pro-5"></a>
 
@@ -65,7 +65,7 @@ Wandverbiegung erforderte Segmente. Eine Unterteilung des gesamten Assets erhöh
 
 Daraus folgte: Verformungsbereiche, niedrig aufgelöste Referenzen und UVs vor Details planen und nur notwendige Geometrie unterteilen.
 
-[![Performance und Produktionsentscheidungen](../../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)](../../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+[![Performance und Produktionsentscheidungen](../../../../../assets/previews/site/eec3d62f126c2a22.webp)](../../../../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
 
 <a id="pro-6"></a>
 

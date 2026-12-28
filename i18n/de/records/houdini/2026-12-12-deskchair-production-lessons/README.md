@@ -27,7 +27,7 @@ Die Aufgaben unterscheiden sich: **Pack packt Geometrie; Reverse ändert die Eck
 
 Die Erkenntnis lautet: **Ausrichtungsprobleme möglichst vor der Ausgabe am Quellmodell behandeln und in UE überprüfen.** Für die Diagnose sind weiterhin Eckpunktreihenfolge, Normalen und Transformationen relevant; nicht jede importierte gekrümmte Fläche braucht Reverse. Hier wird mein verwendeter Ansatz festgehalten, ohne die Ursache in dieser Runde unabhängig nachzustellen.
 
-![Tisch- und Stuhlgenerierung mit Node-Netzwerk in Houdini](../../../../../records/houdini/2026-12-12-deskchair-production-lessons/images/01-houdini-deskchair.png)
+[![Tisch- und Stuhlgenerierung mit Node-Netzwerk in Houdini](../../../../../assets/previews/site/372fb03a6dae0700.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/houdini/2026-12-12-deskchair-production-lessons/images/01-houdini-deskchair.png?raw=true)
 
 **Abbildung 01 | Tisch- und Stuhlgenerierung mit Node-Netzwerk in Houdini.** Zeigt Prototypen, Kopieranordnung und Node-Struktur als Kontext der Modellierungsphase. Die konkrete Reverse-Verbindung und ein Vorher-Nachher-Vergleich können später ergänzt werden.
 
@@ -41,7 +41,7 @@ Jede Transformation sollte einen eindeutigen Zweck haben. Transform ist ein norm
 
 Der Grundsatz lautet: **Prototypstruktur und Transform-Aufgaben klar halten, damit spätere Änderungen überschaubar bleiben.**
 
-![Tisch- und Stuhlanordnung sowie Houdini-Asset-Parameter in UE](../../../../../records/houdini/2026-12-12-deskchair-production-lessons/images/02-ue-deskchair-layout.png)
+[![Tisch- und Stuhlanordnung sowie Houdini-Asset-Parameter in UE](../../../../../assets/previews/site/8e5c168a5d463859.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/houdini/2026-12-12-deskchair-production-lessons/images/02-ue-deskchair-layout.png?raw=true)
 
 **Abbildung 02 | Tisch- und Stuhlanordnung sowie Houdini-Asset-Parameter in UE.** Dokumentiert Anpassungen in der Szene und verdeutlicht die Trennung zwischen Quellmodellsteuerung und Platzierung.
 
@@ -55,7 +55,7 @@ Neben dem Namen sind **Ausgabeort, der im UE-Asset gespeicherte Quellpfad und di
 
 Die Vereinbarung lautet: **Innerhalb desselben Aktualisierungsablaufs Ausgabename, Pfad und Asset-Zuordnung stabil halten und das vorhandene Asset aktualisieren.** `space4` bleibt als mündlich genannter Basisname erhalten; Erweiterung, Ausgabe-Node und konkrete Bedienoberfläche werden ergänzt, sobald entsprechende Unterlagen vorliegen.
 
-![Houdini-Assets und Kameravorschau im UE-Level](../../../../../records/houdini/2026-12-12-deskchair-production-lessons/images/03-ue-houdini-camera-preview.png)
+[![Houdini-Assets und Kameravorschau im UE-Level](../../../../../assets/previews/site/b9a8e80997de95fc.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/houdini/2026-12-12-deskchair-production-lessons/images/03-ue-houdini-camera-preview.png?raw=true)
 
 **Abbildung 03 | Houdini-Assets und Kameravorschau im UE-Level.** Zeigt die Integration in die Engine, jedoch nicht den Dateinamen `space4` oder den Reimport.
 

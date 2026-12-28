@@ -14,7 +14,7 @@
 
 A ruined space built around damaged architecture, slanted timber and vegetation, with daylight establishing the viewing order. This case adds evidence of spatial and colour judgment; character-design exploration was developed for the same scene.
 
-[![Abandoned House | Environment Art](../../../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/05-original.png)
+[![Abandoned House | Environment Art](../../../../assets/previews/site/db545b3269eb0d9c.webp)](../../../../records/project/2026-12-14-selected-covers/images/05-original.png)
 
 ## Responsibilities and UE system integration
 
@@ -37,7 +37,7 @@ Foreground posts and diagonal beams frame the scene, while windows and illuminat
 
 Daylight enters through roof openings and windows, creating variation across timber, brick, foliage and ground surfaces. Warm wood and sunlit areas contrast with cooler shadows and water. Portrait and landscape views show how light and spatial relationships work across different framing choices.
 
-[![Environment detail views](../../../../projects/abandoned-house/images/environment-detail-views.webp)](../../../../projects/abandoned-house/images/environment-detail-views.webp)
+[![Environment detail views](../../../../assets/previews/site/cff7c4ff69c16ee6.webp)](../../../../projects/abandoned-house/images/environment-detail-views.webp)
 
 ## Character rigging and animation integration
 
@@ -49,7 +49,7 @@ The character was created in ZBrush and brought into UE for skeleton binding and
 
 I explored character appearance and clothing for this scene to compare silhouette, colour and environmental atmosphere. The clothing proposal in the design sheet was not used; the finished scene uses different clothing. In the final composition, the figure provides scale and a visual focal point.
 
-[![Environment details, the figure in the scene and a character close-up](../../../../projects/abandoned-house/images/environment-and-character.webp)](../../../../projects/abandoned-house/images/environment-and-character.webp)
+[![Environment details, the figure in the scene and a character close-up](../../../../assets/previews/site/e9a08b5511e22074.webp)](../../../../projects/abandoned-house/images/environment-and-character.webp)
 
 ## Tools and project links
 

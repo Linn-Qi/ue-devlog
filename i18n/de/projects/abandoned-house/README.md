@@ -14,7 +14,7 @@
 
 Ein Ruinenraum aus beschädigter Architektur, geneigten Holzkonstruktionen und Vegetation, dessen Blickfolge durch Tageslicht entsteht. Der Fall ergänzt die räumliche und farbliche Gestaltung; Figurenentwürfe entstanden für dieselbe Szene.
 
-[![Abandoned House | Environment Art](../../../../records/project/2026-12-14-selected-covers/images/05-preview.webp)](../../../../records/project/2026-12-14-selected-covers/images/05-original.png)
+[![Abandoned House | Environment Art](../../../../assets/previews/site/db545b3269eb0d9c.webp)](../../../../records/project/2026-12-14-selected-covers/images/05-original.png)
 
 ## Aufgaben und Integration von UE-Systemen
 
@@ -37,7 +37,7 @@ Stützen im Vordergrund und diagonale Balken rahmen die Szene. Fenster und beleu
 
 Tageslicht fällt durch Dachöffnungen und Fenster und gliedert Holz, Backstein, Vegetation und Boden. Warmes Holz und Sonnenlicht stehen kühleren Schatten und Wasserflächen gegenüber. Hoch- und Querformatausschnitte zeigen Licht- und Raumbeziehungen bei unterschiedlicher Rahmung.
 
-[![Detailansichten der Umgebung](../../../../projects/abandoned-house/images/environment-detail-views.webp)](../../../../projects/abandoned-house/images/environment-detail-views.webp)
+[![Detailansichten der Umgebung](../../../../assets/previews/site/cff7c4ff69c16ee6.webp)](../../../../projects/abandoned-house/images/environment-detail-views.webp)
 
 ## Figuren-Rigging und Animationseinbindung
 
@@ -49,7 +49,7 @@ Die Figur entstand in ZBrush und wurde in UE übernommen. Dort folgten Skelettbi
 
 Für diese Szene untersuchte ich Erscheinungsbild und Kleidung der Figur, um Silhouette, Farbe und Raumatmosphäre aufeinander abzustimmen. Der Kleidungsvorschlag des Entwurfsblatts wurde nicht übernommen; die fertige Szene verwendet andere Kleidung. Die Figur dient im finalen Bild als Maßstab und Blickpunkt.
 
-[![Umgebungsdetails, die Figur in der Szene und eine Nahansicht](../../../../projects/abandoned-house/images/environment-and-character.webp)](../../../../projects/abandoned-house/images/environment-and-character.webp)
+[![Umgebungsdetails, die Figur in der Szene und eine Nahansicht](../../../../assets/previews/site/e9a08b5511e22074.webp)](../../../../projects/abandoned-house/images/environment-and-character.webp)
 
 ## Werkzeuge und Projektlinks
 

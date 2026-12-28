@@ -35,7 +35,7 @@
 
 运动阶段需要继续识别每个部件属于哪套桌椅。早期大量 Pack、Transform 和点号依赖增加了维护难度，因此后续设计把**稳定物件身份、清晰的变换层级和控制职责**列为重点。Pack 用于几何打包，Subnet 用于节点组织；两者不承担相同职责。
 
-[![系统设计：分离结构、控制与运动](../../project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)](../../project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
+[![系统设计：分离结构、控制与运动](../../../assets/previews/site/885eea21e7c5826a.webp)](../../project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
 
 <a id="pro-3"></a>
 
@@ -55,7 +55,7 @@
 
 这条输出路径服务于场景动画。缓存播放与 Gameplay 碰撞、物理和交互系统需要分别设计。时间控制也需要统一场景 FPS、采样与播放速率，避免手动变换和程序化驱动重复作用。
 
-[![动画与缓存输出](../../project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)](../../project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+[![动画与缓存输出](../../../assets/previews/site/7f33685e516607c8.webp)](../../project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
 
 <a id="pro-5"></a>
 
@@ -65,7 +65,7 @@
 
 因此后续制作优先规划变形区域、低密度参考与 UV，再增加细节；将细分限制在必要区域，避免在完成整套资产后重新处理全部几何。
 
-[![性能问题与流程取舍](../../project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)](../../project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+[![性能问题与流程取舍](../../../assets/previews/site/eec3d62f126c2a22.webp)](../../project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
 
 <a id="pro-6"></a>
 

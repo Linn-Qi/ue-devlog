@@ -10,7 +10,7 @@
 
 > Historische Abschlussarbeit · optionale Vertiefung
 
-[![Ausgewähltes Titelbild des goldenen Raums](../../../../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](../../../../../records/project/2026-12-14-selected-covers/images/04-original.png)
+[![Ausgewähltes Titelbild des goldenen Raums](../../../../../assets/previews/site/6a262ddc104eb816.webp)](../../../../../records/project/2026-12-14-selected-covers/images/04-original.png)
 
 **Ausgewähltes Titelbild | Goldener Raum, Figurensilhouette und Polygonstruktur**
 

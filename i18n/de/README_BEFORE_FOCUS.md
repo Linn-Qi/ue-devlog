@@ -31,7 +31,7 @@ Mein Hintergrund in Licht- und Raumgestaltung fließt in Spiele und Echtzeit-3D 
 
 **Hauptprojekt | Narrative Umgebungen und Echtzeit-Technical-Art**
 
-[![Ein Leben Mehr — Demo](../../records/project/2026-12-14-selected-covers/images/01-preview.webp)](projects/ein-leben-mehr/README.md)
+[![Ein Leben Mehr — Demo](../../assets/previews/site/4a5dcc6796f81497.webp)](projects/ein-leben-mehr/README.md)
 
 
 **Ergebnisse:** Prozedurale Klassenraumgenerierung · Verformungs- und UV-Pipeline · Unreal-Engine-Integration
@@ -46,7 +46,7 @@ Normaler Klassenraum und veränderter Traumraum: Komposition, Licht, Materialien
 
 **Abschlussarbeit 2024 | Historische Fallstudie**
 
-[![Goldener audiovisueller Raum](../../records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+[![Goldener audiovisueller Raum](../../assets/previews/site/6a262ddc104eb816.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
 Frühe selbstständige Forschung mit Rhino-/Grasshopper-Formen, TouchDesigner-Partikelvisuals, UE-Raumprojektion und MagicQ-/DMX-Leuchtenorganisation. Mit 27 originalen Prozessbildern.
 
@@ -56,7 +56,6 @@ Frühe selbstständige Forschung mit Rhino-/Grasshopper-Formen, TouchDesigner-Pa
 
 <details>
 <summary>Weitere Forschung: MetaHuman-Porträt und Gesichtssteuerung</summary>
-
 
 
 ### 03 · MetaHuman-Porträt und Gesichtssteuerung

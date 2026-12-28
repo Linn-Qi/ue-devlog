@@ -16,7 +16,7 @@
 
 ## 能力总览与作品阅读路线
 
-[程序化环境、实时技术美术与 Cinematic](CAPABILITIES.md)：从 Cinematic 到游戏与引擎开发的经历，按游戏与引擎、灯光、数字人、电影叙事四个板块组织，XR／VR 作为跨板块应用方向。
+[程序化环境、实时技术美术与 Cinematic](CAPABILITIES.md)：按环境美术、灯光、程序化制作与实时系统组织职责，并链接到对应作品和验证记录。
 
 <a id="最新中文完整复盘2026-12-12"></a>
 
@@ -130,11 +130,11 @@ World Position Offset 动画
 
 <a id="substance-painter-ai-codec"></a>
 
-### Substance Painter AI Codec
+### Painter 代码辅助材质工作流
 
 旧石灰灰泥制作、Painter Python 控制台操作、贴图丢失后的工程恢复，以及与 AI 协作的技术日志。
 
-[查看 Substance Painter AI Codec 流程](Substance_Painter_AI_Codec.md)
+[查看 Painter 代码辅助材质工作流 流程](Substance_Painter_AI_Codec.md)
 
 <a id="houdini"></a>
 

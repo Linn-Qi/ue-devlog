@@ -21,7 +21,6 @@
 **FIN22 | 2026-12-11 220359 — Transformed classroom and finishing in DaVinci Resolve**
 
 
-
 <a id="lookdev-nov23-28"></a>
 
 ## November environment art: texturing and materials
@@ -31,8 +30,6 @@
 [![LOOK13 | Art stage of the deformed dream space](../../records/project/2026-12-14-environment-lookdev/images/13-preview.webp)](../../records/project/2026-12-14-environment-lookdev/images/13-original.png)
 
 Reused 26 November classroom image: visual-stage evidence, not Blueprint or plugin runtime acceptance.
-
-
 
 
 <a id="overview"></a>
@@ -53,7 +50,7 @@ The system controls:
 
 through a centralized manager architecture.
 
-<img width="3216" height="1733" alt="屏幕截图 2026-05-31 163612" src="https://github.com/user-attachments/assets/0be5eef6-9744-44ad-bed0-6d2f0fd630f6" />
+<a href="https://github.com/user-attachments/assets/0be5eef6-9744-44ad-bed0-6d2f0fd630f6"><img width="960" alt="屏幕截图 2026-05-31 163612" src="../../assets/previews/site/7a6816dd0a07b67c.webp" /></a>
 
 
 ---
@@ -66,23 +63,23 @@ These images were extracted directly from my uploaded Word document on 2026-12-1
 
 [All 29 images and source index](records/project/2026-12-14-word-process-images/README.md)
 
-![IMG024 | Desk/chair and room deformation preview in Houdini](../../records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png)
+[![IMG024 | Desk/chair and room deformation preview in Houdini](../../assets/previews/site/7f33685e516607c8.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img024-daf247766cf7.png?raw=true)
 
 **IMG024｜Desk/chair and room deformation preview in Houdini** · 559 × 421 px
 
-![IMG025 | Room-structure bending preview in Houdini](../../records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png)
+[![IMG025 | Room-structure bending preview in Houdini](../../assets/previews/site/eec3d62f126c2a22.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img025-e470871bcb81.png?raw=true)
 
 **IMG025｜Room-structure bending preview in Houdini** · 927 × 475 px
 
-![IMG026 | Deconstructed-space composition in the UE camera](../../records/project/2026-12-14-word-process-images/images/img026-838e20c902e5.png)
+[![IMG026 | Deconstructed-space composition in the UE camera](../../assets/previews/site/e65a79a32952fa4d.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img026-838e20c902e5.png?raw=true)
 
 **IMG026｜Deconstructed-space composition in the UE camera** · 780 × 452 px
 
-![IMG023 | Deconstructed classroom under warm lighting](../../records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png)
+[![IMG023 | Deconstructed classroom under warm lighting](../../assets/previews/site/ea9557d0fc2ad025.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img023-08437cd11245.png?raw=true)
 
 **IMG023｜Deconstructed classroom under warm lighting** · 512 × 281 px
 
-![IMG027 | Floating elements and classroom view in warm light](../../records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png)
+[![IMG027 | Floating elements and classroom view in warm light](../../assets/previews/site/b895e7a1d2505c13.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img027-3bda865cbdc7.png?raw=true)
 
 **IMG027｜Floating elements and classroom view in warm light** · 602 × 277 px
 
@@ -134,9 +131,9 @@ Responsibilities:
 
 All transformation logic became centralized and easier to manage.
 
-<img width="2900" height="1352" alt="屏幕截图 2026-06-01 102503" src="https://github.com/user-attachments/assets/57e31d72-7a50-481d-bd85-732930c5087e" />
-<img width="2492" height="1083" alt="屏幕截图 2026-06-01 102517" src="https://github.com/user-attachments/assets/f2102a11-ba11-420e-bdfa-72bfdfb7981e" />
-<img width="3807" height="1664" alt="屏幕截图 2026-06-01 102848" src="https://github.com/user-attachments/assets/3ef622c9-f196-47f7-a605-9bcbc936cad1" />
+<a href="https://github.com/user-attachments/assets/57e31d72-7a50-481d-bd85-732930c5087e"><img width="960" alt="屏幕截图 2026-06-01 102503" src="../../assets/previews/site/dab43cc1992d9a07.webp" /></a>
+<a href="https://github.com/user-attachments/assets/f2102a11-ba11-420e-bdfa-72bfdfb7981e"><img width="960" alt="屏幕截图 2026-06-01 102517" src="../../assets/previews/site/80b28c0afcafe429.webp" /></a>
+<a href="https://github.com/user-attachments/assets/3ef622c9-f196-47f7-a605-9bcbc936cad1"><img width="960" alt="屏幕截图 2026-06-01 102848" src="../../assets/previews/site/f55434971d725a54.webp" /></a>
 
 
 ---
@@ -169,10 +166,10 @@ The transition is controlled through a single global value.
 
 Entire environments can transition using one centralized control source.
 
-<img width="3344" height="1685" alt="屏幕截图 2026-06-01 103121" src="https://github.com/user-attachments/assets/edc05500-d05c-48df-bd9c-34e27c3dfd60" />
+<a href="https://github.com/user-attachments/assets/edc05500-d05c-48df-bd9c-34e27c3dfd60"><img width="960" alt="屏幕截图 2026-06-01 103121" src="../../assets/previews/site/7037f812e369a77a.webp" /></a>
 
 
-<img width="3033" height="1626" alt="屏幕截图 2026-05-28 215445" src="https://github.com/user-attachments/assets/862a8458-2cec-4b42-991d-6fac0e728f61" />
+<a href="https://github.com/user-attachments/assets/862a8458-2cec-4b42-991d-6fac0e728f61"><img width="960" alt="屏幕截图 2026-05-28 215445" src="../../assets/previews/site/170c61946cc7ae95.webp" /></a>
 
 
 ---
@@ -208,7 +205,7 @@ to occur at the same moment.
 
 The transformation feels like a unified cinematic event rather than separate effects.
 
-<img width="3799" height="1953" alt="屏幕截图 2026-06-01 135239" src="https://github.com/user-attachments/assets/81b09ac9-2aa0-4cf1-856d-272db88eb4f9" />
+<a href="https://github.com/user-attachments/assets/81b09ac9-2aa0-4cf1-856d-272db88eb4f9"><img width="960" alt="屏幕截图 2026-06-01 135239" src="../../assets/previews/site/5d016c7d4e0db990.webp" /></a>
 
 
 ---
@@ -248,7 +245,7 @@ The Preview button allows the final dream state to be visualized instantly insid
 
 Building editor-side preview tools significantly improves production efficiency during look development.
 
-<img width="3563" height="1565" alt="屏幕截图 2026-06-01 140213" src="https://github.com/user-attachments/assets/4eaf0749-cab7-4931-ae25-82b7fd555815" />
+<a href="https://github.com/user-attachments/assets/4eaf0749-cab7-4931-ae25-82b7fd555815"><img width="960" alt="屏幕截图 2026-06-01 140213" src="../../assets/previews/site/c6c0bcf5d4d49161.webp" /></a>
 
 
 ---
@@ -282,7 +279,7 @@ The system uses chained Blueprint events to create a staged transformation seque
 
 The dream transition becomes part of the narrative experience rather than a simple visual effect.
 
-<img width="3344" height="1623" alt="屏幕截图 2026-06-01 135516" src="https://github.com/user-attachments/assets/137d6404-e614-49f6-8cdd-f0723ee383d9" />
+<a href="https://github.com/user-attachments/assets/137d6404-e614-49f6-8cdd-f0723ee383d9"><img width="960" alt="屏幕截图 2026-06-01 135516" src="../../assets/previews/site/72d5a9ca35635ab1.webp" /></a>
 
 
 ---
@@ -311,7 +308,7 @@ This allowed the environment to remain inside the dream state permanently.
 
 The transformed world persists after the sequence completes.
 
-<img width="2454" height="1559" alt="屏幕截图 2026-06-01 135807" src="https://github.com/user-attachments/assets/63df3911-a9c9-44fd-b3ba-f5b3eaa3365f" />
+<a href="https://github.com/user-attachments/assets/63df3911-a9c9-44fd-b3ba-f5b3eaa3365f"><img width="960" alt="屏幕截图 2026-06-01 135807" src="../../assets/previews/site/3afb2d38ecfdb7ad.webp" /></a>
 
 
 ---
@@ -339,8 +336,6 @@ The Dream Transformation System evolved beyond a simple visual effect.
 It became a centralized framework for controlling environment transitions, narrative progression, material changes, and cinematic events through a single scalable system.
 
 
-
-
 <a id="2026-12-12-中文补充scenecue-与现有梦境蓝图的区别"></a>
 
 ## 2026-12-12 Chinese supplement: SceneCue versus the existing dream Blueprints
@@ -354,7 +349,6 @@ It became a centralized framework for controlling environment transitions, narra
 The complete retrospective from the same day records the comparison of the actual uploaded SceneCue/WorldLook packages and preparations for sharing; see [plugin positioning and source attribution](records/project/2026-12-12-classroom-dream-retrospective/05-sharing-and-attribution.md). The early spoken description “Dream weather Blueprint” in this session cannot replace these specific asset identities, nor does it automatically merge them with this page’s original `BP_DreamTransformManager`.
 
 A separate task concerns [pavilion HDA packaging](records/houdini/2026-12-11-pavilion-hda/README.md): only source scripts and offline checks have been prepared; there is no actual HDA or UE Bake acceptance yet. SceneCue class loading, a shared ZIP, or a community presentation cannot serve as evidence that this HDA is complete.
-
 
 
 <a id="photoshop-to-dream-art"></a>

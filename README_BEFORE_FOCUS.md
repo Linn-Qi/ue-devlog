@@ -31,7 +31,7 @@
 
 **主项目｜叙事环境与实时技术美术**
 
-[![Ein Leben Mehr — Demo](records/project/2026-12-14-selected-covers/images/01-preview.webp)](projects/ein-leben-mehr/README.md)
+[![Ein Leben Mehr — Demo](assets/previews/site/4a5dcc6796f81497.webp)](projects/ein-leben-mehr/README.md)
 
 
 **交付重点：** 参数化教室生成 · 变形动画与 UV 对应 · Unreal Engine 场景整合
@@ -46,7 +46,7 @@
 
 **2024 毕业作品｜历史补充案例**
 
-[![金色视听空间](records/project/2026-12-14-selected-covers/images/04-preview.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
+[![金色视听空间](assets/previews/site/6a262ddc104eb816.webp)](records/virtual-production/2024-realtime-audiovisual-dmx/README.md)
 
 Rhino／Grasshopper 形体、TouchDesigner 粒子视觉和 UE 空间投影，结合 MagicQ／DMX 灯具组织的早期独立研究。内含 27 张原始过程图。
 
@@ -56,7 +56,6 @@ Rhino／Grasshopper 形体、TouchDesigner 粒子视觉和 UE 空间投影，结
 
 <details>
 <summary>更多研究：MetaHuman 肖像与面部控制</summary>
-
 
 
 ### 03 · MetaHuman 肖像与面部控制

@@ -27,7 +27,7 @@
 
 这条经验可以概括为：**面朝向问题尽量在源模型输出前处理，并在 UE 中复核结果。** 具体问题仍要结合面绕序、法线及变换判断，不能把所有曲面导入都当成需要统一 Reverse。本轮先记录本人曾采用的处理方法，未独立复现根因。
 
-![Houdini 桌椅生成与节点网络](images/01-houdini-deskchair.png)
+[![Houdini 桌椅生成与节点网络](../../../assets/previews/site/372fb03a6dae0700.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/houdini/2026-12-12-deskchair-production-lessons/images/01-houdini-deskchair.png?raw=true)
 
 **图 01｜Houdini 桌椅生成与节点网络。** 展示桌椅原型、复制布局及节点组织，作为建模阶段的过程配图。具体 Reverse 接线和翻面前后对照可后续补充。
 
@@ -41,7 +41,7 @@
 
 这条经验的核心是：**保持原型结构和变换职责清晰，为后续修改留下余地。**
 
-![UE 中的桌椅布局与 Houdini 资产参数](images/02-ue-deskchair-layout.png)
+[![UE 中的桌椅布局与 Houdini 资产参数](../../../assets/previews/site/8e5c168a5d463859.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/houdini/2026-12-12-deskchair-production-lessons/images/02-ue-deskchair-layout.png?raw=true)
 
 **图 02｜UE 中的桌椅布局与 Houdini 资产参数。** 记录桌椅进入场景后的调整阶段，帮助说明源模型控制与场景摆放需要有清楚的分工。
 
@@ -55,7 +55,7 @@
 
 这次先记录一条约定：**在同一套更新流程中，保持原输出命名和对应关系稳定，再更新原资产。** `space4` 按本次口述保留基础名；具体文件扩展名、输出节点及操作界面，后续有对应材料时再补齐。
 
-![UE 关卡中的 Houdini 资产与镜头预览](images/03-ue-houdini-camera-preview.png)
+[![UE 关卡中的 Houdini 资产与镜头预览](../../../assets/previews/site/b9a8e80997de95fc.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/houdini/2026-12-12-deskchair-production-lessons/images/03-ue-houdini-camera-preview.png?raw=true)
 
 **图 03｜UE 关卡中的 Houdini 资产与镜头预览。** 展示资产整合进场景的阶段；这张图用于说明工作流程，未显示 `space4` 的文件命名或重新导入操作。
 

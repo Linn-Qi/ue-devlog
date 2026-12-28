@@ -377,7 +377,7 @@ These images were extracted directly from my uploaded Word document on 2026-12-1
 
 **IMG013｜Doorway wall and node network** · 655 × 329 px
 
-![IMG015 | Window openings and parameter-editing interface](../../records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png)
+[![IMG015 | Window openings and parameter-editing interface](../../assets/previews/site/8ed64082be66ea62.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png?raw=true)
 
 **IMG015｜Window openings and parameter-editing interface** · 677 × 386 px
 
@@ -1267,23 +1267,23 @@ These images were extracted directly from my uploaded Word document on 2026-12-1
 
 [All 29 images and source index](records/project/2026-12-14-word-process-images/README.md)
 
-![IMG019 | Desk/chair distribution and generation network in Houdini](../../records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
+[![IMG019 | Desk/chair distribution and generation network in Houdini](../../assets/previews/site/885eea21e7c5826a.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png?raw=true)
 
 **IMG019｜Desk/chair distribution and generation network in Houdini** · 626 × 342 px
 
-![IMG022 | Desk/chair scatter with parameters and nodes](../../records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png)
+[![IMG022 | Desk/chair scatter with parameters and nodes](../../assets/previews/site/b3f7b1cf7981a403.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png?raw=true)
 
 **IMG022｜Desk/chair scatter with parameters and nodes** · 569 × 273 px
 
-![IMG028 | Desktop props, desk/chair layout, and node organization](../../records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png)
+[![IMG028 | Desktop props, desk/chair layout, and node organization](../../assets/previews/site/8a56f9d04cd204c5.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png?raw=true)
 
 **IMG028｜Desktop props, desk/chair layout, and node organization** · 1268 × 808 px
 
-![IMG029 | Classroom assets and organized node network](../../records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png)
+[![IMG029 | Classroom assets and organized node network](../../assets/previews/site/329b4e9d0da07885.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png?raw=true)
 
 **IMG029｜Classroom assets and organized node network** · 1267 × 817 px
 
-![IMG005 | Desk/chair array and attribute table in Houdini](../../records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png)
+[![IMG005 | Desk/chair array and attribute table in Houdini](../../assets/previews/site/02220f54fe6225ab.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png?raw=true)
 
 **IMG005｜Desk/chair array and attribute table in Houdini** · 706 × 363 px
 
@@ -1495,19 +1495,19 @@ These images were extracted directly from my uploaded Word document on 2026-12-1
 
 [All 29 images and source index](records/project/2026-12-14-word-process-images/README.md)
 
-![IMG002 | Houdini asset and basic geometry in UE](../../records/project/2026-12-14-word-process-images/images/img002-6143351455d8.png)
+[![IMG002 | Houdini asset and basic geometry in UE](../../assets/previews/site/ea23b5285e71fd58.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img002-6143351455d8.png?raw=true)
 
 **IMG002｜Houdini asset and basic geometry in UE** · 583 × 344 px
 
-![IMG020 | Desk/chair array and display colors in UE](../../records/project/2026-12-14-word-process-images/images/img020-a4e23a6121e6.png)
+[![IMG020 | Desk/chair array and display colors in UE](../../assets/previews/site/5f4b6ff5b96abaea.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img020-a4e23a6121e6.png?raw=true)
 
 **IMG020｜Desk/chair array and display colors in UE** · 577 × 310 px
 
-![IMG004 | UE scene alongside the Houdini desk/chair window](../../records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png)
+[![IMG004 | UE scene alongside the Houdini desk/chair window](../../assets/previews/site/5166a20b657281de.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png?raw=true)
 
 **IMG004｜UE scene alongside the Houdini desk/chair window** · 645 × 327 px
 
-![IMG006 | Low-angle chair and desk-leg inspection in UE](../../records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png)
+[![IMG006 | Low-angle chair and desk-leg inspection in UE](../../assets/previews/site/384d8e56b4637e19.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png?raw=true)
 
 **IMG006｜Low-angle chair and desk-leg inspection in UE** · 427 × 410 px
 
@@ -1519,7 +1519,7 @@ These images were extracted directly from my uploaded Word document on 2026-12-1
 
 **IMG007｜Houdini-related entries in the UE plugin list** · 611 × 365 px
 
-![IMG021 | UE Message Log: diagnostic interface](../../records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png)
+[![IMG021 | UE Message Log: diagnostic interface](../../assets/previews/site/d4fbeb8ba3670f74.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png?raw=true)
 
 **IMG021｜UE Message Log: diagnostic interface** · 594 × 346 px
 
@@ -1603,9 +1603,6 @@ Locked UVs should avoid per-frame re-unwrapping. Measure cooking and disk-writin
 This principle was used in the successful classroom repair above: establish UVs on the chosen low-poly source and write official UVs back by correspondence before original subdivision and deformation, without repeated unwrapping between animation frames. Recheck correspondence when changing source topology later.
 
 If walls undergo per-frame Booleans, cutting, or new-face generation, first design stable partitions, precut models, or verifiable mapping; **UVs from a frozen frame cannot be copied directly by vertex order onto changing topology.**
-
-
-
 
 
 </details>

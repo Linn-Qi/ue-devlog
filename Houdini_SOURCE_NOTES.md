@@ -377,7 +377,7 @@ for m in hou.node("/mat").children():
 
 **IMG013｜门洞墙体与节点网络** · 655 × 329 px
 
-![IMG015 | 窗洞墙体与参数编辑界面](records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png)
+[![IMG015 | 窗洞墙体与参数编辑界面](assets/previews/site/8ed64082be66ea62.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img015-555e6f960da4.png?raw=true)
 
 **IMG015｜窗洞墙体与参数编辑界面** · 677 × 386 px
 
@@ -1267,23 +1267,23 @@ merge1（当前书本／纸笔＋被标记的原桌椅）
 
 [全部 29 张图片与来源索引](records/project/2026-12-14-word-process-images/README.md)
 
-![IMG019 | Houdini 桌椅分布与生成网络](records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png)
+[![IMG019 | Houdini 桌椅分布与生成网络](assets/previews/site/885eea21e7c5826a.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img019-bac0e5877f92.png?raw=true)
 
 **IMG019｜Houdini 桌椅分布与生成网络** · 626 × 342 px
 
-![IMG022 | 桌椅散布结果与参数／节点界面](records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png)
+[![IMG022 | 桌椅散布结果与参数／节点界面](assets/previews/site/b3f7b1cf7981a403.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img022-a13485d2e858.png?raw=true)
 
 **IMG022｜桌椅散布结果与参数／节点界面** · 569 × 273 px
 
-![IMG028 | 桌面物件、桌椅布局与节点组织](records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png)
+[![IMG028 | 桌面物件、桌椅布局与节点组织](assets/previews/site/8a56f9d04cd204c5.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img028-0fd89ffece63.png?raw=true)
 
 **IMG028｜桌面物件、桌椅布局与节点组织** · 1268 × 808 px
 
-![IMG029 | 教室资产与分类节点网络](records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png)
+[![IMG029 | 教室资产与分类节点网络](assets/previews/site/329b4e9d0da07885.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img029-60c3849a49d3.png?raw=true)
 
 **IMG029｜教室资产与分类节点网络** · 1267 × 817 px
 
-![IMG005 | Houdini 中的桌椅阵列与属性表](records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png)
+[![IMG005 | Houdini 中的桌椅阵列与属性表](assets/previews/site/02220f54fe6225ab.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img005-63b63d50dc67.png?raw=true)
 
 **IMG005｜Houdini 中的桌椅阵列与属性表** · 706 × 363 px
 
@@ -1495,19 +1495,19 @@ UV 岛旋转不等于模型变歪，也不必然意味着拉伸，但影响二�
 
 [全部 29 张图片与来源索引](records/project/2026-12-14-word-process-images/README.md)
 
-![IMG002 | UE 中的 Houdini 资产与基础几何](records/project/2026-12-14-word-process-images/images/img002-6143351455d8.png)
+[![IMG002 | UE 中的 Houdini 资产与基础几何](assets/previews/site/ea23b5285e71fd58.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img002-6143351455d8.png?raw=true)
 
 **IMG002｜UE 中的 Houdini 资产与基础几何** · 583 × 344 px
 
-![IMG020 | UE 中的桌椅阵列与显示颜色](records/project/2026-12-14-word-process-images/images/img020-a4e23a6121e6.png)
+[![IMG020 | UE 中的桌椅阵列与显示颜色](assets/previews/site/5f4b6ff5b96abaea.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img020-a4e23a6121e6.png?raw=true)
 
 **IMG020｜UE 中的桌椅阵列与显示颜色** · 577 × 310 px
 
-![IMG004 | UE 场景与 Houdini 桌椅窗口对照](records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png)
+[![IMG004 | UE 场景与 Houdini 桌椅窗口对照](assets/previews/site/5166a20b657281de.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img004-804682c2252b.png?raw=true)
 
 **IMG004｜UE 场景与 Houdini 桌椅窗口对照** · 645 × 327 px
 
-![IMG006 | UE 中椅子与桌腿的低视角检查](records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png)
+[![IMG006 | UE 中椅子与桌腿的低视角检查](assets/previews/site/384d8e56b4637e19.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img006-925643f653b3.png?raw=true)
 
 **IMG006｜UE 中椅子与桌腿的低视角检查** · 427 × 410 px
 
@@ -1519,7 +1519,7 @@ UV 岛旋转不等于模型变歪，也不必然意味着拉伸，但影响二�
 
 **IMG007｜UE 插件列表中的 Houdini 相关插件** · 611 × 365 px
 
-![IMG021 | UE Message Log：诊断过程界面](records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png)
+[![IMG021 | UE Message Log：诊断过程界面](assets/previews/site/d4fbeb8ba3670f74.webp)](https://github.com/Linn-Qi/ue-devlog/blob/main/records/project/2026-12-14-word-process-images/images/img021-0c3d95b593e4.png?raw=true)
 
 **IMG021｜UE Message Log：诊断过程界面** · 594 × 346 px
 
@@ -1603,9 +1603,6 @@ UV 岛旋转不等于模型变歪，也不必然意味着拉伸，但影响二�
 此原则已用于上方本次教室成功修复：在选定的低面数源上建立 UV，在原细分与变形前按对应写回正式 UV，动画帧间不重复展开。未来改源拓扑时重新检查对应。
 
 若墙体逐帧 Boolean、切割或生成新面，应先设计稳定分块、预切模型或可验证映射；**不能直接把冻结帧 UV 按顶点顺序复制到变化拓扑。**
-
-
-
 
 
 </details>
